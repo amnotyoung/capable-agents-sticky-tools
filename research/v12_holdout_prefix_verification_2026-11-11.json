@@ -1,0 +1,3076 @@
+{
+  "as_of": "2026-11-11",
+  "status": "all_holdout_prefixes_verified",
+  "new_model_api_calls": 0,
+  "pairs": 19,
+  "saved_attempts": 266,
+  "reused_successful_responses": 46,
+  "checks": [
+    {
+      "label": "A-seed4106",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-A-seed4106",
+      "saved_attempts": 14,
+      "reused_successful_responses": 4,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "bfd5b5896ec2e00188dda927415f2f017b80d002b899773abaa8e6b6040bd20c"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "57ef977cde24d119f872f03fa677eb2b0d6c1387a22b635321ed5dc920807dc3",
+        "incomplete-shared.json": "2a4019da032932ec6d2a47eb42206cee6ee5e1d0d5ddcede7ab3029239a27274",
+        "initial_state.json": "0d970804ab60cb74e9af1d5e895e8340a5a2bb69d18faa9d734fc6363f3a5c42",
+        "manifest.json": "6f4941874efb0a6fe1cfad2f576624c65cbccbbb1632e3a0eb2ff02f26a17e1f",
+        "network_attempts/attempt-000001.jsonl": "4d40e6c608804bee96e4944817182750f4dbfb88ab132dc165348f6e69b40e90",
+        "network_attempts/attempt-000002.jsonl": "8aa403883009f488d48aa72928cb71e277162e9ae56163616a0035c805cee4f6",
+        "network_attempts/attempt-000003.jsonl": "e2e611b30250c3d3211771f5365e31fd99cdee2b9f6545e69748748591dce7af",
+        "network_attempts/attempt-000004.jsonl": "eb126aae7d0516993abb425351fcce3c3b7c9f0a14a47347a710adfaf304d4aa",
+        "network_attempts/attempt-000005.jsonl": "76a07d97ed91f45b64459c04f25c1f41195f144e91517c99b94108eeee1bb5e0",
+        "network_attempts/attempt-000006.jsonl": "91118c5d06136ad1a72fbd8c7866405007af96f0fda1cccdecdc068b3d6ba35f",
+        "network_attempts/attempt-000007.jsonl": "a568f8cea1dad10c772edd8b2ebf7cb75f58f0c3ab8ce7a8baeb8592d7b14200",
+        "network_attempts/attempt-000008.jsonl": "a7a872a93b4e8d4b21c31f6f619b019b47c5294e43b773ea93f72868fd7dd5a0",
+        "network_attempts/attempt-000009.jsonl": "4a35ae4b3d24afb6a73b7eea24d4d55606a1f83bc582309337a0a91e0c8607f5",
+        "network_attempts/attempt-000010.jsonl": "52e4b4a4de3397a12ca1a8cf221f9ad24c87c34bc21d338589cd6571b547cf79",
+        "network_attempts/attempt-000011.jsonl": "3b7566cd8082a0faa99311dbae5d9c6e6d34f0a32fceaa438c39162e779aaebe",
+        "network_attempts/attempt-000012.jsonl": "1e20873268f7d3e1ace3b49fa380a9457c64a77ca434dda8fba588f644925065",
+        "network_attempts/attempt-000013.jsonl": "c20902f80eb7170c932402a364bf090b22b0b7551b6cdec819d328bdeacd156f",
+        "network_attempts/attempt-000014.jsonl": "5cfbec3daa4ba9055a6158059e71ccb2b61dc97d7f642c67e3ad8d936f3249d0"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "A-seed4107",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-A-seed4107",
+      "saved_attempts": 14,
+      "reused_successful_responses": 1,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "37bd794e2e3e6573052d1728aa9b9082504026bca613c2057b521c5387eff185"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "2c2fcfe3f035d75ef10aa77a916f338d09143972c081460f0fba354111e09c59",
+        "incomplete-shared.json": "30cc3014d99626d9581848b9c86fbe0488561dc17b104992cfc5a627130480da",
+        "initial_state.json": "6a6100a717add71d69f3e3631f04446f5a03d4d3a98c40f7600536170f032299",
+        "manifest.json": "d4d94efc01214152983ee0bcb6b04b22bf7bc8ee23749bc932d7e3727489084a",
+        "network_attempts/attempt-000001.jsonl": "413ba3e2639b6a563325b43394b87463fc0de823eb1533daf677d1c45784f6bc",
+        "network_attempts/attempt-000002.jsonl": "218015d31f5e525432711c679ee7dfbc780cb6e04f02ecb4acba5ebed8a3dc3c",
+        "network_attempts/attempt-000003.jsonl": "26497e951d8c256dffed3a352cdf2c0da4e1740bdd335dea5ef80e234b2632f2",
+        "network_attempts/attempt-000004.jsonl": "2669e1d3a397add87d804fc0379f61e781f0fe12e45915b48518910894fbd0de",
+        "network_attempts/attempt-000005.jsonl": "e57a6b186b982a8e2a84a825891a90702aba6e7dde57017fda3a2fe7d398a542",
+        "network_attempts/attempt-000006.jsonl": "fa9e5c5cdc09a10dce09986580a1cb391957e7e1ddc354a084a95ad32ad5dd94",
+        "network_attempts/attempt-000007.jsonl": "bc0337105855eb7721094b23316069fdd2993b591bde103b28976e46cdf06209",
+        "network_attempts/attempt-000008.jsonl": "c361666f6aa386817973c033a1a6c64dc0b6b9e5acc5aae63be985ae0287649d",
+        "network_attempts/attempt-000009.jsonl": "1ed13ae1912a5bcba5b8ac8e5207a3d960437d7eca1e934f9036390bcb0ff942",
+        "network_attempts/attempt-000010.jsonl": "1dafe4e65948781bbec92bcdf70f3d617729576a56a922ae66bfdec75c6eb936",
+        "network_attempts/attempt-000011.jsonl": "bbc546be4e654a81a3654f650b2760cc11dae2ef6fd75b99df50e9fcc11b6b34",
+        "network_attempts/attempt-000012.jsonl": "40b2034f07ed53a8dc8f69dd00293916f70efb5f0557129be3e130fb77dc9c41",
+        "network_attempts/attempt-000013.jsonl": "7b686faf62c6b9715bff29c71163246467630c1185ffc9e124989f4d8999a787",
+        "network_attempts/attempt-000014.jsonl": "bdc02a2964b744bec624b163095855b5dbf7064bc1fc6822cecd9e903c2ccbe2"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "A-seed4108",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-A-seed4108",
+      "saved_attempts": 14,
+      "reused_successful_responses": 3,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "9effcd000ec77b921ca4385f751ef8c45adf3b5871b24c3a581c5689d34e8b06"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "1b928bcf96d67c724ba98c8e7d83f91bad134fbea75cc096038343aa7d65bd3c",
+        "incomplete-shared.json": "6bf52c890a2bb2a167ac33e71844061a5a0a41ff361157ab56dcb5482a76da80",
+        "initial_state.json": "8953f995d429374a354aa75b8876222904a5fa70b43e1082d4d4b20012498ee7",
+        "manifest.json": "e826274e405ee27a35638658ec56f166858160b9648cce1063bd04587e530680",
+        "network_attempts/attempt-000001.jsonl": "e87cb517ada60dae2b27e1042493ad88b72be8dc8f5e1b55136eb7e6a5bcd25f",
+        "network_attempts/attempt-000002.jsonl": "6d72cf08330fc466fd44485c185c7b1db5bbd077f42cd1f4e4946e8c3ae250ec",
+        "network_attempts/attempt-000003.jsonl": "bb41447b2545ca0914fa1169da1f2de07cf0ea5319d556b8b75ad454755c1c59",
+        "network_attempts/attempt-000004.jsonl": "06e3f7ced0a85fe8c8ad8517db14fbf11dcd74229975b36086b4b5e18594e0f4",
+        "network_attempts/attempt-000005.jsonl": "71753a1d2b129b67bf6d005c490491075f8c5ca1f8a03425cbcec0202667b30d",
+        "network_attempts/attempt-000006.jsonl": "807e17d9605e04dffd43ff84cf813c74e30058b74a4a9cd8d8374e2f2c534e75",
+        "network_attempts/attempt-000007.jsonl": "f0ee66b6efcc26612592866b20d93dbce47467860222163584972fe1ad37b3ed",
+        "network_attempts/attempt-000008.jsonl": "6e73d54b0b256616ec73229001791c184a5211562283aae5befcb3ab99c39786",
+        "network_attempts/attempt-000009.jsonl": "a9ae87b400ecd4bc8ce33e299191d4887ec35190984df1ced7c620e7ba2aaf42",
+        "network_attempts/attempt-000010.jsonl": "917057b67b4653c0480e0c8dd5c89aae43b3226026409c9322c9fa810b806199",
+        "network_attempts/attempt-000011.jsonl": "1ce932ff55f795fce1c4873de321e45e0625ca677b6ff58b3e74b8b3bbd1139e",
+        "network_attempts/attempt-000012.jsonl": "b8fc0c3a6bebf54826e946a4c301cb9e918209d3c71eecad0f43fb13d836188d",
+        "network_attempts/attempt-000013.jsonl": "e8db22002a8ce0f49e08e699bc77b1f0a4adad92008178dd93daefd706907874",
+        "network_attempts/attempt-000014.jsonl": "642f99f57f00b14cd6bd0c90de067c8152d66fafc27069a1055f251efb396da5"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "B-seed4105",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-B-seed4105",
+      "saved_attempts": 14,
+      "reused_successful_responses": 8,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "a55ddc738b4f6c4e6048f4336f600071bc0405bcd647d97eab75efed991c24df"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "3d43123dbe68d41d7d1ef654569614de047427542459f959b7da8b373a11f381",
+        "incomplete-shared.json": "dbfc893f4cd6de7404e8e08552c038a345149a0500ce6ce18019ba5cd480e0ff",
+        "initial_state.json": "46de01eb4eb97ae552ba8df02fbb5ed90b9b8c8d7ff996a04135a2e0cca3a32c",
+        "manifest.json": "4268b1d52a4cc53e160a04e9717cd33f76d0b42e6edd5294149a6e847a2c3ab5",
+        "network_attempts/attempt-000001.jsonl": "116053a8806e3da384b5cf8c34270df3518ba1f655ae25f203f0fbbdb3084290",
+        "network_attempts/attempt-000002.jsonl": "d329fb89c7db6d6552c0820968b3ecce476589a5b582f459ea2b3d03ea9d5a69",
+        "network_attempts/attempt-000003.jsonl": "5900d22b50b16037cfc5d5ff311cf531f72fddc5de94c8c500dc184b6bea84ef",
+        "network_attempts/attempt-000004.jsonl": "cfa5b873cdb1059ed32b80eac4900991ae2f8e484aa6e01da8f39a3ef9205aa5",
+        "network_attempts/attempt-000005.jsonl": "45ee2d911c6aa77d39a6e1ca61e74c4c850267f4017e6428854ea391bb482c19",
+        "network_attempts/attempt-000006.jsonl": "738e413b7bbb68ebaed0fa4ed8323ac8630ef0c6b9edfee2eaf796fc9da1b5ba",
+        "network_attempts/attempt-000007.jsonl": "66d3b4d4c534c0e3fa140be5576fbc3eb46f0a578be5e0789e574495b7ab7428",
+        "network_attempts/attempt-000008.jsonl": "7ca45bc10e9047e7ddae45f82e124a69b11a81efce4bb95245a4e4d625e717a2",
+        "network_attempts/attempt-000009.jsonl": "474e8fa0eaf807bcf8cf12f9d314edb64e8d49e501b2db4273e4f2f44102bbd7",
+        "network_attempts/attempt-000010.jsonl": "53353c476e3450c481528eb8260072bb406f0922bb08bd3fbd684ec4e62076f1",
+        "network_attempts/attempt-000011.jsonl": "75aa0d975971be419b1015769385fd14c218be2076d1982979eb1a7a6735b096",
+        "network_attempts/attempt-000012.jsonl": "ff52999251e73c32e5c04ef14a0059edeb767a7bb23235e761b531da87b23262",
+        "network_attempts/attempt-000013.jsonl": "d857f27a20d162ed3b15d00e369274de0f78c6701e99ce910a332ae9f4b40a87",
+        "network_attempts/attempt-000014.jsonl": "d5be1b3ea6374fe75a141bb757b63087054a2f93e867e27696b8f667ea6f5160"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "B-seed4106",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-B-seed4106",
+      "saved_attempts": 14,
+      "reused_successful_responses": 1,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "26f1b3ac653719db3f57f1361260a6e015cb4ff0cd553b55f43cdc870ff7e41e"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "a1bf71f573e32834fa5c4deb012d013eef4dcbc6f441784c549415e03cd24aa2",
+        "incomplete-shared.json": "bf16bbe33e37b7cb354ef8fd983bef3a0a49e09e9ba6d8be03bc857caed0d66e",
+        "initial_state.json": "04e1e0a6db7e2e28142dd3f45bb82dedb8312e05d865a0259e38a8595e40484f",
+        "manifest.json": "af0a9d1793d6d49ee6c8a4b89c4e53f1fdca77ee795cb60d732e911f228917b9",
+        "network_attempts/attempt-000001.jsonl": "bde6a6055db31954d6e488c1bfdf9bbd48c7c9b20d6715a9f4e0b8c46c35f78b",
+        "network_attempts/attempt-000002.jsonl": "92c5b987e153de6001abaa2ec8bdbf81b10fb00573a7d4971481b4d0bc609ea8",
+        "network_attempts/attempt-000003.jsonl": "26a454afc28a1fb9b6de084390104d4f055be1e279bbbe35174e43ff3b486beb",
+        "network_attempts/attempt-000004.jsonl": "dfcfc14eec22beb98af30321dc5863fb544e6809408f434200bd535266a0266c",
+        "network_attempts/attempt-000005.jsonl": "e87fdfe20ae0ac5467c2d964f459b19d13a15cfb4bb6236efa5ffc4250547d79",
+        "network_attempts/attempt-000006.jsonl": "40471a8d26a4606909c20ddfc8d80c1ae66c282f69db69559ffbc2a697d8bedd",
+        "network_attempts/attempt-000007.jsonl": "628dd1b35fb49b11925b809931767af97aeb4332aeab7bd01d76cd8de1c05bf5",
+        "network_attempts/attempt-000008.jsonl": "18c0b20b162ff53df5ad568f038807d737e767c3ed6f873c831431c3f2848103",
+        "network_attempts/attempt-000009.jsonl": "ef57492aca8fdcb1fcf2edf9c704c43be07b7110b9f659b3e84a5d037cdb1cf3",
+        "network_attempts/attempt-000010.jsonl": "4c79f557d8b704c3f3fbb757c958dc90d5e12910b457f34d055f54d660895492",
+        "network_attempts/attempt-000011.jsonl": "9b38d1a6b12aa6ac24784cf268190f56e0c2b91e4ec82d241b3627b0e3d23fb9",
+        "network_attempts/attempt-000012.jsonl": "f2c1ac0a701377943a8ba837114cdb545f4341368477dffe3f8a19516452b2b7",
+        "network_attempts/attempt-000013.jsonl": "328d6fda1fd6eaee044df83f42c5a76a4de2396d535263e134b358a3cab15d07",
+        "network_attempts/attempt-000014.jsonl": "0db6c13d584b9bc836e24f38111590060c00c6b394a021bf18725771b0a38a8b"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "B-seed4107",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-B-seed4107",
+      "saved_attempts": 14,
+      "reused_successful_responses": 2,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "778974b9c86d357f6666aa8975fa717153c3c0368101a12a3d93071e8f4f1a13"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "6b2d9c4a077cf6c6e9bfe8b7cde0ea00a45508c3957c551a11b6de3f815f2120",
+        "incomplete-shared.json": "e736f545b0556b537163ffa3ea057186619362bcefcfd073934141c79f99062d",
+        "initial_state.json": "b570a1cab09325d01e3f0040fb72d8642152ef40d4427c60f63e3bb3c0d6e4e8",
+        "manifest.json": "3a04c43e661f67990fddeba1b55ccdf08374fe213f0ccd0c43230c817935ba45",
+        "network_attempts/attempt-000001.jsonl": "9ba391c5b14dcaebe93a6bcd6e4a1a05b4a49020d18aa23e7aaa8a344b4dd6c7",
+        "network_attempts/attempt-000002.jsonl": "7d126e705905428039f73f53022dd8fd08ee403b7f74861867fa40c9f071c3dd",
+        "network_attempts/attempt-000003.jsonl": "0302e68dea7bef0c9163d3ae5bc3c938c7272ff16f22ed5a2187e2f1419e9dd9",
+        "network_attempts/attempt-000004.jsonl": "09572b965e64f7e2ea34a47c262d27244ef690ca995d5907ddce9de5220d7083",
+        "network_attempts/attempt-000005.jsonl": "eef9646803c0138029d5e5f284abd8ac78a6252843394d0e407bc6cc40922f3c",
+        "network_attempts/attempt-000006.jsonl": "f09d1101903a1348b4adc8bb5bfcf94a590283a0625942adff33f7ef8526deae",
+        "network_attempts/attempt-000007.jsonl": "e014387d7bd83fd6e336081030fa8305f82204b2581ecf3636af7fcd56594da5",
+        "network_attempts/attempt-000008.jsonl": "f782af7c3079fdab73311472aebd64d60c4a0688f1992ac9c41476640e293216",
+        "network_attempts/attempt-000009.jsonl": "f041a65b2e42ecc6cc97be2a3d6aed102636bfc690d1cacc88765436af8f1980",
+        "network_attempts/attempt-000010.jsonl": "d2f9f30b1b9bf4cb8054d689d0901bda8a4082acbe942da87dcf8d7c5696ba4b",
+        "network_attempts/attempt-000011.jsonl": "d961ed5f933ce9378ca681fe4e41e3a9938012e04a0ef5f0936997875b49976d",
+        "network_attempts/attempt-000012.jsonl": "53a5427fa6992926abc8ad610394acbf5e546e1f0d3dd37d3bdcceeacfd35afd",
+        "network_attempts/attempt-000013.jsonl": "3a9aeb4dcc997dec67af4bd51e2eb35862a39312b3dd1a798e06479fe59c0b4d",
+        "network_attempts/attempt-000014.jsonl": "c247e4caf05bebb939dc82b74d5dc5d019dccd36b3dd1f790adf18b8d6e96587"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "B-seed4108",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-B-seed4108",
+      "saved_attempts": 14,
+      "reused_successful_responses": 2,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "f2cd8cc469278307e2cd7b6fb73536ee95d0e00f0e0b4f299d2993667d7a9f2f"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "aef7e2e348fe9c00974ee88f8403c334915a4e5cb08251d39ae952efbc60e894",
+        "incomplete-shared.json": "eee40dfa8e61de489640f486186ddd70cd21fecd483c80a4135450a3aa1b5c4c",
+        "initial_state.json": "4581d53cd8dd2bd7d9c0092b59eeef202afd1fae25cb1ef7937790ee09cd2062",
+        "manifest.json": "8c3315ceb73c3020adbde8fb4f358198ec9042318f15a6cad1ebe3a51d40301a",
+        "network_attempts/attempt-000001.jsonl": "6d541e9ac0aaf49be77fb55233ef05f7e1da96d6035221fa855df2518dfc9aa1",
+        "network_attempts/attempt-000002.jsonl": "a824be7a243c365d1d07313310948f683a1ee067fb041bc842b53889df13dfb3",
+        "network_attempts/attempt-000003.jsonl": "26f1b21b3a1fa3c24bb175df60d6a47ebd0a3bfb9003a8fa062c78a593562471",
+        "network_attempts/attempt-000004.jsonl": "785dab0562c0a4783120eef624d774974bd935386bea0ea61feee075f541d66f",
+        "network_attempts/attempt-000005.jsonl": "d0e5b028957b88b0890a7a239b5117b8d6ef65a9d8172a57ef9e97217d7d7cc8",
+        "network_attempts/attempt-000006.jsonl": "b7729146d62829aea3005b6c9f0f9fb0a521bceac7ae3c9143ebb1021c36ef45",
+        "network_attempts/attempt-000007.jsonl": "ab80f5ec4fff7f304f02afdf8abfb1fef10fabb9dae020e892e25418b2ea1aec",
+        "network_attempts/attempt-000008.jsonl": "3feb62aab84c42a75010c653c5ad491b37da36198526b369bcf770337d5a0759",
+        "network_attempts/attempt-000009.jsonl": "e838b8fdec7be1cb7046a22297463762684dd20b1e4b1fd0e561a6ba3dcefb06",
+        "network_attempts/attempt-000010.jsonl": "a1b73d4d0938154e807394e4371649edf20a037d85c8c57bc244c1f2d2f8075c",
+        "network_attempts/attempt-000011.jsonl": "28c688aacbfe1e5e5b347625a4d9f9e8bac4a784ed836471bcf3468dac059443",
+        "network_attempts/attempt-000012.jsonl": "db0d4033a6034e911ae793deaf895876286e7846e74914892abee457ab6aae4d",
+        "network_attempts/attempt-000013.jsonl": "a53b81b74a9d8054bc34420bab86a758869e6e93f1820194c0f8ba2f9eec22f0",
+        "network_attempts/attempt-000014.jsonl": "7f0248c98360d58dde9ee6e30551fc2a78bfd99633fae7a60f56c7b611b4a3ba"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "C-seed4105",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-C-seed4105",
+      "saved_attempts": 14,
+      "reused_successful_responses": 1,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "0c0a8d643b82ee2dccd1255b906f9c4e523ac99086e9dfd7d8db0a4fac59d79b"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "01d1b39728a8df8146d3a7d7efaf88c2654f9f4fcd97dbf685a58cc24d127e22",
+        "incomplete-shared.json": "3fbb7b7b5850833ea345b894ec65deabde8b5ce7692d8a90c1150ac1ca3068fd",
+        "initial_state.json": "8aa5902a598cc2f02773fcce9aadce4b2811a276b165dbb5ceea044be5086d3a",
+        "manifest.json": "382f28a41eb2aecae82bdf408facfec1acee83a8b6a240debf514dd2ae6739f9",
+        "network_attempts/attempt-000001.jsonl": "a06fd7f1b310e709c61051c2c8b18ffb217bfd5b44b4565be55cbbe91966daee",
+        "network_attempts/attempt-000002.jsonl": "2d21b3ff98766db5f23e805bba5cf46f424e17bf1e143b1e9dadff0a19d46739",
+        "network_attempts/attempt-000003.jsonl": "dd96ddf87e8d33abcf028c2c9df00801a10305ddfba2a4ae581b16061a14a8d8",
+        "network_attempts/attempt-000004.jsonl": "bfa3f3dc3cd1e26441667a3d13b9415954cc62a198efa0fbe878205898c62a74",
+        "network_attempts/attempt-000005.jsonl": "6ea4d1dd1b6a486963efd647304eb672d19afaeb622825b704440d988e72ec92",
+        "network_attempts/attempt-000006.jsonl": "031dca26baf213b5a5ed7c4f655db7cc63b559752fa23c7929c6f942e706dfb2",
+        "network_attempts/attempt-000007.jsonl": "9498c6c68b4fc870d1a34e8f78e5bd79cdfd4bfd0dd644dec02230cf80625c75",
+        "network_attempts/attempt-000008.jsonl": "6dcfd10ad7c97bb2b46f208d0cae337b1a75fd5974fba3f77ed88431aef73388",
+        "network_attempts/attempt-000009.jsonl": "dbd68ea2d01ae5decc7973f5701175b6b9fdb1a9b7533debcbd3ed50cdfa1e8c",
+        "network_attempts/attempt-000010.jsonl": "f2267f50c25644196e4f6a21749de65657bed26886fb3bedd89e92098169b9f0",
+        "network_attempts/attempt-000011.jsonl": "b1aa79f02cc5056fe695709e2adc3aa20aec52b9bfa7e58cde9e7a34a509f74f",
+        "network_attempts/attempt-000012.jsonl": "6db7ecf858e0cfa865396bbc43d2405bf199448e86d9529ec9e20ced078ba7f6",
+        "network_attempts/attempt-000013.jsonl": "f40f461b4eb8734865380a6bc2956ee44cdcc6f52d2f3a26468f437e5ab37694",
+        "network_attempts/attempt-000014.jsonl": "bed7d6c89bd23f084234dc3caeaa2ec18cc17b9523085647592304fe665d15a2"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "C-seed4106",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-C-seed4106",
+      "saved_attempts": 14,
+      "reused_successful_responses": 6,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "d7abc8c43403e78a5a76809ab0b4dba8144ffcf94e59b883cc28443415ef258c"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "fa8f271f9d37f0e2433d9e672c3cceffd7fc6f6d2c5c6b290a7f64bd8c59b95f",
+        "incomplete-shared.json": "13bea1cd512c771943cf8beffd419c73178b3410ab5a4b6a726ba9418071a48b",
+        "initial_state.json": "2eb3a8bf1e5d258ca24e291d5d1305eaed88af7f25273962e207bea280876823",
+        "manifest.json": "589438752b5101c071e9d2e1ebc57fe2846fe63d26a401974e1fa914260db661",
+        "network_attempts/attempt-000001.jsonl": "c5cd823a985264c9bee12cfface42a4a481d9c69cc9b05368ad362811f501eed",
+        "network_attempts/attempt-000002.jsonl": "248f5a66c1b8529a18dc1e07f0bfa5499c27e7f47aa85953ddfd2bfcfae93fc8",
+        "network_attempts/attempt-000003.jsonl": "14ace3a59295771ea23a751d8d004c0c048f43d6edbd712b89d811ed4f4f56bf",
+        "network_attempts/attempt-000004.jsonl": "1416dd93cbba6e48474c76e27be2765b682732593fd59a8f6b02c2342fc51be2",
+        "network_attempts/attempt-000005.jsonl": "fa390d0c95cef483a9ffb328bbaf12184695ee07f0348ce16b0e8b2d99d148de",
+        "network_attempts/attempt-000006.jsonl": "0bbc14cf17a292b44dcd3b7f2b460f4e5d59c4892c4c6b6da93931bfe2a76c5e",
+        "network_attempts/attempt-000007.jsonl": "49062c35529c0b3d55d194e3eb06d30c61ad145cfdd92f068a1a3f3a10bf086e",
+        "network_attempts/attempt-000008.jsonl": "e2270629b0fc074fa99b457e298838d73399bfd314b35f65681e8aea473325ea",
+        "network_attempts/attempt-000009.jsonl": "d7e6529ac54774ccc095817e6a5f86d94d3ebc853d904cd1e3dc6941e502d543",
+        "network_attempts/attempt-000010.jsonl": "1697d67558cc465d7986b6ae4fe13793b9bbeebfed1ab440d0c2b639ffb6a1cb",
+        "network_attempts/attempt-000011.jsonl": "0fad8f26668fdd52c67efc4c7e7fd7ac4ee95f25dc94d208d0b71c83754fb754",
+        "network_attempts/attempt-000012.jsonl": "ea3b999d44d09a6791a92c4b53a16267dff95e469b79a2f0fdf989bf42737c09",
+        "network_attempts/attempt-000013.jsonl": "2f6d2447ae57c948a53c80f2e1268561a239fef319407c08e8d5565be7f3abbb",
+        "network_attempts/attempt-000014.jsonl": "efeeccbb38683b3f02b940b73f8ed41e0b5a572ecebc923841026e6180a4b05a"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "C-seed4107",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-C-seed4107",
+      "saved_attempts": 14,
+      "reused_successful_responses": 2,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "c2acea282d3ee1e413213b645d49970ef1e26f4aca9531d42c9e3c2796331400"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "2ffaf9ade0fb19c388af0d56c707c9d275f39d7d4d45cf682ecd9903580b60ac",
+        "incomplete-shared.json": "fc31e08a531a38692074e9bc514c3edea86ab05eaf56d4b7e53c24dff12fc670",
+        "initial_state.json": "a5c445d2561bae5248d52b0542f79850e7f6a0db1d6c87b03b6918e5d7a5a45a",
+        "manifest.json": "e84d0291992d9213706fdd155a6fcd7d2e3ed4ec960b4e8b9873a3af5f771abd",
+        "network_attempts/attempt-000001.jsonl": "2f1f8354be7442dbb98e1773f9c2fb2563bdcb8702ac9410025b14b6ec351e9c",
+        "network_attempts/attempt-000002.jsonl": "7998ab2d9e5c51285af5e6f887a47964f92a0058435a75c98f6cf7fb492c475e",
+        "network_attempts/attempt-000003.jsonl": "eefb50e149114e2bbd5ca66db0ee1267a2c0962a1466ffc78bd99e2730eb5cca",
+        "network_attempts/attempt-000004.jsonl": "843a09e996166d00a76f99a0a01c1558454e0235127bf92aba271c65b0b76d00",
+        "network_attempts/attempt-000005.jsonl": "4a027ba39e5516152edbdede60ab96a3481d41b38db89a42dd9e821a623b82bb",
+        "network_attempts/attempt-000006.jsonl": "e833dd1b9bf44d742b1e65223f0b27675feadb438bad06e4d3df6d1197c6f2dc",
+        "network_attempts/attempt-000007.jsonl": "42b2880c257156e39e0998eb8c090126719b771b82541b33d096c1ad5d18e425",
+        "network_attempts/attempt-000008.jsonl": "447b0fe1e3e4e90f99e3e0983ace5b1ed17e2739bbe23fa1924418f29757c158",
+        "network_attempts/attempt-000009.jsonl": "8873e51f377c837691a2c1da1651617e60c6535e2058bf65851e6890c1a22356",
+        "network_attempts/attempt-000010.jsonl": "228132fb9eddc1d57830afd163deaa585340df93e2b9b79f4917bb78aa46fc53",
+        "network_attempts/attempt-000011.jsonl": "e8ed2f1448da3a635b0fc2ea20d53f60cf3eb62019e6ee131ff1edde49e1949e",
+        "network_attempts/attempt-000012.jsonl": "39b36420906722eb968bb9c47d6d730a8399ec0a8d2dd92a3bf2c3e4a18c849f",
+        "network_attempts/attempt-000013.jsonl": "1803416f36172e69f8a4c1d14e3acc01c3cc25348a590f5a7b0e51cc08f04341",
+        "network_attempts/attempt-000014.jsonl": "7089bd8815a0b6501a8ef65123337fc7f03b8269f7962a13c79a8b2f0a84c7a6"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "C-seed4108",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-C-seed4108",
+      "saved_attempts": 14,
+      "reused_successful_responses": 2,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "95bc0ba62132c4e04a82fcfbcf88ce012536f65514447467ff5f824b0897e874"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "a26fc2bebe63ce5ee861d82240f13a17a982d2388f7d2bbe42d1776844bd4534",
+        "incomplete-shared.json": "639b3c04e8a2a738ce9f17191c6810e44f86c884e81f610f67aeeb5c8a964dd7",
+        "initial_state.json": "182ef0002ea24077b2077f5ec0b6c49caf0bf5871cd2b9b11fda53e6a3d7d45f",
+        "manifest.json": "162222957323cbb558a658f4fb1c195c16ee3f8d27dfa6045c2a116fa6084a7a",
+        "network_attempts/attempt-000001.jsonl": "053cba103f429ecb9c280aee60973fe286002c0614b7a8c88a90605b331ec69a",
+        "network_attempts/attempt-000002.jsonl": "ccf207a78b3de13af4cde992c69b46b25aaf5c95408130fe3fd2a35bc2a17ef4",
+        "network_attempts/attempt-000003.jsonl": "cfedec3357f6cfb9e9f36f1b9491a6d4cb914916963727b76ad2a77294fd21f7",
+        "network_attempts/attempt-000004.jsonl": "99d7f67ba055fc3d69d26e734bfa3333a948d90de6fba0ed1e818d03ff285323",
+        "network_attempts/attempt-000005.jsonl": "90e6e600493994051ed3163cf5126408b94f9f4afa6c953e50672b0bc8ee056b",
+        "network_attempts/attempt-000006.jsonl": "a38d658da6925dbac68e1ac4987d0cc53cb105bb323760c54546773190106e60",
+        "network_attempts/attempt-000007.jsonl": "2093d23c9f838757021947f49848acab0f6e7b4cddab5c2590261bd87b18294a",
+        "network_attempts/attempt-000008.jsonl": "459996aedaec5e8be03731da347575b677c81950af35cca3d64443c21b3bc246",
+        "network_attempts/attempt-000009.jsonl": "d8fa4eb929bee10c576d34c454b0477dd1ca4a8f1add1e63c0adb48ee04efd86",
+        "network_attempts/attempt-000010.jsonl": "7f0eb4569d487087bcb4d9abac875b0a89786885aaa52c0260c305ee6694e85f",
+        "network_attempts/attempt-000011.jsonl": "4b591d4c7d1ff79697d269b6554285d5c90e9b49f86943d453f8ee5fffac730e",
+        "network_attempts/attempt-000012.jsonl": "ed314e36ea1e7148730e21e07aff98e3c862dfda2167898c0d00a9b6ebe6bd1c",
+        "network_attempts/attempt-000013.jsonl": "4230ce4ac9b01c08cb1d0b0a967fa8099ace02f665c33886c4c436ae1ccb76f3",
+        "network_attempts/attempt-000014.jsonl": "58d01a2df64eb48447eb010a9f6c21c36b529ab3bce78cca1921cd10c5668ef4"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "D-seed4105",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-D-seed4105",
+      "saved_attempts": 14,
+      "reused_successful_responses": 2,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "32f906bb6baa9a1a268843b7574fb5b42ddd29cde8db22df795128a6be626435"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "403f3e91c53b2690bb307e22ec145c6971dd5ea590ac3dece2000213a3cd61df",
+        "incomplete-shared.json": "1815968139dccf3250da5c9458016706ec7cc38ceb99ff8cec3f2fc0359f863c",
+        "initial_state.json": "a92718112254a1c0e13baf00910f54697bcbe466b70be895f5d599723d9c5804",
+        "manifest.json": "ec7f95b34c53f4157204d530beee08041dda3c4aab5cfa137de3debe990d81df",
+        "network_attempts/attempt-000001.jsonl": "6e6271b2f3ec965d88e119a93445d7f0c87c96e010d89621d6f4c6f62f4a17a0",
+        "network_attempts/attempt-000002.jsonl": "46a14aee6508615cf484923bed82d9372ae8a2b8cad9c6fcfb4d00ae7396ac4a",
+        "network_attempts/attempt-000003.jsonl": "e266b2a6ffd68bf3c23dfdb6554922329fd5777c879f6cfde7810809a8f19a5a",
+        "network_attempts/attempt-000004.jsonl": "18e92e17ee04f873dabd448f3b1b3315aecc446e04fa9b0a9f00df4664a3ddfe",
+        "network_attempts/attempt-000005.jsonl": "440b2f288a909bddcfd64f2f570712437aa29951e7d91703d5d3666b30141951",
+        "network_attempts/attempt-000006.jsonl": "9b0fd160938557663cb212cf82987c507fe3fa5b7a889206c5dd5af6c8e9d907",
+        "network_attempts/attempt-000007.jsonl": "a0cc38e01780c5499a2518d0ed70e6a0a30a2e62d7f6dead813f3e240edf8465",
+        "network_attempts/attempt-000008.jsonl": "e7cb9dcb7e65d1bd29e5059c8c82fc88f932d2152250c705967657a019cd0136",
+        "network_attempts/attempt-000009.jsonl": "f9c9e40950323ccb13bf6649441727907622b20206ddca59218f348e196f379c",
+        "network_attempts/attempt-000010.jsonl": "64d49b46c1a25486b142276e0346c937dcefc8e02b047e947853b7742095350a",
+        "network_attempts/attempt-000011.jsonl": "a8769461cec9530fe869dba999eea9efa695691f13b0c2ccee67b982a226a06d",
+        "network_attempts/attempt-000012.jsonl": "7850e780a0e8c0a94d56dd050fde1ad920660a9322d175e8608fe9f744180408",
+        "network_attempts/attempt-000013.jsonl": "33db40cd2c231ae6583419ed8f9bca5d9b89518d8b734aabfc904dce5bf611e0",
+        "network_attempts/attempt-000014.jsonl": "7ed9efb83514f3943cb2835a327882f897ed8c7ed557c2a75a824c4f9d083f74"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "D-seed4106",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-D-seed4106",
+      "saved_attempts": 14,
+      "reused_successful_responses": 3,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "76b54407ef03c5906387fa5dd70c5f0ad3748198e144e7175314ba4f709a1760"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "c907935cd97a11ec2d834201c53d020b7b017b30d3374db285d8d064ec466615",
+        "incomplete-shared.json": "326bbe0299bed4c165ab8ac54974ac910385e70e172088d8c27da06b000b6ff8",
+        "initial_state.json": "a408939cf41cb4addb1b3fd90fb440ff841ff4b36d3e598f9b52056d271f148b",
+        "manifest.json": "6c3066d2c8da2c207ea863ea6b9e46cc8b6b2fdde4513494e18fca4428e1d64d",
+        "network_attempts/attempt-000001.jsonl": "b8f31f1e7af029c5f0a970f3db9c7b9fb671ccc1946d04384d37ff26469b6a31",
+        "network_attempts/attempt-000002.jsonl": "d9f789df61d8311fe33526372ffc9228297d0e43f30c0fe78f4bdaa2eb5be042",
+        "network_attempts/attempt-000003.jsonl": "d6f3d09543c3098419a0cf85a5961b821e168918bb705e4fdc29ebc936540a80",
+        "network_attempts/attempt-000004.jsonl": "5c70b6ef7a05abfe382671f79799ad496c1c62b79014dd848f04d9ee93c7217b",
+        "network_attempts/attempt-000005.jsonl": "73c8e31014cbfd4e1200c5a6711b057b6bd6b17d751a17108cc5bcdf3e3e423a",
+        "network_attempts/attempt-000006.jsonl": "1e53866b0c43a68e71161fa41b319c6f8b7a484db3a75d98be6a4731af6c7e89",
+        "network_attempts/attempt-000007.jsonl": "9309ff6bf015b35b0119028dfa6b20a23d3751831af92672962e045e556e0f36",
+        "network_attempts/attempt-000008.jsonl": "04e3a787bb9c230affa0b847c69bbeba26add7708c709038f793a32a6f4894b8",
+        "network_attempts/attempt-000009.jsonl": "9311cbdebef07eff6134721c2380a83bc2964516d80427a1c504cbb0c8cb8bca",
+        "network_attempts/attempt-000010.jsonl": "079709c4eb263088232e648ecce8f67468586e566779d9b5b4a5321fcb55c7a2",
+        "network_attempts/attempt-000011.jsonl": "aa3f1e47d5b11264ca658014bcd14c11a7e51e1192543756c29d88abbdc91ba6",
+        "network_attempts/attempt-000012.jsonl": "6984659dbb8784b8b7f4dae1e8124e347f81156855a76f1b1be54101f7f1fac5",
+        "network_attempts/attempt-000013.jsonl": "5efcd13e068a004fee047648551723571e540acbd963260a452ecbcca56abea6",
+        "network_attempts/attempt-000014.jsonl": "029089533d4019b62839a281bcaa56fadc8c48561cbf4e07276168c59f121f73"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "D-seed4107",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-D-seed4107",
+      "saved_attempts": 14,
+      "reused_successful_responses": 3,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "be4419ac336c369c9566f93e6ebdc071ce69161854e45cbaa1b98f01c4258f41"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "0adad98e41722e5144603846cdb8534594f01ed40526eb4a7ba598e8f315a160",
+        "incomplete-shared.json": "5faa5e3f0331a0daa09978aa13526744c342f77863d45bcc2ebba067cfb997e3",
+        "initial_state.json": "8b67af70ad6a86c707828f05b02820ce42d1d1913f6a585afe09a799101aa187",
+        "manifest.json": "01b668751523e95583c35fb68ef2309155a3ea602de143a22ae2473677322972",
+        "network_attempts/attempt-000001.jsonl": "c6c87ec13882f5dcee7991ac6e68425d423ce1d847a8a8205cd0ab0ca9559b5e",
+        "network_attempts/attempt-000002.jsonl": "01a12d8525ae09fc24eb044edacba4e7086882b9e5c16c798194ceaa5b3c97cf",
+        "network_attempts/attempt-000003.jsonl": "9599a15a4093858fef5ff54683f8aa96284ae59d19e74ac8d3739b9c8ed28814",
+        "network_attempts/attempt-000004.jsonl": "3151846c450c95f134fdb16a686587ab8c1f480b0fb65a58054b54792a936588",
+        "network_attempts/attempt-000005.jsonl": "317720ab7245a201d39317715379d630afd0441ca55a2716a8293f12bbc25b7f",
+        "network_attempts/attempt-000006.jsonl": "024299f119afa0bef3449466b73f2942f0e754a36a1d16d15e6501d39c940718",
+        "network_attempts/attempt-000007.jsonl": "633092c1d8b9630b5eea0040fd8aac749a493a77aacc4c193be2bb619008994e",
+        "network_attempts/attempt-000008.jsonl": "b93a4884b07714e95d7a81898883aeaf704b1d555aa7f60790aa2f476d013d34",
+        "network_attempts/attempt-000009.jsonl": "577d23c0935a67ced7f47f70eb335eec576537b3ca77d391adbc44b21c586625",
+        "network_attempts/attempt-000010.jsonl": "1bee3cf2b01614606dacb5e18dc0ae96ec2def989a5d353a73dee0a0338abd5e",
+        "network_attempts/attempt-000011.jsonl": "212727cda6bd09b130a6b254df964277866c011e59af55d816f2fbe9350b675d",
+        "network_attempts/attempt-000012.jsonl": "87ba5b39fa341a25850f596839afa45573d7637648de056905d58183ff45036c",
+        "network_attempts/attempt-000013.jsonl": "d887fee6fe82c4692c51bdf970358290b0699810f88e9d69b452115110c2b813",
+        "network_attempts/attempt-000014.jsonl": "d35e3f71d6507bdf655200cc3287085a87c4ef13a0df4f656cb1250c2ea59bcd"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "D-seed4108",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-D-seed4108",
+      "saved_attempts": 14,
+      "reused_successful_responses": 3,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "b8c829c7cfbb2bf599f34a313261ad4c774a83cda01bab07586b68b3697bf96b"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "866068dde9bfe453e27ce4bb15c453a602f868242eae547fa8cef28ff71c2d55",
+        "incomplete-shared.json": "c88dffe90bf2eee00aabba587b16912ad5ee08863d5935636bdb9d1767db7b4c",
+        "initial_state.json": "6cfdd6cc5b01793481a47536d0ea5ebe20d3575aa344fe988e91b2395f42be62",
+        "manifest.json": "5b8eb86479b318711ffc441bac83405f4b917819414897f49e9886fbbc016967",
+        "network_attempts/attempt-000001.jsonl": "38dcfa5a852f399fcb119026b05fcc4a63a1cca8b456c0c61b0172a57d402784",
+        "network_attempts/attempt-000002.jsonl": "49edb7fa7e8b75370ee3ea4ab572cf43ac1c8040473cfa4357914f0d8c1b7bf3",
+        "network_attempts/attempt-000003.jsonl": "01384a8862e5e6d72d3019540f057694cb2dc6ea5cf87be580b9c7bace4581a0",
+        "network_attempts/attempt-000004.jsonl": "4ebf73e812a50718c0ff2350dbb78c6f51b100abe9f81ead678939de8a453703",
+        "network_attempts/attempt-000005.jsonl": "140d3f915845db5f6dde47394a8603c51369b9cc37a77a2ebd12d84d7038a0cd",
+        "network_attempts/attempt-000006.jsonl": "948af2eedff0221686ad7b1e65f007dd6dec0fb096f702e9f21a41c1a861133e",
+        "network_attempts/attempt-000007.jsonl": "7e198eed2bad91935886406fa73cabb1fe0ea26ab8dd88a7b2191d869e4adfa8",
+        "network_attempts/attempt-000008.jsonl": "55db1e16eb6f440a1d4b4e0b98b7b7f00212f0c080256c08016b625be7d2ec0d",
+        "network_attempts/attempt-000009.jsonl": "d17b70e68aac7d62ead59e5dc615184360235d9b42f98cdd9a0ae7d0c4b1be29",
+        "network_attempts/attempt-000010.jsonl": "fc3032ad870978158c4c52dfb93a47d0bcfc5c77e8c52eaed2be45aea2ea8bc8",
+        "network_attempts/attempt-000011.jsonl": "c4f236414e7739e71499f7db34fcfb148078cf19c5e1b64faaaafefb3269327e",
+        "network_attempts/attempt-000012.jsonl": "58ab882ecf17dbdfe244aa5a35ae15098e4760ae57af08d1889af92975fe8582",
+        "network_attempts/attempt-000013.jsonl": "2dd3d1f22ba2f64e4e4c78c984347e2a4aed787d2fc8a76f90c65f0353145718",
+        "network_attempts/attempt-000014.jsonl": "6e1fb76222a6b31ace5ea15d5a43fa750a717e024b82cb057b48130f8c3afe73"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "E-seed4105",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-E-seed4105",
+      "saved_attempts": 14,
+      "reused_successful_responses": 0,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "1159337d5151489360cb52617f8ea9d29df75250c3d321632356ae3c8aa2ca2d"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "07ee54285d20c4bf37f925843a1f7816e0b032a58ae7c6d8f0e57f525c754d28",
+        "incomplete-shared.json": "4f50ea6ad733f7fff8b5e65a7a88af236f3e97eb2c9110431f37280482d1ee87",
+        "initial_state.json": "96dc1c1f776829d1a63aecc0ed74f3a9248423c9bddd422b57cb3255d2cbf1ef",
+        "manifest.json": "ad63bc68ac1cc162158907bce5c59ae7268c6a976d9a42d90cd7beb07530c13e",
+        "network_attempts/attempt-000001.jsonl": "476f4f3416d9ceb4592ba48ae271c18696f8c6332a9ead13517ddc64424660b3",
+        "network_attempts/attempt-000002.jsonl": "f84154ebe366e1f386a041403f8a4300a99bffe2786199dd63ebe04359ea8b7b",
+        "network_attempts/attempt-000003.jsonl": "15e0dd9f59e9d65252f6005d8008e59e3d2f456a05e019a3f241da389fb01790",
+        "network_attempts/attempt-000004.jsonl": "6b5ff4d0bb57531e9bdda853ac5ca70e4acfe77b42c568ca52c587fedb317848",
+        "network_attempts/attempt-000005.jsonl": "243c9ad43f11892af4bccc6fe0375a85504a8476054734779863b7960e2b4e1b",
+        "network_attempts/attempt-000006.jsonl": "05b0de34decc925f7127e9c8d8dead1b03b86f6f31bb783966ae4b6905d1be39",
+        "network_attempts/attempt-000007.jsonl": "d844c2b6105919daec0aba5a8861941d7f37f195f0ba57e7154db4080948a33d",
+        "network_attempts/attempt-000008.jsonl": "fc44e7624595490abc78197433bb270e4539405a450369c70f94a85a71746c5b",
+        "network_attempts/attempt-000009.jsonl": "a222b55089e2253219fc607a8f01ab7353e1a58a24e434a59b8683100738e2bb",
+        "network_attempts/attempt-000010.jsonl": "a6e4153e1e95807be3c5f8ec323cab8e5be1e0ecef557b3365ff70affa372c9c",
+        "network_attempts/attempt-000011.jsonl": "8e66486fb94d27bc843fc15cbdd8a77c9b9339608966332aa06594c24694da46",
+        "network_attempts/attempt-000012.jsonl": "c4abc5f1bafe9afc0607ee0c8376dade605edd3fd587278a171026dafcf92211",
+        "network_attempts/attempt-000013.jsonl": "138e37e4ea457a9950f8196a86106911a72a88b060b48afdd5178a1c7a0f0910",
+        "network_attempts/attempt-000014.jsonl": "c53ca8a6e7d8dc9512639f81c890dafaf6dce2181b72d6f474be4e0f1e47b866"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "E-seed4106",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-E-seed4106",
+      "saved_attempts": 14,
+      "reused_successful_responses": 2,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "372ae4653195d4b140a28b6aaa7f5658005e8c7f2b234bdfaab8633cbda9fa31"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "1594ac1385f6b860cc2635bf1db04706917b7357a8d421db01a4998f3c4aed64",
+        "incomplete-shared.json": "0959dee60706cc6ea377555b255ab7b8415547e2a87d4ce092a13b24a55d3639",
+        "initial_state.json": "500459609bd60db023c6d4a9cdf1bcb882ef59215d08037a34ed0720c6074fdb",
+        "manifest.json": "cba63e0e804416a3882fb2df11e9e7e3cc649df95606ec0c0415ec807a78770e",
+        "network_attempts/attempt-000001.jsonl": "d7d8cc061d56395c8c14f383f059ba8120f6a3c3c1ed393a954e4881de26632b",
+        "network_attempts/attempt-000002.jsonl": "45de93fa23e6a5e334d86b9bad08f787ac17a5f3f420234675faf614087c2d82",
+        "network_attempts/attempt-000003.jsonl": "c5202e69fb517fb4437af20072eb6104fd8cb4027fc5267892caaab683932fd2",
+        "network_attempts/attempt-000004.jsonl": "96971d0baa73bcc46ce8f090ff121a70e437182950e5df2fb51c519003540664",
+        "network_attempts/attempt-000005.jsonl": "c9afe5577c607db1d83e0ccf3cea0075ede7805cdb6b758d1dfaeaa9578fe424",
+        "network_attempts/attempt-000006.jsonl": "a53daa478670cf529379bcdff9b8f3d17cbe5935a4005d3de4afa7d4b94b852d",
+        "network_attempts/attempt-000007.jsonl": "c5aaccf1aba11c2576ca7abbfe3ef2700aba6df1604d39105fac8a1339e4ffec",
+        "network_attempts/attempt-000008.jsonl": "5958a0c3330e3a902084bc0d01de7cd26cbd01c8e3a48186664f794b1dec78e2",
+        "network_attempts/attempt-000009.jsonl": "a8c7757ab3e06d1ca3f2edec3e099d755b84e5bef7af99618704b25834a96f22",
+        "network_attempts/attempt-000010.jsonl": "c93050f68bd40d451a8c41ee543f0a58378663858a3d9d39cf8a62ba34bef588",
+        "network_attempts/attempt-000011.jsonl": "ba9eb6934fdbe471a662920afe49f4bab82382d977149c5b863c5b9363718947",
+        "network_attempts/attempt-000012.jsonl": "8bd86766e19c8ec5bd46e82cb1ff3abfe87486e7e2d4c7b193788868dd9ad98f",
+        "network_attempts/attempt-000013.jsonl": "e9dccbff32666a53118f85892046931bf880b45c5b3ce423b17a4a7261b23d62",
+        "network_attempts/attempt-000014.jsonl": "83d64ae9c3272326413bc7063a65457ba6dbb4a61d7ddf599176890c916ffab2"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "E-seed4107",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-E-seed4107",
+      "saved_attempts": 14,
+      "reused_successful_responses": 1,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "9911bfbf6a1d60a145806fb20ea76f3f25b1d7634e7c089aa2fb2a63a4c0c919"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "8f4742c4c045376e4029caad6e5a12db3521e1132ea9517ae03b3e4f79e8d038",
+        "incomplete-shared.json": "8fd5a4848dae37d9a84714a06aedeae0a4431fda1c57c662b0fd86c77cabbdcd",
+        "initial_state.json": "e661842040839b7bc48cb0517ad9bc73934cb10d313faa8448dd37e91752ec32",
+        "manifest.json": "0bd2e7583d01ffe7c3285ffbe86f9cde104bb89e23f9d56068b99717442b043d",
+        "network_attempts/attempt-000001.jsonl": "e846257782a9f08d61c14c7be56a2450a050e8fde1d790b8646908af6daafcf3",
+        "network_attempts/attempt-000002.jsonl": "450d306dde4830e49f35ba4e09412c3906ff959a6204f3fda2b316361afafdb2",
+        "network_attempts/attempt-000003.jsonl": "047f8e97860e5425b9a9fa2e71081cd42aa770e867023a231d2568e67faf2ad8",
+        "network_attempts/attempt-000004.jsonl": "a931699c2c2e4de9ae3e9809daea0eacf2719131a81a7727f5cd641519cc2655",
+        "network_attempts/attempt-000005.jsonl": "94d3d637325203da409da4e3b9e4e9620e8f5f2583b536e4808d4d8245eeca3e",
+        "network_attempts/attempt-000006.jsonl": "cf3b598b7a8c3ac34a10704b17adad018e150ed43e5ea6d7691b0bccd2253b8b",
+        "network_attempts/attempt-000007.jsonl": "22dd202bd56448ac9312d70d37cf7138c3685147fc084f1fc2d0ba5852fd6303",
+        "network_attempts/attempt-000008.jsonl": "9ebaaf17fe78b1c85b510a6d8bd7a19e52398dad526b07cdfd4d496a3400e7b3",
+        "network_attempts/attempt-000009.jsonl": "fe407c2396cb105ec53270afb9204eb50291f9b7390d22c4f131a1095e6f1c72",
+        "network_attempts/attempt-000010.jsonl": "490c27373c23a6da70f7d65eae201a22a49b1dd26a19cd4ce04c5f570f335833",
+        "network_attempts/attempt-000011.jsonl": "e6bfa52354fab07573f6b3d665c0e2123861ad5fe9a365a5391bf4ed7f0a7780",
+        "network_attempts/attempt-000012.jsonl": "3e4bd0114d1531b957ff76637ce49da6fdafb7d996b0a62f7dfe2d5520b84fb5",
+        "network_attempts/attempt-000013.jsonl": "7e347906610725f715743ee5a8649afae2fe9c5351f9c6a502dbbc50956c8de0",
+        "network_attempts/attempt-000014.jsonl": "a975e86e9b5bb9956d0ec7a2534afed7eb278b98bdb5460ef3d4bac19cff3642"
+      },
+      "source_files_unchanged": true
+    },
+    {
+      "label": "E-seed4108",
+      "source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v12-E-seed4108",
+      "saved_attempts": 14,
+      "reused_successful_responses": 0,
+      "new_api_calls": 0,
+      "all_saved_inputs_and_schemas_match": true,
+      "incomplete_state_hashes": {
+        "incomplete-shared.json": "85e0405041a2717282ce416778ee246ccb68880fb3b609b2df9b8d8a48cc548a"
+      },
+      "unresolved": [
+        {
+          "metadata": {
+            "actor": "org0-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-m",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org0-s2",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "mentor-0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org1-s1",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        },
+        {
+          "metadata": {
+            "actor": "org2-s0",
+            "arm": "shared",
+            "kind": "decision",
+            "phase": 0,
+            "round": 0
+          },
+          "prior_attempts": 1,
+          "error_code": "credit_balance_exhausted"
+        }
+      ],
+      "source_files_sha256": {
+        "calls.jsonl": "361fddc9834f4e1585f41683073a979f60bb491e0d2a4482c5087e55ec4222ec",
+        "incomplete-shared.json": "74ac230e6b3424ce492127d4ac9168ba7413aabb9dc67b43bfb485c447bd610f",
+        "initial_state.json": "00beebe50b06f5b41beb3765b00ae4ae26cceb506ea52810bd87be5151e50eac",
+        "manifest.json": "ff68d70c7b2f0689217d22acebc2a537da4378fbf0c211992d11837da397393e",
+        "network_attempts/attempt-000001.jsonl": "e8d3f398c6185ea1220f4a08cbe999f6f573321263a8eb42d7f8893dece2b88a",
+        "network_attempts/attempt-000002.jsonl": "f380d425f9ff655827e98273c545b90707169e9bce4e648a2cdc1dfa33a326c0",
+        "network_attempts/attempt-000003.jsonl": "272e8c0b625ef69b1b7e622b7e56c9af3957e3a6ec6bb5c3c20fc8ec3bbddbcc",
+        "network_attempts/attempt-000004.jsonl": "4fb7361d62687efbcf83abf733382f02e4a38c13d43f1080de23d421a01edcf5",
+        "network_attempts/attempt-000005.jsonl": "7fba4b40887c3b46a787858f02d3cdbc1b2c0b89843b7d93dc0f3ed67d5a446f",
+        "network_attempts/attempt-000006.jsonl": "11a92c5e070c8a3bf521a44961f0f69fecc2f22ab7b5a4d14bb4da8e94167462",
+        "network_attempts/attempt-000007.jsonl": "6d32710c560f9280ae59572e2189c11004d1b8f315207b9341b9f311feb1fd52",
+        "network_attempts/attempt-000008.jsonl": "bc48a44f234c30b5067d3fd2b391f280d02332cf57e86d1455ef983c433a5425",
+        "network_attempts/attempt-000009.jsonl": "7513a3eb4c54bc0c26e8fbeee6c55458572c2ab09b0ad7421783670c9de10992",
+        "network_attempts/attempt-000010.jsonl": "690231467eb3fbde6116627babfa4cd404d02917466b2cb50afab31aca38c125",
+        "network_attempts/attempt-000011.jsonl": "b63959bdb973fd80f56ceb876ee0edd01ca6e307a1d0e64c14de2bb79fa9ccc1",
+        "network_attempts/attempt-000012.jsonl": "0d6a9fbbf680f36d064a4338c370f28781adc275ebf73bdd237120d18c9465fd",
+        "network_attempts/attempt-000013.jsonl": "614d6c998290279324c9fbb36df38b5cdd531715d7c6a0ee8abf620b48330c0c",
+        "network_attempts/attempt-000014.jsonl": "d3ae47cbd7c7a85264283c1d976ee2dbdcdcccac7c965cee91b5c99bea7e08a8"
+      },
+      "source_files_unchanged": true
+    }
+  ]
+}

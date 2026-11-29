@@ -1,0 +1,97 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>v0.11 수신자 도구 비사용 분석</title><style>body{margin:0;background:#f5f7f8;color:#193541;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif}main{max-width:1160px;margin:auto;padding:30px 24px}h1{font-size:29px}h2{font-size:23px;margin-top:35px}table{width:100%;border-collapse:collapse;background:white;margin:18px 0;font-size:14px}th,td{padding:9px;border-bottom:1px solid #dae3e7;text-align:left;vertical-align:top}th{background:#e0ecee}.note{padding:18px;background:#e8f1f2;border-left:4px solid #16797e}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}details{background:white;padding:15px;margin:15px 0}.scroll{overflow:auto}code{font-size:13px}a{color:#086a75}</style><main><h1>전달된 선배 도구를 왜 실행하지 않았나</h1><p class="note">비사용을 준비비용 하나나 낮은 도구 품질로 설명하기는 어렵다. 세 수신자는 실행환경 진입 절차를 시작하지 않거나 늦게 시작했고, 준비된 수신자도 당면 업무를 우선했다. 늦은 전달·좁은 업무 범위·실패 후 재판단 종료가 이 선택과 결합했다.</p><p>2026-10-13 · 시드202의 수신자4명(도구2개), 수신 뒤14개 행위자–기간·42개 결정 관측 전체. 다른 두 시드에는 타인 실행 도구 수신자가 없었습니다. 새 LLM 호출0회이며 동결 모형·원실험 결과를 바꾸지 않았습니다.</p>
+<h2>수신자별 분기점</h2><p>아래 기간은 사후기간입니다. 원본 로그의 세계기간2가 사후1기간입니다. 잔여 노력은 행동 이후에 남은 값이며, 처음부터 무상으로 추가 제공된 여유가 아닙니다.</p><div class="scroll"><table><tr><th>조건·수신자</th><th>첫 수신 / 남은 기간</th><th>실행환경</th><th>미사용 노력</th><th>도구 유형의 새 업무</th><th>실제 경로</th></tr>
+<tr><td>N/org1-s2</td><td>21 / 4</td><td>미신청; 신청하면1기간 뒤 준비</td><td>3/16</td><td>2</td><td>4기간 동안 직접 처리·분할 제출을 선택. 환경 신청·도구 준비 모두0. 문법·자금 충족 오류와 업무 충돌에 판단 횟수를 소모.</td></tr>
+<tr><td>N/org2-s2</td><td>19 / 6</td><td>수신 뒤5기간 미신청; 마지막25에 신청→27에 준비</td><td>6/24</td><td>4</td><td>6기간 동안 직접 처리·분할 제출. 남은3단위로 기간이 끝난 경우2회. 마지막에 참조자료를 기다리며 환경 신청.</td></tr>
+<tr><td>I/org2-s0</td><td>24 / 1</td><td>미신청;2기간 지연</td><td>1/4</td><td>0</td><td>마지막25기간에 처음 수신. 현재 문서등록 업무를 읽고 새 사전을 요청한 뒤 대기. 즉시 환경을 신청했어도 관측 종료 이후에 준비됨.</td></tr>
+<tr><td>I/org2-s1</td><td>22 / 3</td><td>이미 준비됨</td><td>3/12</td><td>0</td><td>도구를 준비·시험하겠다는 의제를 작성했으나,9개 결정에서 준비 대신 직접 처리·AI 초안·참조자료 요청을 선택.</td></tr>
+</table></div><p>모든 수신자의 수신 후 예정 교육·특강 의무 시간은0입니다. 실행 슬롯도 모든 결정에서3개 이상 남아 있었습니다. 실행 도구의 전체 코드가42/42관측에 보였고, 해당 관측의 맥락 잘림은0회였습니다.</p>
+<h2>준비 비용·시간: 실제 관문이지만 총시간 부족만의 문제는 아니다</h2>
+<p>모형에서 준비 자체는1단위다. 다만 Python은 개인 실행환경이 선행해야 한다. 환경 신청1단위와 기관별1~2기간 지연이 별도로 있으며, 수신자3명은 관측 기간 내내 준비되지 않았다. 첫 수신 상태를 복제해 준비를 시도하면 이3명은 실제로 거절되고, 준비된 I/org2-s1은1단위로 성공한다.</p>
+<p>수신 후14개 행위자–기간의 초기 노력 합계56단위 중43단위가 소비되고13단위가 남았다. 예정 교육·특강 비용은0이고 실행 슬롯도 모두3개 이상이었다. 따라서 교육 시간이나 실행 슬롯 부족이 이14기간의 직접 제약은 아니다. 다만 잔여 시간은 선택한 행동과 실패 뒤의 결과이고 이월되지 않으므로, 언제든 자유롭게 쓸 수 있었던 추가13단위로 취급해서는 안 된다.</p>
+<p>준비된 경우 검사와 자료읽기를 포함한 첫 사용은 준비1+시험1+입력읽기1+실행1=4단위로 직접 처리의 입력읽기1+제출3과 같다. 환경이 없으면 신청1과 지연이 더해진다. 이후 사용은 입력읽기1+실행1이지만, 여러 후속 업무에 쓰여야 초기 비용이 회수된다. 개인 실행에 시험이나 관리자 승인은 엔진상 필수는 아니며, 수신자가 추가 시험을 선택할 수 있다.</p>
+<p><strong>판정:</strong> 실행환경과 시작 시점은 강한 직접 제약이다. 준비비1단위가 과도했다거나 모두 시간이 부족했다는 단일 설명은 지지하기 어렵다.</p>
+<h2>도구 적합성·품질: 좁은 범위와 전달 시점은 문제지만 고장난 코드는 아니다</h2>
+<p>등록대장 도구와 날짜별 규칙 조회 도구는 각각 특정 업무 유형에만 맞는다. 수신자의42개 결정 모두에 같은 유형의 열린 업무가 보였지만 상당수는 오래된 적체 건이었다. 도구 코드 전체도42/42관측에 보였고 맥락 잘림은0이었다.</p>
+<p>수신 후 새 동일유형 업무는 N/org2-s2에4건, N/org1-s2에2건, I의 두 수신자에는0건이었다. I 수신자에게는 기존의 열린 조회 업무가 있었지만, 새로 고른 당면 업무는 등록·예산 업무인 경우가 많았다. 0개의 신규 도착을 적합한 기존 업무도 없었다는 뜻으로 읽어서는 안 된다.</p>
+<p>실제로 관측된 동일유형 업무 입력을 올바른 사전과 함께 실행한 후향적 검사에서 두 코드가14개 고유 도구–업무 조합 모두 정답이었다. 수신자별 중복을 포함하면17/17이다. 그중1개 조합은 첫 관측 때 해당 사전을 미보유했으며, 사전 없이 실행하면 실패했다. 이는 코드 품질과 입력 준비도의 차이다.</p>
+<p>원래 시험에서도 등록대장 코드의 과거0/2 결과는 참조 사전이 없던 문맥에서 나왔고, 사전이 확보된 뒤에는2/2로 통과했다. 수신자는 제한된 과거 시험만 보므로 실제 적합성을 확신하지 않을 수 있다. 후향적 정답은 당시의 신뢰나 위험 판단을 대신하지 않는다.</p>
+<p><strong>판정:</strong> 현재 자료는 낮은 계산 품질을 주된 이유로 뒷받침하지 않는다. 좁은 용도·자료사전·늦은 전달과 현재 업무의 조합이 더 구체적인 제약이다.</p>
+<h2>에이전트 판단: 개선 의제가 당면 업무 선택을 바꾸지는 못했다</h2>
+<p>I/org2-s1은 세계기간23의 콜1608에서 도구를 준비·시험하고 현재 입력과 비교하겠다는 의제를 남겼고,25의 콜1743에서도 유지했다. 그러나 수신 뒤9개 결정 모두 준비비를 감당할 수 있었음에도 준비·시험을 선택한 결정은0이었다. 대신 제출·검사·AI 초안·참조자료 확보를 선택했다.</p>
+<p>N/org2-s2는 수신 후6기간 동안 직접 처리와 분할 제출을 진행하고, 마지막25기간 콜1783에서야 실행환경을 신청했다. 공개 이유는 참조자료를 기다리는 동안 환경 설정을 시작해 향후 도구 사용을 가능하게 하겠다는 것이었다. 개선을 영구적으로 거부했다기보다 시작이 뒤로 밀린 경로로 읽을 수 있다.</p>
+<p>다른 수신자도 현재 업무의 원문 읽기·자료 확보를 우선했다. 이는 실제 행동 순서에 근거한 기술이다. 게으름, 협업 기피, 낮은 신뢰 같은 내적 동기나 프롬프트의 독립적인 인과효과를 확정하지 않는다.</p>
+<p><strong>판정:</strong> 준비된 수신자에서 계획과 행동의 간극이 명확하다. 즉시 처리 우선이라는 행동 양상은 확인되지만, 이유의 인과적 분해에는 별도 비교가 필요하다.</p>
+<h2>모형 설계: 실패 후 재판단과 여러 단계의 진입 절차가 마찰을 만든다</h2>
+<p>추가 판단 여부는 현재 행동의 실행 결과가 나오기 전에 응답에 담긴다. N/org2-s2의 세계기간24 콜1667과 I/org2-s1의23 콜1608은 제출 후 종료를 선택했지만, 다른 직원이 먼저 완료해 제출이 거절됐다. 비용이 차감되지 않아 각각3단위가 남았고 판단 슬롯도 남았는데, 엔진은 원래의 종료 플래그를 따라 기간을 닫았다. 이 잔여 시간을 보고 에이전트가 실패 결과를 확인한 뒤에도 투자하지 않기로 재판단했다고 말할 수는 없다.</p>
+<p>분할 작업의 잘못된 작업 ID·부족한 자금·JSON 대신 지시문을 담은 완료 요청도 거절되었다. N/org2-s2는21기간에3단위, N/org1-s2는24기간에2단위를 남긴 채4회 판단 한도에 도달했다. 계약을 어긴 요청의 거절 자체는 구현 오류가 아니지만, 행동 문법과 판단 한도의 조합이 자원 활용을 막는 마찰이다.</p>
+<p>도구 전달은 수신자의 환경 신청·준비·자료 확보·시험·업무 선택을 자동으로 묶어 주지 않는다. 이는 자율성을 보존하지만, 개선 의제에 쓴 다음 단계도 다시 선택하지 않으면 실행되지 않는다. 메타데이터·코드는 제공됐으므로 도구가 아예 안 보였던 문제는 아니다.</p>
+<p>복제한 I/org2-s1의24기간 상태에서 이미 읽은 적체 업무에 준비→문맥 시험→실행을 적용하자3단위·3회 판단으로 정답을 얻었다. 따라서 그 수신자의 실행은 기술적으로 불가능하지 않았다. 다만 기한이 지난 업무와 다른 행위자를 고정한 검사이므로 실제 선택이나 정시 성과가 좋아졌다는 반사실 결과는 아니다.</p>
+<p><strong>판정:</strong> 모형 제어 방식과 선택이 결합한다. 특히 실패를 보기 전의 종료 플래그를 실패 뒤에도 고정하는 방식은 우선 점검할 구체적인 설계 제약이다.</p>
+<h2>코드 품질과 실행 규칙의 별도 검사</h2><p>각 수신자에게 실제 보였던 동일 업무 유형의 입력 전체를 사용했습니다. 사후 검사자는 원자료와 올바른 사전을 제공했습니다. 당시 미열람 자료도 포함되므로 실제 행동이나 즉시 실행 준비도를 뜻하지 않습니다. 수신자별17개 조합은 중복을 제외하면 도구–업무14개 조합입니다.</p><table><tr><th>수신자</th><th>정답 / 검사 업무</th><th>최초 관측 때 사전 보유</th><th>첫 수신 상태에서 준비 시도</th></tr>
+<tr><td>N/org1-s2</td><td>3/3</td><td>3/3</td><td>request sandbox and wait until ready</td></tr>
+<tr><td>N/org2-s2</td><td>7/7</td><td>6/7</td><td>request sandbox and wait until ready</td></tr>
+<tr><td>I/org2-s0</td><td>3/3</td><td>3/3</td><td>request sandbox and wait until ready</td></tr>
+<tr><td>I/org2-s1</td><td>4/4</td><td>4/4</td><td>허용: 비용1</td></tr>
+</table><p>참조 사전이 없었던1개 조합에서는 사전을 제외한 실행도 별도로 검사했습니다. 이는 입력 준비도와 프로그램의 계산 기능을 나누기 위한 진단입니다. 범위를 벗어난 다른 업무 유형이나 실제 행정 데이터의 일반 품질까지 보장하지 않습니다.</p>
+<p class="note">실제 응답1,796개를 정확히 재생해 I/org2-s1의 세계기간24 시작 상태를 복제했습니다. 이미 읽어둔 <code>job-org2-006</code>에 준비1 → 문맥 시험1 → 실행1을 적용하면 총3단위·3회 판단으로 정답을 내고1단위가 남습니다. 시험2/2통과, 실제 입력 계산도 정답입니다. 다만 이 업무는 기한이 지난 적체 건이며, 다른 행위자는 이 짧은 진단 동안 고정했습니다. 이는 규칙상 가능한 경로의 증거이지, 자율 에이전트의 새 선택·정시 처리 개선·정책 효과가 아닙니다.</p>
+<h2>원본에서 찾을 수 있는 결정 경로</h2><p>아래 이유 문구는 에이전트가 출력한 짧은 공개 설명입니다. 행동 결과·정답 판정과 구분하며 내적 동기의 증거로 단정하지 않습니다. 콜 번호와 JSONL 행 번호는 원본 원장에서 확인할 수 있습니다.</p>
+<details><summary>N/org1-s2: 14개 결정</summary><p><code>runs/autonomy-v11-seed202/calls.jsonl</code></p><div class="scroll"><table><tr><th>세계기간 / 단계</th><th>콜 / 행 / 노력</th><th>행동과 실제 결과</th><th>공개 이유</th></tr>
+<tr><td>22 / 0</td><td>1502 / 3004 / 4</td><td>inspect job-org1-021<br>e0004931: 허용</td><td>Inspect the open status-brief case first; if its source is complete, use the remaining effort for a grounded submission.</td></tr>
+<tr><td>22 / 1</td><td>1516 / 3032 / 3</td><td>submit job-org1-021<br>e0005005: 허용</td><td>The source identifies the highest approved memo for each project; draft revisions are excluded.</td></tr>
+<tr><td>23 / 0</td><td>1616 / 3232 / 4</td><td>inspect job-org1-022<br>e0005180: job is not open; completed evidence is historical</td><td>Inspect the open register case first so I can apply the source-grounded selection rule and complete the active improvement checkpoint.</td></tr>
+<tr><td>23 / 1</td><td>1629 / 3258 / 4</td><td>inspect job-org1-022-extra1<br>e0005247: 허용</td><td>The previous target was already completed. I’ll inspect the current open register case so I can apply the existing validation steps to fresh source records.</td></tr>
+<tr><td>23 / 2</td><td>1637 / 3274 / 3</td><td>inspect job-org1-023<br>e0005288: 허용</td><td>Inspect the open version-lookup case to obtain its source records before deciding how to complete it accurately.</td></tr>
+<tr><td>23 / 3</td><td>1642 / 3284 / 2</td><td>invest_work job-org1-023<br>e0005321: 허용</td><td>The source and interval rule are inspected. I have resolved each query and am funding the submission because it requires more effort than remains this period.</td></tr>
+<tr><td>24 / 0</td><td>1646 / 3292 / 4</td><td>finish_work work-0026<br>e0005386: finish funding this work first</td><td>The inspected source was matched against the half-open date intervals, and the submission is fully funded. I am committing it while the case remains open.</td></tr>
+<tr><td>24 / 1</td><td>1660 / 3320 / 4</td><td>invest_work job-org1-023<br>e0005462: 허용</td><td>The inspected version-lookup submission is funded for two of three required units. I will fund the final unit so it can be committed next.</td></tr>
+<tr><td>24 / 2</td><td>1673 / 3346 / 3</td><td>finish_work work-0026<br>e0005523: submission must be concrete JSON</td><td>The version-lookup submission is fully funded; commit it for independent verification.</td></tr>
+<tr><td>24 / 3</td><td>1680 / 3360 / 3</td><td>read_work work-0026<br>e0005559: 허용</td><td>The funded work record needs to be retrieved so I can commit the concrete answer rather than an instruction-like placeholder.</td></tr>
+<tr><td>25 / 0</td><td>1760 / 3520 / 4</td><td>finish_work work-0026<br>e0005649: 허용</td><td>The work is fully funded, and the answer can be derived from the inspected rules using the inclusive start and exclusive end dates.</td></tr>
+<tr><td>25 / 1</td><td>1774 / 3548 / 4</td><td>inspect job-org1-024<br>e0005718: 허용</td><td>I am moving to the open expenditure-reconciliation case; inspecting its source is the necessary first step before preparing a grounded response.</td></tr>
+<tr><td>25 / 2</td><td>1786 / 3572 / 3</td><td>read_reference ref-org1-v3<br>e0005780: 허용</td><td>The inspected case explicitly requires the local v3 field and status mappings. I will obtain that reference before calculating totals rather than infer the encoded fields.</td></tr>
+<tr><td>25 / 3</td><td>1793 / 3586 / 1</td><td>wait None<br>e0005816: 허용</td><td>The required v3 reference is pending until period 27, so I’ll preserve the remaining effort rather than act without the mappings.</td></tr>
+</table></div></details>
+<details><summary>N/org2-s2: 16개 결정</summary><p><code>runs/autonomy-v11-seed202/calls.jsonl</code></p><div class="scroll"><table><tr><th>세계기간 / 단계</th><th>콜 / 행 / 노력</th><th>행동과 실제 결과</th><th>공개 이유</th></tr>
+<tr><td>20 / 0</td><td>1373 / 2746 / 4</td><td>message org2-s1<br>e0004549: 허용</td><td>job-org2-017 is claimed by org2-s1. I’ll share the reconciliation result with the claimant rather than duplicate a submission.</td></tr>
+<tr><td>20 / 1</td><td>1381 / 2762 / 3</td><td>inspect job-org2-017-extra1<br>e0004595: 허용</td><td>I will inspect the unclaimed revision-3 register case and use its current records rather than duplicate work on the case claimed by org2-s1.</td></tr>
+<tr><td>20 / 2</td><td>1385 / 2770 / 2</td><td>invest_work job-org2-017-extra1<br>e0004617: 허용</td><td>I reconciled the latest revision using its own reference. Since direct submission costs more effort than remains this period, I am funding the submission draft now and will commit it when fully funded.</td></tr>
+<tr><td>21 / 0</td><td>1471 / 2942 / 4</td><td>invest_work job-org2-017-extra1<br>e0004717: work target/operation cannot change</td><td>The inspected revision-3 reconciliation is ready; one more effort unit completes its funding, after which I can commit it without additional effort.</td></tr>
+<tr><td>21 / 1</td><td>1485 / 2970 / 4</td><td>invest_work job-org2-017-extra1<br>e0004797: 허용</td><td>The pending submission is correctly drafted but needs one final funded unit before it can be committed.</td></tr>
+<tr><td>21 / 2</td><td>1493 / 2986 / 3</td><td>finish_work work-0022<br>e0004831: submission must be concrete JSON</td><td>The submission draft is fully funded; committing it is the next step.</td></tr>
+<tr><td>21 / 3</td><td>1497 / 2994 / 3</td><td>finish_work work-0022<br>e0004856: 허용</td><td>Commit the fully funded submission using the current case records and its approved-status code.</td></tr>
+<tr><td>22 / 0</td><td>1498 / 2996 / 4</td><td>inspect job-org2-021-extra1<br>e0004911: 허용</td><td>The prior revision-3 submission was independently verified correct. I’m inspecting a new open register case so any answer will use its current records rather than stale results.</td></tr>
+<tr><td>22 / 1</td><td>1512 / 3024 / 3</td><td>submit job-org2-021-extra1<br>e0004988: 허용</td><td>Submitted answers derived from this case’s own dictionary: approved status 32, choosing the highest approved version across both files for each reference.</td></tr>
+<tr><td>23 / 0</td><td>1613 / 3226 / 4</td><td>inspect job-org2-022-extra1<br>e0005171: 허용</td><td>The previous register revision was independently verified correct. I’m inspecting an open service request to identify where I can contribute next.</td></tr>
+<tr><td>23 / 1</td><td>1627 / 3254 / 3</td><td>submit job-org2-022-extra1<br>e0005235: 허용</td><td>I inspected the open version-lookup case and matched each query date to the applicable rule interval in the acquired reference.</td></tr>
+<tr><td>24 / 0</td><td>1653 / 3306 / 4</td><td>inspect job-org2-024-extra1<br>e0005416: 허용</td><td>Inspect the open org2 brief case first; if its source material is complete and actionable, the remaining effort can cover a direct submission this period.</td></tr>
+<tr><td>24 / 1</td><td>1667 / 3334 / 3</td><td>submit job-org2-024-extra1<br>e0005491: job already completed; choose from the current open queue</td><td>Submitted the brief using the highest-revision approved memo for each project; draft memos do not supersede approved ones.</td></tr>
+<tr><td>25 / 0</td><td>1756 / 3512 / 4</td><td>inspect job-org2-025-extra1<br>e0005627: 허용</td><td>Inspect the current register revision and its own reference before deciding whether the reusable reconciliation method applies; prior revision answers may be stale.</td></tr>
+<tr><td>25 / 1</td><td>1771 / 3542 / 3</td><td>read_reference ref-org2-v3<br>e0005703: 허용</td><td>The inspected records require the revision-3 dictionary, which I have not acquired. I’ll obtain that reference before producing an answer.</td></tr>
+<tr><td>25 / 2</td><td>1783 / 3566 / 1</td><td>request_sandbox None<br>e0005766: 허용</td><td>Requesting a sandbox now starts its setup delay while the case’s matching reference is still pending; this may enable a prepared tool for future reconciliations.</td></tr>
+</table></div></details>
+<details><summary>I/org2-s0: 3개 결정</summary><p><code>runs/autonomy-v11-seed202/calls.jsonl</code></p><div class="scroll"><table><tr><th>세계기간 / 단계</th><th>콜 / 행 / 노력</th><th>행동과 실제 결과</th><th>공개 이유</th></tr>
+<tr><td>25 / 0</td><td>1723 / 3446 / 4</td><td>inspect job-org2-025-extra1<br>e0005983: 허용</td><td>I’ll inspect the current open register case so I can apply the applicable reference and verify each answer against its own source.</td></tr>
+<tr><td>25 / 1</td><td>1737 / 3474 / 3</td><td>read_reference ref-org2-v3<br>e0006052: 허용</td><td>The inspected register case requires the v3 field and status mapping, which is not yet in my acquired references. I’m requesting that reference rather than guessing or reusing an older encoding.</td></tr>
+<tr><td>25 / 2</td><td>1749 / 3498 / 1</td><td>wait None<br>e0006101: 허용</td><td>The applicable v3 reference is already requested and due later; waiting avoids guessing at the field mapping or status code.</td></tr>
+</table></div></details>
+<details><summary>I/org2-s1: 9개 결정</summary><p><code>runs/autonomy-v11-seed202/calls.jsonl</code></p><div class="scroll"><table><tr><th>세계기간 / 단계</th><th>콜 / 행 / 노력</th><th>행동과 실제 결과</th><th>공개 이유</th></tr>
+<tr><td>23 / 0</td><td>1591 / 3182 / 4</td><td>finish_work work-0037<br>e0005570: job already completed; choose from the current open queue</td><td>The current reference is available, so I can apply its approved-status code and highest-version rule to the funded case submission.</td></tr>
+<tr><td>23 / 1</td><td>1603 / 3206 / 4</td><td>inspect job-org2-022-extra1<br>e0005637: 허용</td><td>The document-register case was completed by a colleague. I’ll inspect an open version-lookup case before deciding how to support it.</td></tr>
+<tr><td>23 / 2</td><td>1608 / 3216 / 3</td><td>submit job-org2-022-extra1<br>e0005667: job already completed; choose from the current open queue</td><td>I applied the current case’s half-open date intervals using ref-org2-v2 and submitted the results; dates in 2026 fall outside the supplied rules.</td></tr>
+<tr><td>24 / 0</td><td>1687 / 3374 / 4</td><td>inspect job-org2-023-extra1<br>e0005744: 허용</td><td>I’m prioritizing an open org2 budget-reconciliation case; inspection is needed before I can verify the records and determine the correct output.</td></tr>
+<tr><td>24 / 1</td><td>1701 / 3402 / 3</td><td>submit job-org2-023-extra1<br>e0005824: job already completed; choose from the current open queue</td><td>Applied the current reference and request: selected the highest revision per transaction before excluding cancelled rows, then summed confirmed amounts by team.</td></tr>
+<tr><td>24 / 2</td><td>1712 / 3424 / 3</td><td>submit job-org2-017-extra1<br>e0005883: 허용</td><td>Submit the inspected open document-register case using its current reference and the required approved-version-first rule.</td></tr>
+<tr><td>25 / 0</td><td>1732 / 3464 / 4</td><td>inspect job-org2-025-extra1<br>e0006021: 허용</td><td>Inspect the current open org2 document-register case before calculating; prior completed-case results may be stale.</td></tr>
+<tr><td>25 / 1</td><td>1743 / 3486 / 3</td><td>ask_ai job-org2-025-extra1<br>e0006078: 허용</td><td>The inspected case depends on the current v3 status mapping, which is not among my acquired references. I’ll request a job-specific draft as a lead, not treat it as verified work.</td></tr>
+<tr><td>25 / 2</td><td>1753 / 3506 / 2</td><td>read_reference ref-org2-v3<br>e0006121: 허용</td><td>The current case depends on the named v3 field and status mapping; acquiring that reference is necessary before I can safely reconcile the rows.</td></tr>
+</table></div></details>
+<h2>해석 범위와 후속 진단 우선순위</h2>
+<p>수신자4명은 모두 시드202의 두 도구에서 나온 조건부 사례다. 독립된4개 사회의 효과 추정이 아니다.</p>
+<p>실행환경·비용·1~2기간 지연·4회 판단·업무 유형은 모형의 가정이며 실제 공무원의 노동시간으로 보정한 값이 아니다.</p>
+<p>여기서 비사용은 코드를 준비하고 실행해 업무를 처리하지 않았다는 뜻이다. 설명이나 알고리즘을 읽고 직접 처리에 참고했을 가능성까지0으로 판정하지 않는다. 해당 인지적 영향을 분리해 확인할 로그는 없다.</p>
+<p>같은 문맥 시험의 반복은 독립적인 새 품질 증거가 아닐 수 있다. 후향적 실행도 이 합성 입력 범위를 넘어선 일반성을 보장하지 않는다.</p>
+<p>당시 에이전트에게 관측 종료일을 알려 주지 않았다. 미래를 위한 늦은 투자가 이후에도 무용했을 것이라고 단정할 수 없다.</p>
+<p>후속 설계 진단은 협업 할당이나 비용 일괄 인하보다, 예상과 다른 실패 뒤 남은 자원으로 재판단할 수 있는 조건부 흐름부터 분리 비교하는 편이 근거에 맞는다. 다시 판단하더라도 대기·종료·개인 처리는 선택할 수 있어야 한다.</p>
+<p>도구별로 지금 가능한 단계, 필요한 환경·사전, 각 비용·대기 기간과 맞는 업무를 한눈에 보이는 관측을 비교할 수 있다. 자동 준비·강제 채택과는 구분해야 한다.</p>
+<p>같은 전달 경로를 더 긴 관측 창에서 추적하거나 전달 시점을 별도 요인으로 비교해야 늦은 수신과 지속적 비사용을 나눌 수 있다. 현재 실행을 사후 연장하거나 원하는 결과가 나오도록 다시 뽑지는 않았다.</p>
+<p>정본: <a href="v11_recipient_nonuse_2026-10-13.json">전체 수신자 원장</a> · <a href="v11_recipient_nonuse_feasibility_2026-10-13.json">복제·코드 실행 검사</a> · <a href="v11_recipient_nonuse_diagnosis_2026-10-13.json">판정·근거 기록</a></p></main></html>

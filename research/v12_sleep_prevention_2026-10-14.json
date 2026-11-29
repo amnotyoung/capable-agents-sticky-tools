@@ -1,0 +1,32 @@
+{
+  "verified_at_utc": "2026-10-14T04:17:37.496839+00:00",
+  "caffeinate_assertions_present": true,
+  "assertions": [
+    "   pid 85016(caffeinate): [0x0024569500019c33] 00:02:41 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\"  ",
+    "\tDetails: caffeinate asserting on behalf of 'python3' (pid 85015)",
+    "\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.",
+    "   pid 85016(caffeinate): [0x0024569500079c34] 00:02:41 PreventSystemSleep named: \"caffeinate command-line tool\"  ",
+    "   pid 85016(caffeinate): [0x0024569500079c34] 00:02:41 PreventSystemSleep named: \"caffeinate command-line tool\"  ",
+    "\tDetails: caffeinate asserting on behalf of 'python3' (pid 85015)",
+    "\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.",
+    "   pid 750(sharingd): [0x002456e800019c9a] 00:01:18 PreventUserIdleSystemSleep named: \"Handoff\"  ",
+    "   pid 84949(caffeinate): [0x0024567300019bba] 00:03:15 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\"  ",
+    "\tDetails: caffeinate asserting on behalf of 'python3' (pid 84948)",
+    "\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.",
+    "   pid 84949(caffeinate): [0x0024567300079bbb] 00:03:15 PreventSystemSleep named: \"caffeinate command-line tool\"  ",
+    "   pid 84949(caffeinate): [0x0024567300079bbb] 00:03:15 PreventSystemSleep named: \"caffeinate command-line tool\"  ",
+    "\tDetails: caffeinate asserting on behalf of 'python3' (pid 84948)",
+    "\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.",
+    "   pid 83593(caffeinate): [0x0024549e0001964c] 00:11:04 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\"  ",
+    "   pid 83593(caffeinate): [0x0024549e0001964c] 00:11:04 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\"  ",
+    "\tDetails: caffeinate asserting on behalf of Process ID 72397",
+    "\tCreated for PID: 72397. ",
+    "\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP.",
+    "   pid 83593(caffeinate): [0x0024549e0007964d] 00:11:04 PreventSystemSleep named: \"caffeinate command-line tool\"  ",
+    "\tDetails: caffeinate asserting on behalf of Process ID 72397",
+    "\tCreated for PID: 72397. ",
+    "\tLocalized=THE CAFFEINATE TOOL IS PREVENTING SLEEP."
+  ],
+  "scope": "Process lifetime only: original runner, requested-three recovery controller and combined finalizer. No permanent power-management settings changed. Idle system sleep prevented; display sleep allowed; -s applies on AC power.",
+  "release": "Automatically on each guarded process exit; does not prevent explicit sleep or lid closure."
+}

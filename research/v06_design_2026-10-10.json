@@ -1,0 +1,235 @@
+{
+  "protocol_version": "0.6.0",
+  "as_of": "2026-10-10",
+  "status": "frozen_before_first_v06_live_call",
+  "purpose": "Repair observability and intervention delivery while leaving problems, tools, collaborators and downstream use agent-authored.",
+  "config": {
+    "environment": "autonomous_v06",
+    "name": "autonomous-society-mechanics-v06",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "seed": 41,
+    "organizations": 3,
+    "staff_per_organization": 3,
+    "pre_rounds": 2,
+    "post_rounds": 12,
+    "active_rounds": 8,
+    "effort_per_round": 4,
+    "max_microactions": 6,
+    "training_session_rounds": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "hackathon_round": 7,
+    "training_slots_per_round": 3,
+    "guest_slots_per_cohort": 1,
+    "hackathon_capacity": 6,
+    "execution_slots_per_org": 4,
+    "lab_extra_slots_per_org": 4,
+    "components": [
+      "training",
+      "training_network",
+      "alumni_lectures",
+      "hackathon",
+      "repository",
+      "lab",
+      "certification"
+    ],
+    "max_calls": 624,
+    "max_output_tokens": 4096,
+    "max_input_chars": 60000,
+    "timeout_seconds": 180,
+    "jobs_per_org_period": 2,
+    "claim_duration_periods": 2
+  },
+  "preflight": {
+    "environment": "autonomous_v06",
+    "agents": 12,
+    "decision_slots": 312,
+    "maximum_model_calls": 624,
+    "configured_call_cap": 624,
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "delivery_estimand": "Assigned course instruction and a scheduled clinic; lecturers author contributions, downstream action stays autonomous",
+    "jobs_per_org_period": 2,
+    "code_execution": "macOS Seatbelt, restricted standard-library Python, CPU/output bounds and sampled RSS watchdog",
+    "pricing_reference": {
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "checked_on": "2026-10-10",
+      "usd_per_million_input": 0.1,
+      "usd_per_million_cached_input": 0.01,
+      "usd_per_million_output": 0.5,
+      "usd_per_million_cache_write": 0.125
+    },
+    "cost_note": "Token-based estimate after usage; actual invoice not verified. 60k characters and 4096 output tokens per request; no automatic scaling."
+  },
+  "estimand_change": "v0.5 optional opportunities are replaced by delivered instruction and a scheduled course clinic for the already-selected cohort; generated alumni contributions can still be declined. This is a new artificial-world experiment, not another replication of v0.5.",
+  "fixed_across_arms": [
+    "same broad mission and model/effort",
+    "same initial staff, alumni and nominated cohort",
+    "same workload, ordinary coding/AI access, public search and optional claims",
+    "same artifact metadata, precondition accounting, verification and source attribution rules"
+  ],
+  "repairs": [
+    "open status, completed history and optional expiring claims",
+    "invalid preconditions roll back state and cost; real attempted failures still cost effort",
+    "author-provided purpose/input/limitations shown in all catalogues; descriptions unverified",
+    "two organization-level arrivals per period; code creation price retained at 2 credits",
+    "base execution capacity 4 with 4 additional I slots during support; binding recorded rather than assumed",
+    "four practical instructional packets and enrolled two-credit sessions; no capability multiplier",
+    "one existing alumnus assigned two-credit teaching duty per session; content authored within its normal decision call",
+    "scheduled two-credit project clinic for enrolled cohort; other attendees and demonstrations optional; no generated team/project",
+    "exposure, actual dependency reuse, ordinary messages and self-attribution reported separately"
+  ],
+  "unchanged_primary_candidate": "Mean rolling-four-period coverage of staff with verified other-authored code use on at least two jobs in at least two periods; retained even if zero.",
+  "diagnostic_outcomes": [
+    "workload success and backlog",
+    "artifact creation and finite functional tests",
+    "scheduled delivery counts separated from voluntary behavior",
+    "new contacts and actual cross-organization messages",
+    "self-reported source-linked action and successful outputs, not inferred learning",
+    "claim conflicts, closed-job attempts, invalid action charges and capacity saturation"
+  ],
+  "mechanical_resource_sensitivity": [
+    {
+      "new_jobs_per_org_period": 1,
+      "baseline_execution_slots": 2,
+      "ideal_direct_effort_for_new_jobs": 4,
+      "ordinary_org_effort": 16,
+      "lowest_org_effort_after_scheduled_course_and_lecture": 12,
+      "code_execution_slots_needed_if_each_new_job_uses_one_tool": 1,
+      "claim": "Arithmetic feasibility only; no model behavior or treatment outcome simulated."
+    },
+    {
+      "new_jobs_per_org_period": 1,
+      "baseline_execution_slots": 4,
+      "ideal_direct_effort_for_new_jobs": 4,
+      "ordinary_org_effort": 16,
+      "lowest_org_effort_after_scheduled_course_and_lecture": 12,
+      "code_execution_slots_needed_if_each_new_job_uses_one_tool": 1,
+      "claim": "Arithmetic feasibility only; no model behavior or treatment outcome simulated."
+    },
+    {
+      "new_jobs_per_org_period": 1,
+      "baseline_execution_slots": 8,
+      "ideal_direct_effort_for_new_jobs": 4,
+      "ordinary_org_effort": 16,
+      "lowest_org_effort_after_scheduled_course_and_lecture": 12,
+      "code_execution_slots_needed_if_each_new_job_uses_one_tool": 1,
+      "claim": "Arithmetic feasibility only; no model behavior or treatment outcome simulated."
+    },
+    {
+      "new_jobs_per_org_period": 2,
+      "baseline_execution_slots": 2,
+      "ideal_direct_effort_for_new_jobs": 8,
+      "ordinary_org_effort": 16,
+      "lowest_org_effort_after_scheduled_course_and_lecture": 12,
+      "code_execution_slots_needed_if_each_new_job_uses_one_tool": 2,
+      "claim": "Arithmetic feasibility only; no model behavior or treatment outcome simulated."
+    },
+    {
+      "new_jobs_per_org_period": 2,
+      "baseline_execution_slots": 4,
+      "ideal_direct_effort_for_new_jobs": 8,
+      "ordinary_org_effort": 16,
+      "lowest_org_effort_after_scheduled_course_and_lecture": 12,
+      "code_execution_slots_needed_if_each_new_job_uses_one_tool": 2,
+      "claim": "Arithmetic feasibility only; no model behavior or treatment outcome simulated."
+    },
+    {
+      "new_jobs_per_org_period": 2,
+      "baseline_execution_slots": 8,
+      "ideal_direct_effort_for_new_jobs": 8,
+      "ordinary_org_effort": 16,
+      "lowest_org_effort_after_scheduled_course_and_lecture": 12,
+      "code_execution_slots_needed_if_each_new_job_uses_one_tool": 2,
+      "claim": "Arithmetic feasibility only; no model behavior or treatment outcome simulated."
+    },
+    {
+      "new_jobs_per_org_period": 3,
+      "baseline_execution_slots": 2,
+      "ideal_direct_effort_for_new_jobs": 12,
+      "ordinary_org_effort": 16,
+      "lowest_org_effort_after_scheduled_course_and_lecture": 12,
+      "code_execution_slots_needed_if_each_new_job_uses_one_tool": 3,
+      "claim": "Arithmetic feasibility only; no model behavior or treatment outcome simulated."
+    },
+    {
+      "new_jobs_per_org_period": 3,
+      "baseline_execution_slots": 4,
+      "ideal_direct_effort_for_new_jobs": 12,
+      "ordinary_org_effort": 16,
+      "lowest_org_effort_after_scheduled_course_and_lecture": 12,
+      "code_execution_slots_needed_if_each_new_job_uses_one_tool": 3,
+      "claim": "Arithmetic feasibility only; no model behavior or treatment outcome simulated."
+    },
+    {
+      "new_jobs_per_org_period": 3,
+      "baseline_execution_slots": 8,
+      "ideal_direct_effort_for_new_jobs": 12,
+      "ordinary_org_effort": 16,
+      "lowest_org_effort_after_scheduled_course_and_lecture": 12,
+      "code_execution_slots_needed_if_each_new_job_uses_one_tool": 3,
+      "claim": "Arithmetic feasibility only; no model behavior or treatment outcome simulated."
+    }
+  ],
+  "limits": [
+    "12-agent single matched pair is a diagnostic, not a main experiment",
+    "all agents already have model coding knowledge; human skill acquisition is not calibrated",
+    "instruction is researcher-authored curriculum abstraction, not official 160-hour delivery",
+    "staff time and API inference cost are separate; effort prices are engineering assumptions",
+    "no requirement for I to outperform N, participation beyond scheduled duty, or a desired emergent role",
+    "future multi-seed, workload/cost and model robustness runs need separately frozen configurations"
+  ],
+  "budget": {
+    "max_api_attempts_including_failures_and_retries": 624,
+    "decision_slots": 312,
+    "optional_ai_calls_per_decision": 1,
+    "max_output_tokens": 4096,
+    "max_request_characters": 60000,
+    "scaling": "No automatic increase of population, horizon or cap."
+  },
+  "provenance_before_commit": {
+    "commit": "ef15190f2d1642271aaaf9a8188f58487a3c87c8",
+    "worktree_dirty": true,
+    "source_hashes": {
+      "ai_champ_mas/__init__.py": "44b422202457035049f5c6d6610f94ae9226680c5a3cecb864d178743b9d9c6d",
+      "ai_champ_mas/__main__.py": "2ff61ae3d45ac6755432f5d2c6f4d176339a41b0819f6fb4bb2b2918b2506b86",
+      "ai_champ_mas/analysis.py": "43e58a927ed3ccefd5b4a24b0b008b1d45a370dee40dfc2f8aa3390dbd2529fe",
+      "ai_champ_mas/autonomy.py": "61b29b4f850f3161a2877a379b57790bbf93c74244d19d2fd145db51d2349667",
+      "ai_champ_mas/autonomy_analysis.py": "cd837103969bbc5299cecda069bc345167a0ef5bdbb7a53323d2738c79e2d016",
+      "ai_champ_mas/autonomy_data.py": "c6af7f7d6a3aced1dc291b251e2a6f2c56c386685100e72eca17e96976cf8818",
+      "ai_champ_mas/autonomy_runner.py": "7183b58ff43b53b89d84e79e1cccdb31b0eeafffa24e924dafd0ebe8a0efd42a",
+      "ai_champ_mas/autonomy_schema.py": "4841e49a445e97d79f226f22e7ac8b37644fadb2420a1bd5e93b3c3031c39928",
+      "ai_champ_mas/autonomy_v06.py": "dd72378db3c133401f7cdc1d9f458a7b3b0786eb0a7e2c2483cde6a2ad7505d7",
+      "ai_champ_mas/autonomy_v06_analysis.py": "1710960dce63e9b10f19129fb8c6d48907730f9fbe5d8d66f584d6e7e5e58d01",
+      "ai_champ_mas/autonomy_v06_runner.py": "548f20403609632afc6ab58e8a1c2090888bba5ef831c36e0d0305a643ba528c",
+      "ai_champ_mas/autonomy_v06_schema.py": "cf12ad0c2fab1ff7f3412ca1a5b5b6b3ba470c1cc3377b5a76b9a19156d36dd5",
+      "ai_champ_mas/code_worker.py": "011028891d6610ac400a5b8bfbbb199b1cf27a3fc1e6d154875d52d6b8522c7b",
+      "ai_champ_mas/provider.py": "8d31433e8c0002e650aeba22e2f9f87c8bb06955890727e643e34462ce5aa265",
+      "ai_champ_mas/resume.py": "7a392b9e3246a237ea53c1821f08f3e8fd71956fb296aac95d18a230da2e974c",
+      "ai_champ_mas/runner.py": "557914e335d99e89c9d3e00b232f3540f11c5cb7974aaf795ce559c6dc71c3dd",
+      "ai_champ_mas/sandbox.py": "2402e73fd3024253507d8ebc27b232fcfaead4759d044c2d831c11ac4f2710e4",
+      "ai_champ_mas/schema.py": "0b20e35ed785528c52f6f485c7844ec0ca6eb424d860a9a3dac2e9ea6c33d47e",
+      "ai_champ_mas/tasks.py": "43f346c17d030ed716a854783c2a70b88d5ffa24bca86a044e5b4bdb24b20524",
+      "ai_champ_mas/world.py": "d390293b0de15a45e95094d3a47960fa79bd5c459ac2fdd36f87c0a375d08ae4",
+      "prompts/agent_system.txt": "acdf95ebf879a356d2f4253af80c646f15fcc56adc61fb4027a86dc52ee18fa3",
+      "prompts/ai_tool.txt": "43464cf78790043edb4059c008adff2cbe3a3db3559eed3a9f3ad995d4475625",
+      "prompts/runtime_agent.txt": "4372243315435e544980659fa2f7c99fe4bed488d7dcf465708dcbf3d8be16f3",
+      "prompts/runtime_autonomy_v05.txt": "63b3ccdcbdd2e5c8840be55f259448203ac3991432ae910275e6a0c877a09ff4",
+      "prompts/runtime_autonomy_v06.txt": "58da8eaeb986db6d1e938ce58c42fae4ba5259087808b612bba859ca67648bca",
+      "prompts/training_v06.txt": "144c4afefeaf54a6dd34367a24034a57852143ac4662ed50e2838a762a15721c",
+      "prompts/training_v2_project.txt": "a4f62b91760bcae71a9066c70f4305e440b5351020ab00d901bf8d9c5fbc7a11",
+      "prompts/training_v2_technical.txt": "55aa2ac14e6415ce7c16c292a11a3c61c4128b0446888348c4efbe226b8b9329",
+      "research/education_course_2026-10-10.json": "8e974ec24f7aeb2c34567402b6cf4a83d16a21f9560b2f32f9380cb0af1716b5"
+    }
+  },
+  "validation": {
+    "tests_passed": 79,
+    "full_suite_then_targeted_transport_checks": true,
+    "llm_calls_in_tests": 0,
+    "fixture_exact_replay": true
+  }
+}

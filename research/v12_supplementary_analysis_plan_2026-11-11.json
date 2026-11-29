@@ -1,0 +1,107 @@
+{
+  "title": "v0.12 보조 분석 계획: 전달→준비→재사용 경로",
+  "as_of": "2026-11-11",
+  "status": "frozen_before_any_holdout_request",
+  "frozen_at_utc": "2026-11-10T22:21:46.674704+00:00",
+  "authorization": "User approved the draft unchanged on 2026-11-11 (\"이대로 고정\"). This freezes the analysis plan only; it does not authorize execution, resumption or replayer changes.",
+  "frozen_hashes": {
+    "scripts/analyze_v12_reuse_funnel.py": "a059e19fe26a4c8d3dfd52c43300710d0b2b517745b801ca6c18fcb530a1529c",
+    "research/v12_reuse_funnel_2026-11-11.json": "d607b8e7f3305a4f7db0b92be2b5adaa4b476c8e344ef8f406add467897eb6d2",
+    "research/v12_frozen_protocol_2026-10-14.json": "1e78f5316d5e0472d8057afe2113f9e68559246750966e1bb2e401466c44e720"
+  },
+  "runtime_modified": false,
+  "new_model_api_calls": 0,
+  "relation_to_frozen_protocol": {
+    "frozen_protocol": "research/v12_frozen_protocol_2026-10-14.json",
+    "unchanged": [
+      "주 지표 verified_ai_user_auc, nonparticipant_sustained_reuse_auc",
+      "B-A, C-B, D-B, E-C-D+B 대비와 I-N 조절 분석",
+      "48기간 고정, 결과 의존적 연장·교체 금지",
+      "모형·프롬프트·설정·실행기"
+    ],
+    "added": "아래 보조 지표와 가설만 추가한다. 주 지표를 교체하거나 순서를 바꾸지 않는다.",
+    "disclosure": "이 계획은 21쌍(42개 사회)의 부분 결과를 본 뒤에 작성했다. 그 21쌍에서는 탐색 분석이다."
+  },
+  "data_split": {
+    "discovery": {
+      "pairs": 21,
+      "definition": "2026-11-11 현재 events.jsonl이 하나라도 있는 쌍: A 4101-4105, B/C/D/E 4101-4104",
+      "use": "가설 생성. 여기서 얻은 수치는 확증 근거로 쓰지 않는다.",
+      "source": "research/v12_reuse_funnel_2026-11-11.json"
+    },
+    "holdout": {
+      "pairs": 19,
+      "definition": "요청이 한 번도 나가지 않은 쌍: A 4106-4108, B/C/D/E 4105-4108",
+      "use": "아래 가설의 확증 판정. 발견 집합과 합산한 수치는 기술 통계로만 따로 보고한다."
+    }
+  },
+  "definitions": {
+    "direct_delivery": "내부 직원이 받은 message_received 가운데 다른 저자의 Python 산출물 ID가 첨부된 것",
+    "reuse": "타인 기여자가 있는 정확한 run_artifact service_result. 워크플로 재사용은 별도 행으로 보고",
+    "post_period": "round - 1",
+    "unit": "사회(쌍의 한 팔). 행위자·사건을 독립 표본으로 세지 않는다.",
+    "code": "scripts/analyze_v12_reuse_funnel.py (정의 변경 없이 그대로 사용)"
+  },
+  "hypotheses_for_holdout": [
+    {
+      "id": "S1",
+      "statement": "직접 전달이 없는 사회에서는 재사용이 드물다.",
+      "discovery_value": "전달 없음 0/18, 전달 있음 16/24",
+      "holdout_test": "전달 유무별 재사용 사회 비율 차이, Fisher 정확검정 양측 0.05",
+      "note": "전달은 무작위 배정이 아니므로 통과해도 연관이며 인과 판정이 아니다."
+    },
+    {
+      "id": "S2",
+      "statement": "48기간까지 재사용이 있는 사회의 상당수는 24기간 시점에는 재사용이 없다.",
+      "discovery_value": "24기간 도달 36곳 중 24기간까지 7곳, 이후 포함 14곳",
+      "holdout_test": "48기간 완료 사회에서 (48기간 재사용 사회 중 24기간 무재사용 비율)과 Clopper-Pearson 95% 구간을 보고. 임계 판정 없음"
+    },
+    {
+      "id": "S3",
+      "statement": "재사용 사건 수의 쌍내 차이 I-N은 0이 아니다.",
+      "discovery_value": "I 우세 8쌍, N 우세 4쌍, 동률 1쌍, 양쪽 0인 8쌍",
+      "holdout_test": "동률 제외 쌍의 정확 부호검정 양측 0.05. 48기간을 양쪽 모두 마친 쌍만 포함",
+      "power_note": "19쌍 중 차이가 0이 아닌 쌍이 12개 안팎이면 8:4 수준의 비율로는 기각되지 않는다. 기각 실패를 효과 없음으로 읽지 않는다."
+    },
+    {
+      "id": "S4",
+      "statement": "자기 제작 도구를 쓴 사회는 N에 더 많다.",
+      "discovery_value": "N 8/21, I 3/21",
+      "holdout_test": "쌍내 불일치 쌍의 정확 McNemar 검정 양측 0.05"
+    }
+  ],
+  "reporting": [
+    "사회별 단계 도달 시점(제작·시험 통과·전달·실행환경·준비·재사용)과 검열 시점을 전부 표로 낸다.",
+    "전달 후 첫 재사용까지의 시간은 Kaplan-Meier로 요약하고 미전환 수신자는 검열로 둔다.",
+    "조건 A~E별 수치는 기술 통계로만 낸다. 조건 효과는 동결 프로토콜의 대비로만 판정한다.",
+    "네 가설을 함께 판정하므로 Holm 보정 결과를 병기한다."
+  ],
+  "open_decisions_for_user": [
+    {
+      "id": "Q1",
+      "question": "미시작 19쌍을 동결 설정 그대로 실행할 것인가",
+      "context": "동결 프로토콜은 공급자 실패 시 미완 셀을 보존한다고만 적었다. 재개는 지금까지 매번 별도 승인으로 진행됐다."
+    },
+    {
+      "id": "Q2",
+      "question": "크레딧 소진으로 끊긴 14쌍을 저장 응답을 보존한 채 재개할 것인가",
+      "context": "재개하더라도 이 쌍들은 발견 집합에 남는다."
+    },
+    {
+      "id": "Q3",
+      "question": "재생기에 원본의 시간 초과 반환을 공급하는 보완을 실행 전에 넣을 것인가",
+      "context": "research/v12_replay_diagnosis_interpretation_2026-10-18.json의 미구현 보완안. 넣지 않으면 새 쌍에서도 같은 재생 불일치가 생길 수 있다."
+    }
+  ],
+  "budget_estimate": {
+    "basis": "보수적 원장 USD 103.605085 / 사후 사회-기간 1,544 = 기간당 약 USD 0.0671",
+    "holdout_19_pairs": "1,824 사회-기간, 약 USD 122",
+    "resume_14_pairs": "472 사회-기간, 약 USD 32",
+    "projected_total": "약 USD 258, 상한 USD 400 이내",
+    "caveat": "선형 외삽이다. 후반 기간은 맥락이 길어 단가가 더 높을 수 있고, 청구서 확인값이 아니다."
+  },
+  "not_done": [
+    "실행, 재개, 재생기 수정 (open_decisions_for_user Q1~Q3 미결정)",
+    "워크플로 재사용의 별도 집계"
+  ]
+}

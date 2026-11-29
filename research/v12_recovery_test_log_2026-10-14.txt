@@ -1,0 +1,9 @@
+test_520_is_charged_to_existing_retry_limit (test_v12_recovery.RecoveryTests.test_520_is_charged_to_existing_retry_limit) ... ok
+test_counting_saved_520_leaves_only_two_more_network_attempts (test_v12_recovery.RecoveryTests.test_counting_saved_520_leaves_only_two_more_network_attempts) ... ok
+test_offline_prefix_matches_incomplete_states_without_network (test_v12_recovery.RecoveryTests.test_offline_prefix_matches_incomplete_states_without_network) ... ok
+test_refusal_invalid_and_other_HTTP_are_not_recovered (test_v12_recovery.RecoveryTests.test_refusal_invalid_and_other_HTTP_are_not_recovered) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.246s
+
+OK

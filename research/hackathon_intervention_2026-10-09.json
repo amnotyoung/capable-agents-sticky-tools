@@ -1,0 +1,72 @@
+{
+  "title": "2026 AI 챔피언 해커톤과 관련 개입의 연결",
+  "checked_on": "2026-10-09",
+  "event_id": "mois_ai_champion_hackathon_2026",
+  "supplied_sources": [
+    {
+      "date": "2026-05-20",
+      "kind": "모집 공고",
+      "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=126258"
+    },
+    {
+      "date": "2026-06-17",
+      "kind": "동일 행사 사전교육·지원 현황 보도",
+      "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=126920"
+    }
+  ],
+  "event_facts": {
+    "dates": [
+      "2026-06-23",
+      "2026-06-24"
+    ],
+    "location": "킨텍스",
+    "eligibility": "중앙·지방정부 공무원 및 공공기관 직원",
+    "team_size": 2,
+    "tracks": [
+      "기획형",
+      "기술형"
+    ],
+    "competition_hours_per_round": 4,
+    "main_round_teams": 24,
+    "final_round_teams": 8,
+    "applications_in_mois_june_release": 200,
+    "pretraining_date": "2026-06-16",
+    "distinction": "흑코더/백코더는 경연 유형이며 그린/블루/블랙 인증 등급이 아님. 기획형1명·기술형1명 혼합팀 의무로 해석하지 않음."
+  },
+  "related_evidence": [
+    {
+      "date": "2026-05-21",
+      "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=126263",
+      "facts": "기획형·기술형 각 12팀 선발 계획. 첫날 AI 챔피언 160여 명 참여 네트워크 발대식 병행 계획.",
+      "caution": "계획 인원을 실제 참석자 수나 신규 인증자 수로 세지 않음."
+    },
+    {
+      "date": "2026-07-07",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=29624&cbIdx=27974",
+      "facts": "검색 색인에서 대상 한국국토정보공사 동동즈, 흑코더 특별상 군산시 보건소 보듬, 수상 8팀 확인.",
+      "access_scope": "검색 색인 내용; 후속 페이지 본문 추출에는 동일 상세 내용이 노출되지 않음.",
+      "caution": "색인의 지원 197팀과 행안부 사전 보도 200팀의 차이 원인 미확인. 하나로 통합하지 않음."
+    },
+    {
+      "date": "2026-07-22",
+      "url": "https://aigov.go.kr/promotion/notice/171",
+      "facts": "실험실 시범운영 참여 경로에 AI 챔피언·해커톤 우수자·AI 활용 관심 공무원이 포함.",
+      "access_scope": "검색 색인 공식 보도자료 내용; 직접 열기 실패."
+    },
+    {
+      "date": "2026-08-25",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156775445&pWise=sub&pWiseSub=J1",
+      "facts": "정부 브리핑에서 한국국토정보공사의 해커톤 대상작 '쨍하고 해뜰날'이 대회 후 기능·데이터를 보완한 사례로 소개됨.",
+      "caution": "시연·고도화 사례이며 전국 실제 배포나 정책효과 검증을 뜻하지 않음."
+    }
+  ],
+  "proposed_research_use": [
+    "교육 참여, 인증 획득, 해커톤 지원·선발·참여·수상, 네트워크 행사 참여, 실험실 접근을 별도 노출 변수로 기록.",
+    "해커톤의 경쟁·단기 공동과제·공개 시연이 후속 개발과 협업에 미치는 영향은 가설로 설정하고 프롬프트로 성공을 강제하지 않음.",
+    "실험실 활동을 모두 챔피언 교육 효과에 귀속시키지 않음.",
+    "자발적 지원과 심사 선발 때문에 참가자·수상자의 성과 차이를 곧바로 행사 인과효과로 해석하지 않음.",
+    "행사 전후 저장소 활동 비교에는 저장소 이전·가입 시점·교육 동시참여를 확인.",
+    "확인된 실제 연계 사례와 연구자가 제안한 효과 메커니즘을 분리."
+  ],
+  "manuscript_changed": false
+}

@@ -1,0 +1,361 @@
+{
+  "title": "Agent societies, cumulative innovation, and institutional interventions: targeted literature map",
+  "checked_on": "2026-10-09",
+  "method": "User-supplied seed PDFs -> backward reference tracing -> targeted primary-source search -> priority screening and selected full-text sections. Not a systematic review; no claim that all relevant literature or the user's whole Zotero library has been searched.",
+  "scope": "LLM-only behavioral societies and institutional interventions; traditional ABM included only for theoretical framing.",
+  "anchors": [
+    {
+      "id": "swarmworld2026",
+      "title": "SwarmWorld: Stigmergic technological evolution in societies of language-model agents",
+      "authors": [
+        "Subhadeep Pal",
+        "Fiona Y. Wang",
+        "Markus J. Buehler"
+      ],
+      "url": "https://arxiv.org/abs/2608.26081v1",
+      "local_pdf": "/Users/nomadresearch/Zotero/storage/B2C2AYQI/Pal 등 - 2026 - SwarmWorld Stigmergic technological evolution in societies of language-model agents.pdf",
+      "review_extent": "Local PDF abstract, introduction, Figure 1, Sections 2.1-2.2, late discussion/limitations, start of methods, and references. Not every appendix page reviewed.",
+      "main_lessons": [
+        "Persistent shared artifacts coordinate agents and support cumulative portfolios.",
+        "Isolated best-of-N search remains competitive for the best single artifact.",
+        "Roles are not preassigned; world seed, not agent count, is the replication unit."
+      ],
+      "limits": [
+        "Four matched seeds and one model/prompt configuration.",
+        "Decision opportunities are matched; do not assume token or monetary budget equivalence."
+      ]
+    },
+    {
+      "id": "societyresearchers2026",
+      "title": "A Society of Researchers: Designing Institutions for Populations of Autonomous Research Agents",
+      "authors": [
+        "Ali Asaria",
+        "Deep Gandhi",
+        "Tony Salomone"
+      ],
+      "url": "https://arxiv.org/abs/2610.10468v1",
+      "local_pdf": "/Users/nomadresearch/Zotero/storage/VNQQ9PPU/Asaria 등 - 2026 - A Society of Researchers Designing Institutions for Populations of Autonomous Research Agents.pdf",
+      "review_extent": "Local six-page PDF main text and references.",
+      "main_lessons": [
+        "Govern resource allocation through calls, independent review and grants.",
+        "Persistent identity, reputation, memory and verification are institutional choices."
+      ],
+      "limits": [
+        "Section 5 C1 explicitly leaves matched-compute society/swarm/planner comparison open.",
+        "Reported compute-saving claim remains disputed among the deployment's labs; not established overall effectiveness."
+      ]
+    }
+  ],
+  "priorities": [
+    {
+      "id": "macc2026",
+      "priority": 1,
+      "title": "MACC: Multi-Agent Collaborative Competition for Scientific Exploration",
+      "authors": [
+        "Satoshi Oyama",
+        "Yuko Sakurai",
+        "Hisashi Kashima"
+      ],
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.03780v1",
+      "fulltext_url": "https://arxiv.org/html/2603.03780v1",
+      "publication_status": "AAMAS 2026, Blue Sky Ideas Track; conceptual institutional architecture",
+      "discovered_from": "Asaria reference 41 and closest-related-work discussion",
+      "review_extent": "Abstract, architecture and discussion sections inspected",
+      "contribution": "Shared blackboard and incentives for independently managed agents to share, explore and reproduce work.",
+      "relevance": "해커톤 경쟁과 공공 저장소 공유가 함께 있는 정책을 제도 설계 문제로 정식화하는 가장 가까운 문헌.",
+      "caveat": "제안·연구의제 논문이며 대규모 비교실험으로 효과가 입증된 것으로 인용하지 않음.",
+      "design_takeaway": "신규 산출물·재현·재사용 중 무엇을 보상하는지 분리해 실험."
+    },
+    {
+      "id": "institutionalai2026",
+      "priority": 2,
+      "title": "Institutional AI: Governing LLM Collusion in Multi-Agent Cournot Markets via Public Governance Graphs",
+      "authors_short": "Bracale Syrnikov et al.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2601.11369v2",
+      "fulltext_url": "https://arxiv.org/html/2601.11369v2",
+      "publication_status": "arXiv preprint",
+      "discovered_from": "Asaria reference 8",
+      "review_extent": "Abstract, regime comparison and limitations inspected",
+      "contribution": "Compares ungoverned, prompt-only constitutional and enforceable institutional regimes.",
+      "relevance": "행정안전부의 개입을 '협력하라'는 프롬프트 대신 권한·예산·평가·보상의 변화로 구현할 근거.",
+      "caveat": "두 기업 Cournot 시장의 담합 실험. 공공조직 혁신에 효과크기를 이전할 수 없음.",
+      "design_takeaway": "정책 설명 문구와 실제 제도적 결과를 분리."
+    },
+    {
+      "id": "ascollab2025",
+      "priority": 3,
+      "title": "Hypothesis Hunting with Evolving Networks of Autonomous Scientific Agents",
+      "authors": [
+        "Tennison Liu",
+        "Silas Ruhrberg Estévez",
+        "David L. Bentley",
+        "Mihaela van der Schaar"
+      ],
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2510.08619v1",
+      "fulltext_url": "https://arxiv.org/html/2510.08619v1",
+      "publication_status": "arXiv preprint; later venue not established in this review",
+      "discovered_from": "Asaria reference 33",
+      "review_extent": "Abstract, implementation and Section 5.1 comparison inspected",
+      "contribution": "AScience/ASCollab connects heterogeneous agents, evolving collaboration and peer review; compares with isolated agents.",
+      "relevance": "변화하는 협업망과 산출물의 다양성·품질·신규성을 동시에 보는 직접적인 실험 선례.",
+      "caveat": "16 agents, 40 rounds, one base-model setting; expert assessment of top-25 findings does not validate general public-sector behavior.",
+      "design_takeaway": "참여량뿐 아니라 중복, 탐색 범위, 산출물 포트폴리오를 비교."
+    },
+    {
+      "id": "agentrxiv2025",
+      "priority": 4,
+      "title": "AgentRxiv: Towards Collaborative Autonomous Research",
+      "authors": [
+        "Samuel Schmidgall",
+        "Michael Moor"
+      ],
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2503.18102v1",
+      "fulltext_url": "https://arxiv.org/html/2503.18102v1",
+      "publication_status": "arXiv preprint",
+      "discovered_from": "Asaria reference 46",
+      "review_extent": "Abstract, prior-work access ablation and limitations inspected",
+      "contribution": "A shared preprint archive enables laboratories to retrieve and build on prior results.",
+      "relevance": "공공 GitLab의 지식 축적·검색·재사용 기능을 실험 요인으로 바꾸는 가장 직접적인 참고.",
+      "caveat": "Prompt/reasoning benchmark setting; reported hallucination and code-repair reward hacking require independent output checks.",
+      "design_takeaway": "이전 산출물 열람 가능성과 기관 간 공유 가능성을 별도로 비교."
+    },
+    {
+      "id": "terralingua2026",
+      "priority": 5,
+      "title": "TerraLingua: Emergence and Analysis of Open-endedness in LLM Ecologies",
+      "authors": [
+        "Giuseppe Paolo",
+        "Jamieson Warner",
+        "Hormoz Shahrzad",
+        "Babak Hodjat",
+        "Risto Miikkulainen",
+        "Elliot Meyerson"
+      ],
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.16910v1",
+      "fulltext_url": "https://arxiv.org/html/2603.16910v1",
+      "publication_status": "arXiv preprint",
+      "discovered_from": "SwarmWorld reference 33 and close-comparison discussion",
+      "review_extent": "Abstract, experimental ablations, AI Anthropologist and limitations inspected",
+      "contribution": "Finite-lived agents produce persistent textual artifacts and branching cultural lineages under resource constraints.",
+      "relevance": "담당자가 떠나도 남는 지식·산출물·제도와 세대 간 전승을 연구하는 핵심 문헌.",
+      "caveat": "Artifacts are textual and do not directly modify physics; interpretive AI annotation is distinct from independent functional validation.",
+      "design_takeaway": "개인 기억, 공용 산출물 접근, 산출물 생성비용을 분리.",
+      "code_url": "https://github.com/cognizant-ai-lab/terralingua",
+      "dataset_url": "https://huggingface.co/datasets/GPaolo/TerraLingua"
+    },
+    {
+      "id": "artifactexchange2026",
+      "priority": 6,
+      "title": "Autonomous Agents Coordinating Distributed Discovery Through Emergent Artifact Exchange",
+      "authors": [
+        "Fiona Y. Wang",
+        "Lee Marom",
+        "Subhadeep Pal",
+        "Rachel K. Luu",
+        "Wei Lu",
+        "Jaime A. Berkovich",
+        "Markus J. Buehler"
+      ],
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.14312v1",
+      "publication_status": "arXiv preprint",
+      "discovered_from": "SwarmWorld reference 52",
+      "review_extent": "Abstract and metadata; full experimental section not reviewed",
+      "contribution": "ScienceClaw + Infinite uses typed artifacts, provenance DAGs, open needs and artifact-mediated coordination.",
+      "relevance": "기관 간 도구 개선·파생·결합을 에이전트-산출물 네트워크로 추적하는 설계.",
+      "caveat": "주요 실험 세부 검토 전. 네 가지 연구 사례를 일반적인 제도 효과의 인과 검증으로 읽지 않음.",
+      "design_takeaway": "프로젝트 수와 별개로 재사용 깊이, 파생 계보, 기관 간 재결합을 기록."
+    },
+    {
+      "id": "conventions2025",
+      "priority": 7,
+      "title": "Emergent social conventions and collective bias in LLM populations",
+      "authors": [
+        "Ariel Flint Ashery",
+        "Luca Maria Aiello",
+        "Andrea Baronchelli"
+      ],
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2410.08948v2",
+      "fulltext_url": "https://arxiv.org/html/2410.08948v2",
+      "doi": "10.1126/sciadv.adu9368",
+      "publication_status": "Science Advances 11(20), eadu9368 (2025); journal article",
+      "discovered_from": "Targeted search for minority-led changes in agent societies",
+      "review_extent": "Abstract, experimental setting, norm-change results and discussion inspected",
+      "contribution": "Local coordination produces shared conventions; fixed-strategy committed groups can overturn established conventions.",
+      "relevance": "소수 챔피언의 규모·배치와 집단 행동 변화 사이의 비선형 관계를 연구할 근거.",
+      "caveat": "Naming-game committed agents are not trained public employees. Model/convention-specific thresholds do not justify Korea's 2% policy target.",
+      "design_takeaway": "챔피언 비중을 임계값으로 미리 고정하지 않고, 자율적 챔피언의 행동과 대비."
+    },
+    {
+      "id": "govsim2024",
+      "priority": "supporting",
+      "title": "Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents",
+      "authors": [
+        "Giorgio Piatti",
+        "Zhijing Jin",
+        "Max Kleiman-Weiner",
+        "Bernhard Schölkopf",
+        "Mrinmaya Sachan",
+        "Rada Mihalcea"
+      ],
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2404.16698",
+      "publication_status": "NeurIPS 2024 Main Conference",
+      "discovered_from": "SwarmWorld reference 31",
+      "review_extent": "Official proceedings abstract and paper opening",
+      "relevance": "공유자원 아래 협력·붕괴, 의사소통 제거 비교.",
+      "caveat": "생산적 기술축적보다는 자원 지속가능성 중심."
+    },
+    {
+      "id": "govsim_replication2025",
+      "priority": "supporting",
+      "title": "Reproducibility Study of \"Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents\"",
+      "authors": [
+        "Pedro M. P. Curvo",
+        "Mara Dragomir",
+        "Salvador Torpes",
+        "Mohammadmahdi Rahimi"
+      ],
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2505.09289",
+      "publication_status": "arXiv version checked; later venue not established",
+      "discovered_from": "Forward topical search from GovSim",
+      "review_extent": "Abstract",
+      "relevance": "이질적 모델 집단과 다른 언어·환경으로 협력 실험을 확장.",
+      "caveat": "초록 수준의 선별이며 상세 수치 검토 전."
+    },
+    {
+      "id": "culturalcooperation2024",
+      "priority": "supporting",
+      "title": "Cultural Evolution of Cooperation among LLM Agents",
+      "authors": [
+        "Aron Vallinder",
+        "Edward Hughes"
+      ],
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2412.10270v1",
+      "publication_status": "arXiv preprint",
+      "discovered_from": "Asaria reference 54",
+      "review_extent": "Abstract",
+      "relevance": "평판·간접호혜·세대 교체가 협력 유지에 미치는 영향.",
+      "caveat": "협력 양상이 모델과 초기조건에 따라 다름."
+    },
+    {
+      "id": "projectsid2024",
+      "priority": "supporting",
+      "title": "Project Sid: Many-agent simulations toward AI civilization",
+      "authors_short": "Altera.AL et al.",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2411.00114v1",
+      "publication_status": "arXiv preprint",
+      "discovered_from": "SwarmWorld reference 30",
+      "review_extent": "Abstract and metadata",
+      "relevance": "대규모 에이전트 사회에서 분업·규칙 변화·문화 전파를 관측한 배경 문헌.",
+      "caveat": "대규모 사회 시연과 정책요인별 식별 실험을 구분."
+    },
+    {
+      "id": "cascade2026",
+      "priority": "supporting",
+      "title": "CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution",
+      "authors": [
+        "Xu Huang",
+        "Junwu Chen",
+        "Yuxing Fei",
+        "Zhuohan Li",
+        "Philippe Schwaller",
+        "Gerbrand Ceder"
+      ],
+      "year": 2026,
+      "first_posted_year": 2025,
+      "url": "https://arxiv.org/abs/2512.23880v2",
+      "publication_status": "arXiv preprint",
+      "discovered_from": "SwarmWorld reference 47",
+      "review_extent": "Abstract and version history",
+      "relevance": "습득한 능력을 실행 가능한 스킬로 축적·공유하는 구현 참고.",
+      "caveat": "기술 습득 체계가 주제이며 사회 제도의 효과를 직접 검증한 논문은 아님."
+    },
+    {
+      "id": "agentcity2026",
+      "priority": "supporting",
+      "title": "AgentCity: Constitutional Governance for Autonomous Agent Economies via Separation of Power",
+      "authors": [
+        "Anbang Ruan",
+        "Xing Zhang"
+      ],
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.07007v1",
+      "publication_status": "arXiv preprint, described as preregistered experimental design",
+      "discovered_from": "Asaria reference 45",
+      "review_extent": "Abstract and metadata",
+      "relevance": "규칙 제정·실행·판정의 분리 및 유한 자원 하의 제도 설계.",
+      "caveat": "정책효과를 입증한 완료 실험으로 취급하지 않음. 결과 장은 검토 전."
+    },
+    {
+      "id": "lazerfriedman2007",
+      "priority": "theory",
+      "title": "The Network Structure of Exploration and Exploitation",
+      "authors": [
+        "David Lazer",
+        "Allan Friedman"
+      ],
+      "year": 2007,
+      "doi": "10.2189/asqu.52.4.667",
+      "url": "https://journals.sagepub.com/doi/10.2189/asqu.52.4.667",
+      "author_copy": "https://www.lazerlab.net/sites/default/files/publications/Lazer_Friedman_The_Network_Structure_of_Exploration_and_Exploitation_ASQ.pdf",
+      "publication_status": "Administrative Science Quarterly 52(4), 667-694",
+      "discovered_from": "Asaria reference 31",
+      "review_extent": "Publisher metadata and author/repository abstract excerpts",
+      "relevance": "정보 확산 속도와 장기 탐색 다양성 사이의 상충을 설명하는 이론 기반.",
+      "caveat": "LLM 연구가 아니라 고전적인 에이전트 기반 모형. 결과를 우리 설정에 보편 법칙으로 적용하지 않음."
+    },
+    {
+      "id": "zollman2010",
+      "priority": "theory",
+      "title": "The Epistemic Benefit of Transient Diversity",
+      "authors": [
+        "Kevin J. S. Zollman"
+      ],
+      "year": 2010,
+      "online_year": 2009,
+      "doi": "10.1007/s10670-009-9194-6",
+      "url": "https://link.springer.com/article/10.1007/s10670-009-9194-6",
+      "publication_status": "Erkenntnis 72, 17-35",
+      "discovered_from": "Asaria reference 59",
+      "review_extent": "Publisher abstract and metadata",
+      "relevance": "초기에는 다양한 시도를 유지하고 나중에 지식을 통합하는 제도의 이론적 근거.",
+      "caveat": "지속적 고립이나 다양성 극대화가 항상 좋다는 주장이 아님."
+    }
+  ],
+  "interpretation": {
+    "closest_conceptual_neighbors": [
+      "macc2026",
+      "institutionalai2026"
+    ],
+    "closest_experimental_neighbors": [
+      "ascollab2025",
+      "agentrxiv2025",
+      "terralingua2026",
+      "conventions2025"
+    ],
+    "artifact_lineage_architecture": "artifactexchange2026",
+    "proposed_gap": "실제 공공 AX 정책에서 추출한 선택적 인재 육성·인증·경연·공유환경의 조합이 에이전트 사회의 누적 혁신, 산출물 계보, 분업과 집중을 어떻게 바꾸는지 비교. 관련성이 확인된 문제설정이며 최초성은 미확정.",
+    "cautions": [
+      "국가명이나 분야만 바꾼 적용 자체를 신규 기여로 주장하지 않음.",
+      "소수 규범변화 연구의 2%를 정부의 2% 목표에 대한 검증으로 연결하지 않음.",
+      "제도를 연구할 때 LLM에 바람직한 행동을 지시하는 것과 실제 자원·권한·심사 결과를 구분.",
+      "산출물 수·최고 단일성과·포트폴리오 다양성·복원력은 다른 평가대상.",
+      "사회적 역할의 자발적 형성과 정책으로 부여한 지위를 구분."
+    ]
+  },
+  "artifacts_policy": "No source PDFs copied into repository, no Zotero library import, no manuscript changes.",
+  "method_references_already_in_project": [
+    "https://arxiv.org/abs/2509.18052v4",
+    "https://www.jasss.org/23/2/7.html"
+  ]
+}

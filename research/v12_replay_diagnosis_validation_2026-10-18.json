@@ -1,0 +1,523 @@
+{
+  "status": "verified",
+  "checked_at_kst": "2026-10-18T11:32:25.507150+09:00",
+  "new_api_calls": 0,
+  "budget_ledger_unchanged": true,
+  "budget_snapshot": [
+    57639,
+    103.605085
+  ],
+  "original_evidence_unchanged": true,
+  "frozen_model_sources_unchanged": true,
+  "prefix_checks": [
+    {
+      "pair": "A-seed4102",
+      "arm": "N",
+      "entire_checkpoint24_matches_original_failed_replay": true,
+      "state_hash": "620b6337501686e3f48b4e24501ac18fa86c12bcdc17ae5b03c00450db8bc249"
+    },
+    {
+      "pair": "A-seed4102",
+      "arm": "I",
+      "entire_checkpoint24_matches_original_failed_replay": true,
+      "state_hash": "5a18ff035dfe10e4869469d41744bf19e986d2c3fa26d142857fed2cecd51f30"
+    },
+    {
+      "pair": "C-seed4102",
+      "arm": "N",
+      "entire_checkpoint24_matches_original_failed_replay": true,
+      "state_hash": "9022c70f24c48fd30f5e53db2df77d3470f0829dc892179c4f71e466dc8e4f40"
+    },
+    {
+      "pair": "C-seed4102",
+      "arm": "I",
+      "entire_checkpoint24_matches_original_failed_replay": true,
+      "state_hash": "145ed57fd23b072a12b965fee211e8e0a85d9ccd533c56ca27c34622d5332c12"
+    },
+    {
+      "pair": "B-seed4103",
+      "arm": "N",
+      "entire_checkpoint24_matches_original_failed_replay": true,
+      "state_hash": "7ebad03b8a07cd008dd3c80f6bee4aa85bc3ffce4e0cfe87ec881162d7486b1f"
+    },
+    {
+      "pair": "B-seed4103",
+      "arm": "I",
+      "entire_checkpoint24_matches_original_failed_replay": true,
+      "state_hash": "f9890d2de6b41e1aa758059fe89a180b1ec5a6936fe264e01c8d17d983094535"
+    },
+    {
+      "pair": "E-seed4102",
+      "arm": "N",
+      "entire_checkpoint24_matches_original_failed_replay": true,
+      "state_hash": "ffdbedf056154ad1b25ec7cd347f25fb981df3d9b8da8f36977277de01b58ded"
+    },
+    {
+      "pair": "E-seed4102",
+      "arm": "I",
+      "entire_checkpoint24_matches_original_failed_replay": true,
+      "state_hash": "b091413e4f0b7e807faaec4fdcca392cd8fc3d77641a3009a487ba5ceff0a58d"
+    }
+  ],
+  "record_integrity": [
+    {
+      "pair": "A-seed4102",
+      "successful_responses_checked": 3310,
+      "request_hashes_and_response_parsing_valid": true
+    },
+    {
+      "pair": "C-seed4102",
+      "successful_responses_checked": 3861,
+      "request_hashes_and_response_parsing_valid": true
+    },
+    {
+      "pair": "B-seed4103",
+      "successful_responses_checked": 3152,
+      "request_hashes_and_response_parsing_valid": true
+    },
+    {
+      "pair": "E-seed4102",
+      "successful_responses_checked": 4014,
+      "request_hashes_and_response_parsing_valid": true
+    }
+  ],
+  "sandbox_probes": [
+    {
+      "pair": "A-seed4102",
+      "arm": "I",
+      "live_event_id": "e0010846",
+      "live_round": 48,
+      "test_index": 0,
+      "plan_id": "e0010844",
+      "artifact_id": "artifact-2f00f351bf9c023c-org0-s0",
+      "input_hash": "ca0e1bdca6063bfcfceb962b90cfd37e530ba3708bc043c641910ee85a7cc902",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "A": "60",
+            "B": "124",
+            "C": "51"
+          }
+        },
+        "executed": [
+          "artifact-2f00f351bf9c023c-org0-s0"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.05578004056587815,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    },
+    {
+      "pair": "A-seed4102",
+      "arm": "I",
+      "live_event_id": "e0010846",
+      "live_round": 48,
+      "test_index": 1,
+      "plan_id": "e0010844",
+      "artifact_id": "artifact-2f00f351bf9c023c-org0-s0",
+      "input_hash": "974e8af761ea8e9c65dc20e8e87a962a65b7b57cd478555fb8d173db305104b5",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "A": "60",
+            "B": "124",
+            "C": "51"
+          }
+        },
+        "executed": [
+          "artifact-2f00f351bf9c023c-org0-s0"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.030538334045559168,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    },
+    {
+      "pair": "C-seed4102",
+      "arm": "N",
+      "live_event_id": "e0010427",
+      "live_round": 43,
+      "test_index": null,
+      "plan_id": "e0010425",
+      "artifact_id": "artifact-ff525a4e92fa54d7-org0-s0",
+      "input_hash": "e46412a89f1aa7f12c97b79c2511395a5cf9d4bbd17e9b3f307bcb3f17dcff50",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "R0": "B|27",
+            "R1": "C|2",
+            "R2": "B|79",
+            "R3": "B|31",
+            "R4": "C|39",
+            "R5": "B|75",
+            "R6": "C|14",
+            "R7": "B|30"
+          }
+        },
+        "executed": [
+          "artifact-ff525a4e92fa54d7-org0-s0"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 8,
+        "expected_items": 8,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.03099141689017415,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    },
+    {
+      "pair": "B-seed4103",
+      "arm": "N",
+      "live_event_id": "e0008066",
+      "live_round": 38,
+      "test_index": null,
+      "plan_id": "e0008063",
+      "artifact_id": "artifact-a302f25a6699a112-mentor-0",
+      "input_hash": "f139d66bf5931cec86d49bf00ec1b9a6e756201ef0c5aae669d743e042e634dc",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "R2": "C|85",
+            "R6": "B|23",
+            "R7": "A|83",
+            "R0": "A|61",
+            "R1": "A|19",
+            "R3": "C|55",
+            "R5": "A|53",
+            "R4": "C|22"
+          }
+        },
+        "executed": [
+          "artifact-a302f25a6699a112-mentor-0"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 8,
+        "expected_items": 8,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.03249750006943941,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    },
+    {
+      "pair": "B-seed4103",
+      "arm": "I",
+      "live_event_id": "e0006614",
+      "live_round": 31,
+      "test_index": 1,
+      "plan_id": "e0006611",
+      "artifact_id": "artifact-8ecbecc7d67e5be4-mentor-1",
+      "input_hash": "d1d3ffc0d0f89d2328d9297a94edbf349887b90a21b4ae8c9c48359b3c0252ba",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "R5": "A|17",
+            "R4": "B|87",
+            "R7": "B|33",
+            "R6": "C|81",
+            "R2": "A|14",
+            "R1": "B|43",
+            "R3": "A|61",
+            "R0": "A|60"
+          }
+        },
+        "executed": [
+          "artifact-8ecbecc7d67e5be4-mentor-1"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 8,
+        "expected_items": 8,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.05714570777490735,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    },
+    {
+      "pair": "B-seed4103",
+      "arm": "I",
+      "live_event_id": "e0006639",
+      "live_round": 31,
+      "test_index": 0,
+      "plan_id": "e0006637",
+      "artifact_id": "artifact-8ecbecc7d67e5be4-mentor-1",
+      "input_hash": "fc978c6ac937fdf05533ad51b9e47ce293881c94140ff3fd1887678c993ab5d6",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "R5": "A|17",
+            "R4": "B|87",
+            "R7": "B|33",
+            "R6": "C|81",
+            "R2": "A|14",
+            "R1": "B|43",
+            "R3": "A|61",
+            "R0": "A|59"
+          }
+        },
+        "executed": [
+          "artifact-8ecbecc7d67e5be4-mentor-1"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 8,
+        "expected_items": 8,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.05174341704696417,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    },
+    {
+      "pair": "B-seed4103",
+      "arm": "I",
+      "live_event_id": "e0006639",
+      "live_round": 31,
+      "test_index": 1,
+      "plan_id": "e0006637",
+      "artifact_id": "artifact-8ecbecc7d67e5be4-mentor-1",
+      "input_hash": "d1d3ffc0d0f89d2328d9297a94edbf349887b90a21b4ae8c9c48359b3c0252ba",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "R5": "A|17",
+            "R4": "B|87",
+            "R7": "B|33",
+            "R6": "C|81",
+            "R2": "A|14",
+            "R1": "B|43",
+            "R3": "A|61",
+            "R0": "A|60"
+          }
+        },
+        "executed": [
+          "artifact-8ecbecc7d67e5be4-mentor-1"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 8,
+        "expected_items": 8,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.030347167048603296,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    },
+    {
+      "pair": "E-seed4102",
+      "arm": "N",
+      "live_event_id": "e0008595",
+      "live_round": 31,
+      "test_index": 0,
+      "plan_id": "e0008592",
+      "artifact_id": "artifact-0f3b197bb51635ed-mentor-1",
+      "input_hash": "2fab95b9e6488a37e4849ddd7e554b6e218734c27b14b2d9e88cdc29a6e016cb",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "Q0": "21",
+            "Q1": "83",
+            "Q2": "55",
+            "Q3": "84",
+            "Q4": "54",
+            "Q5": "84",
+            "Q6": "not_found",
+            "Q7": "10",
+            "Q8": "not_found",
+            "Q9": "not_found",
+            "Q10": "55",
+            "Q11": "21"
+          }
+        },
+        "executed": [
+          "artifact-0f3b197bb51635ed-mentor-1"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.033040250185877085,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    },
+    {
+      "pair": "E-seed4102",
+      "arm": "N",
+      "live_event_id": "e0008595",
+      "live_round": 31,
+      "test_index": 1,
+      "plan_id": "e0008592",
+      "artifact_id": "artifact-0f3b197bb51635ed-mentor-1",
+      "input_hash": "05d5b707afa7aca7b0062d6622ea24a631ef3325408ba5766a81bfaf75d3e0ee",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "Q0": "22",
+            "Q1": "83",
+            "Q2": "55",
+            "Q3": "85",
+            "Q4": "54",
+            "Q5": "85",
+            "Q6": "not_found",
+            "Q7": "10",
+            "Q8": "not_found",
+            "Q9": "not_found",
+            "Q10": "55",
+            "Q11": "22"
+          }
+        },
+        "executed": [
+          "artifact-0f3b197bb51635ed-mentor-1"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.028943125158548355,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    },
+    {
+      "pair": "E-seed4102",
+      "arm": "N",
+      "live_event_id": "e0010084",
+      "live_round": 37,
+      "test_index": null,
+      "plan_id": "e0010082",
+      "artifact_id": "artifact-c03db37c879146c3-org2-s2",
+      "input_hash": "4c115b71f8ad297e7ecadb650ee20998452bf07fa3925b9c02117cb45b745e62",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "Q0": "10",
+            "Q1": "69",
+            "Q2": "81",
+            "Q3": "99",
+            "Q4": "69",
+            "Q5": "49",
+            "Q6": "49",
+            "Q7": "33",
+            "Q8": "not_found",
+            "Q9": "not_found",
+            "Q10": "49",
+            "Q11": "81"
+          }
+        },
+        "executed": [
+          "artifact-c03db37c879146c3-org2-s2"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.029511583968997,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    },
+    {
+      "pair": "E-seed4102",
+      "arm": "N",
+      "live_event_id": "e0010111",
+      "live_round": 37,
+      "test_index": null,
+      "plan_id": "e0010108",
+      "artifact_id": "artifact-e452d124bc17cd44-mentor-0",
+      "input_hash": "1dbddf3415b708a4fb55f6184b40df38b49716463e53d44632f61be6eac3f4e7",
+      "live_error": "execution_timeout",
+      "unchanged_five_second_runtime_result": {
+        "ok": true,
+        "value": {
+          "answers": {
+            "R7": "B|63",
+            "R4": "A|32",
+            "R6": "C|11",
+            "R2": "A|32",
+            "R5": "A|33",
+            "R3": "B|90",
+            "R1": "C|37",
+            "R0": "C|27"
+          }
+        },
+        "executed": [
+          "artifact-e452d124bc17cd44-mentor-0"
+        ]
+      },
+      "independent_grading": {
+        "correct": true,
+        "correct_items": 8,
+        "expected_items": 8,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      "diagnostic_seconds": 0.03027858305722475,
+      "input_reconstruction_matches_original_job_or_test_context": true,
+      "interpretation": "Isolated code capability probe; not a replacement live outcome or a new agent decision."
+    }
+  ],
+  "probe_count": 11,
+  "probes_without_timeout": 11,
+  "independently_correct_probes": 11,
+  "control_final_states_matching_manifest": 8,
+  "diagnostic_observation_mismatches_reproduced_at_identical_requests": 4,
+  "note": "No live outcomes, original replay statuses, prompts, rules or saved model outputs were changed. No original failed replay is reclassified as passed by this report."
+}

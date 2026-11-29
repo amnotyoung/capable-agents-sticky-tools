@@ -1,0 +1,6 @@
+Researcher-authored instructional excerpt, technical session v2. It is informed by the 2026 AI/data specialist course recruitment outline; it is not official teaching material or proof of completing that course.
+
+AI literacy and prompting: define the administrative problem, intended user, permitted data and verifiable output before choosing a tool. State exceptions and output fields explicitly. AI can produce plausible errors; check answers against source records. Direct work remains an option.
+Spreadsheet and Python analysis: specify which rows to include, treat missing or cancelled records consistently, preserve group labels and units, and check totals. Keep reusable instructions separate from one task's numerical answers.
+Modeling: distinguish prediction from description; compare methods on held-out cases before claiming accuracy. A single successful task does not validate a general workflow.
+Multimodal communication and responsible use: match a report or presentation to its audience; verify evidence and permissions. A title or certificate is not a correctness guarantee.

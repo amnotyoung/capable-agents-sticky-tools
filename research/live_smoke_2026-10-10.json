@@ -1,0 +1,158 @@
+{
+  "as_of": "2026-10-10",
+  "kind": "first_live_engineering_smoke_not_main_experiment",
+  "status": "completed",
+  "source_commit": "f5c93d24cd814e60327f0d590a73ee859ce9a875",
+  "source_hashes": {
+    "ai_champ_mas/__init__.py": "44b422202457035049f5c6d6610f94ae9226680c5a3cecb864d178743b9d9c6d",
+    "ai_champ_mas/__main__.py": "fbc3a2bbf4d7dda99e02ca5439f330d05b17f3ad817be00e498c115afb9ca918",
+    "ai_champ_mas/analysis.py": "43e58a927ed3ccefd5b4a24b0b008b1d45a370dee40dfc2f8aa3390dbd2529fe",
+    "ai_champ_mas/provider.py": "b66697e8fa5e76fc66d14c9abdf8526889554ce3b5a62503c07cd44cc5a0a48a",
+    "ai_champ_mas/runner.py": "fe7693459c9605d27880aa10e861d33bde246b6d088262850ed2bb8df69e6700",
+    "ai_champ_mas/schema.py": "0b20e35ed785528c52f6f485c7844ec0ca6eb424d860a9a3dac2e9ea6c33d47e",
+    "ai_champ_mas/tasks.py": "43f346c17d030ed716a854783c2a70b88d5ffa24bca86a044e5b4bdb24b20524",
+    "ai_champ_mas/world.py": "d390293b0de15a45e95094d3a47960fa79bd5c459ac2fdd36f87c0a375d08ae4",
+    "prompts/agent_system.txt": "8b92e6519d7c160716ce62e697c270ebd5734ff7060375af05e9717a3ce37e1c",
+    "prompts/ai_tool.txt": "43464cf78790043edb4059c008adff2cbe3a3db3559eed3a9f3ad995d4475625",
+    "prompts/runtime_agent.txt": "4372243315435e544980659fa2f7c99fe4bed488d7dcf465708dcbf3d8be16f3",
+    "prompts/training_v2_project.txt": "a4f62b91760bcae71a9066c70f4305e440b5351020ab00d901bf8d9c5fbc7a11",
+    "prompts/training_v2_technical.txt": "55aa2ac14e6415ce7c16c292a11a3c61c4128b0446888348c4efbe226b8b9329",
+    "research/education_course_2026-10-10.json": "8e974ec24f7aeb2c34567402b6cf4a83d16a21f9560b2f32f9380cb0af1716b5"
+  },
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "config": {
+    "name": "education-cohort-smoke-v2",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "seed": 41,
+    "organizations": 3,
+    "staff_per_organization": 3,
+    "pre_rounds": 1,
+    "post_rounds": 4,
+    "active_rounds": 3,
+    "effort_per_round": 4,
+    "base_ai_slots_per_org": 2,
+    "lab_extra_slots_per_org": 1,
+    "training_slots_per_round": 3,
+    "training_session_rounds": [
+      0,
+      1
+    ],
+    "training_cohort_count": 1,
+    "prior_champions_per_organization": 1,
+    "prior_certification_year": 2025,
+    "course_year": 2026,
+    "guest_slots_per_cohort": 1,
+    "hackathon_round": 2,
+    "hackathon_capacity": 6,
+    "components": [
+      "training",
+      "training_network",
+      "alumni_lectures",
+      "certification",
+      "hackathon",
+      "repository",
+      "lab"
+    ],
+    "max_calls": 200,
+    "max_output_tokens": 4096,
+    "max_input_chars": 30000,
+    "timeout_seconds": 90
+  },
+  "calls": 108,
+  "call_statuses": {
+    "completed": 108
+  },
+  "usage": {
+    "input_tokens": 178262,
+    "output_tokens": 17576
+  },
+  "cached_input_tokens": 0,
+  "api_diagnostic_usage_separate": {
+    "input_tokens": 50,
+    "output_tokens": 12
+  },
+  "billing_amount_verified": false,
+  "replay_exact_match": true,
+  "final_state_hashes": {
+    "N": "fd55ec12b05548030cd2c5849f710b11be5ad8900b2bb3ab4b2aed47ba23449f",
+    "I": "cde1d44ec1600494e4e74a78df753ed529c33739371ac2fda7b0323132345ba6"
+  },
+  "arms": {
+    "N": {
+      "post_branch_rounds": 4,
+      "staff_denominator": 9,
+      "action_counts": {
+        "work": 36,
+        "wait": 12
+      },
+      "task_attempts": 36,
+      "task_successes": 35,
+      "task_failures": 1,
+      "messages_sent": 0,
+      "verified_ai_tasks": 0,
+      "training_attendances": 0,
+      "guest_lectures_offered": 0,
+      "hackathon_admissions": 0,
+      "artifacts_created": 0,
+      "rejected_actions": 0,
+      "final_backlog": 2
+    },
+    "I": {
+      "post_branch_rounds": 4,
+      "staff_denominator": 9,
+      "action_counts": {
+        "work": 36,
+        "wait": 12
+      },
+      "task_attempts": 36,
+      "task_successes": 35,
+      "task_failures": 1,
+      "messages_sent": 0,
+      "verified_ai_tasks": 0,
+      "training_attendances": 0,
+      "guest_lectures_offered": 0,
+      "hackathon_admissions": 0,
+      "artifacts_created": 0,
+      "rejected_actions": 0,
+      "final_backlog": 2
+    }
+  },
+  "comparison": {
+    "label": "single matched-pair descriptive I-minus-N; no inference or policy recommendation",
+    "differences": {
+      "verified_ai_tasks": 0,
+      "unique_verified_ai_users": 0,
+      "completed_tasks": 0,
+      "final_backlog": 0,
+      "effort_units": 0,
+      "verified_reuses_of_others_artifacts": 0,
+      "verified_cross_organization_reuses": 0
+    }
+  },
+  "interpretation": [
+    "All 108 decision requests succeeded; no separate AI-service action was selected.",
+    "Both arms made 36 direct-work attempts and 12 wait decisions after branching; 35 task attempts succeeded per arm.",
+    "Education, guest lectures, hackathon participation, messages and artifacts were not taken up.",
+    "This is a mechanics and behavioral-observability diagnostic, not evidence that the real program has no effect.",
+    "The current prototype offers optional opportunities alongside fresh work every round; it does not assign admitted participants protected educational duty time."
+  ],
+  "next_design_checks": [
+    "Distinguish optional invitations from actual enrollment/assigned educational duty using source-backed rules.",
+    "Assess whether task complexity, time structure and objectives permit learning, workflow development and reuse to be useful.",
+    "Preserve ordinary-work costs and the possibility of failure; do not inject successful adoption or tune against a desired treatment contrast.",
+    "Separate mechanics checks from behavioral calibration and later replicated comparisons."
+  ],
+  "trace_archive": {
+    "path": "research/trace_archives/course-smoke-v2.zip",
+    "sha256": "abcbc8d0c3c2df2a911b9b2864fbfa2906e4ba2a6e9033688c5027c2ea36a173",
+    "bytes": 105618,
+    "contents": "Exact requests, final structured model responses, checkpoints, event ledgers and summaries. Synthetic records; no API key or private reasoning."
+  },
+  "shared_prefix": {
+    "task_attempts": 9,
+    "task_successes": 8,
+    "task_failures": 1
+  }
+}

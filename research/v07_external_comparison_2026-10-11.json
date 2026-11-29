@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-10-11",
+  "status": "external_evidence_limits_coded_before_completed_simulations",
+  "source_selection": "research/v07_external_sources_2026-10-11.json",
+  "purpose": "Compare the kind of institutional conditions and observable dynamics, not estimate real policy effects or score agreement.",
+  "cases": [
+    {
+      "institution": "강릉시",
+      "source_id": null,
+      "institutional_condition_evidence": "not_assessable_under_bounded_search",
+      "condition": null,
+      "emergent_behavior_evidence": "not_assessable",
+      "reason": "No eligible source among first ten returned results."
+    },
+    {
+      "institution": "안양시",
+      "source_id": "E02",
+      "institutional_condition_evidence": "supported_as_institutional_self_report",
+      "condition": "training and access opportunities; platform competition and security workflow are outside v0.7",
+      "emergent_behavior_evidence": "not_assessable",
+      "reason": "No independently observed diffusion, sustained adoption, maintenance or report discrepancy in this source."
+    },
+    {
+      "institution": "한국수자원공사",
+      "source_id": null,
+      "institutional_condition_evidence": "not_assessable_under_bounded_search",
+      "condition": null,
+      "emergent_behavior_evidence": "not_assessable",
+      "reason": "No eligible source among first ten returned results."
+    },
+    {
+      "institution": "부산항만공사",
+      "source_id": "E04",
+      "institutional_condition_evidence": "supported_as_institutional_self_report",
+      "condition": "prototype-to-operation transition and maintenance; closed security architecture is outside v0.7",
+      "emergent_behavior_evidence": "not_assessable",
+      "reason": "No observed ongoing operation, failure rate or sustained employee use in this source."
+    },
+    {
+      "institution": "경상남도교육청",
+      "source_id": null,
+      "institutional_condition_evidence": "not_assessable_under_bounded_search",
+      "condition": null,
+      "emergent_behavior_evidence": "not_assessable",
+      "reason": "No eligible source among first ten returned results."
+    },
+    {
+      "institution": "한국산업인력공단",
+      "source_id": "E06",
+      "institutional_condition_evidence": "supported_as_institutional_self_report",
+      "condition": "institutional access/lab and practical training; video/music production outside synthetic task families",
+      "emergent_behavior_evidence": "not_assessable",
+      "reason": "No observed endogenous collaboration, sustained adoption, maintenance or reporting discrepancy in this source."
+    }
+  ],
+  "pattern_assessability": [
+    {
+      "pattern_id": "P1",
+      "name": "functional invention",
+      "status": "not_assessable",
+      "reason": "BPA reports completed development, but the source does not expose authors, autonomy, executable outputs or an independent functional test. It cannot validate agent-authored invention."
+    },
+    {
+      "pattern_id": "P2",
+      "name": "direct and indirect diffusion",
+      "status": "not_assessable",
+      "reason": "Provision and training do not show an other-author tool acquisition-to-use path or repeated use by named roles."
+    },
+    {
+      "pattern_id": "P3",
+      "name": "endogenous projects",
+      "status": "not_assessable",
+      "reason": "A shared physical lab or group training is not evidence of an endogenously formed collaborative project with contributions."
+    },
+    {
+      "pattern_id": "P4",
+      "name": "prototype-to-operation gap",
+      "status": "not_assessable",
+      "reason": "Announced deployment and a tool platform do not report verified operational outputs or a proposal-to-operation conversion denominator."
+    },
+    {
+      "pattern_id": "P5",
+      "name": "maintenance and discontinuation",
+      "status": "not_assessable",
+      "reason": "Future feedback and enhancement plans contain no observed maintenance, pause or withdrawal trajectory."
+    },
+    {
+      "pattern_id": "P6",
+      "name": "nonuse and overlapping invention",
+      "status": "not_assessable",
+      "reason": "The documents contain no portfolio denominator, age-adjusted use history or functional overlap assay."
+    },
+    {
+      "pattern_id": "P7",
+      "name": "reported versus verified activity",
+      "status": "not_assessable",
+      "reason": "Expected benefits are not comparable unit-specific claims with contemporaneous verified-work ledgers."
+    }
+  ],
+  "limits": [
+    "The selected documents do not establish an AI Champion program link for their stated achievements.",
+    "These are institution press releases with provision/development claims and expected benefits, not independent behavioral panels.",
+    "A simulation pattern absent from a document is unassessable, not contradicted.",
+    "No likelihood, fit score, effect size or empirical human calibration follows from these sources."
+  ]
+}

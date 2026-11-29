@@ -1,0 +1,83 @@
+{
+  "title": "v0.13 설계 초안: 도구 직접 전달의 무작위 주입",
+  "as_of": "2026-11-11",
+  "status": "draft_not_frozen",
+  "authorization": "User asked for a design draft after holding the v0.12 holdout (2026-11-11). No implementation, freeze or paid run is authorized.",
+  "new_model_api_calls": 0,
+  "motivation": {
+    "discovery_observation": "v0.12 탐색 집합: 직접 전달 있는 사회 16/24 재사용, 없는 사회 0/18 (research/v12_reuse_funnel_2026-11-11.json)",
+    "limitation": "전달 상대와 시점을 선배가 골랐으므로 전달→재사용과 재사용 성향→전달을 구분할 수 없다.",
+    "holdout_decision": "research/v12_holdout_execution_note_2026-11-11.json"
+  },
+  "question": "선배가 검증된 도구를 직원에게 직접 건네면, 건네지 않았을 때보다 그 직원이 24기간 안에 타인 도구를 재사용할 가능성이 높아지는가?",
+  "base_model": {
+    "version_inherited": "v0.12 Society, variant A (proposed; see decision D3)",
+    "arm": "N (components=[])",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "population": "internal 12 (3 orgs x 4 incl. manager), external mentors 2",
+    "pre_rounds": 2,
+    "post_rounds": 28,
+    "other_config": "v0.12 configuration values unchanged except seed, post_rounds and the injection schedule"
+  },
+  "blocks": {"seeds": "4201-4224", "count": 24, "branching": "shared pre-period once per block, then three arms branched from the same state (as v0.12 N/I)"},
+  "arms": {
+    "C": "no injection",
+    "M": "post period 4: mentor-0 sends each designated recipient a short contact message with no artifact",
+    "T": "post period 4: identical message with one validated Python tool attached"
+  },
+  "optional_arms": {
+    "R": "T plus the recipient's ordinary sandbox already ready at injection; tests setup friction (v0.12 discovery: 61 recipients, 39 prepared, 32 reused). +672 society-periods",
+    "T_late": "T at post period 16, run to post period 40. +960 society-periods"
+  },
+  "designated_recipients": "one staff member per organization, 3 per society, drawn by seed before branching; identical across arms; tracked in every arm",
+  "injection": {
+    "path": "existing _deliver message path (message_received with artifact_ids); recipient decisions (sandbox, prepare, run, decline) unchanged and unforced",
+    "sender_memory": "mentor-0 receives a memory note of what was sent to whom",
+    "tool_tests": "tool tests are actually executed under mentor permissions at injection and attached; no fabricated records",
+    "tool_family": "document_brief (no reference dictionary required); every organization meets this family every 4 periods",
+    "tool_identity": "one fixed code version across all blocks; content hash frozen"
+  },
+  "endogenous_deliveries": "not suppressed; intention-to-treat analysis; counted and reported per arm",
+  "metrics": {
+    "primary": {
+      "name": "designated_recipient_reusers_24",
+      "definition": "number of designated recipients (0-3) with at least one correct run_artifact service_result having a contributor other than the actor, in the 24 periods starting the period after injection; any other-author tool counts",
+      "reuse_definition_source": "scripts/analyze_v12_reuse_funnel.py"
+    },
+    "primary_test": "block-paired T-C, exact sign-flip permutation test, two-sided 0.05",
+    "secondary_tests_holm": ["T-M (tool beyond contact)", "M-C (contact alone)"],
+    "descriptive": ["non-designated reusers (spillover)", "funnel stage reach: sandbox, prepare, reuse", "time to first reuse, Kaplan-Meier", "completions (not an effect metric; near demand cap)"],
+    "non_rejection": "reported as inconclusive, not as no effect"
+  },
+  "power": {
+    "script": "scripts/simulate_v13_power.py",
+    "assumptions": "beta-binomial within-society correlation 0.3; C reuse rate 3% (v0.12 discovery N societies: 4 reusers among 180 staff by post period 28, about 2%); 400 replications per cell",
+    "discovery_reference": "v0.12 self-selected recipients with >=24 periods follow-up converted within 24 periods: 7/12 (N arm 4/9). Randomised recipients are expected to convert less.",
+    "table_blocks_12_16_20_24": {"0.15": [0.09, 0.18, 0.28, 0.44], "0.25": [0.34, 0.57, 0.75, 0.88], "0.35": [0.61, 0.88, 0.95, 0.98], "0.45": [0.89, 0.98, 0.99, 1.0]}
+  },
+  "cost": {
+    "basis": "v0.12 conservative ledger about USD 0.067 per society-period, linear",
+    "core_24_blocks": {"society_periods": 2064, "usd": 140},
+    "plus_R": {"society_periods": 672, "usd": 45},
+    "plus_T_late": {"society_periods": 960, "usd": 65},
+    "proposed_cap_usd": 250,
+    "ledger": "runs/v13-budget.sqlite (separate from v0.12)",
+    "caveat": "linear extrapolation, not an invoice; shorter horizon may lower per-period cost",
+    "duration": "about 12 hours at v0.12 parallelism"
+  },
+  "implementation_principles": [
+    "new package ai_champ_mas_v13/ subclassing v0.12; no file added to or changed in ai_champ_mas/ (provenance hashes ai_champ_mas/*.py)",
+    "separate freeze file, ledger and run directories; v0.12 runs read-only",
+    "zero-cost checks before any paid call: fixture tests (identical state hashes across arms before injection, injection only in M/T, same recipients, replay hash match) and actual execution of the tool on held-out document_brief cases under recipient permissions",
+    "one live smoke block limited to post period 6 (about USD 3) to confirm the recipient observes the message and tool; excluded from analysis; does not change sample size or metrics",
+    "no outcome-dependent extension or replacement; failed blocks retained incomplete"
+  ],
+  "decisions_needed": [
+    {"id": "D1", "question": "arms", "recommended": "core C, M, T only", "alternatives": ["add R", "add T_late"]},
+    {"id": "D2", "question": "tool source", "recommended": "earliest-created mentor Python tool in the v0.12 discovery set that passes all held-out document_brief cases", "alternatives": ["researcher-written tool"]},
+    {"id": "D3", "question": "base variant", "recommended": "A (continuity with v0.9-v0.11 contract)", "alternatives": ["E (prespecified v0.12 candidate)"]},
+    {"id": "D4", "question": "blocks and cap", "recommended": "24 blocks, USD 250"}
+  ],
+  "not_done": ["freeze", "implementation", "tool selection", "any model/API call", "v0.12 holdout adjudication"]
+}

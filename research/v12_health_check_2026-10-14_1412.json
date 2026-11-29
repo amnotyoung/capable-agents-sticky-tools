@@ -1,0 +1,67 @@
+{
+  "as_of_kst": "2026-10-14T14:13:04.902467+09:00",
+  "completed_post_world_periods": 904,
+  "total_post_world_periods": 3840,
+  "execution_percent": 23.54,
+  "created_pairs": 17,
+  "not_started_pairs": 23,
+  "full_horizon_pairs": [
+    "D-4101",
+    "A-4102",
+    "A-4101",
+    "C-4102"
+  ],
+  "resumed_pair_post_periods": {
+    "B-4101": {
+      "N": 20,
+      "I": 20
+    },
+    "B-4102": {
+      "N": 19,
+      "I": 20
+    },
+    "C-4101": {
+      "N": 16,
+      "I": 15
+    },
+    "E-4101": {
+      "N": 16,
+      "I": 16
+    }
+  },
+  "new_failures": [
+    {
+      "variant": "A",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "Replay request mismatch"
+    },
+    {
+      "variant": "A",
+      "seed": 4103,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "Replay request mismatch"
+    },
+    {
+      "variant": "E",
+      "seed": 4103,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    }
+  ],
+  "attempts": 33934,
+  "conservative_cost_usd": 59.820878625,
+  "interpretation": "Execution progress includes completed periods of unfinished and validation-failed cells. It is not an audit completion percentage. Original interrupted prefixes are not double counted."
+}

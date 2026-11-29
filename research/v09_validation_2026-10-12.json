@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-10-12",
+  "status": "completed",
+  "software_checks": {
+    "full_suite": 128,
+    "additional_audit": 2,
+    "additional_probe": 1,
+    "total": 131
+  },
+  "society_pairs": 3,
+  "focal_agents": 12,
+  "external_agents": 2,
+  "society_attempts": 3410,
+  "society_completed_responses": 3404,
+  "recovered_transport_errors": 6,
+  "diagnostic_attempts": 144,
+  "total_api_attempts": 3554,
+  "total_attempt_cap": 7416,
+  "exact_society_state_replays": 6,
+  "exact_diagnostic_set_replays": 3,
+  "source_files_unchanged_since_freeze": 49,
+  "legacy_source_hashes_unchanged": 41,
+  "workload_resource_preparation_grading_audit": "passed",
+  "diagnostic_society_state_unchanged": true,
+  "archive_content_crc_and_configured_key_scan": "passed",
+  "archive_sha256_rechecked": true,
+  "latex_compile": "success using built-in compiler",
+  "html_static_check": "balanced tags; table values rendered from audited result",
+  "scientific_figure_visual_check": "passed; integer count axes",
+  "live_results": "research/live_autonomy_v09_2026-10-12.json",
+  "estimated_returned_usage_usd": 3.662790565,
+  "invoice_verified": false,
+  "unknown_usage_attempts": 6,
+  "limitations": [
+    "Histories did not establish calibrated human novice skill; initial development/maintenance12of12.",
+    "Three contexts with one model realization each; no large-scale or full factorial inference.",
+    "v0.8 andv0.9 differ in task mix, horizon, actors and interfaces.",
+    "One functional budget tool failed operational tests without its required dictionary and was not used."
+  ],
+  "post_freeze_reporting_diff_check": "passed",
+  "frozen_source_format_note": "Two blank-at-EOF style notices in v09_data.py and v09_schema.py are retained to preserve exact frozen source hashes; they do not change Python behavior."
+}

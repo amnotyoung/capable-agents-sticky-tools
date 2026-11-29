@@ -1,0 +1,93 @@
+{
+  "status": "verified",
+  "archives": [
+    {
+      "name": "v12-replay-diagnosis-A-seed4102-2026-10-18.zip",
+      "parts": [
+        {
+          "path": "research/trace_archives/v12-replay-diagnosis-A-seed4102-2026-10-18.zip.part01",
+          "bytes": 50331648,
+          "sha256_bytes": "83cb652b00eebaf6a7ddc27a9c7167b82c17f70c964ca7a184ab2f6617ddd93d"
+        },
+        {
+          "path": "research/trace_archives/v12-replay-diagnosis-A-seed4102-2026-10-18.zip.part02",
+          "bytes": 31333500,
+          "sha256_bytes": "5622033481ea274ec619979c97df01d09d9df2bd492ea41141c2de54d94a806b"
+        }
+      ],
+      "total_bytes": 81665148,
+      "reassembled_zip_sha256": "69d135e2e1433703eef38f1f77e58126528ef33cbf7478c3be2996b716f3b44e",
+      "files": 104,
+      "crc_and_every_entry_hash_verified": true,
+      "reassembled_hash_verified": true
+    },
+    {
+      "name": "v12-replay-diagnosis-C-seed4102-2026-10-18.zip",
+      "parts": [
+        {
+          "path": "research/trace_archives/v12-replay-diagnosis-C-seed4102-2026-10-18.zip.part01",
+          "bytes": 50331648,
+          "sha256_bytes": "f8dc464cf41bca475ae0f1a609aee5acf89a1da2e3ee1362741e8ce5f6962200"
+        },
+        {
+          "path": "research/trace_archives/v12-replay-diagnosis-C-seed4102-2026-10-18.zip.part02",
+          "bytes": 44677343,
+          "sha256_bytes": "7678e967b2ff4b1b42b3b9d6050b2ea52750b7f5f9a3fe5b648243cfab3a8fb3"
+        }
+      ],
+      "total_bytes": 95008991,
+      "reassembled_zip_sha256": "50627ce921e749429dc88a0b3c3c20c162cc511cecd8542d3849e37a7486bdf1",
+      "files": 104,
+      "crc_and_every_entry_hash_verified": true,
+      "reassembled_hash_verified": true
+    },
+    {
+      "name": "v12-replay-diagnosis-B-seed4103-2026-10-18.zip",
+      "parts": [
+        {
+          "path": "research/trace_archives/v12-replay-diagnosis-B-seed4103-2026-10-18.zip.part01",
+          "bytes": 50331648,
+          "sha256_bytes": "a75c05163a5a9a74d450913b23f7fb593b575cbec8b1ca9aeb66b5334bb36937"
+        },
+        {
+          "path": "research/trace_archives/v12-replay-diagnosis-B-seed4103-2026-10-18.zip.part02",
+          "bytes": 22518055,
+          "sha256_bytes": "8a24acd5490501a583a860ced2d70cad26c6d0b2e4e005ff8973145973378367"
+        }
+      ],
+      "total_bytes": 72849703,
+      "reassembled_zip_sha256": "04cebb44d673ff3a4ebf8f927d8e0770179dae3ffc1fec682518425bd100459c",
+      "files": 104,
+      "crc_and_every_entry_hash_verified": true,
+      "reassembled_hash_verified": true
+    },
+    {
+      "name": "v12-replay-diagnosis-E-seed4102-2026-10-18.zip",
+      "parts": [
+        {
+          "path": "research/trace_archives/v12-replay-diagnosis-E-seed4102-2026-10-18.zip.part01",
+          "bytes": 50331648,
+          "sha256_bytes": "e8768b9e23691eaf2618233838fb151c369dbaa03655f63fa00234cf3ea78c6f"
+        },
+        {
+          "path": "research/trace_archives/v12-replay-diagnosis-E-seed4102-2026-10-18.zip.part02",
+          "bytes": 50331648,
+          "sha256_bytes": "91845508cb2e8ad4fd2c0d730e9b4d6de2f1e6e1e1c13be59f9e0345cd02fe61"
+        },
+        {
+          "path": "research/trace_archives/v12-replay-diagnosis-E-seed4102-2026-10-18.zip.part03",
+          "bytes": 5808682,
+          "sha256_bytes": "9506fe5e08d321301463d6e339c5fc49814acddcfc46a002bb8962e2c6b220e6"
+        }
+      ],
+      "total_bytes": 106471978,
+      "reassembled_zip_sha256": "1302a2e9d16902bc64a613ff4390ab7db306f423868a3c1c32b9d1bcad359751",
+      "files": 104,
+      "crc_and_every_entry_hash_verified": true,
+      "reassembled_hash_verified": true
+    }
+  ],
+  "original_evidence_unchanged": true,
+  "model_api_calls": 0,
+  "restore": "Concatenate each archives parts in listed order into a new ZIP, verify its reassembled_zip_sha256, then extract into a separate directory. Original files remain untouched."
+}

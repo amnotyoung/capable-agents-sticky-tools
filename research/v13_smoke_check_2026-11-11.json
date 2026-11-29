@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-11-11",
+  "kind": "v13_smoke_check",
+  "excluded_from_analysis": true,
+  "authorization": "User confirmed credit top-up and AC power and approved the smoke block (about USD 3) on 2026-11-11.",
+  "freeze": "research/v13_frozen_protocol_2026-11-11.json",
+  "seed": 4200,
+  "post_rounds": 6,
+  "directory": "runs/autonomy-v13-smoke-seed4200",
+  "registry": "runs/v13_smoke_registry.json",
+  "status": "completed_and_replayed",
+  "api_attempts": 688,
+  "conservative_usd": 0.977996,
+  "wall_clock_minutes": 29.5,
+  "designated_recipients": [
+    "org0-s1",
+    "org1-s2",
+    "org2-s0"
+  ],
+  "mechanics": {
+    "injection_post_period": 4,
+    "sender_test_T": "2/2 passed by real execution before sending",
+    "messages": {
+      "C": 0,
+      "M": 3,
+      "T": 3
+    },
+    "artifact_attached": {
+      "C": false,
+      "M": false,
+      "T": true
+    },
+    "recipient_model_inputs_period_of_injection": {
+      "C": "no message, no tool",
+      "M": "message text present, no tool sentence, no artifact id (3/3)",
+      "T": "message, tool sentence and artifact id present (3/3)"
+    }
+  },
+  "behaviour_note": "사후 4~6기간 동안 지정 수신자는 하던 업무(조회·제출)를 이어갔고 실행환경 요청·준비·도구 실행은 없었다. 3기간짜리 점검이라 효과 판단 근거가 아니며 분석에 쓰지 않는다.",
+  "projection": {
+    "usd_per_society_period": 0.049,
+    "matrix_society_periods": 2064,
+    "linear_usd": 101,
+    "caveat": "초기 6기간 단가다. 후반 기간은 맥락이 길어 더 비쌀 수 있다(초안 추정 USD 140, 상한 250).",
+    "duration": "단일 블록 20 사회-기간에 약 30분. 본 실행은 블록당 86 사회-기간, 8블록 병렬 3회차로 대략 7~10시간 예상"
+  },
+  "changes_after_smoke": "없음. 표본 수, 지표, 검정, 코드 변경 없음."
+}

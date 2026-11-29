@@ -1,0 +1,63 @@
+{
+  "checked_on": "2026-11-04",
+  "local_code_sources": [
+    {
+      "path": "ai_champ_mas/autonomy.py",
+      "sha256": "b91a37d4533b1171eae1335e30e806af75adba0a94896072e761dba7be8a0e92"
+    },
+    {
+      "path": "ai_champ_mas/autonomy_v07.py",
+      "sha256": "2628ba8d785d641d7eaa5d9c78fc08c2a1d2c701da091af1f0da5371a7aa2aa0"
+    },
+    {
+      "path": "ai_champ_mas/autonomy_v08.py",
+      "sha256": "41076c3c811458a2210b3a096839ee0938e197aaef36c60eba1da191112afbfb"
+    },
+    {
+      "path": "ai_champ_mas/autonomy_v10.py",
+      "sha256": "4f295a05f72e7f7b3f4b97f4087a2d62f18086116c8cd1994bec5a9a40eaae61"
+    },
+    {
+      "path": "ai_champ_mas/autonomy_v12_readiness.py",
+      "sha256": "156eeb177f778ded6e1e327fd55a0807918f1f5090700494830e4b94a8ab9fd5"
+    },
+    {
+      "path": "ai_champ_mas/autonomy_v12_schema.py",
+      "sha256": "e79ad2b2a42f56c65ea360ac45efad626ba14e0e02eb962ac86f913319d6d031"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/pax_selection_2026-11-04.json",
+      "bytes": 13225,
+      "sha256": "81329c4e6a90888e64e550bac08085d18b5c51858441494e061697816fd3ff4f"
+    },
+    {
+      "path": "research/pax_lifecycle_2026-11-04.json",
+      "bytes": 1697,
+      "sha256": "252db9d430934d37f50664e7279ae47ed0a40accfb71840ab98dbc9b64f04a31"
+    },
+    {
+      "path": "research/pax_model_grounding_2026-11-04.json",
+      "bytes": 32006,
+      "sha256": "60e67b530015dffb41475c1f8d3745c062c9e4617437d00158678311a8086d15"
+    },
+    {
+      "path": "research/pax_model_grounding_2026-11-04.html",
+      "bytes": 34995,
+      "sha256": "3a11458bf67d71e255cd0814122b9672d65a4fb7728ef8d13b23184b4dab759c"
+    }
+  ],
+  "source_readme_hashes": [
+    {
+      "url": "https://gitlab.aigov.go.kr/hwanchulshin/hwaseong-kb/-/raw/main/README.md",
+      "sha256": "7ad85847e888a13694f554d22a560f00765f457205d63e4fb8121c94a24774b4",
+      "bytes": 10660
+    },
+    {
+      "url": "https://gitlab.aigov.go.kr/CWS950922/meeting-room-reservation/-/raw/main/README.md",
+      "sha256": "a5cc35a3d832c1fccdd9b93eb8ba7913ed6ae0afca203e98a66499d15b572b1f",
+      "bytes": 3705
+    }
+  ]
+}

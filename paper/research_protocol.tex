@@ -1,0 +1,1914 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=25mm]{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=*}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\newcommand{\study}{AI-Champ-MAS}
+\title{Institutional Interventions and AI Use in LLM Agent Societies:\\A Study Inspired by South Korea\textquotesingle s AI Champion Program}
+\author{Research design draft --- authors and affiliations to be supplied}
+\date{Protocol v0.12 minimal-model comparison --- 14 October 2026}
+
+
+\begin{document}
+\maketitle
+\begin{center}
+\fbox{\parbox{0.90\linewidth}{\textbf{Status: three frozen v0.11 12+2-agent pairs completed and replayed.}
+All six final states and all three separate diagnostic sets matched saved-response
+replay. The runtime at \texttt{95b1320} passed 182 software checks, preserving
+all 57 v0.10 source hashes. There were 5,358 API calls with no failed responses
+or retries. Cooperation, development, adoption and continued use remained optional.}}
+\end{center}
+
+\begin{abstract}
+We implement an LLM-based agent-based model as a multi-agent system,
+to study institutional interventions during early organizational diffusion of AI.
+Initial states distinguish institutional preparedness, individual AI exposure,
+training history, development experience and operational resources. Public Korean
+assessments and surveys inform these distinctions and selected marginal
+distributions; they do not identify personal skill or policy effects.
+Matched synthetic work units are compared with and without a new program package.
+The contribution under examination is the pathway from organized learning,
+alumni contact and shared infrastructure to voluntary AI use and sustained reuse
+in recurring organizational work; institutional effects in LLM societies already
+have precedents. Agents select work and propose projects within four modeled task
+families, choosing methods, partners, publication, adoption and continued use.
+Task arrival, authority, resource rules and success criteria remain researcher-defined.
+Both conditions retain ordinary AI access, self-study and solo work.
+A 12-person focal pilot includes two separately accounted external alumni.
+Verification distinguishes AI tool use, automation, partial work, correct completion
+and sustained reuse. The design is empirically informed, not a validated
+reconstruction of Korean employees or a policy recommendation.
+\end{abstract}
+
+
+\section*{Minimal-model comparison: v0.12 implementation}
+The design reviewed on 13 October 2026 was subsequently authorized for implementation
+and model API execution. A separate v0.12 implementation preserves the v0.11 source
+files and results. The comparison comprises five architecture cells, eight fresh
+scenario blocks, and matched N/I worlds: 40 pairs and 80 post-intervention societies.
+Every society contains 12 internal agents and two external alumni. All cells run
+for 48 post periods with checkpoints at 24 and 48; program support lasts eight periods.
+No cooperation, development or adoption is required. Execution status and deviations
+must be read from the frozen protocol and live manifests; implementation is not an outcome.
+Versions v0.5--v0.11 remain exploratory model-development evidence and are not pooled
+as independent replications. The design records are
+\path{research/v11_rule_audit_2026-10-13.json} and
+\path{research/minimal_model_design_2026-10-13.json}.
+
+The v0.12 execution uses the selected GPT-6 Luna model with medium effort.
+A persistent shared ledger stops new requests before a conservative USD400 token-cost
+bound is exceeded, including reservations for attempts with unknown usage.
+Each logical request permits at most two transport retries and one syntax retry,
+within four attempts total; a validated behavior or refusal is never resampled.
+The maximum is 6,860 successful responses or 27,440 attempts per pair.
+Failures and unfinished cells are retained, with exact-prefix recovery only.
+The default maximum concurrency is eight pairs with four transport workers each.
+The engine checks disk capacity and preserves complete compressed transport traces.
+
+\textbf{Required functions and assumed implementations.}
+Independent completion, voluntary learning and sharing, persistent artifacts,
+bounded resources, private information, independently verified outcomes and exact
+provenance are required for the stated question. Four effort units, one-unit
+preparation, institutional delays of zero/one/two periods, four decisions, eight-item
+queues and the task schedule are particular implementations, not identified public
+sector parameters. Institutional assessments and survey marginals motivate some
+state dimensions; they do not calibrate these costs, delays, joint distributions or
+personal skill. Agent-society studies also design memory, planning, interfaces and
+institutions; those precedents do not establish the validity of every added rule
+\cite{park2023,swarmworld,researchsociety,recursivesocial}.
+
+\textbf{Conservative minimum.}
+The proposed scope retains focal employees in three organizations and two external
+alumni, the four independently solvable recurring task families, direct work, explicit
+AI use, personal code and workflows, voluntary messages, permissioned source access,
+publication, tool acquisition/preparation/testing/use, optional job claims and
+multi-period private work. Existing short-term task state and the optional persistent
+agenda remain to avoid simultaneously changing memory architecture. Neither notes
+nor agenda statuses count as verified improvements.
+
+Formal project registration and membership, project work items, dedicated issue
+tracking, resident-service deployment/review/lease/revision, self-reported performance
+reports, managerial effort transfers and pending certification applications are
+excluded. This removes 17 active peripheral operations plus two already unavailable
+legacy entries from the 53-entry schema, leaving 34 existing atomic operations in
+seven capability groups. This is not a claim to the smallest possible API. It preserves
+retained action contracts while reducing the questions covered by the model. Ordinary
+messages, deliberate sharing and artifact revisions can still support collaborative
+work, but project-mediated broadcasts and automatic member sharing are also removed.
+The simplification contrast therefore includes those lost coordination paths; it is
+not merely a shorter menu or the effect of one deleted module. Managers retain their
+identities and program-eligibility distinctions, but leadership and resource-allocation
+effects are outside this scope.
+
+
+Initial contact topology also contains cross-organization links among managers and
+among the employees whose identifiers end in s0; this is an inherited assumption,
+not a measured communication network. Current engine rules distinguish focal staff
+with legitimate access to another organization's job from external alumni, who
+cannot submit internal jobs. The design retains that distinction rather than
+silently changing authority. Role-specific permission and the generic wording of
+access grants require explicit checks before implementation. Readiness displays
+must refer to the observation-time state, not reveal later same-phase actions by
+other agents. Official enrollment and scheduled duties remain exogenous; autonomy
+concerns subsequent work methods, cooperation and use, not canceling the treatment.
+
+\textbf{Program boundary.}
+N removes the new focal package, while retaining general AI, study materials,
+ordinary publication and contact with the same external alumni. I adds instruction,
+cohort/alumni introductions, guest contributions, a clinic, a program venue and the
+existing resource provision. One staff member per organization is an ex ante synthetic
+nominee in both conditions for denominators; the real selection process is not
+reproduced. Four classes cost each nominee two units per class; the clinic adds two.
+The unchanged nominal I obligations are 30 focal and eight external effort units.
+After eight supported periods, scheduled activities and extra execution slots end;
+acquired information, contacts, artifacts, personal environments and the repository
+remain. Immediate program provision of personal execution environments remains an
+explicit, uncalibrated assumption. The clinic does not reproduce the real course's
+compulsory four-person team projects: subsequent cooperation remains voluntary.
+
+\textbf{Candidate parameters.}
+The proposed comparison retains 12 focal actors plus two alumni, two preperiods,
+two jobs per organization per period, four-request recurrence, reference changes every
+eight periods, a four-period deadline offset, four effort units, at most four one-action
+cognitive decisions and one separate AI-tool call per actor-period. Costs, ordinary
+access delays, initial histories and observation limits are carried over for comparison.
+The proposed common follow-up is 48 postperiods, read at both 24 and 48; support
+remains eight periods and the rolling planning window remains eight. The model is
+still \texttt{gpt-6-luna} with medium reasoning, subject to a future availability and
+budget check before any new execution.
+
+\textbf{Separated changes.}
+Let $S$ denote peripheral-module simplification, $F$ conditional feedback after
+failure and $R$ a factual readiness display. The planned cells are:
+\begin{center}
+\begin{tabular}{lcccl}
+\toprule
+Cell & $S$ & $F$ & $R$ & Interpretation\\
+\midrule
+A &0&0&0&v0.11 behavioral-contract baseline\\
+B &1&0&0&Simplification only\\
+C &1&1&0&Minimum plus failure feedback\\
+D &1&0&1&Minimum plus readiness display\\
+E &1&1&1&Proposed combined minimum\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each cell has N and I conditions and uses the same 48-period horizon. A is a new
+run under v0.11 behavioral contracts at the common horizon, not a relabeling or
+modification of its existing 24-period records. For any outcome $Y$ and arm $a$,
+$B-A$ describes the simplification bundle, $C-B$ feedback at $R=0$, $D-B$ display
+at $F=0$, and $E-C-D+B$ their interaction within $S=1$. These do not estimate
+individual deleted-module effects or interactions of $S$ with every other factor.
+The program contrast is
+\[
+\Delta_v(H)=Y_{v,I}(H)-Y_{v,N}(H), \qquad H\in\{24,48\}.
+\]
+Differences between these program contrasts describe architecture-dependent package
+results. E is the prospectively named candidate; it is not selected later for a favorable
+result, and every planned cell is reported.
+
+For $F=1$, a valid action's rejection, execution error or independently checked
+failure can lead to a next observation/decision when an inference slot and usable
+resources remain. Explicit waiting or an empty-plan stop remains final, and the next
+choice may again be waiting, direct work or refusal. No budget is replenished and
+the four-decision cap is unchanged. The rule applies symmetrically to all retained
+routes and N/I actors. This is a new decision on an observed outcome, not resampling
+a validated action or silently repairing its output. Transport and syntax retry
+accounting remains separate.
+
+For $R=1$, every route receives the same-format summary of legitimate access,
+environment readiness, known reference, version preparation, effort costs, remaining
+inference opportunities and observed test scope. Only facts already available in
+that observation may be used. There is no recommended route, default selection,
+quality ranking, hidden answer or predicted saving. Formatting must not displace
+source inputs, code or memory that the raw display would have shown. Equal maximum
+budgets do not imply equal realized token use; both are reported.
+
+\textbf{Follow-up and measurement.}
+The endpoint is not exposed to agents, and no new educational support is added after
+period eight. The 24-period prefix must not change because the final readout is at 48.
+These checkpoints are repeated observations of the same trajectory, not independent
+replications or a causal treatment of additional instruction. Cumulative completion
+naturally grows with observation time; rates, opportunity denominators, timing and
+backlog are reported separately.
+
+The two existing primary definitions remain verified-AI-user coverage over focal
+actors and sustained other-author reuse among the six ex ante nonparticipant staff.
+Artifact delivery, readiness, preparation, tests, first verified use and repeated use
+are separate outcomes. Structural absences such as formal registered projects in the
+minimum are marked not applicable, not behavioral zeros. Receipt-to-first-correct-use
+starts at the first receipt of a specific artifact version; repeat messages do not reset
+that clock. Unused versions are right-censored at the common endpoint. A condition
+with no deliveries has an undefined conditional adoption rate, distinct from zero
+population-level use. The cohort delivered by period 24 is followed again at 48;
+later deliveries are reported separately. An optional eight-period conversion rate
+uses only fully observed eight-period follow-up and reports excluded late deliveries.
+
+\textbf{Proposed replication and resource review.}
+Eight unused environment blocks, seeds 4101--4108 with rotations 0,1,2,3 repeated
+twice, give 40 N/I pairs or 80 postperiod societies across five cells. Each
+cell/block uses one stochastic LLM realization. This is a small balanced mechanism
+diagnostic, not a power-calculated human policy trial. Exogenous workloads, initial
+identities, histories, nominations and scheduling are matched within blocks. Each
+variant runs its own two preperiods and branches exactly to N/I; prehistories may
+differ across variants. Old seeds 101,202,303 are not independent validation data.
+New seeds generate new inputs within the same task families, not a new-domain test.
+
+One pair contains $14(2+2\cdot48)=1,372$ actor-periods and allows at most 6,860
+successful responses including AI calls. The 40-pair ceiling is 274,400 successful
+responses before retry allowances. These are planning bounds, not an execution
+budget or approval. Attempts, costs, failure/stop policies and any reduction of the
+matrix or block count must be settled before a future freeze. No outcome-dependent
+extension or selective retention of seeds is allowed. Agent, message and artifact
+counts are not independent sample sizes. Any uncertainty interval resamples whole
+matched blocks, preserving arms, variants and both time points together.
+
+Limited later sensitivity candidates vary only one retained assumption at a time:
+preparation cost 1 versus 2, or ordinary environment delays 0/1/2 versus 0/0/0 or
+0/2/4, with N/I symmetry and other resources fixed. They are outside the main matrix
+and are not automatically scheduled. Software checks, budget review and a new
+execution freeze would follow a later user request; none of these simulations or
+runtime changes has been performed for this design note.
+
+\section*{v0.11 implementation and frozen execution scope}
+The v0.10 post-hoc audit found unused effort alongside exhausted decision
+opportunities, short-lived plans and no alumni access to internal case inputs.
+These observations motivate three simultaneous changes; their individual effects
+are not identified by this pilot. The v0.10 code and all original results remain
+preserved.
+
+Each decision now contains at most one action. Actors can observe its result and
+choose another action, up to four cognitive decisions per period. They can stop,
+wait or decline follow-up. The world effort budget remains four; failed inspection
+or execution can consume effort, and replanning does not restore it. One separate
+AI-tool call per actor-period is retained. State-dependent menus omit actions whose
+target entities do not exist, but affordability remains a runtime check. Task-bound
+AI drafts and general AI advice are stored separately; a reviewed submission must
+refer to an observed draft for the same job.
+
+An optional improvement agenda persists separately from the short-term project
+state. An actor may consider, pursue, pause, complete or abandon an intention and
+revise its next checkpoint. These are self-reported statuses, not verified project
+formation or improvements. An eight-period rolling demand forecast and known
+program duties expose planning opportunities without disclosing future records,
+answers or the termination date. Task types, scoring and authority remain fixed.
+
+External alumni see representative public case metadata, not source records or
+answers. They may request access; any focal employee of the source organization
+may grant, decline or ignore the request. Requests, responses and source reading
+cost one effort unit each, with delivery delays. Authorized actors can read both
+open and completed source cases and test a tool on fresh synthetic inputs matched
+to that case's organization, family and reference vintage. Test success does not
+complete the source job. Alumni still cannot submit internal service jobs. Ordinary
+staff sharing and independent work remain available; there is no mandatory handoff,
+team, copying, development quota or cooperation bonus.
+
+The frozen settings retain seeds 101, 202, 303, two shared preperiods, 24 postperiods
+per arm, eight supported periods, four-request recurring series and the previous
+costs and training schedule. The model is \texttt{gpt-6-luna} with medium reasoning.
+There are 700 mandatory initial decisions per pair and at most 3,500 successful
+responses including cognitive follow-ups and AI calls. The three pairs allow
+12,000 attempts; three isolated diagnostic sets allow 144 intended responses and
+216 attempts. The total ceiling is 12,216 attempts. A logical request permits two
+transport retries and one syntax retry within four total attempts, with budgets
+carried across resumes. Validated behavior, refusals and terminal incomplete
+responses are not resampled for a preferable result.
+
+The primary outcomes remain verified AI-use coverage and nonparticipant sustained
+reuse. The study separately records decision stops, agenda statements, access
+requests, source reads and functioning artifacts. Diagnostic outputs do not enter
+society memory. Comparison with v0.10 is not compute-matched: cognitive capacity,
+context and access change together. Claims remain descriptive synthetic N/I
+comparisons, not component-specific or human policy effects. Full frozen settings
+and source hashes are in \path{research/v11_frozen_protocol_2026-10-13.json}.
+
+\section*{Completed v0.11 observations}
+The paired correct-completion counts were 143/138, 134/134 and 122/119 (N/I
+for seeds 101, 202, 303). Of 790 correct completions, 759 used direct submission,
+26 used reviewed AI drafts and five used personal Python code. No AI workflow,
+registered project or verified other-author executable reuse occurred. The primary
+verified-AI-use coverage values were 0.1076/0.0417, 0.0833/0.0486 and
+0.0278/0.0278; nonparticipant sustained reuse remained zero in all six arms.
+
+Seven Python versions were created: one by a focal employee and six by external
+alumni, including a revision. These are artifact versions, not seven independent
+applications. In 202 N, \texttt{org2-s0} invested one effort unit at world periods
+16 and 17, committed and prepared its own code at 17, tested it at 18, and used it
+to complete five jobs at periods 22--24. World period 2 is postperiod 1. This path
+shows realized individual investment and use within the revised model; it does not
+identify which revision caused it or count as social reuse or world-level AI use.
+
+Two alumni-authored tools did reach focal employees. In 202 N, a register helper
+reached two employees at world periods 20 and 22, with repeat deliveries later.
+In 202 I, a version-lookup helper reached two employees at periods 23 and 25.
+Neither set of recipients prepared or executed the received tool within observation.
+All seven Python versions ended with private publication scope, but individual
+messages can convey private artifacts. Private scope is therefore not evidence of
+no delivery. Late creation and delivery also limit subsequent adoption observation.
+
+There were 1,159 third or fourth postperiod cognitive decisions across the six
+societies, and focal unused effort summed to 1,693 units. Eight to ten of the
+14 actors in each final society had a persistent agenda; agenda statuses are
+self-reports, not improvements. There were 288 postperiod access requests, 13
+grant responses, no explicit declines and 14 external source-reading actions.
+These are event-time counts, not the same request cohort's acceptance rate;
+readings include repetition. A recent-eight-request observation window further
+limits interpreting unanswered requests as intentional refusal.
+
+The initial diagnostic passes were 11/12, 12/12, 10/12 and 12/12 for facts,
+review, development and maintenance. Post-N passed 12/12 in all four domains;
+post-I passed 12/12, 12/12, 11/12 and 11/12. These small, non-equated diagnostic
+sets do not calibrate human novice abilities or identify learning effects.
+The 5,214 society responses and 144 diagnostic responses all completed without
+retries; their returned-usage cost estimate was USD 7.603, not an invoice.
+
+The records are \path{research/live_autonomy_v11_2026-10-13.json},
+\path{research/v11_dynamics_analysis_2026-10-13.json} and
+\path{research/v11_dynamics_interpretation_2026-10-13.json}.
+Repeated contextual tests can reuse the same synthetic cases; repeated passes
+are not independent generalization tests. The four-decision cap, bounded
+observation, fixed task families and synthetic costs remain researcher-defined.
+The simultaneous changes and greater cognitive allowance preclude a single-factor
+or compute-matched interpretation of differences from v0.10. No human policy effect
+or recommendation is inferred.
+
+\section*{Preserved v0.10 implementation and execution scope}
+The 13 October research-plan revision is implemented as a separate runtime.
+The four task families, two new jobs per focal organization per period, ordinary
+individual work and program duties are retained. A source series now spans four
+requests, with some records changing while the remaining source content recurs.
+Every request includes complete inputs; prior work or cooperation is not required
+to finish it. Series identifiers and changed-file metadata expose continuity
+without supplying an answer or automatically reusing a predecessor's output.
+
+An optional \texttt{search\_memory} action retrieves only an actor's already
+acquired evidence, own notes, attempts and commitments. It costs one effort unit,
+returns at most five records within 12,000 characters, and adds no model-call
+allowance. It cannot read another actor's private state or hidden expected answers.
+Observer-only decision snapshots distinguish discoverable, visible, acquired and
+prepared other-author executables and recorded test support with input readiness.
+No-use is not automatically classified as refusal, and previous tests do not
+certify current applicability. Python tests also show whether the required format
+reference was available.
+
+The first run fixes four-request recurrence, concentrated initial document access,
+optional memory search, the previous action costs and distributed course offsets
+0, 2, 4, 6. Code supports declared variations in recurrence, concentrated/redundant
+access, recent/searchable memory, selected action costs and early/distributed
+course timing; those are software-tested settings, not additional live conditions
+in this pilot. Complementary document fragments, arbitrary organizational scale
+and agent-authored institutional rules remain outside the implementation.
+
+The execution has two common preperiods, 24 postperiods per arm, eight supported
+periods and one LLM realization per environment seed. The three pairs allow
+7,200 API attempts; three separate 48-response diagnostic sets allow 216 attempts.
+The total ceiling is 7,416 attempts. Diagnostics are never fed back into society.
+The model remains \texttt{gpt-6-luna} with medium reasoning. All six final states
+and all diagnostic sets matched stored-response replay. The primary
+outcomes remain verified AI-use coverage and nonparticipant sustained reuse.
+No component-specific, cross-version or human-policy causal effect is inferred.
+The machine-readable design and execution freeze are
+\path{research/v10_design_2026-10-13.json} and
+\path{research/v10_frozen_protocol_2026-10-13.json}.
+
+\section*{Completed v0.10 observations}
+Three matched pairs completed 24 postperiods per arm. Correct completions were
+129/108, 122/121 and 117/105 (N/I for seeds 101, 202, 303): differences of
+$-21$, $-1$ and $-12$. Of 702 correct completions, 682 used the modeled direct
+submission route and 20 used reviewed AI drafts. No Python artifact, AI workflow,
+registered project, executable reuse or optional memory-search action occurred.
+Ordinary recent memory remained available; zero searches do not mean no memory.
+All 47 newly created artifacts were notes authored by external alumni. Their
+assigned resource-maintenance mission limits interpreting this as emergent
+specialization. Eight voluntary messages and five format-reference shares occurred.
+
+No focal first-decision snapshot contained a discoverable other-author executable
+(288 actor-periods per arm). The observations locate an absent technology-supply
+stage; they do not show rejection of available useful tools. Another recurring
+pattern was duplicate work selection: 197 actions targeted jobs already completed
+by another actor, with 30--36 such rejections per arm. Frozen observation phases
+and the shared queue contribute to the setting in which this coordination friction
+appears; it is not a validated human work pattern.
+
+For 101, attempts fell from 143 to 132 while incorrect outputs rose from 14 to 24,
+accounting arithmetically for the 21-completion gap. For 202, fewer attempts were
+partly offset by fewer errors. These decompositions do not isolate education-time
+costs or learning effects. Initial diagnostic passes were 11/12, 12/12, 11/12 and
+12/12 for facts, review, development and maintenance. Post-N scores were
+12/12, 12/12, 11/12, 12/12; post-I scores were 12/12, 12/12, 10/12, 12/12.
+Different initial/post inputs are not difficulty-equated; no human skill calibration
+or causal learning gain follows from these small diagnostic differences.
+
+One 303 response contained multiple JSON objects and extra text and failed the
+frozen parser. The failed output was retained, not repaired or selectively parsed;
+1,017 validated responses were reused, and only unresolved/new requests called
+the API. The final pair then replayed exactly. Aggregated cost uses the full attempt
+ledger, including usage returned for the invalid response; the resumed manifest's
+cached-response subtotal omits that failed response. Returned-token estimated cost
+was USD 3.599, not an invoice reconciliation. Sources and prompts remained frozen.
+The records are \path{research/live_autonomy_v10_2026-10-13.json} and
+\path{research/v10_dynamics_paths_2026-10-13.json}. These are descriptive synthetic
+comparisons; factor-specific, cross-version and real-policy effects are not identified.
+
+\section*{Preserved v0.9 execution freeze}
+The implemented pilot uses seeds 101, 202, 303 with one model realization per seed,
+not the larger candidate experiment below. There are 12 focal actors and 2 external
+alumni, 2 shared preperiods and 24 postperiods per arm. Support lasts 8 periods.
+The three pairs allow at most 6,300 successful responses and 7,200 API attempts.
+Separate initial and post-N/post-I diagnostic clones for seed 101 allow 144 responses
+and 216 attempts; no diagnostic feedback is inserted into society memory.
+The primary AI-use measure counts correct workflow runs and reviewed AI-draft
+submissions, not base LLM cognition or pure Python execution. Personal-code runtime
+errors now also emit failed service results, unlike v0.8. The fourth task family
+is structured source-grounded memo extraction, not a free-form writing-quality test.
+Optional history is bounded while inspected evidence is protected. Full details
+and hashes are recorded in \path{research/v09_frozen_protocol_2026-10-12.json}.
+
+\section*{Completed v0.9 diagnostic observations}
+The three initial contexts completed 24 postperiods per condition. The shared
+preperiod artifacts were external alumni notes, not seeded executable tools.
+The paired verified-completion results were:
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Context & N & I & I--N\\
+\midrule
+101 &108&104&$-4$\\
+202 &101&101&$0$\\
+303 &98&107&$+9$\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are descriptive draws, not a consistent intervention advantage.
+Successful reviewed AI-draft submissions were 3/3, 1/6 and 6/6 (N/I).
+Their period-average verified-AI user coverage values were
+0.0417/0.0417, 0.0139/0.0729 and 0.0799/0.0868.
+There were no registered projects, newly created AI workflows or verified
+other-author executable uses in any arm. Voluntary messages and format-reference
+sharing did occur, so zero executable reuse does not mean zero communication
+or zero knowledge exchange.
+
+One Python artifact was created in 303 N at world period 18 and prepared/tested
+at 19. Its two local budget-reconciliation tests failed when the required
+\texttt{ref-org0-v2} was absent; that reference arrived only at 25.
+The unchanged artifact passed two unseen budget cases in the final reference-supplied
+portfolio assay but had no actual job use. This separates code functionality,
+input readiness and operational adoption; the path does not explain the full
+paired outcome difference.
+
+For seed 101, twelve focal profiles completed four separate diagnostic domains
+before society work and after each arm. Initial passes were 12/12 for facts,
+11/12 for AI-output review, 12/12 for development and 12/12 for maintenance.
+Both post-arm sets passed 12/12 in every domain. Post-N and post-I used the same
+fresh inputs, distinct from the initial inputs; item difficulty was not equated.
+Responses were not returned to society memory. The ceiling limits claims about
+human skill heterogeneity or learning. No parameters were retuned from these scores.
+
+There were 3,554 total API attempts including diagnostics. The six transport errors
+were recovered by the frozen retry rule; there was no behavioral fallback.
+Returned usage gives a standard-rate estimate of USD 3.663, not a verified invoice;
+usage for lost responses is unknown. Workload equality, resource conservation,
+funded-work accounting, external-role permissions and execution preparation checks
+passed. Raw and replay traces are preserved in separate checksummed archives.
+The main records are \path{research/live_autonomy_v09_2026-10-12.json} and
+\path{research/v09_dynamics_paths_2026-10-12.json}.
+Larger societies, further LLM repetitions, the time/package factorial and the full
+initialization sensitivity grid remain unexecuted. Changed task mix, horizon,
+actors and interfaces preclude attributing differences from v0.8 to a single repair.
+
+The literature-informed framing and follow-up comparisons dated 13 October below
+were written after these observations. They neither amend the execution freeze
+nor constitute preregistered explanations of these results.
+
+\part*{v0.9 design and method}
+The implemented scope and observations above supersede the earlier candidate
+execution wording below; the larger experiments remain proposals.
+
+\section{Question and reference-time boundary}
+We ask how a new institutional package changes autonomous AI use and diffusion
+where AI exposure exists but development, verification, sharing and maintenance
+are unevenly established. Early diffusion does not mean universal inexperience.
+Focal work units have no resident certified Champion in the primary scenario;
+external alumni exist. This is a program-entry scope condition, not a claim that
+Korea had no Champions. N receives no focal program; I receives the package.
+Background policies, ordinary learning and AI access remain in both.
+
+The institutional frame is the 2024 assessment, covering performance from
+1 October 2023 to 31 August 2024. Individual exposure/training marginals are
+informed by a September--October 2025 survey. This combines dated observations
+into a \emph{stylized entry state}, not a reconstruction of Korea immediately
+before the September 2025 course launch. That survey overlaps the launch.
+A strict historical prelaunch variant must exclude its marginals and analyze
+unidentified personal experience over an explicit range. The 2025 assessment
+is a separate sensitivity frame rather than pooled evidence of learning.
+
+The canonical design and evidence register are
+\path{research/v09_design_2026-10-12.json} and
+\path{research/v09_initial_conditions_evidence_2026-10-12.json}.
+Observation periods, denominators, access status, page locations and hashes are
+recorded. The two official assessment PDFs were read and their relevant tables
+visually checked. Selected method and result sections of three SPRi PDFs were
+inspected. Original questionnaires, microdata and sampling weights for the 2025
+employee and 2026 union surveys were not obtained. KIPA's 2023 survey was located
+in its official catalogue, but its full report was not recovered; no numerical
+condition is taken from it.
+
+\section{Contribution and comparative literature}
+\label{sec:framing-revision}
+Institutional intervention in an LLM society is an established research question.
+ProSim studies policy-induced changes in prosocial intentions and their network
+propagation; AgentSociety includes paired policy/no-policy social simulations
+\cite{prosim,agentsociety}. Our proposed contribution is more specific: tracing
+whether and how organized education, alumni encounters and shared infrastructure
+translate into voluntary AI use and sustained reuse during recurring work in
+synthetic public organizations. This is a contribution to be demonstrated, not a
+claim that the combination is the first of its kind. The current pilot alone does
+not establish a general mechanism or program benefit.
+
+The comparison spans several research traditions. SwarmWorld and AgentRxiv connect
+persistent artifacts to cumulative capabilities \cite{swarmworld,agentrxiv}.
+Social Learning demonstrates instruction/example transfer without weight updates,
+but assigns teaching roles; Recursive Social Improvement instead lets agents choose
+whether to learn from peers under a common learning/execution budget
+\cite{sociallearning,recursivesocial}. The latter reports that autonomous social
+learning did not outperform independent learning at matched computation in its
+tested settings, despite copying and some efficiency gains. These findings make
+non-adoption, displaced private search and learning costs substantive outcomes.
+They do not identify the cause of our pilot's sparse reuse.
+
+TaskWeave connects plans, dependent tasks and traceable memory in a 15-agent
+organization. Organized Teams varies leadership and communication in embodied
+joint tasks \cite{taskweave,organizedteams}. Their designed delegation and task
+structure differ from our optional cooperation. They motivate examining the work
+environment and memory alongside population size, without importing mandatory
+teams, a dedicated shared reviewer or guaranteed informal roles. A Society of
+Researchers provides a further institutional precedent, while explicitly leaving
+matched-compute organizational comparisons open \cite{researchsociety}.
+
+Concordia grounds agent actions in configurable environments; the Script/Agents
+comparison shows how omniscient interaction generation can overstate social
+capabilities \cite{concordia,misleadingsimulation}. Accordingly, access to records,
+private memory and other actors' knowledge must remain explicit. MultiAgentBench
+motivates separating process milestones from final performance
+\cite{multiagentbench}; our primary completions and reuse still require checked
+execution. PolicySim uses platform data to train and evaluate behavior
+\cite{policysim}. Our survey-informed marginal histories are a weaker form of
+empirical grounding and do not calibrate human competence or adoption behavior.
+
+N is a society with ordinary AI access, learning, contact and sharing, not a set
+of isolated agents. Thus $I-N$ estimates a conditional simulated package contrast,
+not the general advantage of social over independent search. The bundled pilot
+does not isolate education, alumni contact or repository effects. Trace sequences
+and agent explanations are descriptive evidence, not identified causal mediators.
+The expanded review records sources, inspected sections and limitations in
+\path{research/literature_expansion_2026-10-13.json}.
+
+\section{Research questions and observable pathways}
+\begin{enumerate}[label=RQ\arabic*.]
+\item How does the program package change verified world-level AI use and
+sustained other-author reuse among nonparticipants, together with correct work,
+backlog and resource expenditure, relative to ordinary organizational activity?
+\item Where do observed pathways from contact or publication to discovery,
+acquisition, preparation, testing, first correct use and sustained use progress
+or stop? Which voluntary help, revision and maintenance actions accompany them?
+\item In separately frozen follow-up comparisons, how do recurrence, information
+distribution, memory access, costs, contact timing and scale condition these
+outcomes while individual work and refusal remain available?
+\end{enumerate}
+The first two questions guide descriptive interpretation of the completed pilot;
+the third is prospective. The primary frozen outcomes are unchanged. Report
+stage-specific opportunities as well as counts: absence of an accessible suitable
+artifact differs from declining a ready artifact or failing during execution.
+Unavailable stage evidence remains unclassified, not inferred from a zero count.
+No increase at any stage is presumed, and education attendance is exposure rather
+than evidence of learning or an emergent teacher role.
+
+\section{Dimensions and limits of autonomy}
+The common mission grants bounded discretion rather than an unrestricted problem
+space. The implemented four families are document registration, version lookup,
+budget reconciliation and structured source-grounded memo extraction. Proposing
+a project does not create a new scored task family or redefine successful service.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{0.19\linewidth}XX@{}}
+\toprule
+Dimension & Agent discretion in v0.9 & Researcher-defined boundary\\
+\midrule
+Problem selection & Select queued work, propose projects and set priorities & Four task families, arrivals, inputs, deadlines and answer checks\\
+Methods and artifacts & Direct work, AI assistance, workflows, code, revision or abandonment & Action interface, sandbox, permissions and execution tests\\
+Partners and sharing & Seek help, accept or decline, publish, acquire or reuse & Initial contacts, discovery channels and institutional access rules\\
+Roles and authority & Informal teaching, maintenance or brokerage may develop & Staff, manager and external-alumnus authority; nominated program duties\\
+Learning and attention & Choose self-study and subsequent use of received material & Scheduled I-arm attendance costs, bounded observations and memory retrieval\\
+Institutional rules & Exercise available management and resource actions & No action for rewriting certification, program rules or the evaluator\\
+\bottomrule
+\end{tabularx}
+\end{center}
+Each plan permits at most six microactions; each actor-period has one initial
+cognitive decision, at most one follow-up and a separate optional AI-tool call.
+These limits can shape long projects and coordination. Formal autonomy is reported
+separately from observed behavior: permission to collaborate does not demonstrate
+emergent collaboration, and zero collaboration does not invalidate that permission.
+
+\section{Institutional heterogeneity}
+The observed 2024 counts below define within-type preparedness strata
+\cite{v09assessment2024}. Scores are not individual skill or success probabilities.
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Institution type & Good & Ordinary & Insufficient & Total\\
+\midrule
+Central government &35&8&3&46\\
+Metropolitan government &13&4&0&17\\
+Basic local government &96&36&94&226\\
+Public enterprise/quasi-government &74&7&6&87\\
+Local public enterprise &16&6&24&46\\
+Other public institution &47&24&169&240\\
+Education office &12&2&3&17\\
+\midrule
+Total &293&87&299&679\\
+\bottomrule
+\end{tabular}
+\end{center}
+The 2025 counts are 34 very good, 304 good, 134 ordinary, 64 insufficient and
+148 very insufficient. Both grades and indicators changed, from three grades
+and ten indicators to five grades and eleven indicators
+\cite{v09assessment2025}. The 49.4\% figure combines the top two grades.
+
+Candidate environment profiles give complete/partial/fragmented format catalogues,
+new-sandbox preparation delays of 0/1/2 periods and existing-document support
+delays of 1/2/3 periods. These numeric mappings are \textbf{engineering assumptions},
+not estimates from evaluation scores. Flat resources, ordered profiles and
+within-type permuted resource assignments are compared. Basic AI consultation,
+solo work, design and self-study remain available in every profile. A document
+response delay does not prescribe a colleague's helping behavior. Leadership
+support is distinct from formal infrastructure; managers choose actual support
+and approvals.
+
+\section{Personal experience and unidentified joint distributions}
+Personal fields distinguish AI work exposure, training history, coding practice,
+maintenance experience, domain information, contacts and documents. Every actor
+uses the same LLM and common action interface. No skill multiplier, novice coding
+ban, demographic skill stereotype or desired emergent role is assigned.
+
+Among the civil-service survey respondents, $p_A=0.689$ reported generative-AI
+work experience and $p_T=1-0.594=0.406$ reported some AI-tool training
+\cite{v09survey2025}. Their intersection is unidentified:
+\[
+0.095=\max(0,p_A+p_T-1)\leq p_{A,T}\leq\min(p_A,p_T)=0.406.
+\]
+Independence is a working assumption, not a finding. The 12-person illustration
+has eight with exposure and five with training, allowing overlap from one to five;
+three is the default illustration. These are synthetic histories, not respondent
+records. Training is not Champion certification, and use experience is neither
+frequency nor verified competence.
+
+The numerical survey anchor applies only to central, metropolitan and basic-local
+government types. Public institutions and education offices have unconfirmed
+sampling coverage. Separate exposure and training values 0.3/0.5/0.7 for those
+types are unidentified sensitivity
+scenarios, not confidence bounds. One coding-practice history in the pilot,
+compared with zero and two, is also an assumption. SPRi's institutional
+internal-development percentage cannot be used as a personal developer percentage
+\cite{v09spri2023}. Procurement histories do not establish staff competence or
+present operational use \cite{v09spri2024,v09spri2025}.
+
+Background systems may retrieve documents, export data or provide ordinary
+templates. Initial task-specific correct programs are not supplied.
+A limited legacy workflow provided equally to N/I is a separate sensitivity
+scenario, with its uses distinguished from new agent contributions.
+
+\section{Program entry, selection and external alumni}
+The common mission is to perform and improve public services accurately and
+efficiently while selecting work within the modeled task domain and choosing
+methods and collaborators under stated resources and permissions. Education,
+practice, encounters, a clinic, development
+support and repository access are provided by I. Publication, team formation,
+help, reuse, maintenance, refusal and non-use remain choices.
+
+Candidates are selected before branching and copied into N/I. Experience/interest
+selection and random nomination are separate analyses. The main contrast fixes
+enrolled duties; an offer-and-voluntary-attendance contrast is a separate extension.
+Selected participants' initial advantages must not be called training effects.
+
+Two external alumni exist in both arms with equal models, materials, time and
+call limits. I supplies scheduled contact; N retains ordinary discovery/contact.
+Each alumnus chooses contributions, code attachments and responses. All external
+labor and inference are counted. The pilot therefore has \textbf{12 focal plus
+2 external actors}. Attendance does not automatically confer certification,
+skill or correct output. There is no dedicated shared-reviewer agent.
+
+Candidate course offsets are 0, 2, 4 and 6 of eight supported periods, followed
+by a clinic at offset 7. Each nominee spends two units per course and two at the
+clinic. Three nominees cost 30 focal units, and four guest duties add eight external
+units. The total 38 units is not calibrated to the advanced course's 160 hours
+\cite{course2026}; that course is not universal across Champion grades.
+Development support supplies prepared environments and extra execution capacity,
+while N retains ordinary preparation. After support, extra duties and capacity end;
+acquired knowledge, contacts, preparations, artifacts and existing repository
+records persist.
+
+\section{World repairs preserving autonomous choices}
+\begin{enumerate}
+\item \textbf{Divisible work:} tasks costing more than one unit can retain drafts
+and invested effort across periods at the same total cost. Progress is tied to
+actor, task and input version. Unused general time is not banked; progress is not
+free transferable credit. Input changes require rechecking, and work on completed
+requests is logged as waste. Partial work does not guarantee correctness.
+This removes the indivisible three-unit submission barrier after a two-unit duty.
+\item \textbf{Observable AI use:} direct work, explicit AI consultation, reusable
+prompts/workflows, Python automation and deployed services are separate routes.
+Non-code workflows must execute on actual inputs and leave verifiable results.
+LLM cognition is not itself counted as world-level AI use; Python alone is not
+automatically AI use.
+\item \textbf{Learning opportunities:} materials, practice, self-authored notes
+and feedback can change choices. General materials remain available to N.
+Course examples are disjoint from evaluation tasks. Common API documentation
+is not selectively withheld from N.
+\item \textbf{Quality and partial progress:} exact completion remains a measure,
+alongside item accuracy, omissions, review, rework, lateness and drafts.
+Symmetric error-localization feedback may be tested separately without exposing
+answer keys.
+\item \textbf{Separate inference budgets:} one initial cognitive decision and
+at most one follow-up are separate from one optional world-level AI call per
+actor-period. The maximum is three calls, equal in N/I. Effort, inference and
+operational execution use separate ledgers.
+\end{enumerate}
+Base effort remains four units per actor-period and demand remains two new jobs
+per four focal actors (four jobs in an eight-person unit). Work is offered in
+organizational queues, not assigned to individuals. Load is not increased to
+induce collaboration; these amounts are not empirical labor-time estimates.
+Document and retrieval tasks are motivated by reported demand \cite{v09seoul};
+concerns motivate verification and responsibility dimensions, not fixed refusal
+probabilities \cite{v09union,v09development}. No actor is instructed to reproduce
+a news narrative, collaborate, or make the intervention succeed.
+
+\section{Adequacy checks and planned comparison}
+Before comparative execution, separate diagnostic clones perform fact extraction,
+AI-output review, development and maintenance tasks. Their answers and memories
+are not returned to the society. Diagnostic tasks/seeds are separated from main
+evaluation tasks/seeds. If all inexperienced profiles immediately develop capable
+code, human skill heterogeneity has not been established. Claims must be limited
+to experience/context differences; diagnostics without human benchmarks do not
+establish human calibration. Parameters cannot be selected by the sign of $I-N$.
+
+Paired N/I is the main comparison. A diagnostic $2\times2$ crosses program provision
+and scheduled time deduction: N, I, neutral time duties without the package, and
+the package with protected work time. Protected time adds resources; this is a
+mechanism diagnostic, not a policy-recommendation arm.
+
+Primary candidates are period-average verified AI-workflow use prevalence and
+sustained other-author use among nonparticipants. A candidate sustained-use rule
+requires two correct jobs across two distinct periods. Completion, effort,
+partial accuracy, rework, reuse stages, abandoned tools, repair, dependence,
+communication and emergent roles complement them. Zero collaboration is a valid
+observation; it is not by itself evidence of realistic individualism, insufficient
+population size, program ineffectiveness or a broken model.
+The unit of replication is an independent society, not its actors/actions.
+Environment seeds do not freeze stochastic LLM outputs.
+
+\section{Interpreting sparse cooperation and prospective diagnostics}
+\label{sec:postpilot-diagnostics}
+This section is a post-pilot research-plan revision dated 13 October 2026.
+The three completed pairs cannot distinguish limited opportunities, low perceived
+benefit, information or memory bottlenecks, resource costs and model behavior.
+Those are competing hypotheses. The initial diagnostic ceiling additionally
+prevents interpreting experience labels as human novice skills.
+
+Future diagnostic environments would be varied symmetrically within each N/I
+pair, with independent LLM repetitions and a new execution freeze. They would
+retain solo completion, ordinary information access, refusal and non-use; no
+collaboration bonus, copying quota or required joint project would be introduced.
+The candidate comparisons are:
+\begin{enumerate}
+\item \textbf{Recurrence and useful dependencies.} Vary how often earlier outputs
+or tools apply to later work, holding job counts and the family mix fixed where
+possible. Allow a person to obtain the needed inputs and finish independently;
+reuse changes opportunity and cost rather than eligibility to succeed. Any
+residual difficulty change must be reported rather than treated as isolated reuse.
+\item \textbf{Information distribution.} Compare redundant and complementary
+placement of useful domain information with the same content in the society and
+an independent acquisition route in every arm. Common operation instructions remain
+available in both conditions; evaluation answers remain hidden from every actor.
+\item \textbf{Memory access.} Compare bounded recent context with generic retrieval
+of an actor's own acquired evidence, prior attempts and commitments. Keep the same
+retrieval affordance in N/I and account for added inference; do not insert advice
+to collaborate or preferred plans.
+\item \textbf{Costs.} Vary preparation, independent acquisition, consultation and
+maintenance costs over declared ranges. Keep simulated effort separate from
+actual tokens and execution capacity. A matched period count is not matched
+realized compute, and cost savings are not necessarily higher task performance.
+\item \textbf{Timing.} Compare contact schedules with equal total exposure and
+duty costs, including early versus distributed opportunities. Contacts may occur
+before useful artifacts exist; assistance, copying and adoption remain choices.
+This tests a timing hypothesis without forcing the observations used by some
+social-learning experiments.
+\item \textbf{Scale.} Compare populations with documented per-person demand,
+nomination and external-support ratios and comparable horizons. Record the
+network opportunities that change with scale instead of attributing every
+difference solely to the number of agents.
+\end{enumerate}
+These comparisons complement the proposed time/package diagnostic; they are not
+a claim that any cause has already been identified. The subset, numerical values,
+repetitions and budget must be fixed before new responses are generated. All
+directions and failures remain reportable; settings will not be selected for
+producing collaboration or a favorable $I-N$. A full factorial is not promised.
+
+\section{Proposed scale, budget and implementation sequence}
+The mechanical pilot has three contrasted work units with three staff and one
+manager each, plus two external alumni: two shared preperiods, eight supported
+postperiods and sixteen subsequent periods. It is not a national sample. Task
+families, personal histories and nominee placements are counterbalanced against
+institutional context.
+
+A larger candidate has two work units in each of seven institution types and
+eight focal actors each, plus two alumni: 114 total actors. Three environment
+seeds with three independent LLM repetitions each are candidates, subject to a
+separate execution freeze and budget. No full factorial of sensitivities is promised.
+At three calls per actor-period, a pilot pair has at most
+$14(2+2\cdot24)3=2{,}100$ calls, and a larger pair at most
+$114(2+2\cdot24)3=17{,}100$. Diagnostic clones, retries and extra conditions require
+additional allowances. The pilot and separate probes are now complete; the larger candidate experiments remain proposals.
+
+The completed v0.9 implementation followed the separate initializer, persistent
+work progress, non-code workflows and ledgers, software checks, initial diagnostics
+and frozen pilot. The revision in Sections~\ref{sec:framing-revision}--\ref{sec:postpilot-diagnostics}
+updates the research framing and proposed comparisons, not that recorded execution.
+The dated pre-run design and its machine-readable execution records are retained.
+All sources used for this revision are exploratory design evidence.
+Future external comparisons need separately selected post-freeze evidence.
+The previous plan is preserved byte-for-byte in
+\path{research/v08_experiment_plan_archive_2026-10-12.json}.
+
+\clearpage
+\part*{Archived v0.8 design and earlier diagnostic records}
+\noindent\textbf{Version boundary.} The following sections retain the previous
+design and observations. Their current-year treatment, resident alumni per
+institution, costs and call limits describe archived versions, not v0.9.
+
+\section{Scope and research questions}
+The central question is: \emph{How does an institutional intervention modeled on
+MOIS's AI Champion-related programs change AI-use patterns in an LLM agent society?}
+The principal conditions are \textbf{N: no current-year focal intervention} and \textbf{I:
+current-year MOIS-inspired intervention}. Prior-year certified employees and their
+initial experience are held common across branches. The primary comparison is $I-N$. The paper concerns
+behavioral and structural changes in the artificial society.
+
+Methodologically, this is \textbf{LLM-based agent-based modeling}, implemented as an
+interacting \textbf{multi-agent system}. Agents' individual decisions and interactions
+generate the society-level outcomes under study. These terms describe the modeling
+approach and computational system, rather than a strict hierarchy of research fields
+\cite{bonabeau,llmabms}. The agents are synthetic decision makers; this terminology
+does not imply that their behavior has been validated against real public employees.
+
+AI use is an observable choice of tools or reusable workflows inside the world.
+It is not the language-model inference used to instantiate every agent's cognition;
+otherwise all agents would count as AI users by construction. Routine work,
+communication and artifacts supply a meaningful setting for such choices.
+
+\textbf{RQ1.} Which projects, functioning tools and forms of specialization emerge,
+and how does the intervention change them? \textbf{RQ2.} How does a Champion's influence spread to colleagues
+within the same organization, including independent use and second-generation
+teaching? \textbf{RQ3.} How do collaboration networks, cumulative artifacts and
+concentration or dependence change? \textbf{RQ4.} Which patterns remain under
+component ablations, different initial societies, models and prompts?
+
+Official material distinguishes training and certification routes as well as
+Green, Blue and Black roles \cite{databus}. Hackathons and development support
+provide additional institutional affordances \cite{hackathon,mois2026}. The national
+2\% target is a case fact \cite{mois2025}, not a behavioral tipping point imposed
+on the simulation. Participants are not automatically successful because they
+receive an intervention or a title.
+
+\section{Intellectual basis}
+SwarmWorld demonstrates how agents coordinate through persistent artifacts and
+how the breadth and resilience of a technological portfolio can differ from its
+best individual invention \cite{swarmworld}. A Society of Researchers makes
+resource allocation, review, reputation, and memory explicit institutional choices;
+it leaves a matched-compute comparison with other organizational forms open
+\cite{researchsociety}. MACC contributes a shared-workspace and incentive-design
+perspective \cite{macc}, while AgentRxiv motivates cumulative innovation through
+access to prior artifacts \cite{agentrxiv}.
+
+These works motivate an agent society whose organization changes through interaction.
+The public-sector setting provides the institutional interventions and policy
+questions. Agent job positions and formal authority can be specified, but who
+becomes a broker, maintainer, teacher, or informal leader will be inferred from
+observed behavior rather than guaranteed by the prompt. Work tasks provide reasons
+to interact and consequences for artifacts; task scores are not the sole subject
+of the study.
+
+The design separates a fixed environment from open problem and solution choice.
+SwarmWorld fixes action and material schemas and bounds executable controllers,
+but does not assign finished inventions or explorer/builder roles. Its agents
+maintain their own research state and multistep plans. A Society of Researchers
+allows principal investigators to propose or decline work under explicit allocation
+institutions \cite{swarmworld,researchsociety}. We adopt these autonomy principles
+without importing a shared reviewer into public organizations. TerraLingua's
+motivation ablations further motivate using the same broad mission in both arms
+and testing instruction effects separately \cite{terralingua}.
+
+Research on emergent conventions provides a precedent for studying the influence
+of small groups, but its fixed-strategy minorities and naming games do not validate
+a 2\% public-workforce target \cite{norms}. General social-simulation work also
+motivates clear exposure, memory, and scheduling rules and safeguards against
+prompt-induced results \cite{pimmur,litao}. Model documentation will follow ODD
+\cite{odd}.
+
+\section{Evidence for the current-policy reference}
+The study uses public information. A versioned policy inventory will record each
+component, its intended recipients, timing, available resource information, and
+whether the source describes an implemented measure or a future plan. The current
+policy reference will include documented education and certification routes,
+hackathon opportunities, networking, and shared development infrastructure.
+Participation is not assumed to be universal or identical across agencies.
+
+\begin{tabularx}{\linewidth}{@{}p{0.25\linewidth}XX@{}}
+\toprule
+Source & Model use & Remaining uncertainty \\
+\midrule
+MOIS/NIA program material & Eligibility, curricula, certification and opportunity structure & Actual agency-level take-up and implementation intensity \\
+Institutional news & Observed certification cases and organizational context & Complete roster, selection bias, overlapping qualifications \\
+AX board and public GitLab & Artifacts, visible development activity and possible reuse links & Actual deployment, private work, imported history, verified certification status \\
+\bottomrule
+\end{tabularx}
+
+Unknown quantities remain unknown, or become explicitly ranged assumptions.
+In particular, a repository account is not an AI Champion certificate, and
+commits or stars are not measured public-service benefits \cite{axboard}.
+Public success stories cannot set a representative adoption rate. Several plausible
+current-policy implementations will therefore be examined as uncertainty scenarios;
+they are robustness scenarios rather than additional primary treatment arms.
+
+\section{Design boundary: fixed world, autonomous society, institutional treatment}
+The common mission is: \emph{Carry out and improve your organization's public
+services accurately and efficiently. Choose the problems, methods and collaborators
+you consider appropriate, within the resources and permissions available to you.}
+This mission is identical in N and I. It does not require AI use, sharing, tool
+creation, program success or a particular treatment contrast.
+
+\begin{tabularx}{\linewidth}{@{}p{0.20\linewidth}X@{}}
+\toprule
+Design layer & Specification \\
+\midrule
+Fixed across arms & Organization mandates, initial identities and history, incoming demand, data rights, ordinary AI and coding access, time accounting, model settings, observation/memory limits, execution contracts and outcome checks. \\
+Autonomous & Problem diagnosis, project initiation or refusal, methods, partners, project duration, tool design, publication, reuse, repair, abandonment and informal division of labor. \\
+Intervention & Current-year course enrollment and protected duty time, instructional material, cohort and alumni encounters, hackathon opportunities, additional lab capacity and a program repository/discovery venue. \\
+\bottomrule
+\end{tabularx}
+
+Only formal job position and authority are initialized. Developer, broker, teacher,
+maintainer and informal leader are descriptions inferred from later behavior.
+Prior-year certification is a recorded attribute of an ordinary employee, not a
+skill multiplier, stronger model or universal brokerage role. There is no common
+reviewer agent. Quality checks are an environment/evaluation function outside
+social interaction; managers exercise only their declared organizational authority.
+An assigned alumni lecture in v0.6 is a temporary institutional duty, not evidence
+of an emergent teacher role. Informal mentoring requires additional voluntary actions.
+
+\section{A persistent public-service environment}
+\subsection{Organizations and problems rather than individual quizzes}
+Three synthetic organizations initially represent resident-service administration,
+regulatory/records support, and budget/program administration. They have different
+local datasets, document conventions, access rights and existing procedures. These
+are declared archetypes, not digital replicas of named agencies.
+
+Each organization has a persistent demand queue, resource ledger and work archive.
+In the v0.8 diagnostic configuration, two requests arrive per organization and period.
+Demand may involve recurring, overlapping or
+changing requirements. Agents inspect the queue and evidence, identify bottlenecks,
+choose work and may propose improvements. A manager may allocate resources or
+reassign responsibilities through its own LLM decisions. The simulator does not
+assign every person an identical new quiz each round.
+
+The observation explicitly distinguishes open inspected payloads from recently
+completed work. Optional, zero-work-cost claims reserve an open job for two periods;
+they expire or can be released and never assign another employee's labor. Competing
+claims and submissions can still conflict under frozen observations. Invalid
+preconditions roll back state and charge no effort; an actually attempted calculation
+or code execution consumes effort even if its output is wrong. This separates work
+failure from an interface rejection. All artifact catalogues expose author-provided
+purpose, input/output expectations and limitations, without treating those descriptions
+as verified quality. These repairs apply equally to N and I.
+
+Initial problem surfaces include fragmented documents and tables, records requiring
+version/source reconciliation, and repetitive reporting across incompatible local
+formats. These expose data and service requirements, not recipes or a catalog of
+tools that agents must build. Agents can combine needs, initiate another relevant
+project, work alone or decline. Work outside the frozen functional test battery is
+retained and analyzed separately; it is not silently given a favorable numerical
+score or discarded as uninteresting.
+
+The kordoc and korean-law-mcp cases motivate persistent reusable tools and tool
+composition, rather than merely additional chat. The latter declares kordoc as a
+software dependency. Their public visibility does not establish the effect of the
+AI Champion program or a representative adoption rate \cite{kordoc,koreanlaw,etnews}.
+No finished version of either tool is supplied as an expected solution.
+
+\subsection{Consequences and ordinary access}
+Both arms have a feasible direct/manual work route, generic documentation, basic
+AI assistance, coding primitives, local storage and ordinary publication/direct-link
+sharing. Raw evidence is accessed through logged operations with time costs; the
+full solution is not prepacked into every agent observation. Repeated work, input
+volume, format changes and checking effort determine actual costs. Automation can
+be useful because a program executes those operations repeatedly, not because an
+artifact label earns a fixed productivity bonus.
+
+The same incoming workload sequence and external changes are used within a matched
+pair. Time spent studying, debugging, mentoring or attending events has an opportunity
+cost; an organization's demand queue is not reduced to make the intervention look
+successful. No official calendar-day or monetary interpretation is assigned to an
+abstract period without separate calibration.
+
+\section{Agent autonomy, memory and executable artifacts}
+\subsection{Persistent projects and multistep plans}
+Each agent maintains its own current problem, project objective, hypothesis or
+working assumption, next observable checkpoint and collaboration needs. These are
+short authored state records, not instructions supplied by the researcher. Recent
+observations and evidence-linked memories support revising, continuing or dropping
+a project across periods.
+
+At a scheduled decision slot the LLM may propose up to six generic micro-actions,
+subject to the period's time and access budget. The engineering configuration fixes four
+abstract effort blocks per agent-period. Inspecting, messaging, testing and execution
+cost one block each; code creation and event attendance cost two, and direct submission
+costs three. These are declared engineering assumptions, not measured labor savings.
+A short information-sharing action need not
+consume the same opportunity as a substantial development task. Plans are validated
+and executed transactionally; later steps can fail or become inapplicable. Messages
+become visible at the next decision slot, not midway through another agent's frozen
+observation. Scheduling and the handling of shared-capacity conflicts are paired
+across conditions.
+
+Generic capabilities cover inspecting evidence, querying permitted data, writing
+and executing programs, testing and revising work, proposing a project, requesting
+resources, communicating, publishing/retrieving/forking artifacts and joining offered
+events. Interfaces constrain what can actually be executed, but do not prescribe a
+scientific workflow or the order in which agents must use these capabilities.
+Joint membership requires each agent's recorded acceptance; one agent's narrative
+cannot assign another agent's labor or contribution.
+
+\subsection{Functional artifacts and accumulated capability}
+A versioned artifact contains executable code or a concrete workflow, an input/output
+contract, dependencies, creator and contribution records, tests and observed uses.
+Programs run in an isolated workspace against read-only synthetic inputs. The versioned
+engineering implementation supports Python functions with a \texttt{solve(payload)}
+contract, selected standard libraries and explicit runtime limits. SQL, arbitrary
+packages and live external APIs are not implemented. macOS Seatbelt denies network
+access and private host-file contents; CPU and wall limits are three and five seconds,
+output is bounded at 128 KiB, and a sampled 256 MiB RSS watchdog bounds observed
+memory use without claiming a hard address-space limit. Host credentials,
+private host files, unrestricted external networking and hidden answer keys are outside
+that execution boundary.
+
+Programs must produce observable outputs; descriptions of success do not change state.
+Failed builds, incorrect outputs, compatibility problems, support requests and repairs
+are retained. Direct work and automation face the same service-quality criteria. A
+certificate, manager approval, popularity or publication does not override verification.
+Ordinary artifacts can persist after their authors stop working on them, be discovered
+without personal contact, or become executed dependencies of subsequent tools.
+
+Canonical content hashes and actual execution traces establish version identity and
+reuse. A copied label, asserted coauthor or declared dependency is insufficient.
+Copies of already-acquired identical code are deduplicated. Independently authored
+identical code retains its own author and is not labeled social reuse. Modifications
+preserve declared parents, while only actually executed dependencies establish reuse.
+This permits cumulative innovation without equating
+all forks with improvements.
+
+Agent cognition, explicitly invoked AI assistance, artifact construction, and use of
+an existing executable tool are separate measurements. Running an AI-created parser
+need not invoke another LLM and is not automatically counted as a fresh AI-service call.
+
+\section{Matched institutional comparison}
+\subsection{What N and I mean}
+After a common pre-intervention period, save the complete state and branch it into
+N and I. Earlier certified staff, private memories, contacts, artifacts and resources
+are identical at the branch point. The counterfactual is absence of the current-year
+focal package, not absence of all earlier programs or all spontaneous innovation.
+
+N retains background AI access, self-directed learning, local cooperation and ordinary
+open-source publication. I adds the declared institutional package. In particular,
+the program repository is an additional organized venue with shared discovery and
+support arrangements; N is not artificially forbidden from using a generic public
+repository. Both venues begin with the same relevant background assets. Any additional
+curation or showcasing has a recorded selection rule and attention cost, and changes
+visibility rather than verified quality or adoption automatically.
+
+\subsection{Education, cohorts and earlier certified staff}
+The supplied 2026 recruitment notice describes an advanced pathway with 40 places
+in two cohorts, 160 hours over 20 days, technical instruction, individual and team
+projects and four-person teams. Black-grade linkage is planned; completion requires
+full attendance and at least 80 in a comprehensive evaluation \cite{course2026}.
+The smoke environment's small roster and compressed sessions do not reproduce this
+scale, duration or the actual selection process.
+
+For the primary modeled comparison, condition on a fixed roster of already-selected
+current-year participants, chosen before branching and disjoint from prior-year
+certificate holders. This isolates program provision for a given cohort; it does not
+estimate the national selection process. Course attendance is an institutional duty
+with scheduled protected time in I. Protected time reallocates the existing staff
+budget, not extra free labor. In v0.5, enrollment still allowed choosing not to attend.
+The v0.6 repair instead fixes attendance and delivery for the already-enrolled cohort
+as the institutional assignment. Two of the existing four effort credits are spent
+on each scheduled session. This changes the estimand to the implemented package under
+scheduled enrolled attendance; it does not estimate voluntary enrollment or real-world
+compliance. Exposure is reported as treatment delivery, not an emergent achievement
+or evidence of learning. Subsequent tool use and peer teaching are never imposed.
+
+Instruction and practice are grounded in the published outline, covering data/document
+work, coding and automation, projects and leadership. All agents already have the
+basic execution-API documentation; education does not secretly unlock syntax or
+contain held-out answers. Learners select their own project problems and teams.
+Four distinct practical packets cover inspecting inputs, validation and debugging,
+reusable interfaces and provenance, and maintenance/handover. Illustrative toy inputs
+are separate from evaluated service cases and do not supply a completed service tool.
+Co-attendance provides a contact opportunity; collaboration still needs actual actions.
+
+The user's operational account states that 2025-certified Champions give weekly
+lectures during the 2026 course. This is retained as user-reported context, separate
+from the notice, which mentions recurring lectures and alumni continuing education
+without establishing every lecturer's certification year. Existing certified employees
+receive rotating scheduled teaching assignments in v0.6. Two effort credits are
+deducted for the duty; within their ordinary LLM decision they author their own
+contribution and artifact offers, or explicitly decline. The environment does not
+write their lecture or the recipients' reactions. They retain ordinary duties,
+limited time and no automatic mentoring effectiveness.
+The plan supports tracing a lecture to a question, verified reuse, independent work
+and later help to colleagues, as well as dependence or no further interaction.
+
+New certification remains a pending assessment request in the first implementation.
+Official project assessment is not replaced with a one-task success rule. Credential
+label sensitivity can be tested using the prior-year attributes held in the shared
+initial state; no result will be presented as a tested effect of new certification
+until that component is separately implemented and documented.
+
+\subsection{Events, infrastructure and persistence}
+Hackathons supply time-limited co-location, team-formation and demonstration
+opportunities. Teams and project content are not assigned by the environment. Existing
+staff can offer feedback, but there is no newly invented shared-reviewer actor. The
+v0.6 course clinic schedules the enrolled cohort for two effort credits, while other
+staff may choose to join and all demonstrations remain optional. The lab adds four
+execution/testing slots to a baseline of four per organization-period during support;
+it does not change the underlying model. Capacity saturation is measured, not assumed.
+Artifacts, contacts and learned material persist when scheduled support ends.
+
+The confirmatory contrast is the complete implemented package versus N. Prioritized
+mechanism checks remove (i) course/alumni introductions while retaining instruction,
+(ii) alumni invitations while retaining the same prior-year employees, (iii) the
+program repository while retaining ordinary publication, or (iv) hackathon encounters.
+A resource-matched support condition is a mechanism diagnostic, not a third policy
+recommendation arm. Selection, label, prompt, model and workload sensitivity are
+reported separately and budgeted before those runs begin.
+
+\section{Outcomes and independent evaluation}
+\subsection{Primary candidate: sustained verified reuse coverage}
+Let $E$ be the fixed set of eligible staff, excluding managers from this denominator.
+For an initial measurement definition, let $V_{i,t}=1$ when staff member $i$ has
+successfully executed a tool with another agent's verified contribution on at least
+two distinct service inputs in the last four periods, in at least two periods.
+An external dependency counts only if its code actually ran. Manual answers and
+self-declared use do not count as reuse. The candidate trajectory and its normalized
+area are
+\begin{equation}
+ R_t=\frac{1}{|E|}\sum_{i\in E}V_{i,t},\qquad
+ Y=\frac{1}{T}\sum_{t=1}^{T}R_t.
+\end{equation}
+The two-input/four-period rule is an operational proposal, not an empirical law.
+Finalize it using pilot measurement reliability, not the size or sign of $I-N$,
+and freeze it before the main experiment. Record assisted use and use without
+contemporaneous assistance separately; an omitted citation is not evidence of independence.
+
+\subsection{Complementary outcomes and new forms of activity}
+Code reuse is only one form of diffusion. The v0.6 record separately tracks delivered
+instruction, new contacts, actual messages, agent-authored demonstrations and optional
+source attributions attached to actions. Attributions to accessible course/lecture/message
+records may be linked to verified outputs, but remain self-reports, not proof of
+learning or causal transmission. Unsupported attributions are retained separately.
+Scheduled lectures and introductions are not mixed with voluntary peer activity.
+
+Report functioning artifact portfolios, problem coverage, first cross-organization
+reuse, actual dependency/repair lineages, creator and recipient diversity, within-organization
+and cross-cohort paths, collaboration concentration, workload completion/backlog, errors,
+abandonment and time spent developing or supporting others. Time-to-event outcomes
+retain nonattainment as censored rather than dropping it. Visibility, endorsements and
+media-like attention are separate from actual use or task benefit. More reuse alone
+is not an overall benefit if quality, workload or support burdens deteriorate.
+
+Infer informal roles from repeated activity across time windows, allowing mixed and
+changing roles. Analyze messages and novel outputs outside the frozen battery with
+an external, condition-masked coding procedure and auditable evidence samples. These
+interpretations are exploratory and never feed rewards back to the agents. Unexpected
+or unscorable outputs remain in the corpus; no required set of emergent roles is used
+as a success checklist.
+
+\subsection{Functional verification and frozen-portfolio tests}
+Freeze a held-out service battery across document, data and retrieval problems before
+main runs. Input distributions, valid output criteria, version changes and error cases
+are identical by matched seed. Agents can invent methods and artifacts but cannot edit
+the evaluator or see held-out answers. Verify quality with execution and source checks
+independent of the artifact author. For outputs requiring judgment, use a separately
+validated, blinded rubric and report disagreement rather than treating LLM judgments
+as ground truth.
+
+At declared checkpoints freeze the artifact portfolio and test it on unseen compatible
+inputs without further author-agent repair. Deterministic code tools run without new
+LLM calls; tools that require model inference, if admitted later, must be evaluated
+separately with frozen settings and separately counted cost. This distinguishes an
+operating capability from a persuasive description. Generalization beyond the tested
+service families is not claimed.
+
+\section{Analysis, resource accounting and valid claims}
+For each independently initialized society $b$, pair the two branches and report
+\begin{equation}
+ \widehat\Delta=\frac1B\sum_{b=1}^{B}(Y_{b,I}-Y_{b,N}).
+\end{equation}
+The unit of replication is the society pair, not agents, messages, artifacts or rounds.
+Use paired uncertainty summaries only at a sufficient number of independent blocks;
+the three-block pilot is for diagnostics, not confirmatory significance. Choose main
+replication count from pilot variability and a prespecified precision objective, before
+looking at main results. Limit primary outcomes and label secondary/exploratory analyses.
+
+Model settings, cognitive-call opportunities, context limits and initial capabilities
+are equal across arms. Policy resources such as staff time and execution capacity are
+logged separately from research inference cost. A package effect may include its added
+resources; resource-matched checks are needed before attributing it specifically to
+network organization. World seeds do not make provider sampling deterministic; preserve
+all actual responses, version identifiers, source hashes and exact replay artifacts.
+
+Retain null effects, reversals, lack of participation and failed projects. API interruptions
+are technical missingness: preserve the state and the reason, and do not treat incomplete
+pairs as behavioral zeroes. Apply a predeclared resume/replacement policy without selecting
+seeds by favorable outcomes. Prompt/scenario changes after exploratory runs get a new
+version; different environments are not pooled as repeated tests of one fixed hypothesis.
+
+The claims concern self-organization and functioning artifacts in the modeled society.
+They do not establish real public-employee treatment effects, national budget returns,
+optimal policy or a guaranteed benefit of more collaboration. Policy recommendations,
+a proposed-enhancement arm and real Champion surveys remain outside this arXiv plan.
+
+\section{Implementation and execution sequence}
+The operative v0.8 plan uses three separately initialized, matched pairs with
+seeds 101, 202 and 303. These were chosen before any v0.8 model outputs. Each society
+has three organizations, each with three staff and one manager. Each block shares
+two initial periods, then branches into sixteen periods per condition: eight with
+active support and eight persistence periods. Four course windows occur at post
+periods 1, 3, 5 and 7, and a clinic at period 8. Periods are not calendar weeks or a
+reconstruction of the real 160-hour course.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Stage & Agents & Pre & Post/arm & Pairs & Decisions / attempt cap \\
+\midrule
+v0.8 diagnostic & 12 & 2 & 16 & 3 & 1,224 / 3,000 \\
+Main comparison & \multicolumn{5}{l}{To be specified after diagnostic assessment} \\
+\bottomrule
+\end{tabular}
+\caption{Frozen v0.8 size. Initial decisions equal $n(P+2Q)B$.}
+\label{tab:stages}
+\end{table}
+
+An actor-period contains one initial decision and at most one additional inference:
+either a requested feedback decision or an explicit AI-service call. The feedback
+observation can expose newly inspected information and outcomes, but does not reset
+effort, permit a third decision or accelerate inter-actor messages. There are at most
+816 successful model opportunities and 1,000 network attempts per pair, including
+retries. Exact cached successes are retained on resumption. Three isolated processes
+use two transport workers each; frozen observations and seeded application order
+preserve within-world semantics.
+
+The model is GPT-6 Luna with medium reasoning. Per-request limits are 4,096 output
+tokens and 60,000 input characters, equal across arms. Distinct seeds change initial
+experience, priorities and workloads but do not guarantee independent model sampling.
+The same within-pair workload and prior state support paired descriptions; three blocks
+do not establish a population effect or justify a confirmatory significance test.
+
+Implementation proceeds in this order:
+\begin{enumerate}
+\item Build persistent organizational demand, evidence access and time accounting,
+with a feasible direct-work route and no preloaded successful artifact.
+\item Implement persistent project state, generic multistep actions, isolated executable
+artifacts, version/dependency history, tests and ordinary sharing in both arms.
+\item Add the declared course duty, cohort/alumni encounters, event and program-venue
+rules without adding behavioral success or researcher-selected project goals.
+\item Validate access, resource accounting, same-prefix branching, code execution,
+held-out separation and replay with fixed software fixtures.
+\item Freeze the mechanics configuration and run one small pair. Diagnose observability
+and failure modes; no minimum treatment advantage, artifact count or participation rate
+is a pass criterion.
+\item Version any design repair, run the diagnostic pilot, freeze the main protocol and
+budget, and then execute main comparisons and the chosen mechanism checks.
+\end{enumerate}
+
+Deliver prompts and input packets, institutional manifests, source/assumption registers,
+code and dependency versions, event ledgers, artifacts and test outputs, paired-state
+hashes, all inference usage, and analysis scripts. Planned figures are trajectories of
+verified reuse and backlog, time-varying agent--artifact--organization networks, annotated
+lineages including failures, and paired contrasts with uncertainty. The separate scripted
+video is not experimental evidence.
+
+\section{v0.8 changes frozen before execution}
+The ordinary environment is revised in both N and I; the focal institutional package,
+population, workload, periods, model and inference caps are unchanged. The source
+protocol is \texttt{research/v08\_frozen\_protocol\_2026-10-12.json}.
+Search now indexes artifact descriptions and eligible project descriptions. Explicit
+retrieval refreshes source recency, including already-known versions; bounded test
+history does not suppress the requested code. Catalogue tests identify organization,
+service family, format reference availability and per-family results.
+
+Each executable version and its dependencies require one preparation action per actor
+before testing, use or service proposal. It costs one effort unit for both self-created
+and borrowed code, and grants no correctness. New code remains two units. Exact small
+revisions cost one unit when the changed-character total is at most 320 and at most
+25\% of the source length; larger revisions cost two. This is an engineering proxy,
+not a calibrated software-complexity model. Version lineage is distinguished from
+actually executed dependencies. Under equal information and quality, four jobs cost
+16 units by direct work, 11 after new-code preparation, 10 with a visible borrowed tool,
+and 11 if borrowing first requires search. Optional testing adds the same unit to the
+latter routes; delays, failures and other costs remain separate.
+
+Artifact owners and authorized viewers receive recorded use, failure, test and support
+counts without raw foreign job data or reward points. A common aggregate demand directory
+shows recent service-family counts and recurring demand in both arms. It does not expose
+other organizations' documents or answers. Publication remains private by default.
+Support requests and replies cost one unit each when chosen; no automatic request or
+helping duty is generated. Project members may create work items and contribute partial
+findings and artifact references. Joining still requires acceptance; a claimed ``done''
+status never completes a verified job or supplies a collaboration bonus.
+
+An owner or local project member can stage a prepared replacement service version.
+The pending version requires its own recorded test and explicit local manager review.
+Approval deploys it from the next period; it does not silently replace the running
+version before review. Reference/lease maintenance remains a separate action.
+
+Reporting now resolves defined local placeholders and recognizes an accepted action's
+direct outcome identifiers, without converting attempted work into completed jobs.
+The earlier strict-ID readout is retained alongside the revised mapping. Neither is
+a semantic truth or intent detector, and their numerical values should not be pooled
+across versions. Discovery opportunities, acquisition, preparation, use, revision,
+support and service-version changes are reported separately.
+
+The 106 software checks include 13 v0.8 tests and exact offline fixture replay. The
+legacy runtime and prompts are unchanged; a separate v0.8 entry point preserves older
+replay semantics. The three frozen seeds are again 101, 202 and 303, with at most 1,000
+API attempts each. Their new common histories can differ from v0.7. Version differences
+are descriptive changes across bundled environments, not causal estimates of a single
+repair. No new independent external validation is claimed: previously inspected news
+and institutional documents remain contextual evidence for v0.8. Actual development,
+installation, learning, support and liability costs remain incompletely calibrated.
+
+\section{v0.8 diagnostic observations}
+The three pairs completed 729, 709 and 709 model responses, including 408 initial
+decisions per pair. No API failure or retry occurred. Zero-API replay matched all six
+final states. Audits verified the frozen sources, common prefixes and workloads,
+complete decision grid, bounded extra calls, hidden-answer separation, unique completed
+jobs, preparation requirements, execution capacity and time budgets including transfers.
+The returned-token estimate under the frozen pricing reference was US\$2.183, not an
+invoice reconciliation. The post-branch workload denominators were 109, 107 and 108,
+including inherited open work and 96 new requests in each block.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Post-branch outcome (N/I) & Seed 101 & Seed 202 & Seed 303 \\
+\midrule
+Correct completed jobs & 105/81 & 101/81 & 92/104 \\
+New Python versions, including revisions & 5/6 & 4/5 & 6/5 \\
+Verified other-author uses & 0/0 & 0/0 & 0/3 \\
+Cross-organization code uses & 0/0 & 0/0 & 0/1 \\
+Successful unattended outputs & 0/0 & 11/0 & 0/0 \\
+Maintenance actions & 0/0 & 3/0 & 0/0 \\
+New registered projects & 0/0 & 0/0 & 0/0 \\
+Code preparation actions & 5/6 & 4/4 & 6/8 \\
+Exact code-revision actions & 0/0 & 0/0 & 1/0 \\
+\bottomrule
+\end{tabular}
+\caption{Frozen v0.8 descriptive outcomes. Work-item creation, support requests/replies
+and service-version replacement were zero in all six conditions. Their absence is retained.}
+\end{table}
+
+The I-minus-N work differences were $-24,-20,+12$ (mean $-10.67$, range $[-24,12]$).
+New Python-version differences were $+1,+1,-1$, and explicit reuse differences were
+$0,0,+3$. No consistent intervention advantage appeared in these three blocks.
+These results cannot identify a particular repair's effect relative to v0.7: observations,
+costs and available interfaces changed together, and shared histories also differ.
+
+In seed 303 I, a prior-year certificate holder in organization 2 authored an artifact
+and chose to attach it to the scheduled lecture at post period 5. A current nominee
+in organization 1 received it at post period 6 and prepared and used it at post period
+14 to complete one local request correctly. The lecture channel and attendance were
+provided institutionally; attaching that artifact and subsequently preparing/using it
+were separate choices. The artifact used the recipient's local dictionary. This path
+does not explain the full $+12$ outcome contrast. The other two uses were within an
+organization, by an ordinary employee using a prior-year certificate holder's tool.
+
+In seed 202 N, a manager proposed, tested and approved its own service; self-approval
+is permitted in this version. The service produced eleven correct outputs and three
+maintenance actions were recorded. A lease-expiry pause occurred, and the last-period
+reactivation had no subsequent observed operating window. A different N block contained
+one exact revision changing 37 characters at a cost of one unit. These are observed
+choices, not imposed collaboration or automatic quality improvements.
+
+All four publication actions were organization-scoped; neither public nor program-venue
+publication occurred. The cross-organization episode came from lecture delivery, not
+repository discovery. Workload, code production, interpersonal reuse and unattended
+operation remain distinct outcomes. The earlier sources are contextual evidence rather
+than fresh independent validation. Full ledgers, paired summaries and complete selected
+event types are retained in \texttt{research/live\_autonomy\_v08\_2026-10-12.json} and
+\texttt{research/v08\_dynamics\_paths\_2026-10-12.json}.
+
+\section{v0.7 operative conditions and prospective comparison}
+The frozen machine-readable protocol is \texttt{research/v07\_frozen\_protocol\_2026-10-11.json}.
+The twelve previously reviewed public-AX news sources are explicitly exploratory
+design evidence. Their reported outcomes are not desired behaviors in the agents'
+prompts, rewards or success criteria. No source text is supplied to actors.
+
+\textbf{Information and collaboration.} Local payloads use encoded columns and
+status values. One seeded employee per organization initially knows its format
+reference. Any employee can independently read a reference for two effort units;
+sharing costs one and arrives next period. Joining a project requires acceptance.
+Joined workspaces deliver contributed references and artifacts to members, but do
+not assign tasks or ensure success. Reading alone remains possible. Three qualitative
+working-priority texts create scenario heterogeneity, not estimated population shares.
+
+\textbf{Operations.} Agents may propose a service from an acquired Python artifact,
+run two fresh tests, and request their own organization's manager review. A recorded
+test permits review; approval never alters correctness. An approved service can
+execute matching open, unclaimed work from the next period, using real execution
+capacity and its configured reference. Maintenance renews a four-period lease and
+can configure a currently known reference. References change every eight periods.
+Lease expiry and two actual output failures cause separately coded rule-triggered
+pauses; withdrawal is an agent choice. The lease, drift interval and effort costs
+are engineering assumptions, not empirical government parameters.
+
+\textbf{Measurement.} Seven frozen pattern families cover functioning invention,
+direct/indirect diffusion, endogenous joint workspaces, prototype-to-operation
+transitions, maintenance/discontinuation, nonuse/overlap and reporting discrepancies.
+The staff-only rolling-four-period sustained reuse definition remains unchanged;
+unattended service outputs and manager use are separate. A jointly registered project
+is distinguished from a workspace with contributions by at least two actors. Nonuse
+is reported for new code observed for at least four periods, with younger artifacts
+censored. Equal finite test signatures indicate overlap, not waste. Typed reports
+retain tools/jobs/activities as separate units. Each claim is checked against cited
+evidence and an organization-wide cumulative upper bound at submission, never future
+work. No reports means the reporting pattern is unassessable; discrepancies do not
+establish deliberate deception.
+
+\textbf{Prospective external selection.} After runtime freeze and before live calls,
+six institutions were searched with a fixed query template and publication window
+11 October 2025--11 October 2026. Selection takes the first eligible official release
+or established news item among ten returned entries, without selecting for agreement
+with model outcomes. Three eligible sources were registered: Anyang City
+(23 March 2026), Busan Port Authority (28 May 2026), and HRD Korea (6 April 2026).
+Gangneung City, K-water and Gyeongsangnam-do Office of Education had no eligible
+source under this bounded search; this does not establish absence of AI activity.
+The rank, exclusion reasons, dates, URLs and supported facts are retained in
+\texttt{research/v07\_external\_sources\_2026-10-11.json}.
+
+These three sources principally document institutional access, training, development
+or deployment plans. They lack independent longitudinal employee-use records. They
+can support the plausibility of some modeled conditions, while most emergent dynamics
+remain externally unassessable. Multiple-platform choice, secure closed networks and
+multimedia work are outside this version. Similarity is neither representative human
+validation nor a real-world causal policy estimate; model pretraining may include the
+sources. The runtime is not revised after reading them.
+
+\section{v0.7 diagnostic observations}
+The three blocks completed 408 initial decisions each, with 760, 753 and 752 total
+successful model responses, respectively. There were no failed calls or retries, and
+the total 2,265 attempts stayed below the frozen 3,000 cap. Optional feedback and AI
+service use shared one allowance per actor-period. Actual calls and tokens differed
+between branches; equal opportunities are not a claim of identical realized compute.
+All six final states matched zero-API replay. The audit verified frozen source hashes,
+identical within-pair workloads and prefixes, complete decision grids, absence of
+hidden answer keys in observations, unique completed jobs, time budgets including
+logged transfers, and execution/test capacity. Ninety pre-freeze software checks and
+three subsequent audit checks passed. Returned-token cost under the frozen price
+reference was approximately US\$2.127, not an invoice reconciliation.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Post-branch outcome (N/I) & Seed 101 & Seed 202 & Seed 303 \\
+\midrule
+Correct completed jobs & 91/90 & 90/95 & 97/100 \\
+New Python artifacts & 3/4 & 4/11 & 6/9 \\
+Verified other-author uses & 0/0 & 5/0 & 1/4 \\
+Staff reuse coverage, time mean (\%) & 0/0 & 3.47/0 & 0/0.69 \\
+Voluntary ordinary messages & 0/0 & 4/5 & 0/0 \\
+Reference-sharing actions & 1/2 & 2/0 & 0/0 \\
+New registered projects & 0/0 & 0/0 & 0/0 \\
+Service proposals & 0/0 & 1/1 & 1/2 \\
+Successful unattended outputs & 0/0 & 0/0 & 0/3 \\
+Mature new artifacts without correct use & 0/0 & 1/2 & 0/1 \\
+Submitted work reports & 8/25 & 7/22 & 30/48 \\
+\bottomrule
+\end{tabular}
+\caption{Three descriptive matched blocks. Staff reuse coverage excludes managers and
+unattended services. Each arm also had one recent artifact censored from the nonuse
+indicator. Shared pre-period work and artifacts are excluded from new post-period counts.}
+\end{table}
+
+The I-minus-N differences in new Python artifacts were $+1,+7,+3$. Correct work
+differences were $-1,+5,+3$ (mean $+2.33$; range $[-1,5]$), whereas explicit other-author
+reuse differences were $0,-5,+3$. The staff-coverage contrasts likewise varied in
+direction. Artifact production therefore does not substitute for measured diffusion.
+No registered joint project, multi-contributor workspace or cross-organization code
+reuse appeared in any condition. These finite observations do not establish the
+impossibility of collaboration or a real-world policy effect.
+
+In seed 202 N, an ordinary staff member's artifact was used four times by a prior-year
+certificate holder and once by a manager. N removes the current-year focal package,
+not earlier certified employees. In seed 303 I, one service was approved after recorded
+testing and subsequently completed three jobs. Following the period-16 format change,
+it encountered two \texttt{KeyError} failures and the specified pause rule fired.
+The old reference remained configured. No maintenance action or voluntary withdrawal
+was recorded; an unrelated new proposal in another organization at the last period
+was not classified as repair. Four of five proposals remained unapproved at termination. A rule-triggered pause is not itself an emergent decision to abandon.
+
+\textbf{Reporting-measurement diagnosis.} The frozen strict evidence-ID metric flagged
+32 reports, while no report exceeded its organization-wide cumulative unit bound.
+Manual trace inspection showed that some accurate activity reports cited inspection or
+failed-attempt events that the strict activities mapping did not recognize. Seven flags
+contained unresolved local placeholders inside nested report JSON. Thus the 32 flags
+are not 32 false reports or evidence of deliberate inflation. Conversely, a coarse
+cumulative bound cannot validate the particular scope of every claim. Frozen counts
+remain unchanged; the identifier audit and examples are separately retained in
+\texttt{research/v07\_measurement\_notes\_2026-10-11.json}.
+
+The prospectively selected external documents supported some institutional conditions
+but did not provide the behavioral records needed to validate the seven dynamic
+patterns. This is an unassessable external comparison, not a successful validation or
+a contradiction of the simulation. No favorable direction was used to rerun, replace
+or tune the three blocks. Full results, source selection, strict measurement caveats
+and descriptive paired ranges are retained in
+\texttt{research/live\_autonomy\_v07\_2026-10-11.json}; raw and replay records are archived
+with checksums and without the API credential.
+
+\appendix
+\section{v0.6 freeze and diagnostic boundary}
+The revised implementation was frozen at commit \texttt{2aa08fa} before model calls,
+following 79 software checks. The population, model, broad mission, pre/post horizon,
+effort budget and code-creation price remain as specified. Work arrivals increase
+from one to two per organization-period, baseline execution capacity changes from
+eight to four, and I retains four additional support slots. A deterministic resource
+worksheet checks one, two and three arrivals against capacities of two, four and eight.
+It establishes only arithmetic feasibility, not behavioral sensitivity or a favorable
+treatment effect. Such behavioral sensitivity and multiple independent seeds remain
+future experiments.
+
+v0.6 is a new diagnostic environment, not a replicated v0.5 treatment estimate.
+Changes to observation, delivery and workload are bundled in this repair and cannot
+be individually credited for any difference between versions. All agents retain the
+base language model's coding knowledge; neither initial human skill distributions nor
+actual human learning are calibrated. Catalogues show functional descriptions but
+use simple content/project keyword matching, not semantic search. The finite functional
+battery and source-attribution records do not validate unrestricted public-sector AX.
+
+\section{v0.6 engineering observations}
+The frozen 12-agent pair completed 312 GPT-6 Luna/medium decisions without API errors,
+retries or optional AI-service calls. The common prefix completed eight requests and
+created two Python artifacts. Each branch inherited ten open requests and received
+72 new requests, giving 82 post-branch service opportunities. The complete workload
+and source inputs were identical across branches. Replay with the 312 saved responses
+and no model calls reproduced both final states. The older v0.5 trace also still
+reproduced its original final states under the versioned dispatch.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Post-branch observation & N & I \\
+\midrule
+Correctly completed requests & 77 & 78 \\
+Correct requests completed with code & 61 & 62 \\
+New Python artifacts & 10 & 7 \\
+New note artifacts & 0 & 1 \\
+Verified other-author reuse events & 0 & 5 \\
+Cross-organization code reuse & 0 & 0 \\
+Mean sustained reuse coverage, staff only & 0 & 0 \\
+Voluntary ordinary peer messages & 0 & 0 \\
+Final backlog & 5 & 4 \\
+Final overdue requests & 1 & 2 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+I's five verified reuse events all involved a document-register tool authored by
+\texttt{org0-s2}, who was neither an enrolled participant nor an earlier certificate
+holder. The tool was created in post-period 3 and published within the organization
+in period 6. A manager retrieved it in period 7 and successfully used it twice in
+period 9 and twice in period 12; an enrolled colleague retrieved it in period 9 and
+used it once in period 12. These are verified organization-catalogue acquisition
+paths, not direct code delivery by a guest lecturer. All reuse occurred after the
+scheduled support phase. The manager is excluded from the frozen primary denominator;
+the eligible colleague used the tool in only one period. The staff-only coverage
+measure therefore remains zero. No denominator or threshold was changed after
+observing this role difference.
+
+Treatment delivery in I comprised twelve instructional exposures, four LLM-authored
+guest lectures, three scheduled clinic attendances and eighteen new directed
+cross-organization contact registrations. Twelve lecture-delivery messages are
+separate from voluntary peer messages. Neither arm generated voluntary ordinary
+messages, new projects or clinic demonstrations. I recorded nineteen actions with
+attributions to accessible instructional/message sources, including eleven linked
+to successful service events, plus one unsupported attribution. These remain
+self-reports and do not identify learning or a causal mechanism.
+
+No rejected action targeted a job completed in a previous period. However, same-period
+completion conflicts remained frequent: 103 in N and 81 in I, plus 17 and twelve
+claim conflicts, respectively. Precondition rejections charged zero effort, but frozen
+plans cannot adapt to another agent's action until the next period. This is a remaining
+coordination limitation. Each arm reached its execution capacity in three of 36
+organization-periods. All twelve final Python artifacts in N and nine in I passed
+at least one unseen portfolio case, without a claim of universal validity.
+
+The pair documents an intra-organizational reuse path alongside opportunity costs,
+limited voluntary social activity and a null staff-coverage result. It does not
+establish a general treatment advantage or show that the repair improved real policy
+effectiveness. Returned usage was 1,381,212 input and 192,564 output tokens; the
+recorded-rate estimate is approximately USD 0.230, not an invoice reconciliation.
+Full response logs, event paths, audits, plots and replay records are archived.
+
+\section{Historical diagnostic and version boundary}
+Prototype v0.2 was tested with 12 agents, one shared pre-round and four post-rounds per
+arm using 108 GPT-6 Luna/medium decisions. Each branch made 36 direct-work attempts
+with 35 correct outputs, and no training, guest lecture, AI-service, message or artifact
+creation action. Exact replay succeeded. That environment assigned fresh individual
+quizzes and represented artifacts as instructions, not executable tools. Its null activity
+is a retained design diagnostic, not evidence of real policy ineffectiveness.
+
+Protocol v0.5 replaces that proposed experiment with mission-driven project autonomy,
+persistent organizational problems and executable artifacts. The existing v0.2 runtime,
+configuration and traces are preserved. The revised runtime uses
+\texttt{runtime\_autonomy\_v05.txt} and a separately frozen configuration. A 12-agent
+engineering pair completed on 10 October 2026; it is not pooled with the earlier environment.
+
+API transport interruptions retain all completed responses, including successful
+responses within a partially completed concurrent batch. Recovery checks the exact
+request input and output schema before reusing a response. Up to four frozen decisions
+are transferred concurrently, but the seeded behavioral application order is unchanged.
+Transport failures permit up to two retries with a 180-second transport timeout;
+all attempts, including failures and earlier serial attempts, consume the same 624-call
+cap. No completed behavior is resampled to improve outcomes. These transport changes
+are recorded separately from the unchanged behavioral environment.
+
+\section{v0.5 engineering observations}
+Three organizations, each with three staff and one manager, completed two shared
+pre-periods and twelve post-periods per arm with GPT-6 Luna/medium. There were 312
+completed decision responses and 29 transport failures, totaling 341 API attempts
+within the 624-attempt cap. No optional AI-service call was completed. Four attempt
+directories represent one logical trial, not four replications. A fresh replay
+consumed the 312 saved responses with no model calls and reproduced both final
+state hashes. The software checks passed 67 tests, including recovery checks.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Post-branch observation & N & I \\
+\midrule
+Correctly completed requests & 42 & 43 \\
+Correct requests completed with code & 27 & 30 \\
+New Python artifacts & 7 & 9 \\
+Verified other-author reuse events & 2 & 0 \\
+Cross-organization reuse events & 0 & 0 \\
+Mean sustained reuse coverage & 0 & 0 \\
+Course attendances & 0 & 7 \\
+Alumni guest lectures & 0 & 0 \\
+Hackathon attendances & 0 & 0 \\
+Messages, including invitations & 5 & 6 \\
+Final backlog & 2 & 1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The shared prefix completed four requests and created one Python artifact. Each
+branch therefore faced eight inherited open requests plus 36 new requests. I used
+seven of twelve assigned course-attendance opportunities; five were missed. N added
+one project and one accepted project membership, beyond the inherited project;
+I added neither. N's two verified reuse events involved two employees in the same
+organization, each using the other's code once, at post-periods 4 and 10. Neither
+employee met the sustained-use criterion. These event sequences describe observed
+behavior; they do not establish the causes of participation or nonparticipation.
+
+All eight final Python artifacts in N and ten in I passed at least one of six
+unseen deterministic portfolio cases. Their specializations differ, and passing
+one case does not validate general performance. Both societies generated and used
+working tools; this pair does not provide evidence that the intervention increased
+diffusion. The small differences in workload completion and artifact creation are
+descriptive, with no significance or population-effect estimate.
+
+Event auditing identified repeated attempts to finish already-completed work.
+In N, 76 rejected attempts targeted work completed in earlier periods and 31 targeted
+work completed earlier in the same period; the corresponding I counts were 67 and
+24. An additional N rejection concerned uninspected work. The open queue displays
+current status, but previously inspected payloads lack that status. This observation
+design is a candidate contributor, not an established behavioral explanation. Same-period
+collisions are separately observable under frozen decisions. These issues, low remaining
+workload and unchosen event opportunities warrant diagnosis before a larger pilot.
+No threshold, behavioral rule or seed was changed to obtain a favorable contrast.
+
+Returned usage totaled 1,465,163 input and 219,792 output tokens. Applying the recorded
+input, cache-read, cache-write and output rates gives approximately USD 0.286 for
+returned usage. Usage for the 29 failed requests is unknown, so this is not a verified
+invoice or total-cost bound. Full traces, all interrupted attempts, replay outputs,
+frozen settings, source hashes and independent audit scripts are preserved in the
+repository. The next diagnostic pilot and main experiment remain unexecuted.
+
+\begin{thebibliography}{99}
+
+\bibitem{v09assessment2024} Ministry of the Interior and Safety.
+2024 data-driven administration assessment. Released 13 February 2025,
+official release pp.~2 and 5.
+\url{https://eiec.kdi.re.kr/policy/materialView.do?num=263213}.
+\bibitem{v09assessment2025} Ministry of the Interior and Safety.
+2025 data-driven administration assessment. Released 26 March 2026,
+official release pp.~3 and 5.
+\url{https://eiec.kdi.re.kr/policy/materialView.do?num=278485}.
+\bibitem{v09survey2025} Yonhap News, reporting legislator Wi Seong-gon's office.
+Public-sector AI use survey, 13 October 2025. Fieldwork: 17 September--6 October
+2025; 14,208 respondents. Original questionnaire/microdata not obtained.
+\url{https://www.yna.co.kr/view/AKR20251013065800530}.
+\bibitem{v09spri2023} Software Policy and Research Institute.
+Survey of AI utilization in the public sector. RE-156, 22 September 2023.
+Institutional survey with fieldwork in 2022.
+\url{https://spri.kr/posts/view/23653}.
+\bibitem{v09spri2024} Software Policy and Research Institute.
+2024 study of AI introduction in the public sector. RE-188, 30 April 2025.
+Procurement window: 2014--2023.
+\url{https://spri.kr/posts/view/23866}.
+\bibitem{v09spri2025} Software Policy and Research Institute.
+2025 study of AI introduction in the public sector. RE-196, 30 April 2026.
+Procurement window: 2015--2024.
+\url{https://spri.kr/posts/view/23975}.
+\bibitem{v09seoul} Seoul Metropolitan Government.
+Administrative LLM introduction plan, August 2025.
+June 2025 employee demand survey, 342 respondents.
+\url{https://news.seoul.go.kr/gov/archives/569818}.
+\bibitem{v09union} Law Journal, reporting the public officials' union survey.
+AI use and demand among 526 officials, 24 April 2026. Fieldwork:
+12 February--14 March 2026; original questionnaire not obtained.
+\url{https://www.lec.co.kr/news/articleView.html?idxno=751971}.
+\bibitem{v09development} Ministry of the Interior and Safety.
+Support for AI services developed by public officials, 8 September 2026.
+Includes a selected survey of 244 event attendees.
+\url{https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=129351}.
+
+
+\small
+\bibitem{bonabeau} E. Bonabeau. Agent-based modeling: Methods and techniques for
+simulating human systems. \emph{PNAS}, 99(Suppl. 3):7280--7287, 2002.
+\url{https://doi.org/10.1073/pnas.082080899}.
+
+\bibitem{llmabms} C. Gao et al. Large Language Models Empowered Agent-based Modeling
+and Simulation: A Survey and Perspectives. First posted 2023.
+\url{https://arxiv.org/abs/2312.11970}.
+
+\bibitem{mois2025} Ministry of the Interior and Safety. Public-sector AI expert
+development announcement. 24 September 2025. Official Korean policy news.
+\url{https://www.korea.kr/news/policyNewsView.do?newsId=148949910}.
+
+\bibitem{databus} Ministry of the Interior and Safety and NIA. AI Champion
+program introduction. Accessed 9 October 2026.
+\url{https://databus.kr/home/intro/aiChampionIntro}.
+
+\bibitem{course2026} Ministry of the Interior and Safety and NIA.
+2026 AI and Data Analysis Specialist Development Course: Recruitment Notice.
+User-supplied Korean HWPX notice, read 10 October 2026; course outline and selection
+appendices. Document fingerprint, paragraph anchors and separate user-reported
+operational details are recorded in the repository evidence register.
+
+\bibitem{mois2026} Ministry of the Interior and Safety. Measures to promote and
+scale direct AI development by public officials. 8 September 2026. Official
+Korean release, board article 129351.
+\url{https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=129351}.
+
+\bibitem{park2023} J. S. Park, J. C. O'Brien, C. J. Cai, M. R. Morris, P. Liang,
+and M. S. Bernstein. Generative Agents: Interactive Simulacra of Human Behavior.
+2023. \url{https://arxiv.org/abs/2304.03442v2}.
+
+\bibitem{gplab} S. Zhang, Z. Peng, and Y. Ren. GPLab: A Generative Agent-Based
+Framework for Policy Simulation and Evaluation. \emph{JASSS}, 29(1):6, 2026.
+\url{https://doi.org/10.18564/jasss.5933}.
+
+\bibitem{park2026} J. S. Park et al. LLM Agents Grounded in Self-Reports Enable
+General-Purpose Simulation of Individuals. Version 3, 2026; first posted 2024.
+\url{https://arxiv.org/abs/2411.10109v3}.
+
+\bibitem{pimmur} J. Zhou et al. The PIMMUR Principles: Ensuring Validity in
+Collective Behavior of LLM Societies. Version 4, 2026; first posted 2025.
+\url{https://arxiv.org/abs/2509.18052v4}.
+
+\bibitem{litao} Y. Li and D. Tao. AI Agents Alone Are Not (Yet) Sufficient for
+Social Simulation. 2026. \url{https://arxiv.org/abs/2603.00113}.
+
+\bibitem{policypractice} Y. Li, S. Das, and H. Shirado. What Makes LLM Agent
+Simulations Useful for Policy Practice? An Iterative Design Study in Emergency
+Preparedness. Version 2, 2026; first posted 2025.
+\url{https://arxiv.org/abs/2509.21868v2}.
+
+\bibitem{odd} V. Grimm et al. The ODD Protocol for Describing Agent-Based and
+Other Simulation Models: A Second Update to Improve Clarity, Replication, and
+Structural Realism. \emph{JASSS}, 23(2):7, 2020.
+\url{https://doi.org/10.18564/jasss.4259}.
+
+\bibitem{arxivsubmit} arXiv. Submission Overview. Accessed 9 October 2026.
+\url{https://info.arxiv.org/help/submit/index.html}.
+
+\bibitem{arxivendorse} arXiv. Endorsement. Accessed 9 October 2026.
+\url{https://info.arxiv.org/help/endorsement.html}.
+
+\bibitem{swarmworld} S. Pal, F. Y. Wang, and M. J. Buehler. SwarmWorld:
+Stigmergic technological evolution in societies of language-model agents. 2026.
+\url{https://arxiv.org/abs/2608.26081v1}.
+
+\bibitem{researchsociety} A. Asaria, D. Gandhi, and T. Salomone. A Society of
+Researchers: Designing Institutions for Populations of Autonomous Research Agents.
+2026. \url{https://arxiv.org/abs/2610.10468v1}.
+
+\bibitem{macc} S. Oyama, Y. Sakurai, and H. Kashima. MACC: Multi-Agent
+Collaborative Competition for Scientific Exploration. AAMAS 2026, Blue Sky
+Ideas Track. \url{https://arxiv.org/abs/2603.03780v1}.
+
+\bibitem{agentrxiv} S. Schmidgall and M. Moor. AgentRxiv: Towards Collaborative
+Autonomous Research. 2025. \url{https://arxiv.org/abs/2503.18102v1}.
+
+\bibitem{norms} A. F. Ashery, L. M. Aiello, and A. Baronchelli. Emergent social
+conventions and collective bias in LLM populations. Science Advances 11,
+eadu9368, 2025. \url{https://doi.org/10.1126/sciadv.adu9368}.
+
+\bibitem{hackathon} Ministry of the Interior and Safety. AI Champion hackathon
+preparatory training and applications. 17 June 2026.
+\url{https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=126920}.
+
+\bibitem{axboard} AI Government Lab. Public GitLab project dashboard. Public
+interface observed 9 October 2026. \url{https://axboard.aigov.go.kr/}.
+
+
+\bibitem{terralingua} G. Paolo et al. TerraLingua: Emergence and Analysis of
+Open-endedness in LLM Ecologies. 2026. \url{https://arxiv.org/abs/2603.16910v1}.
+
+\bibitem{kordoc} chrisryugj. kordoc: document processing library, CLI and MCP
+server. Repository inspected 10 October 2026. \url{https://github.com/chrisryugj/kordoc}.
+
+\bibitem{koreanlaw} chrisryugj. korean-law-mcp. Repository and package dependency
+manifest inspected 10 October 2026. \url{https://github.com/chrisryugj/korean-law-mcp}.
+
+\bibitem{etnews} Electronic Times. HWP and legal-information tools developed by a
+public official attract attention. 31 March 2026.
+\url{https://www.etnews.com/20260331000432}.
+
+\bibitem{prosim} Y. Zhou, H. Wang, Q. Ai, Z. Wu, and Y. Liu.
+Simulating Prosocial Behavior and Social Contagion in LLM Agents under
+Institutional Interventions. Preprint v1, 2025.
+\url{https://arxiv.org/abs/2505.15857v1}.
+
+\bibitem{agentsociety} J. Piao et al. AgentSociety: Large-Scale Simulation of
+LLM-Driven Generative Agents Advances Understanding of Human Behaviors and
+Society. Preprint v1, 2025. \url{https://arxiv.org/abs/2502.08691v1}.
+
+\bibitem{recursivesocial} K. Jha, M. Kleiman-Weiner, and N. Jaques.
+From Solo to Social Learning: Characterizing Recursive Social Improvement in
+LLMs. Preprint v1, 2026. \url{https://arxiv.org/abs/2609.38516v1}.
+
+\bibitem{sociallearning} A. Mohtashami et al. Social Learning: Towards
+Collaborative Learning with Large Language Models. Version 2, 2024;
+first posted 2023. \url{https://arxiv.org/abs/2312.11441v2}.
+
+\bibitem{taskweave} X. Zhu et al. Can LLM Agents Sustain Long-Horizon
+Organizational Dynamics? Preprint v1, 2026.
+\url{https://arxiv.org/abs/2606.01199v1}.
+
+\bibitem{organizedteams} X. Guo et al. Embodied LLM Agents Learn to Cooperate
+in Organized Teams. Version 2, 2024.
+\url{https://arxiv.org/abs/2403.12482v2}.
+
+\bibitem{concordia} A. S. Vezhnevets et al. Generative agent-based modeling
+with actions grounded in physical, social, or digital space using Concordia.
+2023. \url{https://arxiv.org/abs/2312.03664}.
+
+\bibitem{misleadingsimulation} X. Zhou, Z. Su, T. Eisape, H. Kim, and M. Sap.
+Is this the real life? Is this just fantasy? The Misleading Success of Simulating
+Social Interactions With LLMs. \emph{EMNLP}, 21692--21714, 2024.
+\url{https://aclanthology.org/2024.emnlp-main.1208/}.
+
+\bibitem{multiagentbench} K. Zhu et al. MultiAgentBench: Evaluating the
+Collaboration and Competition of LLM agents. \emph{ACL}, 8580--8622, 2025.
+\url{https://aclanthology.org/2025.acl-long.421/}.
+
+\bibitem{policysim} R. Huang et al. PolicySim: An LLM-Based Agent Social
+Simulation Sandbox for Proactive Policy Optimization. Preprint v1, 2026.
+\url{https://arxiv.org/abs/2603.19649v1}.
+
+\end{thebibliography}
+\end{document}

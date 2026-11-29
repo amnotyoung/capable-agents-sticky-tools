@@ -1,0 +1,576 @@
+{
+  "title": "PAX 사례로 본 AI 도구 개발·공유·채택 경로와 AI-Champ-MAS 보완안",
+  "checked_on": "2026-11-04",
+  "status": "evidence_review_and_proposals_only",
+  "runtime_modified": false,
+  "new_llm_experiments": 0,
+  "summary": "가장 우선할 보완은 변형 재사용의 별도 측정, 배포 방식별 준비 비용, 기존 공통 자산의 가용성이다. 조직의 공식 채택은 개인 재사용과 다른 결과이므로 별도 확장으로 다룬다. PAX의 성공 사례 빈도에 맞춰 채택확률이나 개발비를 조정하지 않는다.",
+  "scope": {
+    "corpus_records": 654,
+    "corpus_updated_at": "2026-11-02T23:19:45+09:00",
+    "pax_commit": "59dea6ec35f2db69237674bf397097581a409266",
+    "selection": "제목·요약의 개발·공개·포팅·기관 배포·피드백 관련 기록을 목적 표집했다. 8개 기록을 7개 사례군으로 검토했고, 원출처를 읽지 못한 Nothing 1개는 판단 유보 사례로 보존했다. 654개 사례의 원출처를 전수 검증한 것은 아니다.",
+    "unit": "PAX 기록 ≠ 독립 도구 ≠ 개발자 ≠ 기관. 동일 도구의 후속 기록과 동일 개발자의 산출물을 독립 표본으로 합산하지 않는다.",
+    "time": "PAX date·collected_at·updated_at, 공식 발표일, PR 병합일·릴리스일, 이번 열람일을 구분한다. 현재 README의 기능을 과거 최초 공개 시점에도 있었다고 소급하지 않는다.",
+    "limitations": [
+      "자발적 공유 표본으로 미개발·실패·비사용 사례가 덜 관측될 수 있다.",
+      "PAX 요약은 AI가 재작성한 2차 자료다. 메타데이터의 기관 공식·타 기관 재사용을 사실 판정으로 그대로 승계하지 않았다.",
+      "실제 사용·성능에 관한 개발자나 기관의 보고와, 공개 저장소의 병합·배포 사건을 구분했다.",
+      "교육 참가·수료와 개발·채택 사이의 개인별 시간적 연결이나 반사실은 이번 자료로 식별되지 않는다."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "PAX 사례 원자료: 고정 커밋",
+      "url": "https://github.com/hollobit/PAX/blob/59dea6ec35f2db69237674bf397097581a409266/data/cases.json",
+      "kind": "secondary_archive",
+      "verification": "654개 기록 수신; blob be2b8b9501b61345e81be65710577c4615d3fcbb. 선택 기록을 별도 JSON에 보존."
+    },
+    {
+      "id": "S02",
+      "title": "Kordoc README",
+      "url": "https://github.com/chrisryugj/kordoc/blob/main/README.md",
+      "kind": "developer_primary",
+      "verification": "README blob 52a66d20525c3a70e1d3f1e39e19e97852d23516. 개발 동기·배포 인터페이스 확인, 성능 수치 재현 안 함."
+    },
+    {
+      "id": "S03",
+      "title": "Kordoc 폐쇄망 배포 문서",
+      "url": "https://github.com/chrisryugj/kordoc/blob/main/docs/offline-deployment.md",
+      "kind": "developer_primary",
+      "verification": "blob 7b6af04d6e444af3544c43dd34dcd69b61ee69ce. 모델·패키지 반입 및 오프라인 모드 문서 확인. 실제 기관 보안승인을 확인한 것은 아님."
+    },
+    {
+      "id": "S04",
+      "title": "한국어 손글씨 OCR 모델 카드",
+      "url": "https://huggingface.co/Rebeccaaaaaaaa/korean-handwriting-rec",
+      "kind": "developer_primary",
+      "verification": "기존 모델 추가 학습·공개, 입출력 범위와 성능 평가 한계 확인. 성능은 자기보고."
+    },
+    {
+      "id": "S05",
+      "title": "Kordoc PR #164",
+      "url": "https://github.com/chrisryugj/kordoc/pull/164",
+      "kind": "repository_event",
+      "verification": "VerifiedIdiot 계정의 제안이 2026-10-17 병합됨. merge commit 94115b9901490c6026a489116d06a38d695e8c14."
+    },
+    {
+      "id": "S06",
+      "title": "Kordoc 이슈 #165 및 개발자 응답",
+      "url": "https://github.com/chrisryugj/kordoc/issues/165",
+      "kind": "user_report_and_repository_discussion",
+      "verification": "simonsez9510 계정이 2026-10-18 사용·실측과 MCP 옵션 누락을 보고; chrisryugj 계정이 반영·배포를 답변. 계정이 서로 다름은 확인하나 실명·소속·독립 개인 수를 추정하지 않음."
+    },
+    {
+      "id": "S07",
+      "title": "MCP OCR 옵션 추가 커밋",
+      "url": "https://github.com/chrisryugj/kordoc/commit/85af25b196b858550bb8f41c70f43fc0bd1cc46c",
+      "kind": "repository_event",
+      "verification": "src/mcp/tools-parse.ts의 선택 인수와 전달 코드 변경 확인. 테스트 결과는 커밋 작성자 보고이며 이번에 재실행하지 않음."
+    },
+    {
+      "id": "S08",
+      "title": "Kordoc v4.22.10 릴리스",
+      "url": "https://github.com/chrisryugj/kordoc/releases/tag/v4.22.10",
+      "kind": "repository_event",
+      "verification": "2026-10-18T05:33:13Z 공개. MCP 선택 인수 추가가 릴리스 노트에 포함."
+    },
+    {
+      "id": "S09",
+      "title": "화성특례시 신규자 지식창고 README",
+      "url": "https://gitlab.aigov.go.kr/hwanchulshin/hwaseong-kb/-/raw/main/README.md",
+      "kind": "developer_primary",
+      "verification": "raw README 직접 수신. 오프라인 카드 기능과 온라인 공유 기능, 일부 DB 정의 미포함, 기관별 규정 재검증 안내 확인."
+    },
+    {
+      "id": "S10",
+      "title": "광진구 신규자 지식창고",
+      "url": "https://chris.gomdori.app/newbgj",
+      "kind": "deployed_artifact",
+      "verification": "공개 화면 하단의 화성시 원작·광진구 포팅 표시와 기관 규정 기준 안내 확인. 화면 접근은 사용 로그나 공식 결재의 검증이 아님."
+    },
+    {
+      "id": "S11",
+      "title": "마산소방서 기반 회의실 예약 공개 템플릿 README",
+      "url": "https://gitlab.aigov.go.kr/CWS950922/meeting-room-reservation/-/raw/main/README.md",
+      "kind": "developer_primary",
+      "verification": "실제 운영본을 바탕으로 했다는 개발자 설명, 운영 데이터·주소 제거, MIT, 별도 DB/API 구축 안내 확인. 타 기관 도입은 확인 안 됨."
+    },
+    {
+      "id": "S12",
+      "title": "법제처: AI 법령 비서 시범 개시",
+      "url": "https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=152980",
+      "kind": "official_primary",
+      "verification": "2026-07-13 발표, 07-14 서비스 개시 예정. 기존 RAG·전문 업무체계와 3개 부처 협업, 온 AI 실험실 제공, 중간 검토용 답변을 본문에서 확인."
+    },
+    {
+      "id": "S13",
+      "title": "AI 민주정부: 행안부 지방정부 AI 발표대회 보도자료 전재",
+      "url": "https://www.aigov.go.kr/promotion/notice/208",
+      "kind": "official_indexed_text",
+      "verification": "검색에 노출된 공식 자료 표에서 광진구 자체 도구 6종·조직 연계·공개를 확인. 페이지 직접 열람은 502; 상세 표 전체를 직접 대조하지 못함."
+    },
+    {
+      "id": "S14",
+      "title": "전자신문: 광진구 AI 도구 6종 업무 투입",
+      "url": "https://www.etnews.com/20260721000221",
+      "kind": "secondary_press_report",
+      "verification": "2026-07-21 기사에서 구 발표의 배포·기존 플랫폼 연동·관리 원칙을 확인. 기술 구현이나 사용량의 독립 검증 자료로 쓰지 않음."
+    },
+    {
+      "id": "S15",
+      "title": "행안부: 지방정부 AI 혁신사례 발표대회",
+      "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=129380",
+      "kind": "official_primary",
+      "verification": "2026-09-09 HTML 본문에서 개발 실험환경 지원과 안전한 공유·확산 방침 확인. 광진구 상세 표는 HTML에 없고 첨부 PDF는 502/DNS 실패로 읽지 못함."
+    },
+    {
+      "id": "S16",
+      "title": "PAX 전이 플레이북",
+      "url": "https://hollobit.github.io/PAX/playbook.html",
+      "kind": "secondary_synthesis",
+      "verification": "경로를 찾기 위한 보조자료. NIA의 보안검토·내부품의를 공식 문서로 대체하지 않음."
+    }
+  ],
+  "cases": [
+    {
+      "id": "C01",
+      "title": "Kordoc: 반복 문서업무에서 재사용 도구로",
+      "pax_ids": [
+        "8ff758ac1d5e40eb"
+      ],
+      "sources": [
+        "S02",
+        "S03"
+      ],
+      "path": [
+        "행정 문서 처리의 반복 불편: 개발자 설명",
+        "라이브러리·CLI·MCP·앱으로 제공",
+        "폐쇄망 설치·모델 반입·운영 제한 안내"
+      ],
+      "confirmed": "공개 개발 산출물과 복수 이용 인터페이스, 내부망용 배포 준비 절차가 문서화돼 있다.",
+      "boundary": "개발자 자신의 여러 프로젝트 적용은 독립 타인의 채택과 다르다. 현재 기능·벤치마크를 7월 최초 공개 시점에 소급하지 않는다.",
+      "model_implication": "도구의 내용뿐 아니라 이용 인터페이스와 배포 준비가 채택 비용을 바꾼다는 가설. 동일 코드라도 사용자별로 필요한 설정·기능이 다르다."
+    },
+    {
+      "id": "C02",
+      "title": "손글씨 OCR → Kordoc → 사용자 피드백 → 새 배포",
+      "pax_ids": [
+        "60f137f66d3975af"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "path": [
+        "기존 OCR의 손글씨 문제에 대응한 모델 추가 학습·공개",
+        "2026-10-17 다른 저장소에 PR #164 병합",
+        "2026-10-18 별도 계정이 실제 서식 사용·실측과 MCP 옵션 누락 보고",
+        "개발자가 85af25b로 MCP 인수 추가",
+        "같은 날 v4.22.10 릴리스"
+      ],
+      "confirmed": "외부 기여의 병합, 공개 사용자 요구, 구현 수정, 배포의 연속 사건을 확인했다. 사용 실적은 이슈 작성자의 자기보고다.",
+      "boundary": "사용자의 기관 소속·장기 사용·정확도와 개인정보 포함 원자료는 독립 검증하지 않았다. 배포 후 그 사용자가 재사용했는지도 확인 안 됨. 서로 다른 계정을 독립 개인이나 다른 기관으로 단정하지 않는다.",
+      "model_implication": "단순 개발→전달 외에 이용→구체적 피드백→선택적 수정→재배포의 순환이 필요하다. 실행 코드·모델 조합과 이용 인터페이스별 기능 가용성을 분리한다."
+    },
+    {
+      "id": "C03",
+      "title": "화성특례시 지식창고 → 광진구 포팅",
+      "pax_ids": [
+        "10f18583c9e56e12",
+        "56cdd4fc23166800"
+      ],
+      "sources": [
+        "S09",
+        "S10"
+      ],
+      "path": [
+        "화성시 팀의 지식카드 웹앱 공개",
+        "광진구 배포 화면이 화성시 원작과 포팅 주체를 명시",
+        "광진구 규정·업무에 맞춘 지식과 기능 제공"
+      ],
+      "confirmed": "원작 출처를 명시한 타 기관용 파생 산출물의 공개 존재가 확인된다. 수정 없이 동일 코드만 실행하는 재사용보다 넓은 경로다.",
+      "boundary": "최초 발견 채널·설치 소요시간·내부 공식 승인·실제 직원 사용 빈도는 미확인. PAX의 7월 날짜는 원문 게시를 재검증한 날짜가 아니다. 다른 기관의 비슷한 지식창고를 자동으로 같은 계보에 연결하지 않는다.",
+      "model_implication": "revision_of 등 계보 기반의 변형 사용을 직접 실행 재사용과 별도 지표로 기록한다. 포팅은 코드 전달 외에도 기관별 자료·규정 재검증을 요구한다. 원본 README상 기본 카드와 온라인 공동편집은 재현에 필요한 준비가 다르다."
+    },
+    {
+      "id": "C04",
+      "title": "회의실 예약 시스템: 운영본을 공개 템플릿으로 전환",
+      "pax_ids": [
+        "bedffde01f13c55e"
+      ],
+      "sources": [
+        "S11"
+      ],
+      "path": [
+        "소방서 운영본을 바탕으로 제작했다는 개발자 설명",
+        "운영 데이터·주소·접속값·기관 로고를 제거",
+        "MIT와 구축·인수인계 문서 제공",
+        "수신 기관이 별도 DB·API·배포 환경 구성"
+      ],
+      "confirmed": "공개용으로 정리한 템플릿과 구축 문서가 존재한다. README는 해당 기관의 보증·공식 배포라는 의미가 아니라고 구별한다.",
+      "boundary": "다른 기관이 실제로 구축·사용했다는 후속 기록은 이번 검토에서 확인되지 않았다. 미확인을 비사용으로 코딩하지 않는다.",
+      "model_implication": "publish는 공개 범위 변경만으로 표현하기 어렵다. 재배포 가능한 패키지를 준비하는 제작자 비용과 수신자 구축 비용을 구분해야 한다."
+    },
+    {
+      "id": "C05",
+      "title": "법제처 AI 법령 비서: 공통 인프라 위에서 개발·범정부 제공",
+      "pax_ids": [
+        "e2f85975979aa487"
+      ],
+      "sources": [
+        "S12"
+      ],
+      "path": [
+        "공통기반에 이미 마련된 법령 RAG·기관 전문지식 활용",
+        "법제처·행안부·과기정통부 공동 개발",
+        "온 AI 실험실을 통해 중앙·지방 공무원에게 시범서비스 제공"
+      ],
+      "confirmed": "공식 발표가 기존 데이터·플랫폼을 개발의 조건으로 명시하며 배포 대상과 검토용 이용 범위를 설명한다.",
+      "boundary": "전 공무원에게 이용 가능하다는 뜻이지 전원이 사용했다는 뜻이 아니다. 한 달 개발은 해당 사례의 보고이며 행동비용 보정값이 아니다. 반복 사용·시간절감의 실제 로그는 미확인.",
+      "model_implication": "빈 도구 생태계에서 새로 만드는 경로와 기존 공공 자산을 조합하는 경로를 비교한다. 기관 제공 서비스에는 사용자별 코드 설치와 다른 진입 조건을 둔다."
+    },
+    {
+      "id": "C06",
+      "title": "광진구 도구 6종: 조직의 공통 업무 자원으로 제공",
+      "pax_ids": [
+        "9dc1a7081bc869b1"
+      ],
+      "sources": [
+        "S13",
+        "S14"
+      ],
+      "path": [
+        "현장 실무자의 도구 개발",
+        "기관 공통 플랫폼과의 연계·전 직원 대상 제공 발표",
+        "출처 확인·판단 책임·문의 지원을 함께 제시"
+      ],
+      "confirmed": "공식 자료의 검색 표와 구 발표를 인용한 기사에서 자체 개발·조직 연계가 교차 확인된다. 세부 배포 방식과 관리 원칙은 기사 수준의 근거로 남긴다.",
+      "boundary": "구 원문은 직접 읽지 못했고 행안부 첨부도 접근 실패했다. 전 직원 배포를 전 직원 실제 사용으로 계산하지 않는다. 25.6% 증가나 개발비 환산액은 인과효과·도구별 사용률·실현 절감액으로 쓰지 않는다.",
+      "model_implication": "개인 전달과 조직 배포를 다른 상태·분모로 다룬다. 현재 최소 모형 B–E에서 제거한 기관 채택 기능을 연구하려면 새 확장 비교가 필요하다."
+    },
+    {
+      "id": "C07",
+      "title": "NIA 마크다운 병행 등록: 공식 근거가 필요한 경로 후보",
+      "pax_ids": [
+        "17329009668eb397"
+      ],
+      "sources": [
+        "S01",
+        "S16"
+      ],
+      "path": [
+        "PAX가 보안검토·내부망 배포·기관장 품의·병행 등록 의무화를 서술"
+      ],
+      "confirmed": "해당 2차 기록이 존재한다는 사실만 확인했다.",
+      "boundary": "PAX 원자료 link가 null이다. 이번 공개 검색에서 기관의 의무화 문서·보안검토·결재를 확인하지 못했다. transition_stage의 타 기관 재사용 표지를 검증된 사건으로 채택하지 않는다.",
+      "model_implication": "보안검토와 표준업무 편입의 가설 발굴에는 쓸 수 있으나 절차·소요기간·의무화 효과의 보정 근거로 쓰지 않는다."
+    }
+  ],
+  "model_findings": [
+    {
+      "id": "M01",
+      "priority": "우선 1 · 측정",
+      "title": "직접 실행 재사용과 변형 재사용을 구분",
+      "rules": [
+        "R13",
+        "R35"
+      ],
+      "cases": [
+        "C03",
+        "C02"
+      ],
+      "locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v08.py",
+          "line": 155
+        },
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 232
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 746
+        }
+      ],
+      "current": "수정은 revision_of를 기록하지만 타인 재사용 주 지표는 실제 실행 산출물 소유자(contributors)가 사용자와 다른지를 본다. 타인 코드를 수정해 자기 소유 파생 버전만 실행하면 원작 코드의 런타임 호출이 없어 직접 재사용 지표에 포함되지 않을 수 있다.",
+      "proposal": "기존 지표를 유지하고 세 가지를 병렬 보고한다: 타인 버전 직접 실행, 출처가 확인된 파생 버전의 검증된 사용, 외부 구성요소의 실제 호출. 파생 사용은 명시적 획득→수정 사건과 revision_of 체인, 실질적 내용 잔존·diff, 실제 정답 완료를 요구한다. 작성자가 주장한 부모나 거의 전부 재작성한 파일은 자동으로 원작 기여로 인정하지 않는다.",
+      "test": "기존 기록에서 계보 사건이 있는지 먼저 오프라인 감사한다. 한 사건에 여러 경로가 있으면 플래그를 유지하고 합집합으로만 총 사용 건수를 센다. 장기 유지 정의와 최근 4기간 지표는 그대로 함께 보고한다.",
+      "uncalibrated": "출처의 실질적 잔존 기준·파생 범위 임계치는 사전 정의·수기 검토가 필요하며 PAX만으로 정할 수 없다."
+    },
+    {
+      "id": "M02",
+      "priority": "우선 2 · 개인 채택",
+      "title": "도구·환경·이용 방식별 준비 비용",
+      "rules": [
+        "R04",
+        "R09",
+        "R11",
+        "R13",
+        "R29"
+      ],
+      "cases": [
+        "C01",
+        "C03",
+        "C04",
+        "C05"
+      ],
+      "locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 245
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 270
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 415
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 219
+        }
+      ],
+      "current": "Python은 개인 sandbox 신청·기관별 0/1/2기간 지연, 행위자×버전당 준비 1이 필요하다. workflow에는 다른 조건이 있으므로 모든 도구가 동일하다는 뜻은 아니다. I의 lab은 지명자 환경을 즉시 마련한다.",
+      "proposal": "browser/local_package/cli_mcp/hosted_service 같은 배포 유형을 메타데이터로 두고, 설치·자격증명·모델 반입·기관 데이터 연결·사용법 학습을 구분한다. 코드 준비와 기관 데이터 사용 허가를 분리하고 교육용 lab 제공이 실업무 권한을 자동 부여하지 않도록 별도 비교한다. 자기 도구와 타인 도구에는 같은 조건을 적용한다.",
+      "test": "한 번에 모든 비용을 바꾸지 말고 동일한 실행 로직을 가진 개인 설치형과 공통 제공형을 비교한다. 준비·발견·자격·사용 비용을 각각 기록하며 공통 제공자의 구축·운영비도 계상한다. 환경 접근 실패와 자발적 비사용을 구분한다.",
+      "uncalibrated": "비용·지연의 정확한 값은 사례에서 식별되지 않았다. 웹형 비용 0 또는 기관 준비도별 고정 지연을 사실로 주장하지 않는다."
+    },
+    {
+      "id": "M03",
+      "priority": "우선 3 · 개발 기회",
+      "title": "신규 개발과 기존 자산 활용을 별도 조건으로 비교",
+      "rules": [
+        "R03",
+        "R05",
+        "R06",
+        "R28"
+      ],
+      "cases": [
+        "C01",
+        "C02",
+        "C05"
+      ],
+      "locations": [
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 52
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 75
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 94
+        }
+      ],
+      "current": "검토한 A/E seed4101 생성 직후 artifacts=0, services=0, agents=14다. 일반 AI·학습자료가 없다는 뜻은 아니며 사전기간에 자산이 생길 수도 있다. 외부 선배도 초기 실행 도구를 갖고 있지 않다.",
+      "proposal": "현행 조건을 보존하고, 사전에 정한 소수의 범용 구성요소가 N/I 양쪽에 동일하게 공개된 별도 조건을 둔다. 완성 정답 도구 대신 부분 기능·문서·호환 인터페이스를 제공하고 발견·적합성 검토·수정·시험은 행위자가 선택하게 한다.",
+      "test": "교육 개입 유무 × 기존 자산 가용성의 2×2 비교를 새 연구 단계로 사전 지정한다. 자산 수·품질을 결과에 맞춰 늘리지 않는다. 수업이 개발 기회를 만드는 효과와 이미 있는 자산의 발견·응용을 돕는 효과를 구분한다.",
+      "uncalibrated": "PAX 도구 수를 합성 조직의 초기 자산 수로 환산할 근거는 없다. 성공 사례 코드를 시험 정답에 맞춰 미리 넣지 않는다."
+    },
+    {
+      "id": "M04",
+      "priority": "우선 4 · 공유와 환류",
+      "title": "재사용용 정리와 피드백 이후 수정·배포를 추적",
+      "rules": [
+        "R16",
+        "R28",
+        "R33"
+      ],
+      "cases": [
+        "C02",
+        "C04",
+        "C01"
+      ],
+      "locations": [
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 280
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v08.py",
+          "line": 13
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v12_schema.py",
+          "line": 4
+        }
+      ],
+      "current": "공개·검색·획득·일반 메시지·버전 수정은 있다. B–E는 별도 issue 모듈을 제거했지만 일반 메시지로 도움·오류를 전하는 기능은 남는다. 따라서 피드백 자체가 없다고 진단하면 부정확하다.",
+      "proposal": "먼저 message→요청 대상 버전→revision→publish→수신자 재시험의 연결 ID와 비용을 관측한다. 필요한 경우에만 설치 안내·의존성 선언·예제·이용 조건을 포함한 배포 패키지 상태를 추가한다. 수신자가 옵션을 못 쓰는 경우와 도구 알고리즘이 틀린 경우를 분리한다.",
+      "test": "전용 지원 모듈을 모두 복원하기 전에 기존 행동으로 사용자 요청과 수정이 가능한지 기술 시나리오로 확인한다. 선배의 무제한 지원을 가정하지 않고 응답·개선·운영 시간과 미응답을 계상한다.",
+      "uncalibrated": "라이선스 안내는 연구상 이용 조건의 정보이며 법률 판단을 자동화하지 않는다. 지원 요청이 항상 수정이나 채택으로 이어진다고 가정하지 않는다."
+    },
+    {
+      "id": "M05",
+      "priority": "별도 확장 · 기관 채택",
+      "title": "조직 배포와 개인 사용을 별도 상태로 구현",
+      "rules": [
+        "R02",
+        "R29",
+        "R32",
+        "R34"
+      ],
+      "cases": [
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v12_schema.py",
+          "line": 4
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v12_schema.py",
+          "line": 5
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v07.py",
+          "line": 184
+        }
+      ],
+      "current": "v0.12 A는 v0.11의 서비스 제안·관리자 승인·운영 경로를 보존하지만 B–E는 제거했다. 기존 서비스도 시험 후 승인과 4기간 lease 등의 합성 규칙이다.",
+      "proposal": "기관 채택까지 연구 범위를 넓힐 때 검토 요청·환경 적합성·운영자·허용 범위·배포 결정을 별도로 두고, 승인→이용 가능과 실제 직원 사용을 분리한다. 실험환경·개인 시험·기관 배포를 서로 다른 권한으로 기록한다.",
+      "test": "개인 재사용 연구와 기관 채택 확장을 분리해 결과를 제시한다. 교육 유무 × 기관 배포 경로 유무를 별도 비교할 수 있다. 모든 개인 사용에 관리자 결재를 추가하거나 예전 4기간 lease를 실증 규칙으로 복원하지 않는다.",
+      "uncalibrated": "기관별 검토 순서·거절확률·처리기간·의무 사용의 효과는 미확인. NIA 기록만으로 보편적 절차를 확정하지 않는다."
+    },
+    {
+      "id": "M06",
+      "priority": "관측 정교화",
+      "title": "소스·실행·기능·기관 사이의 적합성을 분리",
+      "rules": [
+        "R06",
+        "R13",
+        "R14",
+        "R35"
+      ],
+      "cases": [
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v08.py",
+          "line": 24
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 689
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v12_readiness.py",
+          "line": 31
+        }
+      ],
+      "current": "기존 모형에도 기관별 참조사전과 자료 갱신, 시험 범위가 있다. 다만 작은 수정 비용은 변경 문자 수에 좌우되고 실제 배포 인터페이스나 구성 누락을 충분히 표현하지 않는다.",
+      "proposal": "현재 기관 사전 구조를 활용해 형식 변환·규정 매핑·호환 설정·시험 실패를 별도로 기록한다. 정답 검사는 유지하며, 문서·환경의 준비와 업무 적합성이 같지 않다는 점을 관측에 표시한다.",
+      "test": "변경 문자 수가 같은 수정이라도 기관 자료 확인이 필요한 경우와 단순 이름 변경을 구별하는 민감도 비교를 한다. 실제 업무를 더 어렵게 만들어 협업을 강요하지 않는다.",
+      "uncalibrated": "복잡도·적합성 점수와 수정비의 수치는 사례에서 추정할 수 없다. 현재 readiness 표시만으로 실제 호환성이 검증됐다고 하지 않는다."
+    }
+  ],
+  "recommended_sequence": [
+    "1. 기존 실행·프롬프트·동결 프로토콜을 보존하고, 새 문서에서 직접 재사용·파생 사용·기관 배포·반복 사용의 관측 정의를 분리한다.",
+    "2. 과거 로그의 artifact_revised/revision_of와 실행 이력을 읽기 전용으로 연결해 측정 누락 가능성을 점검한다. 확인 전에는 기존 재사용 0을 뒤집지 않는다.",
+    "3. 다음 설계에서는 M02의 배포 방식과 M03의 초기 자산을 우선 검토한다. 각각의 단독 비교를 먼저 사전 지정하고 효과가 있는 조합만 사후 선택하지 않는다.",
+    "4. M04의 피드백 연결은 기존 메시지·수정 행동의 관측 개선부터 시작한다. M05의 조직 승인·배포는 별도 범위 확장으로 분리한다.",
+    "5. 새 비교는 고정 시드·기간·중단 기준·공통 N/I 조건을 정하고, 시간·정확도·지원 부담·기관 배포·실사용을 함께 보고한다. 이번 검토에서는 유료 LLM 실행이나 런타임 변경을 하지 않았다."
+  ],
+  "measurements": [
+    {
+      "stage": "발견",
+      "definition": "행위자의 관측에 도구 메타데이터가 실제 노출",
+      "denominator": "관련 업무가 도착한 행위자·기간; 관측 잘림 별도"
+    },
+    {
+      "stage": "획득·접근",
+      "definition": "코드/패키지 획득 또는 서비스 이용 자격 확보",
+      "denominator": "발견한 행위자; 서비스형은 코드 획득을 요구하지 않음"
+    },
+    {
+      "stage": "준비",
+      "definition": "선택한 이용 경로의 필요한 환경·자료·설정 준비",
+      "denominator": "접근 가능한 행위자·도구·버전"
+    },
+    {
+      "stage": "시도·최초 검증 사용",
+      "definition": "실행 시도와 같은 검사기를 통과한 실제 업무 완료를 별도 기록",
+      "denominator": "준비되고 해당 업무 기회가 있는 행위자; 실패와 미시도 구분"
+    },
+    {
+      "stage": "파생 사용",
+      "definition": "획득·수정 계보와 내용 관계를 확인한 파생 버전으로 실제 완료",
+      "denominator": "파생 산출물 및 이용 기회; 선언한 부모만으로 인정하지 않음"
+    },
+    {
+      "stage": "반복 사용",
+      "definition": "기존 최근 4기간·서로 다른 2기간/2업무 기준을 유지하고, 최초 사용 이후 고정 추적창도 보조 보고",
+      "denominator": "충분한 추적 기간과 해당 업무 기회가 있는 사용자; 늦은 전달은 우측 검열"
+    },
+    {
+      "stage": "기관 배포",
+      "definition": "기관 승인·배포 범위·운영자 확인",
+      "denominator": "검토 요청 기관; 승인율과 직원 이용률 분리"
+    },
+    {
+      "stage": "유지·환류",
+      "definition": "실제 요구·문제→응답→수정→배포→후속 사용의 연결",
+      "denominator": "요구·문제가 기록된 버전; 재배포 이후 재사용 미확인은 결측"
+    }
+  ],
+  "do_not_calibrate": [
+    "PAX 사례/개발자 수를 전체 공공기관의 개발·채택확률로 전환하지 않는다.",
+    "스타·포크·게시물·배포 대상 수를 검증된 사용자 수로 쓰지 않는다.",
+    "기관 표지·챔피언 명단 등재를 교육의 인과효과나 개인 능력 보정값으로 쓰지 않는다.",
+    "오픈소스 코드 개발에 AI를 썼다는 사실과 실행 시 LLM 호출, 로컬 OCR 모델 실행을 구별한다. 기존 verified_ai_user_coverage의 의미를 전체 AI 자동화로 확장 해석하지 않는다.",
+    "PAX에 실패·철회가 적다는 이유로 모형의 실패·비사용 경로를 제거하지 않는다."
+  ],
+  "access_failures": [
+    {
+      "source": "NIA 마크다운 의무화",
+      "status": "PAX의 원문 링크 없음; 공식 조치 문서 미확인",
+      "interpretation": "검증 보류"
+    },
+    {
+      "source": "광진구 원 보도자료",
+      "status": "웹 도구 접근 실패, 직접 요청 DNS 실패",
+      "interpretation": "구체 관리 원칙은 2차 기사 수준으로 표시"
+    },
+    {
+      "source": "행안부 첨부 PDF",
+      "status": "웹 도구 502, 직접 요청 DNS 실패",
+      "interpretation": "광진구 상세 표의 전문 검증 안 됨; 다른 원출처 검토는 완료"
+    },
+    {
+      "source": "Nothing GitHub README",
+      "status": "공개 연결로 요청 시 404",
+      "interpretation": "삭제·미사용·실패라고 추정하지 않음; 핵심 사례에서 제외"
+    }
+  ],
+  "validation": {
+    "methods": [
+      "고정 커밋의 PAX 원자료와 최초 조회 내용을 대조해 동일함을 확인",
+      "Kordoc PR 병합 상태·커밋 diff·릴리스 메타데이터 대조",
+      "화성시·회의실 템플릿 raw README 확인",
+      "현재 v0.12 구현·상속 규칙·설계 감사표 대조",
+      "A/E seed4101 초기화만 수행해 초기 artifacts=0 및 services=0 확인; 모델 API 호출 없음"
+    ],
+    "not_done": [
+      "도구 성능 재현",
+      "기관 내부 사용 로그·결재 원문 확인",
+      "전체 654개 사례의 원출처 전수 검증",
+      "새 모형 구현·유료 실험"
+    ],
+    "prior_workspace_changes": "기존 v12_execution_status 및 issue8_review 등 작업은 수정하지 않음"
+  }
+}

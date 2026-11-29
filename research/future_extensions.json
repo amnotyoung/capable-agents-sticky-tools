@@ -1,0 +1,100 @@
+{
+  "status": "outside_current_arxiv_scope",
+  "as_of": "2026-10-10",
+  "source_version": "0.2.0",
+  "description": "후속 정책 제언 및 실제 경험 정합성 연구로 보존. 현재 arXiv 본편과 데모의 실험 결과에 포함하지 않음.",
+  "arms": [
+    {
+      "id": "N",
+      "label": "무개입",
+      "definition": "행안부의 해당 정책 묶음이 없는 상태. 일반적인 AI 접근, 일상업무, 자생 학습·협업·공유는 가능.",
+      "policy_resource_envelope": "focal programme resources absent; background and opportunity costs retained"
+    },
+    {
+      "id": "C",
+      "label": "현행",
+      "definition": "공개자료로 재구성한 교육·인증, 해커톤, 네트워크, 실험실·공유 저장소 지원. 기관·개인별 노출은 다를 수 있음.",
+      "policy_resource_envelope": "documented inputs where available; uncertain costs/intensity ranged"
+    },
+    {
+      "id": "P",
+      "label": "제언 반영",
+      "definition": "현행 정책에 사전 명세한 개선 패키지와 추가 자원을 반영.",
+      "policy_resource_envelope": "C plus explicit incremental resource use; cost-matched diagnostic optional"
+    }
+  ],
+  "policy_contrasts": [
+    {
+      "id": "maintain",
+      "treatment": "C",
+      "control": "N",
+      "question": "현행 제도를 유지할 추가 가치가 있는가?"
+    },
+    {
+      "id": "enhance",
+      "treatment": "P",
+      "control": "C",
+      "question": "개선안에 추가 자원을 투입할 가치가 있는가?"
+    }
+  ],
+  "proposed_package": {
+    "status": "candidate_not_final",
+    "candidates": [
+      "보호된 개발·멘토링 시간",
+      "교육·해커톤 후속 지원",
+      "검증된 공유·재사용·유지보수 인정",
+      "담당자 전보 시 인수인계 지원"
+    ],
+    "selection_rule": "정책자료·문헌과 탐색적 파일럿으로 하나의 패키지 및 비용을 정하고 본 실험 전에 고정. 탐색적으로 고른 최선안은 새로운 실행에서 검증."
+  },
+  "survey": {
+    "status": "planned_not_fielded",
+    "target_n": 100,
+    "population": "실제 AI 챔피언",
+    "purpose": "에이전트 사회에서 관찰된 메커니즘과 실제 보고 경험의 정합성",
+    "timing": "주 실험과 관측 함의를 고정한 뒤 응답 수집",
+    "sampling": "등급·기관유형·인증시점·노출의 다양성 확보; 모집틀과 응답률 공개. 100명은 목표이며 대표성·검정력 보장 아님.",
+    "domains": [
+      "도움요청 출처·빈도·시간 부담",
+      "부서·기관 간 새 협업",
+      "구체적 산출물의 공유·개선·재사용",
+      "개발 시간·도구·검토 지원",
+      "개발 지속·포기",
+      "전보·인수인계 경험"
+    ],
+    "question_design": "고정된 회상 기간, 중립적 문항, 횟수·구체적 사건, 변화 없음·부정적 경험·미경험 허용",
+    "validation_rule": "응답을 보고 같은 모형을 조정한 뒤 독립 검증이라고 부르지 않음. 이후 수정은 탐색적.",
+    "limits": [
+      "비참여자 대조군이 없어 실제 정책 인과효과를 식별하지 않음",
+      "챔피언 관찰 밖의 동료·관리자 행동이나 전체 관계망을 복원하지 못함",
+      "기관 내 응답자 상관·선택·회상 편향 검토"
+    ],
+    "data_handling": "자발적 동의·최소 식별정보·적용되는 기관 연구심사 후 모집. 공개 산출물 연결은 별도 동의. 실제 모집·발송은 아직 없음."
+  },
+  "recommendation_template": [
+    "변경할 정책 수단",
+    "대상 기관·조건",
+    "예상 작동 경로",
+    "시뮬레이션 성과·불확실성",
+    "추가 자원·업무 부담",
+    "부작용",
+    "설문 및 관측자료 정합성",
+    "시범사업 설계와 확인할 지표"
+  ],
+  "deferred_designs": [
+    {
+      "id": "v0.17_hub_leader",
+      "file": "research/v17_hub_leader_design_draft_2026-11-26.md",
+      "status": "deferred_not_implemented",
+      "decided": "2026-11-26",
+      "decision": "Close simulation at v0.16 (c1ee29b); publish Study 1+2 on arXiv, then field survey (PR #10, plan A).",
+      "treatment": "I16 plus role designation and standing public-sector AX exchange events, without protected activity time",
+      "reasons": [
+        "E1 baseline in v0.16 logs is near zero (7 blocks: N 4, I 2 non-champion reusers; not prespecified), so H - I16 power is about 50% at 12 blocks and 68% at 16 blocks if H adds one reuser per society on average",
+        "Instruction compliance to the role wording remains a rival explanation for any H > I16",
+        "External alumni have no own task queue in the inherited model, which limits realism of the support pathway"
+      ],
+      "revisit_condition": "Field survey identifies whether role, protected time, or alumni workload is the binding bottleneck"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "checked_at_kst": "2026-10-14T13:16:47.100685+09:00",
+  "requested_pairs": [
+    {
+      "label": "B-seed4101",
+      "status": "running",
+      "saved_responses": 865,
+      "reused_verified": 865,
+      "reused_content_and_requests_equal": true,
+      "new_successful_responses": 18,
+      "prior_failed_request_recovered": true,
+      "source_evidence_unchanged": true
+    },
+    {
+      "label": "B-seed4102",
+      "status": "running",
+      "saved_responses": 887,
+      "reused_verified": 887,
+      "reused_content_and_requests_equal": true,
+      "new_successful_responses": 17,
+      "prior_failed_request_recovered": true,
+      "source_evidence_unchanged": true
+    },
+    {
+      "label": "C-seed4101",
+      "status": "running",
+      "saved_responses": 854,
+      "reused_verified": 854,
+      "reused_content_and_requests_equal": true,
+      "new_successful_responses": 19,
+      "prior_failed_request_recovered": true,
+      "source_evidence_unchanged": true
+    }
+  ],
+  "frozen_runtime_and_original_executor_unchanged": true,
+  "extra_E4101_no_paid_resume_started": true
+}

@@ -1,0 +1,11 @@
+test_all_contrasts_and_empty_receipt_cohorts (test_v12_postprocessing.PostprocessingTests.test_all_contrasts_and_empty_receipt_cohorts) ... ok
+test_archive_losslessness_and_secret_scan (test_v12_postprocessing.PostprocessingTests.test_archive_losslessness_and_secret_scan) ... ok
+test_recovered_cells_replace_failures_without_double_counting (test_v12_postprocessing.PostprocessingTests.test_recovered_cells_replace_failures_without_double_counting) ... ok
+test_recovery_archives_include_original_and_resumed_evidence (test_v12_postprocessing.PostprocessingTests.test_recovery_archives_include_original_and_resumed_evidence) ... ok
+test_separate_E_authorization_registry_is_merged_without_lost_updates (test_v12_postprocessing.PostprocessingTests.test_separate_E_authorization_registry_is_merged_without_lost_updates) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 6.653s
+
+OK
+{"calls": 0, "estimated_usd": 0}

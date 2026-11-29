@@ -1,0 +1,33 @@
+{
+  "type": "explicitly_authorized_single_pair_operational_recovery",
+  "recorded_at_utc": "2026-10-14T04:43:36.783146+00:00",
+  "human_approval": "추가 E–4101도 한 번 재개",
+  "target": "E-seed4101",
+  "source": "runs/autonomy-v12-E-seed4101",
+  "output": "runs/autonomy-v12-E-seed4101-resume1",
+  "preserved_successful_responses": 1267,
+  "max_recovery_sessions": 1,
+  "same_shared_budget_usd": 400,
+  "model_rules_prompts_configs_and_frozen_executor": "unchanged; checked before any new request",
+  "prefix_verification": "research/v12_recovery_verification_2026-10-14.json",
+  "base_transport_recovery_policy": "research/v12_recovery_protocol_2026-10-14.json",
+  "prior_exclusion_superseded_by_explicit_approval": true,
+  "no_other_target_started_by_this_controller": true,
+  "operational_concurrency": {
+    "new_recovery_pair_cap": 1,
+    "new_transport_workers": 1,
+    "maximum_combined_pairs_with_original_and_prior_recovery": 12,
+    "maximum_combined_transport_workers": 36
+  },
+  "retry_limits": "One recovery session only; existing HTTP520 consumes original transport retry allowance; max2transport retries and1syntax retry within4attempts. Never resample completed behavior/refusals.",
+  "preservation": "Original files remain byte-identical. Resume links to original. Finalizer merges separate completed registries to avoid concurrent resolved-map writes.",
+  "sleep_prevention": "caffeinate -i -s wraps the one-pair controller; assertions end when it exits.",
+  "controller_hash": "0bbb9d2f630d2c51aca2409fd2b7756563c714b57722203edca417e1e69bc059",
+  "storage_preflight": {
+    "initial_launch_new_api_calls": 0,
+    "failure": "Local read TimeoutError before loading key or constructing live client; original files had compressed,dataless flags.",
+    "remedy": "Finder Keep Downloaded on only runs/autonomy-v12-E-seed4101; inbound hydration, no content edits.",
+    "validation": "All1284original file hashes must match prior offline verification before paid recovery.",
+    "note": "Restarting the zero-call storage preflight does not create an additional model recovery session."
+  }
+}

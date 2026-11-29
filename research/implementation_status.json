@@ -1,0 +1,237 @@
+{
+  "version": "0.11.0",
+  "as_of": "2026-10-13",
+  "status": "v11_three_pairs_completed_replayed_audited",
+  "method": "LLM-based ABM implemented as MAS",
+  "model": {
+    "name": "gpt-6-luna",
+    "reasoning_effort": "medium"
+  },
+  "frozen_runtime_commit": "95b1320",
+  "frozen_protocol": "research/v11_frozen_protocol_2026-10-13.json",
+  "design": "research/v11_design_2026-10-13.json",
+  "software_validation": "research/v11_software_validation_2026-10-13.json",
+  "entrypoint": "python3 -m ai_champ_mas.v11_cli",
+  "focal_agents": 12,
+  "external_agents": 2,
+  "in_progress_seeds": [],
+  "completed_pairs": 3,
+  "progress_file": "runs/v11_progress_context.json",
+  "archived_v10_status": "research/v10_implementation_status_archive_2026-10-13.json",
+  "claim_boundary": "Descriptive synthetic N/I pairs; no human policy effect, single-factor estimate or matched-compute comparison with v0.10.",
+  "results": "research/live_autonomy_v11_2026-10-13.json",
+  "total_api_attempts": 5358,
+  "society_api_attempts": 5214,
+  "diagnostic_api_attempts": 144,
+  "exact_replayed_society_states": 6,
+  "exact_replayed_diagnostic_sets": 3,
+  "estimated_returned_usage_usd": 7.60288268,
+  "failed_attempts": 0,
+  "primary_differences": {
+    "completed_service_requests": {
+      "paired_differences": [
+        -5,
+        0,
+        -3
+      ],
+      "mean": -2.6666666666666665
+    },
+    "direct_successes": {
+      "paired_differences": [
+        0,
+        10,
+        -3
+      ],
+      "mean": 2.3333333333333335
+    },
+    "automated_successes": {
+      "paired_differences": [
+        0,
+        -5,
+        0
+      ],
+      "mean": -1.6666666666666667
+    },
+    "workflow_successes": {
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean": 0
+    },
+    "reviewed_ai_successes": {
+      "paired_differences": [
+        -5,
+        -5,
+        0
+      ],
+      "mean": -3.3333333333333335
+    },
+    "operational_successes": {
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean": 0
+    },
+    "verified_ai_user_auc": {
+      "paired_differences": [
+        -0.06597222222222221,
+        -0.034722222222222224,
+        0.0
+      ],
+      "mean": -0.03356481481481481
+    },
+    "nonparticipant_sustained_reuse_auc": {
+      "paired_differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    },
+    "verified_reuse_events": {
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean": 0
+    },
+    "internal_cross_organization_reuse_events": {
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean": 0
+    },
+    "external_author_reuse_events": {
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean": 0
+    },
+    "python_artifacts_created": {
+      "paired_differences": [
+        1,
+        1,
+        -1
+      ],
+      "mean": 0.3333333333333333
+    },
+    "workflow_artifacts_created": {
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean": 0
+    },
+    "projects_created": {
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean": 0
+    },
+    "voluntary_direct_messages": {
+      "paired_differences": [
+        10,
+        2,
+        14
+      ],
+      "mean": 8.666666666666666
+    },
+    "split_work_finished": {
+      "paired_differences": [
+        -6,
+        0,
+        4
+      ],
+      "mean": -0.6666666666666666
+    },
+    "backlog": {
+      "paired_differences": [
+        5,
+        0,
+        3
+      ],
+      "mean": 2.6666666666666665
+    },
+    "focal_nontransfer_effort": {
+      "paired_differences": [
+        -7,
+        43,
+        17
+      ],
+      "mean": 17.666666666666668
+    },
+    "external_nontransfer_effort": {
+      "paired_differences": [
+        29,
+        27,
+        38
+      ],
+      "mean": 31.333333333333332
+    }
+  },
+  "validation": "research/v11_validation_2026-10-13.json",
+  "archives": [
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v11-seed101.zip",
+      "bytes": 75123129,
+      "sha256": "396fbc83dd9fc682394aae4154274e118ca2a120559d226609f78d7f2cb114bd",
+      "files": 1887,
+      "part": 1,
+      "total_parts": 1,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v11-seed202-part01.zip",
+      "bytes": 76941484,
+      "sha256": "fd112ea52b5b1af51b85f1f742390377a3ca7bc018bd44fc2167ad13199d6772",
+      "files": 1854,
+      "part": 1,
+      "total_parts": 2,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v11-seed202-part02.zip",
+      "bytes": 3069733,
+      "sha256": "1c4cc20f869c05e54b4b6f689401b3b83d54068904dd1505158838b714c43ee3",
+      "files": 57,
+      "part": 2,
+      "total_parts": 2,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v11-seed303.zip",
+      "bytes": 71403243,
+      "sha256": "12368f6d99d9561e553538f774e239098a5e2e53bc07a208ecee654d11f8d404",
+      "files": 1761,
+      "part": 1,
+      "total_parts": 1,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v11-capability-probes.zip",
+      "bytes": 903124,
+      "sha256": "b57868ab9d97d6aceb7c6e88f28ac1bbe14831a30e601e2ae19f69643b3ed46e",
+      "files": 245,
+      "part": 1,
+      "total_parts": 1,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    }
+  ]
+}

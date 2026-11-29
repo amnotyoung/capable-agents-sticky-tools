@@ -1,0 +1,79 @@
+{
+  "kind": "mechanical_service_tier_probe",
+  "purpose": "Check that gpt-6-luna accepts service_tier=flex on the Responses API before freezing v2.0. Not a smoke test and not part of any analysis.",
+  "checked_at_utc": "2026-11-26T08:03:49Z",
+  "live_api_calls": 3,
+  "approximate_usd": 0.002,
+  "content_handling": "Model answers were not printed or stored. Only transport fields are kept.",
+  "requests": "Call 1 is a trivial JSON reply. Calls 2-3 resend two stored v0.16 seed 4501 request bodies unchanged except for service_tier.",
+  "pricing_reference": {
+    "url": "https://developers.openai.com/api/docs/pricing",
+    "checked_on": "2026-11-26",
+    "flex_usd_per_million": {
+      "input": 0.05,
+      "cached_input": 0.005,
+      "cache_write_30m": 0.0625,
+      "output": 0.25
+    }
+  },
+  "rows": [
+    {
+      "probe": "trivial",
+      "tier_requested": "flex",
+      "http": 200,
+      "status": "completed",
+      "returned_model": "gpt-6-luna",
+      "service_tier": "flex",
+      "input_tokens": 49,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 48,
+      "output_items": [
+        "reasoning",
+        "message"
+      ],
+      "seconds": 9.24
+    },
+    {
+      "probe": "stored_v16_decision",
+      "tier_requested": "flex",
+      "http": 200,
+      "status": "completed",
+      "returned_model": "gpt-6-luna",
+      "service_tier": "flex",
+      "input_tokens": 13461,
+      "cached_tokens": 0,
+      "cache_write_tokens": 13458,
+      "output_tokens": 590,
+      "output_items": [
+        "reasoning",
+        "message"
+      ],
+      "seconds": 15.63,
+      "standard_seconds_stored": 4.769,
+      "standard_input_tokens_stored": 13461,
+      "standard_output_tokens_stored": 572
+    },
+    {
+      "probe": "stored_v16_feedback",
+      "tier_requested": "flex",
+      "http": 200,
+      "status": "completed",
+      "returned_model": "gpt-6-luna",
+      "service_tier": "flex",
+      "input_tokens": 13028,
+      "cached_tokens": 1577,
+      "cache_write_tokens": 11448,
+      "output_tokens": 550,
+      "output_items": [
+        "reasoning",
+        "message"
+      ],
+      "seconds": 13.76,
+      "standard_seconds_stored": 4.41,
+      "standard_input_tokens_stored": 13028,
+      "standard_output_tokens_stored": 549
+    }
+  ],
+  "reading": "Flex accepted; returned model and tier matched the request; input token counts equal the stored standard-tier counts. Latency was about 3x the stored standard-tier latency for the two full-size requests (n=2, one point in time). No 429 was observed, which says nothing about its frequency."
+}

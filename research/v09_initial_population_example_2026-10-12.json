@@ -1,0 +1,190 @@
+{
+  "status": "design_fixture_not_agent_run",
+  "focal_agents": [
+    {
+      "id": "org0-s0",
+      "org": "org0",
+      "role": "staff",
+      "genai_work_exposure": true,
+      "ai_training_history": true,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org0-s1",
+      "org": "org0",
+      "role": "staff",
+      "genai_work_exposure": true,
+      "ai_training_history": false,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org0-s2",
+      "org": "org0",
+      "role": "staff",
+      "genai_work_exposure": false,
+      "ai_training_history": true,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org0-m",
+      "org": "org0",
+      "role": "manager",
+      "genai_work_exposure": true,
+      "ai_training_history": false,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org1-s0",
+      "org": "org1",
+      "role": "staff",
+      "genai_work_exposure": true,
+      "ai_training_history": false,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org1-s1",
+      "org": "org1",
+      "role": "staff",
+      "genai_work_exposure": false,
+      "ai_training_history": true,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org1-s2",
+      "org": "org1",
+      "role": "staff",
+      "genai_work_exposure": true,
+      "ai_training_history": false,
+      "coding_practice_history": true,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org1-m",
+      "org": "org1",
+      "role": "manager",
+      "genai_work_exposure": true,
+      "ai_training_history": true,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org2-s0",
+      "org": "org2",
+      "role": "staff",
+      "genai_work_exposure": true,
+      "ai_training_history": false,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org2-s1",
+      "org": "org2",
+      "role": "staff",
+      "genai_work_exposure": false,
+      "ai_training_history": false,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org2-s2",
+      "org": "org2",
+      "role": "staff",
+      "genai_work_exposure": true,
+      "ai_training_history": true,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    },
+    {
+      "id": "org2-m",
+      "org": "org2",
+      "role": "manager",
+      "genai_work_exposure": false,
+      "ai_training_history": false,
+      "coding_practice_history": false,
+      "prior_certification_year": null,
+      "source_interpretation": "주변분포를 근사한 합성 배치. 실재 개인의 관측자료나 능력 점수가 아님.",
+      "future_actions": null,
+      "skill_multiplier": null,
+      "initial_task_specific_code": []
+    }
+  ],
+  "external_agents": [
+    {
+      "id": "mentor-0",
+      "role": "external_alumnus",
+      "same_pool_in_both_arms": true,
+      "required_help_or_code": false,
+      "uses_same_model_and_budget": true
+    },
+    {
+      "id": "mentor-1",
+      "role": "external_alumnus",
+      "same_pool_in_both_arms": true,
+      "required_help_or_code": false,
+      "uses_same_model_and_budget": true
+    }
+  ],
+  "initial_state_identical_across_arms": true,
+  "training_nomination": "실행 전 같은 후보를 N/I에 복제; 이 예시는 선발결과를 주장하지 않음.",
+  "joint_counts": {
+    "both": 3,
+    "used_only": 5,
+    "trained_only": 2,
+    "neither": 2
+  },
+  "limitations": [
+    "12명 모두 공무원 유형의 파일럿 예시. 공공기관 직원에 대한 조사 외삽은 하지 않음.",
+    "8/12와5/12는 반올림 근사. 중첩3명은 관측 교차표가 아님.",
+    "초기 행동·협업·성공률·프로젝트는 할당하지 않음."
+  ]
+}

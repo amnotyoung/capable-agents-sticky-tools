@@ -1,0 +1,160 @@
+{
+  "as_of": "2026-11-12",
+  "kind": "v15_arithmetic_feasibility",
+  "new_model_api_calls": 0,
+  "assumptions": {
+    "capacity": 16,
+    "direct_units": 4,
+    "tool_units": 2,
+    "due_periods": 4,
+    "notice_every_periods": 4,
+    "horizon": 48,
+    "scope": "Upper-bound arithmetic: every notice is sent and paid first; no learning or setup."
+  },
+  "cases": {
+    "L0|notices=none|adopters=0": {
+      "completed_total": 96,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 2.0
+    },
+    "L0|notices=none|adopters=1": {
+      "completed_total": 96,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 2.0
+    },
+    "L0|notices=none|adopters=2": {
+      "completed_total": 96,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 2.0
+    },
+    "L0|notices=per_job|adopters=0": {
+      "completed_total": 96,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 2.0
+    },
+    "L0|notices=per_job|adopters=1": {
+      "completed_total": 96,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 2.0
+    },
+    "L0|notices=per_job|adopters=2": {
+      "completed_total": 96,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 2.0
+    },
+    "L0|notices=batch|adopters=0": {
+      "completed_total": 96,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 2.0
+    },
+    "L0|notices=batch|adopters=1": {
+      "completed_total": 96,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 2.0
+    },
+    "L0|notices=batch|adopters=2": {
+      "completed_total": 96,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 2.0
+    },
+    "L2|notices=none|adopters=0": {
+      "completed_total": 192,
+      "open_end": 96,
+      "overdue_end": 72,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 4.0
+    },
+    "L2|notices=none|adopters=1": {
+      "completed_total": 240,
+      "open_end": 48,
+      "overdue_end": 24,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 5.0
+    },
+    "L2|notices=none|adopters=2": {
+      "completed_total": 288,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 6.0
+    },
+    "L2|notices=per_job|adopters=0": {
+      "completed_total": 59,
+      "open_end": 229,
+      "overdue_end": 205,
+      "notice_units_total": 1004,
+      "notice_share_of_capacity_last_12": 2.828,
+      "completed_last_12_per_period": 0.0
+    },
+    "L2|notices=per_job|adopters=1": {
+      "completed_total": 138,
+      "open_end": 150,
+      "overdue_end": 126,
+      "notice_units_total": 449,
+      "notice_share_of_capacity_last_12": 1.594,
+      "completed_last_12_per_period": 0.0
+    },
+    "L2|notices=per_job|adopters=2": {
+      "completed_total": 288,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 6.0
+    },
+    "L2|notices=batch|adopters=0": {
+      "completed_total": 154,
+      "open_end": 134,
+      "overdue_end": 110,
+      "notice_units_total": 38,
+      "notice_share_of_capacity_last_12": 0.062,
+      "completed_last_12_per_period": 3.0
+    },
+    "L2|notices=batch|adopters=1": {
+      "completed_total": 211,
+      "open_end": 77,
+      "overdue_end": 53,
+      "notice_units_total": 29,
+      "notice_share_of_capacity_last_12": 0.062,
+      "completed_last_12_per_period": 4.0
+    },
+    "L2|notices=batch|adopters=2": {
+      "completed_total": 288,
+      "open_end": 0,
+      "overdue_end": 0,
+      "notice_units_total": 0,
+      "notice_share_of_capacity_last_12": 0.0,
+      "completed_last_12_per_period": 6.0
+    }
+  }
+}

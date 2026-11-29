@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-12",
+  "status": "completed",
+  "prefreeze_full_suite_tests": 106,
+  "additional_audit_tests": 3,
+  "model_api_calls": 2147,
+  "api_failures": 0,
+  "transport_retries": 0,
+  "society_pairs": 3,
+  "exact_replayed_final_states": 6,
+  "frozen_v08_runtime_unchanged": true,
+  "legacy_v07_runtime_files_unchanged": true,
+  "within_pair_workloads_identical": true,
+  "prepared_execution_and_resource_checks": "passed",
+  "latex_compile": "success with built-in desktop compiler",
+  "figure_visual_check": "passed",
+  "html_static_check": "two tables, one embedded figure, complete results and path interpretation",
+  "browser_preview": "not attempted; local-file browser preview was previously disallowed",
+  "known_limitations": [
+    "109 checks are106 pre-freeze tests plus3 later audit tests, not109 pre-freeze tests.",
+    "Costs and skill distributions remain engineering assumptions.",
+    "Three matched blocks do not identify a human policy effect or an individual repair effect across versions.",
+    "A last-period service reactivation has no subsequent observed operational window."
+  ]
+}

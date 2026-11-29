@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-10-10",
+  "simulation_attempts": 1,
+  "diagnostic_requests": 1,
+  "completed_model_responses": 0,
+  "simulation_status": "incomplete_before_first_decision",
+  "observed_error_code": "credit_balance_exhausted",
+  "observed_error_type": "insufficient_quota",
+  "http_status": 429,
+  "further_requests_sent_after_diagnosis": 0,
+  "model_used_for_requests": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "simulator_version_at_attempt": "0.1.0",
+  "research_result": null,
+  "billing_amount_verified": false,
+  "retained_locally": [
+    "runs/first-smoke",
+    "runs/connection-diagnostic-01"
+  ],
+  "historical_record_note": "The earlier API response is retained as observed. The account balance was not inspected; it is not a finding that the user had no credits.",
+  "follow_up": {
+    "as_of": "2026-10-10",
+    "trigger": "User reported available credits",
+    "effective_key_source": ".env",
+    "different_environment_key_override": false,
+    "model_lookup_http_status": 200,
+    "bounded_inference_check": "completed",
+    "assistant_changed_key_or_billing": false,
+    "reason_for_earlier_error_and_recovery": "not established",
+    "completed_simulation": "research/live_smoke_2026-10-10.json",
+    "diagnostic_record": "runs/credit-check-02/diagnosis.json"
+  }
+}

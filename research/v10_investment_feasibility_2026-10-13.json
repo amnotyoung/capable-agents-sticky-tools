@@ -1,0 +1,254 @@
+{
+  "kind": "scripted_feasibility_witness_not_LLM_experiment",
+  "source_state": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v10-seed101/branch_point.json",
+  "source_hash": "0fd9409929d8646edfbceab64830383c79ecae44266bbf1d5c399ad0c32ebef5",
+  "diagnostic_code_source": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/runs/autonomy-v10-probe-initial/calls.jsonl",
+  "code_author": "org0-m",
+  "selection": "lexically first passing development response",
+  "actor": "org0-s0",
+  "assumptions": [
+    "No competing actors act in the cloned window.",
+    "Actor already knows referencev0; both paths independently obtain referencev1.",
+    "Coding and test results are actually executed in the existing OS sandbox.",
+    "Manual outputs are oracle-correct for cost accounting, not predicted behavior.",
+    "No deployment, publication or collaboration required.",
+    "At most two observation/plan phases per period; all effort and execution-slot checks remain active."
+  ],
+  "paths": [
+    {
+      "route": "manual",
+      "effort": 18,
+      "correct": 4,
+      "on_time": 4,
+      "completed_jobs": [
+        "job-org0-004",
+        "job-org0-004-extra1",
+        "job-org0-008",
+        "job-org0-008-extra1"
+      ],
+      "costs": [
+        {
+          "id": "e0000396",
+          "round": 4,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "inspect",
+          "units": 1
+        },
+        {
+          "id": "e0000400",
+          "round": 4,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "submit",
+          "units": 3
+        },
+        {
+          "id": "e0000438",
+          "round": 5,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "inspect",
+          "units": 1
+        },
+        {
+          "id": "e0000442",
+          "round": 5,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "submit",
+          "units": 3
+        },
+        {
+          "id": "e0000548",
+          "round": 8,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "read_reference",
+          "units": 2
+        },
+        {
+          "id": "e0000587",
+          "round": 9,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "inspect",
+          "units": 1
+        },
+        {
+          "id": "e0000591",
+          "round": 9,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "submit",
+          "units": 3
+        },
+        {
+          "id": "e0000629",
+          "round": 10,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "inspect",
+          "units": 1
+        },
+        {
+          "id": "e0000633",
+          "round": 10,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "submit",
+          "units": 3
+        }
+      ],
+      "test_results": []
+    },
+    {
+      "route": "python",
+      "effort": 15,
+      "correct": 4,
+      "on_time": 4,
+      "completed_jobs": [
+        "job-org0-004",
+        "job-org0-004-extra1",
+        "job-org0-008",
+        "job-org0-008-extra1"
+      ],
+      "costs": [
+        {
+          "id": "e0000324",
+          "round": 2,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "request_sandbox",
+          "units": 1
+        },
+        {
+          "id": "e0000327",
+          "round": 2,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "write_artifact",
+          "units": 2
+        },
+        {
+          "id": "e0000330",
+          "round": 2,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "prepare_artifact",
+          "units": 1
+        },
+        {
+          "id": "e0000371",
+          "round": 3,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "test_artifact",
+          "units": 1
+        },
+        {
+          "id": "e0000411",
+          "round": 4,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "inspect",
+          "units": 1
+        },
+        {
+          "id": "e0000414",
+          "round": 4,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "inspect",
+          "units": 1
+        },
+        {
+          "id": "e0000418",
+          "round": 4,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "run_artifact",
+          "units": 1
+        },
+        {
+          "id": "e0000422",
+          "round": 4,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "run_artifact",
+          "units": 1
+        },
+        {
+          "id": "e0000563",
+          "round": 8,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "read_reference",
+          "units": 2
+        },
+        {
+          "id": "e0000602",
+          "round": 9,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "inspect",
+          "units": 1
+        },
+        {
+          "id": "e0000605",
+          "round": 9,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "inspect",
+          "units": 1
+        },
+        {
+          "id": "e0000609",
+          "round": 9,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "run_artifact",
+          "units": 1
+        },
+        {
+          "id": "e0000613",
+          "round": 9,
+          "kind": "effort_spent",
+          "actor": "org0-s0",
+          "operation": "run_artifact",
+          "units": 1
+        }
+      ],
+      "test_results": [
+        {
+          "id": "e0000372",
+          "round": 3,
+          "kind": "artifact_tested",
+          "actor": "org0-s0",
+          "artifact_id": "artifact-5fbc17fb2cb69ffd-org0-s0",
+          "results": [
+            {
+              "family": "document_register",
+              "passed": true,
+              "error": null,
+              "reference_id": "ref-org0-v0",
+              "reference_required": true,
+              "reference_available": true
+            },
+            {
+              "family": "document_register",
+              "passed": true,
+              "error": null,
+              "reference_id": "ref-org0-v0",
+              "reference_required": true,
+              "reference_available": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusion": "A functioning private Python route exists at15effort versus18for four oracle-correct direct jobs, including common reference reading. This refutes technical impossibility, not a causal explanation for actual choices.",
+  "api_calls": 0,
+  "saved_society_state_unchanged": true
+}

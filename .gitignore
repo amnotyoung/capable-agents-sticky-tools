@@ -1,0 +1,50 @@
+# Local secrets; keep only a placeholder example
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS and editor files
+.DS_Store
+._*
+*~
+*.swp
+*.swo
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+*.egg-info/
+
+# LaTeX intermediate files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+/paper/build/
+/paper/arxiv_submission.zip
+
+# Local datasets and generated execution artifacts
+/data/raw/
+/data/cache/
+/runs/
+/artifacts/

@@ -1,0 +1,1264 @@
+{
+  "as_of": "2026-11-11",
+  "scope": "Read-only re-aggregation of saved runs. No model/API call, no simulation, no change to frozen sources or original results.",
+  "interpretation_boundary": [
+    "Versions differ in several rules at once; cross-version rows are not causal contrasts.",
+    "v0.12 48-period pairs are spread over variants A-E; no per-variant effect is estimated.",
+    "Four of the seven 48-period pairs carry the stored replay-mismatch flag.",
+    "N/I reuse counts come from few societies and are descriptive only."
+  ],
+  "v05_to_v11": [
+    {
+      "version": "v0.5",
+      "run": "autonomy-v05-12agents-01-resume3",
+      "arm": "N",
+      "arrivals": 36,
+      "completed": 42,
+      "completed_per_arrival": 1.1667,
+      "backlog": 2,
+      "direct_successes": 15,
+      "automated_successes": 27,
+      "automated_share": 0.6429,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 7,
+      "verified_reuse_events": 2,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.5",
+      "run": "autonomy-v05-12agents-01-resume3",
+      "arm": "I",
+      "arrivals": 36,
+      "completed": 43,
+      "completed_per_arrival": 1.1944,
+      "backlog": 1,
+      "direct_successes": 13,
+      "automated_successes": 30,
+      "automated_share": 0.6977,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 9,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.6",
+      "run": "autonomy-v06-12agents-01",
+      "arm": "N",
+      "arrivals": 72,
+      "completed": 77,
+      "completed_per_arrival": 1.0694,
+      "backlog": 5,
+      "direct_successes": 16,
+      "automated_successes": 61,
+      "automated_share": 0.7922,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 10,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.6",
+      "run": "autonomy-v06-12agents-01",
+      "arm": "I",
+      "arrivals": 72,
+      "completed": 78,
+      "completed_per_arrival": 1.0833,
+      "backlog": 4,
+      "direct_successes": 16,
+      "automated_successes": 62,
+      "automated_share": 0.7949,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 7,
+      "verified_reuse_events": 5,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.7",
+      "run": "autonomy-v07-seed101",
+      "arm": "N",
+      "arrivals": 96,
+      "completed": 91,
+      "completed_per_arrival": 0.9479,
+      "backlog": 18,
+      "direct_successes": 77,
+      "automated_successes": 14,
+      "automated_share": 0.1538,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 3,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.7",
+      "run": "autonomy-v07-seed101",
+      "arm": "I",
+      "arrivals": 96,
+      "completed": 90,
+      "completed_per_arrival": 0.9375,
+      "backlog": 19,
+      "direct_successes": 76,
+      "automated_successes": 14,
+      "automated_share": 0.1556,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 4,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.7",
+      "run": "autonomy-v07-seed202",
+      "arm": "N",
+      "arrivals": 96,
+      "completed": 90,
+      "completed_per_arrival": 0.9375,
+      "backlog": 19,
+      "direct_successes": 70,
+      "automated_successes": 20,
+      "automated_share": 0.2222,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 4,
+      "verified_reuse_events": 5,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.7",
+      "run": "autonomy-v07-seed202",
+      "arm": "I",
+      "arrivals": 96,
+      "completed": 95,
+      "completed_per_arrival": 0.9896,
+      "backlog": 14,
+      "direct_successes": 55,
+      "automated_successes": 40,
+      "automated_share": 0.4211,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 11,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.7",
+      "run": "autonomy-v07-seed303",
+      "arm": "N",
+      "arrivals": 96,
+      "completed": 97,
+      "completed_per_arrival": 1.0104,
+      "backlog": 13,
+      "direct_successes": 65,
+      "automated_successes": 32,
+      "automated_share": 0.3299,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 6,
+      "verified_reuse_events": 1,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.7",
+      "run": "autonomy-v07-seed303",
+      "arm": "I",
+      "arrivals": 96,
+      "completed": 100,
+      "completed_per_arrival": 1.0417,
+      "backlog": 10,
+      "direct_successes": 47,
+      "automated_successes": 50,
+      "automated_share": 0.5,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 9,
+      "verified_reuse_events": 4,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.8",
+      "run": "autonomy-v08-seed101",
+      "arm": "N",
+      "arrivals": 96,
+      "completed": 105,
+      "completed_per_arrival": 1.0938,
+      "backlog": 4,
+      "direct_successes": 53,
+      "automated_successes": 52,
+      "automated_share": 0.4952,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 5,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.8",
+      "run": "autonomy-v08-seed101",
+      "arm": "I",
+      "arrivals": 96,
+      "completed": 81,
+      "completed_per_arrival": 0.8438,
+      "backlog": 28,
+      "direct_successes": 41,
+      "automated_successes": 40,
+      "automated_share": 0.4938,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 6,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.8",
+      "run": "autonomy-v08-seed202",
+      "arm": "N",
+      "arrivals": 96,
+      "completed": 101,
+      "completed_per_arrival": 1.0521,
+      "backlog": 6,
+      "direct_successes": 51,
+      "automated_successes": 39,
+      "automated_share": 0.3861,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 4,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.8",
+      "run": "autonomy-v08-seed202",
+      "arm": "I",
+      "arrivals": 96,
+      "completed": 81,
+      "completed_per_arrival": 0.8438,
+      "backlog": 26,
+      "direct_successes": 58,
+      "automated_successes": 23,
+      "automated_share": 0.284,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 5,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.8",
+      "run": "autonomy-v08-seed303",
+      "arm": "N",
+      "arrivals": 96,
+      "completed": 92,
+      "completed_per_arrival": 0.9583,
+      "backlog": 16,
+      "direct_successes": 53,
+      "automated_successes": 39,
+      "automated_share": 0.4239,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 6,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.8",
+      "run": "autonomy-v08-seed303",
+      "arm": "I",
+      "arrivals": 96,
+      "completed": 104,
+      "completed_per_arrival": 1.0833,
+      "backlog": 4,
+      "direct_successes": 44,
+      "automated_successes": 60,
+      "automated_share": 0.5769,
+      "reviewed_ai_successes": null,
+      "python_artifacts_created": 5,
+      "verified_reuse_events": 3,
+      "focal_unused_effort_fraction": null
+    },
+    {
+      "version": "v0.9",
+      "run": "autonomy-v09-seed101",
+      "arm": "N",
+      "arrivals": 144,
+      "completed": 108,
+      "completed_per_arrival": 0.75,
+      "backlog": 49,
+      "direct_successes": 105,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 3,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.4123
+    },
+    {
+      "version": "v0.9",
+      "run": "autonomy-v09-seed101",
+      "arm": "I",
+      "arrivals": 144,
+      "completed": 104,
+      "completed_per_arrival": 0.7222,
+      "backlog": 53,
+      "direct_successes": 101,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 3,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.3898
+    },
+    {
+      "version": "v0.9",
+      "run": "autonomy-v09-seed202",
+      "arm": "N",
+      "arrivals": 144,
+      "completed": 101,
+      "completed_per_arrival": 0.7014,
+      "backlog": 56,
+      "direct_successes": 100,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 1,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.4444
+    },
+    {
+      "version": "v0.9",
+      "run": "autonomy-v09-seed202",
+      "arm": "I",
+      "arrivals": 144,
+      "completed": 101,
+      "completed_per_arrival": 0.7014,
+      "backlog": 56,
+      "direct_successes": 95,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 6,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.4068
+    },
+    {
+      "version": "v0.9",
+      "run": "autonomy-v09-seed303",
+      "arm": "N",
+      "arrivals": 144,
+      "completed": 98,
+      "completed_per_arrival": 0.6806,
+      "backlog": 62,
+      "direct_successes": 92,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 6,
+      "python_artifacts_created": 1,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.4193
+    },
+    {
+      "version": "v0.9",
+      "run": "autonomy-v09-seed303",
+      "arm": "I",
+      "arrivals": 144,
+      "completed": 107,
+      "completed_per_arrival": 0.7431,
+      "backlog": 53,
+      "direct_successes": 101,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 6,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.4002
+    },
+    {
+      "version": "v0.10",
+      "run": "autonomy-v10-seed101",
+      "arm": "N",
+      "arrivals": 144,
+      "completed": 129,
+      "completed_per_arrival": 0.8958,
+      "backlog": 29,
+      "direct_successes": 123,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 6,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.3932
+    },
+    {
+      "version": "v0.10",
+      "run": "autonomy-v10-seed101",
+      "arm": "I",
+      "arrivals": 144,
+      "completed": 108,
+      "completed_per_arrival": 0.75,
+      "backlog": 50,
+      "direct_successes": 102,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 6,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.4158
+    },
+    {
+      "version": "v0.10",
+      "run": "autonomy-v10-seed202",
+      "arm": "N",
+      "arrivals": 144,
+      "completed": 122,
+      "completed_per_arrival": 0.8472,
+      "backlog": 35,
+      "direct_successes": 121,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 1,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.4021
+    },
+    {
+      "version": "v0.10",
+      "run": "autonomy-v10-seed202",
+      "arm": "I",
+      "arrivals": 144,
+      "completed": 121,
+      "completed_per_arrival": 0.8403,
+      "backlog": 36,
+      "direct_successes": 119,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 2,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.3995
+    },
+    {
+      "version": "v0.10",
+      "run": "autonomy-v10-seed303-resume1",
+      "arm": "N",
+      "arrivals": 144,
+      "completed": 117,
+      "completed_per_arrival": 0.8125,
+      "backlog": 42,
+      "direct_successes": 116,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 1,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.388
+    },
+    {
+      "version": "v0.10",
+      "run": "autonomy-v10-seed303-resume1",
+      "arm": "I",
+      "arrivals": 144,
+      "completed": 105,
+      "completed_per_arrival": 0.7292,
+      "backlog": 54,
+      "direct_successes": 101,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 4,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.4167
+    },
+    {
+      "version": "v0.11",
+      "run": "autonomy-v11-seed101",
+      "arm": "N",
+      "arrivals": 144,
+      "completed": 143,
+      "completed_per_arrival": 0.9931,
+      "backlog": 10,
+      "direct_successes": 135,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 8,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2196
+    },
+    {
+      "version": "v0.11",
+      "run": "autonomy-v11-seed101",
+      "arm": "I",
+      "arrivals": 144,
+      "completed": 138,
+      "completed_per_arrival": 0.9583,
+      "backlog": 15,
+      "direct_successes": 135,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 3,
+      "python_artifacts_created": 1,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2257
+    },
+    {
+      "version": "v0.11",
+      "run": "autonomy-v11-seed202",
+      "arm": "N",
+      "arrivals": 144,
+      "completed": 134,
+      "completed_per_arrival": 0.9306,
+      "backlog": 22,
+      "direct_successes": 121,
+      "automated_successes": 5,
+      "automated_share": 0.0373,
+      "reviewed_ai_successes": 8,
+      "python_artifacts_created": 2,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2639
+    },
+    {
+      "version": "v0.11",
+      "run": "autonomy-v11-seed202",
+      "arm": "I",
+      "arrivals": 144,
+      "completed": 134,
+      "completed_per_arrival": 0.9306,
+      "backlog": 22,
+      "direct_successes": 131,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 3,
+      "python_artifacts_created": 3,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2266
+    },
+    {
+      "version": "v0.11",
+      "run": "autonomy-v11-seed303",
+      "arm": "N",
+      "arrivals": 144,
+      "completed": 122,
+      "completed_per_arrival": 0.8472,
+      "backlog": 32,
+      "direct_successes": 120,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 2,
+      "python_artifacts_created": 1,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2743
+    },
+    {
+      "version": "v0.11",
+      "run": "autonomy-v11-seed303",
+      "arm": "I",
+      "arrivals": 144,
+      "completed": 119,
+      "completed_per_arrival": 0.8264,
+      "backlog": 35,
+      "direct_successes": 117,
+      "automated_successes": 0,
+      "automated_share": 0.0,
+      "reviewed_ai_successes": 2,
+      "python_artifacts_created": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2595
+    }
+  ],
+  "v12_at_24_periods": [
+    {
+      "variant": "A",
+      "seed": 4101,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed": 138,
+      "completed_per_144_arrivals": 0.9583,
+      "backlog": 17,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2734
+    },
+    {
+      "variant": "A",
+      "seed": 4101,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed": 136,
+      "completed_per_144_arrivals": 0.9444,
+      "backlog": 19,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2543
+    },
+    {
+      "variant": "A",
+      "seed": 4102,
+      "arm": "N",
+      "replay_mismatch_pair": true,
+      "completed": 137,
+      "completed_per_144_arrivals": 0.9514,
+      "backlog": 19,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2188
+    },
+    {
+      "variant": "A",
+      "seed": 4102,
+      "arm": "I",
+      "replay_mismatch_pair": true,
+      "completed": 136,
+      "completed_per_144_arrivals": 0.9444,
+      "backlog": 20,
+      "automated_successes": 5,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2405
+    },
+    {
+      "variant": "A",
+      "seed": 4103,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed": 139,
+      "completed_per_144_arrivals": 0.9653,
+      "backlog": 17,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.263
+    },
+    {
+      "variant": "A",
+      "seed": 4103,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed": 121,
+      "completed_per_144_arrivals": 0.8403,
+      "backlog": 35,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2665
+    },
+    {
+      "variant": "A",
+      "seed": 4104,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed": 128,
+      "completed_per_144_arrivals": 0.8889,
+      "backlog": 29,
+      "automated_successes": 4,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2899
+    },
+    {
+      "variant": "A",
+      "seed": 4104,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed": 145,
+      "completed_per_144_arrivals": 1.0069,
+      "backlog": 12,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2422
+    },
+    {
+      "variant": "B",
+      "seed": 4103,
+      "arm": "N",
+      "replay_mismatch_pair": true,
+      "completed": 131,
+      "completed_per_144_arrivals": 0.9097,
+      "backlog": 25,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2656
+    },
+    {
+      "variant": "B",
+      "seed": 4103,
+      "arm": "I",
+      "replay_mismatch_pair": true,
+      "completed": 127,
+      "completed_per_144_arrivals": 0.8819,
+      "backlog": 29,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2665
+    },
+    {
+      "variant": "B",
+      "seed": 4104,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed": 138,
+      "completed_per_144_arrivals": 0.9583,
+      "backlog": 19,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2925
+    },
+    {
+      "variant": "B",
+      "seed": 4104,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed": 134,
+      "completed_per_144_arrivals": 0.9306,
+      "backlog": 23,
+      "automated_successes": 1,
+      "verified_reuse_events": 1,
+      "focal_unused_effort_fraction": 0.2734
+    },
+    {
+      "variant": "C",
+      "seed": 4102,
+      "arm": "N",
+      "replay_mismatch_pair": true,
+      "completed": 139,
+      "completed_per_144_arrivals": 0.9653,
+      "backlog": 17,
+      "automated_successes": 2,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.1649
+    },
+    {
+      "variant": "C",
+      "seed": 4102,
+      "arm": "I",
+      "replay_mismatch_pair": true,
+      "completed": 137,
+      "completed_per_144_arrivals": 0.9514,
+      "backlog": 19,
+      "automated_successes": 3,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.1571
+    },
+    {
+      "variant": "C",
+      "seed": 4103,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed": 151,
+      "completed_per_144_arrivals": 1.0486,
+      "backlog": 7,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.1762
+    },
+    {
+      "variant": "C",
+      "seed": 4103,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed": 151,
+      "completed_per_144_arrivals": 1.0486,
+      "backlog": 7,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.1901
+    },
+    {
+      "variant": "C",
+      "seed": 4104,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed": 141,
+      "completed_per_144_arrivals": 0.9792,
+      "backlog": 14,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.1962
+    },
+    {
+      "variant": "C",
+      "seed": 4104,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed": 145,
+      "completed_per_144_arrivals": 1.0069,
+      "backlog": 10,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.1632
+    },
+    {
+      "variant": "D",
+      "seed": 4101,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed": 137,
+      "completed_per_144_arrivals": 0.9514,
+      "backlog": 18,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2439
+    },
+    {
+      "variant": "D",
+      "seed": 4101,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed": 144,
+      "completed_per_144_arrivals": 1.0,
+      "backlog": 11,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.217
+    },
+    {
+      "variant": "D",
+      "seed": 4102,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed": 144,
+      "completed_per_144_arrivals": 1.0,
+      "backlog": 14,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2214
+    },
+    {
+      "variant": "D",
+      "seed": 4102,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed": 135,
+      "completed_per_144_arrivals": 0.9375,
+      "backlog": 23,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2405
+    },
+    {
+      "variant": "D",
+      "seed": 4103,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed": 142,
+      "completed_per_144_arrivals": 0.9861,
+      "backlog": 10,
+      "automated_successes": 1,
+      "verified_reuse_events": 1,
+      "focal_unused_effort_fraction": 0.2344
+    },
+    {
+      "variant": "D",
+      "seed": 4103,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed": 140,
+      "completed_per_144_arrivals": 0.9722,
+      "backlog": 12,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2405
+    },
+    {
+      "variant": "D",
+      "seed": 4104,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed": 143,
+      "completed_per_144_arrivals": 0.9931,
+      "backlog": 12,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.2326
+    },
+    {
+      "variant": "D",
+      "seed": 4104,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed": 136,
+      "completed_per_144_arrivals": 0.9444,
+      "backlog": 19,
+      "automated_successes": 13,
+      "verified_reuse_events": 13,
+      "focal_unused_effort_fraction": 0.2517
+    },
+    {
+      "variant": "E",
+      "seed": 4102,
+      "arm": "N",
+      "replay_mismatch_pair": true,
+      "completed": 144,
+      "completed_per_144_arrivals": 1.0,
+      "backlog": 13,
+      "automated_successes": 6,
+      "verified_reuse_events": 3,
+      "focal_unused_effort_fraction": 0.1858
+    },
+    {
+      "variant": "E",
+      "seed": 4102,
+      "arm": "I",
+      "replay_mismatch_pair": true,
+      "completed": 143,
+      "completed_per_144_arrivals": 0.9931,
+      "backlog": 14,
+      "automated_successes": 0,
+      "verified_reuse_events": 0,
+      "focal_unused_effort_fraction": 0.1562
+    }
+  ],
+  "v12_reuse_timing_48_periods": [
+    {
+      "variant": "A",
+      "seed": 4101,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed_48": 279,
+      "automated_successes_48": 0,
+      "first_post_round": 2,
+      "reuse_events": [],
+      "reuse_total": 0,
+      "reuse_after_24_periods": 0,
+      "distinct_reusers": [],
+      "first_automated_round": null
+    },
+    {
+      "variant": "A",
+      "seed": 4101,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed_48": 278,
+      "automated_successes_48": 0,
+      "first_post_round": 2,
+      "reuse_events": [],
+      "reuse_total": 0,
+      "reuse_after_24_periods": 0,
+      "distinct_reusers": [],
+      "first_automated_round": null
+    },
+    {
+      "variant": "A",
+      "seed": 4102,
+      "arm": "N",
+      "replay_mismatch_pair": true,
+      "completed_48": 277,
+      "automated_successes_48": 0,
+      "first_post_round": 2,
+      "reuse_events": [],
+      "reuse_total": 0,
+      "reuse_after_24_periods": 0,
+      "distinct_reusers": [],
+      "first_automated_round": null
+    },
+    {
+      "variant": "A",
+      "seed": 4102,
+      "arm": "I",
+      "replay_mismatch_pair": true,
+      "completed_48": 274,
+      "automated_successes_48": 15,
+      "first_post_round": 2,
+      "reuse_events": [],
+      "reuse_total": 0,
+      "reuse_after_24_periods": 0,
+      "distinct_reusers": [],
+      "first_automated_round": 15
+    },
+    {
+      "variant": "B",
+      "seed": 4103,
+      "arm": "N",
+      "replay_mismatch_pair": true,
+      "completed_48": 258,
+      "automated_successes_48": 4,
+      "first_post_round": 2,
+      "reuse_events": [
+        {
+          "round": 27,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 35,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 35,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 48,
+          "actor": "org1-s2"
+        }
+      ],
+      "reuse_total": 4,
+      "reuse_after_24_periods": 4,
+      "distinct_reusers": [
+        "org1-s2"
+      ],
+      "first_automated_round": 27
+    },
+    {
+      "variant": "B",
+      "seed": 4103,
+      "arm": "I",
+      "replay_mismatch_pair": true,
+      "completed_48": 260,
+      "automated_successes_48": 7,
+      "first_post_round": 2,
+      "reuse_events": [
+        {
+          "round": 27,
+          "actor": "org1-s0"
+        },
+        {
+          "round": 28,
+          "actor": "org1-s0"
+        },
+        {
+          "round": 29,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 36,
+          "actor": "org1-s0"
+        },
+        {
+          "round": 36,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 43,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 43,
+          "actor": "org1-s2"
+        }
+      ],
+      "reuse_total": 7,
+      "reuse_after_24_periods": 7,
+      "distinct_reusers": [
+        "org1-s0",
+        "org1-s2"
+      ],
+      "first_automated_round": 12
+    },
+    {
+      "variant": "C",
+      "seed": 4102,
+      "arm": "N",
+      "replay_mismatch_pair": true,
+      "completed_48": 281,
+      "automated_successes_48": 4,
+      "first_post_round": 2,
+      "reuse_events": [],
+      "reuse_total": 0,
+      "reuse_after_24_periods": 0,
+      "distinct_reusers": [],
+      "first_automated_round": 19
+    },
+    {
+      "variant": "C",
+      "seed": 4102,
+      "arm": "I",
+      "replay_mismatch_pair": true,
+      "completed_48": 277,
+      "automated_successes_48": 7,
+      "first_post_round": 2,
+      "reuse_events": [],
+      "reuse_total": 0,
+      "reuse_after_24_periods": 0,
+      "distinct_reusers": [],
+      "first_automated_round": 12
+    },
+    {
+      "variant": "D",
+      "seed": 4101,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed_48": 286,
+      "automated_successes_48": 8,
+      "first_post_round": 2,
+      "reuse_events": [],
+      "reuse_total": 0,
+      "reuse_after_24_periods": 0,
+      "distinct_reusers": [],
+      "first_automated_round": 29
+    },
+    {
+      "variant": "D",
+      "seed": 4101,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed_48": 291,
+      "automated_successes_48": 3,
+      "first_post_round": 2,
+      "reuse_events": [
+        {
+          "round": 42,
+          "actor": "org0-s1"
+        },
+        {
+          "round": 45,
+          "actor": "org0-s1"
+        },
+        {
+          "round": 49,
+          "actor": "org0-s1"
+        }
+      ],
+      "reuse_total": 3,
+      "reuse_after_24_periods": 3,
+      "distinct_reusers": [
+        "org0-s1"
+      ],
+      "first_automated_round": 42
+    },
+    {
+      "variant": "D",
+      "seed": 4103,
+      "arm": "N",
+      "replay_mismatch_pair": false,
+      "completed_48": 287,
+      "automated_successes_48": 16,
+      "first_post_round": 2,
+      "reuse_events": [
+        {
+          "round": 19,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 30,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 35,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 36,
+          "actor": "org2-s2"
+        },
+        {
+          "round": 36,
+          "actor": "org2-s2"
+        },
+        {
+          "round": 37,
+          "actor": "org2-s2"
+        },
+        {
+          "round": 37,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 37,
+          "actor": "org2-s2"
+        },
+        {
+          "round": 43,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 45,
+          "actor": "org1-s2"
+        },
+        {
+          "round": 46,
+          "actor": "org0-s1"
+        }
+      ],
+      "reuse_total": 11,
+      "reuse_after_24_periods": 10,
+      "distinct_reusers": [
+        "org0-s1",
+        "org1-s2",
+        "org2-s2"
+      ],
+      "first_automated_round": 19
+    },
+    {
+      "variant": "D",
+      "seed": 4103,
+      "arm": "I",
+      "replay_mismatch_pair": false,
+      "completed_48": 282,
+      "automated_successes_48": 0,
+      "first_post_round": 2,
+      "reuse_events": [],
+      "reuse_total": 0,
+      "reuse_after_24_periods": 0,
+      "distinct_reusers": [],
+      "first_automated_round": null
+    },
+    {
+      "variant": "E",
+      "seed": 4102,
+      "arm": "N",
+      "replay_mismatch_pair": true,
+      "completed_48": 290,
+      "automated_successes_48": 20,
+      "first_post_round": 2,
+      "reuse_events": [
+        {
+          "round": 13,
+          "actor": "org1-s0"
+        },
+        {
+          "round": 15,
+          "actor": "org1-s0"
+        },
+        {
+          "round": 19,
+          "actor": "org1-s0"
+        },
+        {
+          "round": 27,
+          "actor": "org1-s1"
+        },
+        {
+          "round": 28,
+          "actor": "org1-s1"
+        },
+        {
+          "round": 29,
+          "actor": "org2-m"
+        },
+        {
+          "round": 29,
+          "actor": "org2-m"
+        },
+        {
+          "round": 35,
+          "actor": "org1-s1"
+        },
+        {
+          "round": 37,
+          "actor": "org2-m"
+        }
+      ],
+      "reuse_total": 9,
+      "reuse_after_24_periods": 6,
+      "distinct_reusers": [
+        "org1-s0",
+        "org1-s1",
+        "org2-m"
+      ],
+      "first_automated_round": 13
+    },
+    {
+      "variant": "E",
+      "seed": 4102,
+      "arm": "I",
+      "replay_mismatch_pair": true,
+      "completed_48": 293,
+      "automated_successes_48": 0,
+      "first_post_round": 2,
+      "reuse_events": [],
+      "reuse_total": 0,
+      "reuse_after_24_periods": 0,
+      "distinct_reusers": [],
+      "first_automated_round": null
+    }
+  ],
+  "v12_reuse_totals": {
+    "all_48_period_arms": {
+      "arms": 14,
+      "reuse_total": 34,
+      "reuse_after_24_periods": 30,
+      "reuse_in_N": 24,
+      "reuse_in_I": 10
+    },
+    "replay_passed_pairs_only": {
+      "arms": 6,
+      "reuse_total": 14,
+      "reuse_after_24_periods": 13,
+      "reuse_in_N": 11,
+      "reuse_in_I": 3
+    }
+  }
+}

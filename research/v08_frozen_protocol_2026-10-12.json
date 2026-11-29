@@ -1,0 +1,410 @@
+{
+  "version": "0.8.0",
+  "client_date": "2026-10-12",
+  "frozen_at_utc": "2026-10-12T05:28:04.233606+00:00",
+  "status": "frozen_before_paid_v08_calls",
+  "study_kind": "three matched12-agent diagnostic blocks",
+  "configurations": [
+    {
+      "environment": "autonomous_v08",
+      "name": "reuse-cost-feedback-diagnostic-v08",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "seed": 101,
+      "organizations": 3,
+      "staff_per_organization": 3,
+      "pre_rounds": 2,
+      "post_rounds": 16,
+      "active_rounds": 8,
+      "effort_per_round": 4,
+      "max_microactions": 6,
+      "training_session_rounds": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "hackathon_round": 7,
+      "training_slots_per_round": 3,
+      "guest_slots_per_cohort": 1,
+      "hackathon_capacity": 6,
+      "execution_slots_per_org": 4,
+      "lab_extra_slots_per_org": 4,
+      "components": [
+        "training",
+        "training_network",
+        "alumni_lectures",
+        "hackathon",
+        "repository",
+        "lab",
+        "certification"
+      ],
+      "max_calls": 1000,
+      "max_output_tokens": 4096,
+      "max_input_chars": 60000,
+      "timeout_seconds": 180,
+      "jobs_per_org_period": 2,
+      "claim_duration_periods": 2,
+      "reference_change_periods": 8,
+      "service_lease_periods": 4,
+      "transport_concurrency": 2
+    },
+    {
+      "environment": "autonomous_v08",
+      "name": "reuse-cost-feedback-diagnostic-v08",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "seed": 202,
+      "organizations": 3,
+      "staff_per_organization": 3,
+      "pre_rounds": 2,
+      "post_rounds": 16,
+      "active_rounds": 8,
+      "effort_per_round": 4,
+      "max_microactions": 6,
+      "training_session_rounds": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "hackathon_round": 7,
+      "training_slots_per_round": 3,
+      "guest_slots_per_cohort": 1,
+      "hackathon_capacity": 6,
+      "execution_slots_per_org": 4,
+      "lab_extra_slots_per_org": 4,
+      "components": [
+        "training",
+        "training_network",
+        "alumni_lectures",
+        "hackathon",
+        "repository",
+        "lab",
+        "certification"
+      ],
+      "max_calls": 1000,
+      "max_output_tokens": 4096,
+      "max_input_chars": 60000,
+      "timeout_seconds": 180,
+      "jobs_per_org_period": 2,
+      "claim_duration_periods": 2,
+      "reference_change_periods": 8,
+      "service_lease_periods": 4,
+      "transport_concurrency": 2
+    },
+    {
+      "environment": "autonomous_v08",
+      "name": "reuse-cost-feedback-diagnostic-v08",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "seed": 303,
+      "organizations": 3,
+      "staff_per_organization": 3,
+      "pre_rounds": 2,
+      "post_rounds": 16,
+      "active_rounds": 8,
+      "effort_per_round": 4,
+      "max_microactions": 6,
+      "training_session_rounds": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "hackathon_round": 7,
+      "training_slots_per_round": 3,
+      "guest_slots_per_cohort": 1,
+      "hackathon_capacity": 6,
+      "execution_slots_per_org": 4,
+      "lab_extra_slots_per_org": 4,
+      "components": [
+        "training",
+        "training_network",
+        "alumni_lectures",
+        "hackathon",
+        "repository",
+        "lab",
+        "certification"
+      ],
+      "max_calls": 1000,
+      "max_output_tokens": 4096,
+      "max_input_chars": 60000,
+      "timeout_seconds": 180,
+      "jobs_per_org_period": 2,
+      "claim_duration_periods": 2,
+      "reference_change_periods": 8,
+      "service_lease_periods": 4,
+      "transport_concurrency": 2
+    }
+  ],
+  "decision_budget": {
+    "society_pairs": 3,
+    "agents_per_society": 12,
+    "mandatory_decisions_per_pair": 408,
+    "max_successful_model_opportunities_per_pair": 816,
+    "api_attempt_cap_per_pair": 1000,
+    "api_attempt_cap_total": 3000,
+    "extra_calls": "At most one requested feedback decision OR AI service per agent-period. Retries count against attempt caps.",
+    "execution": "Three isolated processes, two transport workers each; no state or model conversation is shared across blocks."
+  },
+  "institutional_contrast": {
+    "N": "ordinary coding/AI/public discovery, project workspaces and service lifecycle under background reporting duties",
+    "I": "same initial history plus scheduled course/cohort/alumni/clinic, additional execution capacity and program repository",
+    "roles": "staff and own-organization managers only; no shared reviewer",
+    "autonomy": "projects, partners, artifacts, service proposals, manager reviews, maintenance and work reports chosen by LLMs; neither adoption nor a favorable I-N contrast is required"
+  },
+  "changes": [
+    {
+      "finding": "F2",
+      "change": "Keep new code cost2; introduce symmetric per-actor/version preparation1, exact small revision1 versus larger revision2; support requests/replies1. Costs are assumptions, not empirical labor prices."
+    },
+    {
+      "finding": "F3",
+      "change": "Keep voluntary projects and executable module composition; add optional member-authored work items and evidence notes with cost1. No assignment or functional success from a done label."
+    },
+    {
+      "finding": "F4",
+      "change": "Expose actual artifact run/test/error/support aggregates to authorized viewers and owners, without popularity rewards or estimated time-saving bonuses."
+    },
+    {
+      "finding": "F5/F8",
+      "change": "Provide the same aggregate organization demand directory to N/I; keep publication private by default and preserve source-data access rules. No preloaded successful tools or automatic sharing."
+    },
+    {
+      "finding": "F6",
+      "change": "Index descriptions and visible project descriptions; explicit retrieval refreshes source recency. Bound displayed test history and retain complete requested source when old history is large."
+    },
+    {
+      "finding": "F7",
+      "change": "Record test family, organization, reference/version availability and family pass counts. Add pending service revisions with their own preparation, test and explicit local manager approval; old deployment does not silently switch."
+    },
+    {
+      "finding": "P7 measurement",
+      "change": "Resolve local report placeholders; reject unresolved placeholders; map actual action outcome IDs to their accepted action and distinguish jobs/tools/activities. Preserve legacy strict counts separately; neither measure proves intent."
+    }
+  ],
+  "frozen_patterns": [
+    {
+      "id": "P1",
+      "name": "functional invention",
+      "readout": "new Python artifacts, distinct authors and finite unseen-case pass results; code creation alone is not benefit",
+      "absence": "No functioning artifact is a valid result."
+    },
+    {
+      "id": "P2",
+      "name": "direct and indirect diffusion",
+      "readout": "verified other-author explicit tool use, cross-org use, reference sharing and ordinary messages; unattended service outputs reported separately",
+      "primary_candidate": "unchanged mean staff-only rolling4-period coverage with at least2 distinct successful jobs across2 periods; managers excluded but raw manager reuse retained"
+    },
+    {
+      "id": "P3",
+      "name": "endogenous projects",
+      "readout": "registered projects and accepted members; collaborative workspace requires artifact/reference contributions from at least2 actors; authored goals remain separate"
+    },
+    {
+      "id": "P4",
+      "name": "prototype-to-operation gap",
+      "readout": "service proposals, unique approvals, operational successes/failures and final states; personal successful use is not classified as failed adoption"
+    },
+    {
+      "id": "P5",
+      "name": "maintenance and discontinuation",
+      "readout": "maintenance actions, rule-triggered pauses by reason, voluntary withdrawals, post-support operational outputs"
+    },
+    {
+      "id": "P6",
+      "name": "nonuse and overlapping invention",
+      "readout": "new code with at least4 observed periods but no correct service use; newer assets censored. Exact content matches and matching nonzero finite test signatures are overlap indicators, not proof of waste."
+    },
+    {
+      "id": "P7",
+      "name": "reported versus verified activity",
+      "readout": "reports by unit; count versus cited evidence and organization cumulative bound at submission. Never sum unlike units or label a discrepancy intentional fraud. No reports means not assessable, not demonstrated honesty."
+    }
+  ],
+  "additional_readouts": [
+    "publication/discovery/acquisition/preparation/verified-use funnel from actual observations and event ledgers",
+    "small/large revisions and actual dependency use kept separate",
+    "support questions/replies and their charged time",
+    "work-item contributions versus real executable contributions",
+    "staged and approved service version changes",
+    "semantic evidence linkage and legacy strict mapping reported separately"
+  ],
+  "autonomy_constraints": [
+    "Direct submission remains available with unchanged costs and verifier.",
+    "No forced team, mandatory tool publication, automatic adoption, new collaboration rewards, workload inflation or researcher-selected project.",
+    "All new ordinary interfaces and costs apply equally in N/I. Only the existing focal package differs.",
+    "Zero collaboration, nonuse and negative I-minus-N differences are retained; no favorable outcome required."
+  ],
+  "remaining_limits": [
+    "All actors still use one model; skill heterogeneity is not empirically calibrated.",
+    "New-development complexity remains a fixed2-credit abstraction; the small-revision threshold is an engineering proxy.",
+    "Preparation1 and support charges are explicit but uncalibrated; installation, learning, procurement and liability are not fully modeled.",
+    "Three24-record task families and short horizon remain.",
+    "Added menus and observations may affect LLM attention; this is a bundled version change, not identification of each repaired mechanism."
+  ],
+  "analysis_rules": [
+    "Freeze before reading new institutional sources or model outcomes",
+    "Report each N/I pair plus mean/median/range of paired differences;3 blocks do not support confirmatory significance",
+    "No minimum favorable direction, collaboration, deployment or report discrepancy is a pass condition",
+    "Preserve failed calls and incomplete blocks; resume exact cached inputs with no resampling of completed responses",
+    "Do not pool v0.5/v0.6/v0.7 as repetitions of one environment",
+    "Multiple news patterns compared with present/absent/not-assessable labels; institutional facts and behavior claims separated"
+  ],
+  "external_evidence": "Previously read news and the v0.7 external selection are contextual/exploratory for v0.8, not a fresh holdout or behavioral validation. No new external search or source-based tuning in this batch.",
+  "version_comparison": "Compare N/I within v0.8. v0.7/v0.8 share numerical seeds but may have different common histories; descriptive version differences are not a causal effect of the repair.",
+  "cost_frontier": [
+    {
+      "jobs": 1,
+      "direct": 4,
+      "new_code_prepared": 5,
+      "visible_borrowed_prepared": 4,
+      "search_borrowed_prepared": 5,
+      "known_small_revision_prepared": 4
+    },
+    {
+      "jobs": 2,
+      "direct": 8,
+      "new_code_prepared": 7,
+      "visible_borrowed_prepared": 6,
+      "search_borrowed_prepared": 7,
+      "known_small_revision_prepared": 6
+    },
+    {
+      "jobs": 4,
+      "direct": 16,
+      "new_code_prepared": 11,
+      "visible_borrowed_prepared": 10,
+      "search_borrowed_prepared": 11,
+      "known_small_revision_prepared": 10
+    },
+    {
+      "jobs": 8,
+      "direct": 32,
+      "new_code_prepared": 19,
+      "visible_borrowed_prepared": 18,
+      "search_borrowed_prepared": 19,
+      "known_small_revision_prepared": 18
+    }
+  ],
+  "cost_frontier_conditions": "Same quality, known compatible reference, no failures or capacity collisions. One optional test adds1 equally. Retrieval latency and other costs excluded; no guaranteed superiority.",
+  "accounting_sensitivity_not_behavior_runs": [
+    {
+      "new_code_cost": 1,
+      "preparation_cost": 0,
+      "new_tool_setup": 1,
+      "visible_reuse_setup": 1,
+      "search_reuse_setup": 2
+    },
+    {
+      "new_code_cost": 1,
+      "preparation_cost": 1,
+      "new_tool_setup": 2,
+      "visible_reuse_setup": 2,
+      "search_reuse_setup": 3
+    },
+    {
+      "new_code_cost": 1,
+      "preparation_cost": 2,
+      "new_tool_setup": 3,
+      "visible_reuse_setup": 3,
+      "search_reuse_setup": 4
+    },
+    {
+      "new_code_cost": 2,
+      "preparation_cost": 0,
+      "new_tool_setup": 2,
+      "visible_reuse_setup": 1,
+      "search_reuse_setup": 2
+    },
+    {
+      "new_code_cost": 2,
+      "preparation_cost": 1,
+      "new_tool_setup": 3,
+      "visible_reuse_setup": 2,
+      "search_reuse_setup": 3
+    },
+    {
+      "new_code_cost": 2,
+      "preparation_cost": 2,
+      "new_tool_setup": 4,
+      "visible_reuse_setup": 3,
+      "search_reuse_setup": 4
+    },
+    {
+      "new_code_cost": 4,
+      "preparation_cost": 0,
+      "new_tool_setup": 4,
+      "visible_reuse_setup": 1,
+      "search_reuse_setup": 2
+    },
+    {
+      "new_code_cost": 4,
+      "preparation_cost": 1,
+      "new_tool_setup": 5,
+      "visible_reuse_setup": 2,
+      "search_reuse_setup": 3
+    },
+    {
+      "new_code_cost": 4,
+      "preparation_cost": 2,
+      "new_tool_setup": 6,
+      "visible_reuse_setup": 3,
+      "search_reuse_setup": 4
+    }
+  ],
+  "software_checks": {
+    "full_suite_passed": 106,
+    "new_v08_tests": 13,
+    "paid_model_calls_before_freeze": 0,
+    "offline_fixture_exact_replay": true
+  },
+  "provenance_before_commit": {
+    "commit": "f730fcd234c14e7c417f85f3a7370ded74c6b1c4",
+    "worktree_dirty": true,
+    "source_hashes": {
+      "ai_champ_mas/__init__.py": "44b422202457035049f5c6d6610f94ae9226680c5a3cecb864d178743b9d9c6d",
+      "ai_champ_mas/__main__.py": "2ff61ae3d45ac6755432f5d2c6f4d176339a41b0819f6fb4bb2b2918b2506b86",
+      "ai_champ_mas/analysis.py": "43e58a927ed3ccefd5b4a24b0b008b1d45a370dee40dfc2f8aa3390dbd2529fe",
+      "ai_champ_mas/autonomy.py": "61b29b4f850f3161a2877a379b57790bbf93c74244d19d2fd145db51d2349667",
+      "ai_champ_mas/autonomy_analysis.py": "cd837103969bbc5299cecda069bc345167a0ef5bdbb7a53323d2738c79e2d016",
+      "ai_champ_mas/autonomy_data.py": "c6af7f7d6a3aced1dc291b251e2a6f2c56c386685100e72eca17e96976cf8818",
+      "ai_champ_mas/autonomy_runner.py": "7183b58ff43b53b89d84e79e1cccdb31b0eeafffa24e924dafd0ebe8a0efd42a",
+      "ai_champ_mas/autonomy_schema.py": "4841e49a445e97d79f226f22e7ac8b37644fadb2420a1bd5e93b3c3031c39928",
+      "ai_champ_mas/autonomy_v06.py": "dd72378db3c133401f7cdc1d9f458a7b3b0786eb0a7e2c2483cde6a2ad7505d7",
+      "ai_champ_mas/autonomy_v06_analysis.py": "1710960dce63e9b10f19129fb8c6d48907730f9fbe5d8d66f584d6e7e5e58d01",
+      "ai_champ_mas/autonomy_v06_runner.py": "548f20403609632afc6ab58e8a1c2090888bba5ef831c36e0d0305a643ba528c",
+      "ai_champ_mas/autonomy_v06_schema.py": "cf12ad0c2fab1ff7f3412ca1a5b5b6b3ba470c1cc3377b5a76b9a19156d36dd5",
+      "ai_champ_mas/autonomy_v07.py": "2bfa20a10a7698e7aa4366188a2f3eda0337dd719675b9598ca63d996681fbee",
+      "ai_champ_mas/autonomy_v07_analysis.py": "af393aa461bdee4c2ad90d1b3a3380b2bfefb7bf04d4f979ee51ad2266cb3836",
+      "ai_champ_mas/autonomy_v07_data.py": "ee21f15c2d62d5e44d6721547655b1d271ef71dbacdc8f9d33edba91c38595ea",
+      "ai_champ_mas/autonomy_v07_runner.py": "379c64c3d68bb1c8a6178e3dcde16e0aca0696ad883097c25e860e807435d543",
+      "ai_champ_mas/autonomy_v07_schema.py": "f75782790b62e61f64c359e775891cfd1eeb9d049a5bcd8e6a744001dc806152",
+      "ai_champ_mas/autonomy_v08.py": "3ee41759eccb3cf0e6605cdc56152a88077df9f86a718a0a0fdaebddc66e803a",
+      "ai_champ_mas/autonomy_v08_analysis.py": "47e0fab576c5386d94610762f6f609751acbb91c49539876bf9e5f99ffef276c",
+      "ai_champ_mas/autonomy_v08_runner.py": "64015cf6dbdd71270bab30351bc59a223ca03b8236cac9f9706e47032249b0fd",
+      "ai_champ_mas/autonomy_v08_schema.py": "5bed08afa374cffef540157f89dcb8f4eced218245b2cc37632337036c7650a0",
+      "ai_champ_mas/code_worker.py": "011028891d6610ac400a5b8bfbbb199b1cf27a3fc1e6d154875d52d6b8522c7b",
+      "ai_champ_mas/provider.py": "8d31433e8c0002e650aeba22e2f9f87c8bb06955890727e643e34462ce5aa265",
+      "ai_champ_mas/resume.py": "d5fa1ef9a5b0494113947c46e1844bfa7ff33e72d716d7f2601fa085b211a14f",
+      "ai_champ_mas/runner.py": "baaff5bbfc7f5d81f3d122b57d52b7b7ee19573c50675af0dd031eb59bc778ff",
+      "ai_champ_mas/sandbox.py": "2402e73fd3024253507d8ebc27b232fcfaead4759d044c2d831c11ac4f2710e4",
+      "ai_champ_mas/schema.py": "57f361168f318775f236c8d4b7913a22b0deed76b3bbf14a95828d40b4f8eddd",
+      "ai_champ_mas/tasks.py": "43f346c17d030ed716a854783c2a70b88d5ffa24bca86a044e5b4bdb24b20524",
+      "ai_champ_mas/v08_cli.py": "c48f2ef7a894c5cee5104838c548bf20a930e7e329807e5acf87a33ac5db47e0",
+      "ai_champ_mas/world.py": "d390293b0de15a45e95094d3a47960fa79bd5c459ac2fdd36f87c0a375d08ae4",
+      "prompts/agent_system.txt": "acdf95ebf879a356d2f4253af80c646f15fcc56adc61fb4027a86dc52ee18fa3",
+      "prompts/ai_tool.txt": "43464cf78790043edb4059c008adff2cbe3a3db3559eed3a9f3ad995d4475625",
+      "prompts/runtime_agent.txt": "4372243315435e544980659fa2f7c99fe4bed488d7dcf465708dcbf3d8be16f3",
+      "prompts/runtime_autonomy_v05.txt": "63b3ccdcbdd2e5c8840be55f259448203ac3991432ae910275e6a0c877a09ff4",
+      "prompts/runtime_autonomy_v06.txt": "58da8eaeb986db6d1e938ce58c42fae4ba5259087808b612bba859ca67648bca",
+      "prompts/runtime_autonomy_v07.txt": "fb05d72ba348cee5664a4f5957999ec7f91e5145ad37e21e2f81a9492ec29e70",
+      "prompts/runtime_autonomy_v08.txt": "267db6a99992aecbbb48a0cbf5665692e2377df357c7892c2e9821b6233a4152",
+      "prompts/training_v06.txt": "144c4afefeaf54a6dd34367a24034a57852143ac4662ed50e2838a762a15721c",
+      "prompts/training_v2_project.txt": "a4f62b91760bcae71a9066c70f4305e440b5351020ab00d901bf8d9c5fbc7a11",
+      "prompts/training_v2_technical.txt": "55aa2ac14e6415ce7c16c292a11a3c61c4128b0446888348c4efbe226b8b9329",
+      "research/education_course_2026-10-10.json": "8e974ec24f7aeb2c34567402b6cf4a83d16a21f9560b2f32f9380cb0af1716b5"
+    }
+  }
+}

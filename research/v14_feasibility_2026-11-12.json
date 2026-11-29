@@ -1,0 +1,168 @@
+{
+  "as_of": "2026-11-12",
+  "kind": "v14_arithmetic_feasibility",
+  "new_model_api_calls": 0,
+  "assumptions": {
+    "agents_per_org": 4,
+    "effort_per_agent": 4,
+    "direct_units_per_job": 4,
+    "tool_units_per_job": 2,
+    "horizon_post_periods": 48,
+    "scope": "Ignores learning, messaging, reference changes and decision caps; upper-bound arithmetic only."
+  },
+  "levels": {
+    "L0_reference": {
+      "jobs_per_period": 2.0,
+      "demand_units_direct": 8.0,
+      "capacity_units": 16,
+      "ratio": 0.5,
+      "all_direct": {
+        "jobs_cleared": 4.0,
+        "unmet_jobs_per_period": 0.0,
+        "backlog_after_48": 0.0,
+        "unmet_share": 0.0
+      },
+      "adopters_needed_to_clear": 0,
+      "by_adopters": {
+        "0": {
+          "jobs_cleared": 4.0,
+          "slack_units": 8.0,
+          "unmet_share": 0.0
+        },
+        "1": {
+          "jobs_cleared": 5.0,
+          "slack_units": 12.0,
+          "unmet_share": 0.0
+        },
+        "2": {
+          "jobs_cleared": 6.0,
+          "slack_units": 16.0,
+          "unmet_share": 0.0
+        },
+        "3": {
+          "jobs_cleared": 7.0,
+          "slack_units": 20.0,
+          "unmet_share": 0.0
+        },
+        "4": {
+          "jobs_cleared": 8.0,
+          "slack_units": 24.0,
+          "unmet_share": 0.0
+        }
+      }
+    },
+    "L1_typical": {
+      "jobs_per_period": 4.5,
+      "demand_units_direct": 18.0,
+      "capacity_units": 16,
+      "ratio": 1.125,
+      "all_direct": {
+        "jobs_cleared": 4.0,
+        "unmet_jobs_per_period": 0.5,
+        "backlog_after_48": 24.0,
+        "unmet_share": 0.11111111111111116
+      },
+      "adopters_needed_to_clear": 1,
+      "by_adopters": {
+        "0": {
+          "jobs_cleared": 4.0,
+          "slack_units": 0,
+          "unmet_share": 0.11111111111111116
+        },
+        "1": {
+          "jobs_cleared": 5.0,
+          "slack_units": 2.0,
+          "unmet_share": 0.0
+        },
+        "2": {
+          "jobs_cleared": 6.0,
+          "slack_units": 6.0,
+          "unmet_share": 0.0
+        },
+        "3": {
+          "jobs_cleared": 7.0,
+          "slack_units": 10.0,
+          "unmet_share": 0.0
+        },
+        "4": {
+          "jobs_cleared": 8.0,
+          "slack_units": 14.0,
+          "unmet_share": 0.0
+        }
+      }
+    },
+    "L2_high": {
+      "jobs_per_period": 6.0,
+      "demand_units_direct": 24.0,
+      "capacity_units": 16,
+      "ratio": 1.5,
+      "all_direct": {
+        "jobs_cleared": 4.0,
+        "unmet_jobs_per_period": 2.0,
+        "backlog_after_48": 96.0,
+        "unmet_share": 0.33333333333333337
+      },
+      "adopters_needed_to_clear": 2,
+      "by_adopters": {
+        "0": {
+          "jobs_cleared": 4.0,
+          "slack_units": 0,
+          "unmet_share": 0.33333333333333337
+        },
+        "1": {
+          "jobs_cleared": 5.0,
+          "slack_units": 0,
+          "unmet_share": 0.16666666666666663
+        },
+        "2": {
+          "jobs_cleared": 6.0,
+          "slack_units": 0.0,
+          "unmet_share": 0.0
+        },
+        "3": {
+          "jobs_cleared": 7.0,
+          "slack_units": 4.0,
+          "unmet_share": 0.0
+        },
+        "4": {
+          "jobs_cleared": 8.0,
+          "slack_units": 8.0,
+          "unmet_share": 0.0
+        }
+      }
+    }
+  },
+  "setup_break_even": {
+    "without_dictionary:org0": {
+      "setup_units": 4,
+      "sandbox_delay_periods": 0,
+      "jobs_to_recover_setup": 2
+    },
+    "without_dictionary:org1": {
+      "setup_units": 4,
+      "sandbox_delay_periods": 1,
+      "jobs_to_recover_setup": 2
+    },
+    "without_dictionary:org2": {
+      "setup_units": 4,
+      "sandbox_delay_periods": 2,
+      "jobs_to_recover_setup": 2
+    },
+    "with_dictionary:org0": {
+      "setup_units": 2,
+      "sandbox_delay_periods": 0,
+      "jobs_to_recover_setup": 1
+    },
+    "with_dictionary:org1": {
+      "setup_units": 2,
+      "sandbox_delay_periods": 1,
+      "jobs_to_recover_setup": 1
+    },
+    "with_dictionary:org2": {
+      "setup_units": 2,
+      "sandbox_delay_periods": 2,
+      "jobs_to_recover_setup": 1
+    }
+  },
+  "calibration": "research/v14_workload_calibration_2026-11-12.json"
+}

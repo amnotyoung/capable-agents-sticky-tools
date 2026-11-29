@@ -1,0 +1,65 @@
+{
+  "title": "v0.14 업무 과부하 수준의 근거와 모형 환산",
+  "as_of": "2026-11-12",
+  "kind": "calibration_evidence",
+  "new_model_api_calls": 0,
+  "purpose": "수요/용량 비율의 실험 수준을 공개 자료 범위 안에서 정한다. 수준은 실험 요인이며, 특정 수준이 '현실'이라고 주장하지 않는다.",
+  "zotero_check": "Zotero ai-champ-mas 콜렉션(26편)은 LLM 에이전트 사회 문헌으로, 공무원 업무량·초과근무 자료는 없다(로컬 DB 읽기 전용 확인).",
+  "sources": [
+    {
+      "id": "MPM-2025-03-23",
+      "publisher": "인사혁신처 복무과 보도자료",
+      "title": "국가공무원 업무효율 개선, 유연근무 60% 첫 돌파",
+      "date": "2025-03-23",
+      "url": "https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&mode=view&cntId=4033",
+      "figures": {"national_monthly_overtime_hours_2024": 16.7, "change_vs_2023": "-10.7% (-2.0h)", "change_vs_2016": "-47% (-14.8h)", "implied_2016": 31.5},
+      "verified": "원문 직접 확인(2026-11-12)"
+    },
+    {
+      "id": "MOIS-2018-08-08",
+      "publisher": "행정안전부 (정책브리핑)",
+      "title": "지자체 현업직 공무원 월 평균 77.6시간 초과근무",
+      "date": "2018-08-08",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148853033",
+      "figures": {"local_field_duty_monthly_overtime_hours": 77.6, "local_non_field_monthly_overtime_hours": 28.1, "local_governments": 243},
+      "survey_year_note": "기사 표현은 '지난해'로 2017년 조사로 추정(기사에 연도 명시 없음)",
+      "verified": "원문 직접 확인(2026-11-12)"
+    },
+    {
+      "id": "KOSSDA-2024",
+      "publisher": "한국행정연구원 공직생활실태조사 2024 (KOSSDA 공개 자료, 조사수행 리서치앤리서치)",
+      "date": "조사기간 2024-08-17~2024-09-30",
+      "url": "https://kossda.snu.ac.kr/handle/20.500.12236/31174",
+      "population": "중앙행정기관 48곳, 광역 17곳, 기초 226곳 일반직 공무원",
+      "item": "q1 귀하께서는 평소 업무량에 대해서 어떻게 생각하십니까?",
+      "figures": {"very_low": 0.001, "low": 0.013, "adequate": 0.40, "high": 0.439, "very_high": 0.148, "high_or_very_high": 0.587, "valid_cases": 6075},
+      "verified": "KOSSDA 변수 화면 직접 확인(Aside 브라우저, 로그인·다운로드 없음, 2026-11-12)"
+    }
+  ],
+  "conversion": {
+    "standard_monthly_hours": 173.3,
+    "standard_basis": "주 40시간 x 52주 / 12개월",
+    "ratio_definition": "(표준 근무시간 + 월평균 초과근무) / 표준 근무시간 = 필요 노력 / 정규 용량",
+    "implied_ratios": {
+      "national_2024": 1.096,
+      "national_2016": 1.182,
+      "local_non_field_2017": 1.162,
+      "local_field_duty_2017": 1.448
+    },
+    "caveats": [
+      "기록된 초과근무는 수당 한도(지방 비현업 월 67시간 등)와 기록 관행의 영향을 받으므로 실제 초과 수요의 하한일 수도, 수당 목적의 과대 기록일 수도 있다.",
+      "주관적 과부하 응답(58.7%)은 비율로 직접 환산할 수 없어 수준 선택의 보조 근거로만 쓴다.",
+      "현업직(소방·상하수도 등) 수치는 상시근무 특성이 있어 일반 행정 업무의 상한 시나리오로만 쓴다."
+    ]
+  },
+  "model_mapping": {
+    "current_v12": "기관당 정규 용량 16단위(4명 x 노력 4), 신규 업무 2건 x 직접 처리 4단위(조회 1 + 제출 3) = 8단위, 비율 0.5",
+    "tool_path_unit_cost": "준비된 타인 도구: 조회 1 + 실행 1 = 2단위(직접의 절반). 준비 비용: 실행환경 요청 1(+기관별 대기 0~2기간) + 준비 1, 참조 사전이 없으면 +2",
+    "proposed_levels": {
+      "L0_reference": {"ratio": 0.5, "jobs_per_org_period": 2, "basis": "현행 모형(대조 기준)"},
+      "L1_typical": {"ratio": 1.125, "jobs_per_org_period": 4.5, "basis": "국가공무원 2024~2016, 지방 비현업 2017 범위(1.10~1.18)"},
+      "L2_high": {"ratio": 1.5, "jobs_per_org_period": 6, "basis": "지방 현업직 2017(1.45) 수준의 상한 시나리오"}
+    },
+    "fractional_jobs": "4.5건은 기간마다 4건과 5건을 번갈아 배정"
+  }
+}

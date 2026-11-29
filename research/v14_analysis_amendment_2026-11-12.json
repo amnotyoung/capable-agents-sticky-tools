@@ -1,0 +1,53 @@
+{
+  "title": "v0.14 분석 보완: 경쟁 가설 검정 추가",
+  "as_of": "2026-11-12",
+  "kind": "prespecified_analysis_amendment",
+  "recorded_at_utc": "2026-11-12T01:24:07.932001+00:00",
+  "authorization": "User chose to add the amendment on 2026-11-12 after reviewing the issue 9 literature comment.",
+  "timing": {
+    "freeze": "research/v14_frozen_protocol_2026-11-12.json (commit b0b76a8)",
+    "smoke_block": "started 2026-11-12T00:51:26Z in the background; its log, registry results and run folder were NOT opened before this record was committed",
+    "matrix": "not run"
+  },
+  "unchanged": "동결 파일, 동결 분석 코드(scripts/analyze_v14.py), 주 검정(Page 증가 단측)과 보조 검정(L1-L0, L2-L0 Holm), 지표, 포함 규칙, 블록 수",
+  "motivation": {
+    "issue_comment": "https://github.com/amnotyoung/AI-Champ-MAS/issues/9#issuecomment-6759638109 (2026-11-10, 14편 검증 완료)",
+    "missing_axis": "업무 압박과 개선 투자",
+    "references": [
+      {
+        "cite": "Repenning & Sterman (2001), California Management Review",
+        "doi": "10.2307/41166101",
+        "prediction": "압박이 크면 당장의 처리에 몰려 개선 투자(도구 준비)를 미룬다: 감소"
+      },
+      {
+        "cite": "Nohria & Gulati (1996), Academy of Management Journal",
+        "doi": "10.2307/256998",
+        "prediction": "여유와 혁신은 역U: 중간 압박에서 정점"
+      }
+    ],
+    "gap": "동결된 주 검정은 단측 증가라 감소·역U를 '판단 불가'로만 보고한다."
+  },
+  "amendment_family": {
+    "code": "scripts/analyze_v14_amendment.py",
+    "holm_alpha": 0.05,
+    "tests": {
+      "A1": "감소 추세 L0>L1>L2, Page 역순, 정확, 단측",
+      "A2": "역U, 블록별 2*L1-L0-L2, 정확 부호 뒤집기, 양측; 기각되고 평균 대비가 양수일 때만 역U로 읽음",
+      "A3": "L2-L1, 정확 부호 뒤집기, 양측"
+    },
+    "reporting": "동결 주·보조 검정을 먼저, 보완 검정을 따로 보고한다. 보완 검정 기각 실패는 경쟁 가설 부정의 근거가 아니다."
+  },
+  "power_16_blocks": {
+    "script": "scripts/simulate_v14_amendment_power.py",
+    "table": "research/v14_amendment_power_2026-11-12.txt",
+    "decrease_scenario_A1": 0.34,
+    "inverted_u_scenario_A2": 0.34,
+    "null_any_amendment_rejection": 0.04,
+    "note": "검정력이 낮다. 감소나 역U가 있어도 놓칠 가능성이 크며, 이 보완은 '있으면 잡는' 수준이다."
+  },
+  "hashes": {
+    "scripts/analyze_v14_amendment.py": "e0fc79697e4dec5db7ab0657a9558996fa4bc5ddb91eca7c165b07fd0890ab48",
+    "scripts/simulate_v14_amendment_power.py": "e50a360b5adfff1d553512aec13d4682ce0a228b81d8e637e56bb5a61fc00255",
+    "tests/test_v14_amendment.py": "fcccb8227d301d43b51e14eba03a452d6ea68432127bb5729211892926ca7532"
+  }
+}

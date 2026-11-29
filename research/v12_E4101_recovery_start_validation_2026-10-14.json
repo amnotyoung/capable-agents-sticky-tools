@@ -1,0 +1,14 @@
+{
+  "checked_at_kst": "2026-10-14T13:53:25.705728+09:00",
+  "label": "E-seed4101",
+  "status": "resumed_and_passed_original_failure",
+  "reused_responses": 1267,
+  "new_successful_responses": 1,
+  "all_original_responses_and_requests_identical": true,
+  "source_files_unchanged": 1284,
+  "frozen_sources_and_executors_unchanged": true,
+  "failed_request_recovered_with_identical_input": true,
+  "storage_recovery": "All1284original files rehydrated from iCloud and hash matched; no replacement response generated for the saved1267.",
+  "shared_budget_usd": 400,
+  "max_recovery_sessions": 1
+}

@@ -1,0 +1,124 @@
+{
+  "as_of": "2026-10-10",
+  "document": {
+    "title": "2026년 AI·데이터 분석 전문인재 양성과정 교육생 모집 안내",
+    "filename": "1. 2026년 AI·데이터분석 전문인재 양성과정 모집 안내.hwpx",
+    "format": "HWPX",
+    "source": "user-supplied recruitment notice attributed to MOIS/NIA",
+    "sha256": "00d26f5f553c5f96fcc2429f846cf875d8391409827f173b168db548e066ac03",
+    "reading_method": "All HWPX section XML parsed, including table-cell paragraphs; curriculum, selection and assessment paragraphs inspected. Calendar dates are not used as simulated time.",
+    "public_url_independently_verified": false,
+    "scope": "Advanced specialist course with planned Black-grade linkage; not a common course for every AI Champion",
+    "selected_paragraphs": {
+      "Contents/section0.xml:p6": "※ ’26년 전문인재 양성과정은 ‘행안부 AI챔피언 블랙 등급 역량인증’ 과 연계 예정",
+      "Contents/section0.xml:p10": "※ 제출한 AI 프로젝트 계획 중 우수과제는 전문인재 양성과정의 팀과제로 운영될 수 있으며, 팀 과제는 전문 컨설턴트와 공동 수행하여 기획안을 실제 서비스(PoC)로 구현하고 이행계획까지 도출 예정",
+      "Contents/section0.xml:p11": "○ (기간 및 장소) 5개월(주1회), 서울(20명) 및 오송(20명)",
+      "Contents/section0.xml:p24": "‣ 다부처·다기능 협업을 기반으로 AI서비스· 업무자동화 절차 및 프로그램 기획·개발",
+      "Contents/section0.xml:p27": "‣ 개인/팀 프로젝트 수준, 거점 리더의 역할과 책임, 이수율 등 종합 평가실시",
+      "Contents/section0.xml:p29": "※ 기술교육은 대면 또는 비대면(줌) 방식 / 실전 프로젝트는 대면 방식으로 실시",
+      "Contents/section0.xml:p32": "○ (대상) 중앙·지자체 공무원 및 공공기관 재직자 40명(기수별 20명)",
+      "Contents/section0.xml:p70": "o (인증서) 인증심사를 통과 교육생에게 전문인재 인증서 수여 및 AI챔피언 블랙 부여(예정)",
+      "Contents/section0.xml:p72": "o (보수교육) 과정 인증자의 전문성 유지를 위한 기술교육, 리더활동 성과공유, 전문가 협력 네트워크 참여 등 상·하반기 보수 교육실시",
+      "Contents/section0.xml:p87": "‣ 평가점수 80점 이상(세부평가 기준 입과 시 안내 예정)",
+      "Contents/section0.xml:p88": "‣ 과정 이수율 100%",
+      "Contents/section0.xml:p95": "‣ 분석기술, AI데이터 분석 수행과정 코칭 등 실전 교육 ‣ 기수별 4인 1조, 5개조 운영(총 10개조)",
+      "Contents/section0.xml:p96": " 기술 강화교육(8주, 주1회(목 또는 금))     AI리터러시·프롬프트·엑셀·Python·모델링·멀티모달·웹앱·에이전트·자동화 등",
+      "Contents/section0.xml:p97": " AI데이터 분석 수행(8주, 주1회(목 또는 금)):      개인 과제 프로젝트 (4주x1회) 및 팀 프로젝트 (4주x1회)",
+      "Contents/section0.xml:p99": "‣ 총 160시간 : 집합 교육 20회(일) x 8시간",
+      "Contents/section0.xml:p105": "AI 기술 교육(8일, 주1회)",
+      "Contents/section0.xml:p107": "특별교육 1차(2일)",
+      "Contents/section0.xml:p109": "특별교육 2차(2일)",
+      "Contents/section0.xml:p111": "개인 프로젝트(4일, 주1회)",
+      "Contents/section0.xml:p113": "팀 프로젝트(4일, 주1회)",
+      "Contents/section0.xml:p182": "※ 범정부 AI공통기반 활용, AI윤리, AI데이터 거버넌스, 리더십 등 매주 특강 실시",
+      "Contents/section0.xml:p208": "※ 팀프로젝트는 전문 컨설턴트와 공동 수행하며 기관에서 실제 이행을 위한 이행계획까지 도출 예정",
+      "Contents/section0.xml:p211": "② 팀 프로젝트 : 교육생들의 수요가 높은 주제를 기반으로 AI 행정 웹·앱 서비스 데이터 분석 프로젝트 수행(4인 1조)"
+    }
+  },
+  "document_supported": {
+    "planned_places": 40,
+    "cohorts": 2,
+    "places_per_cohort": 20,
+    "locations": [
+      "Seoul",
+      "Osong"
+    ],
+    "instruction_hours": 160,
+    "instruction_days": 20,
+    "hours_per_day": 8,
+    "technical_days": 8,
+    "special_instruction_days": 4,
+    "individual_project_days": 4,
+    "team_project_days": 4,
+    "team_size": 4,
+    "groups_per_cohort": 5,
+    "selection": "technical skills, application evaluation and interview; not random nomination",
+    "completion": "evaluation score >=80 and attendance 100%; detailed evaluation criteria to be supplied at entry",
+    "assessment": "individual/team project quality, leader roles/responsibilities and attendance",
+    "certification_linkage": "AI Champion Black grade planned after passing certification review",
+    "topics": [
+      "AI literacy",
+      "prompting and research/document writing",
+      "Excel analysis and automation",
+      "Python EDA and visualization",
+      "modeling and prediction",
+      "multimodal communication",
+      "web app prototyping",
+      "coding agents and Git",
+      "agents, RAG and automation",
+      "AI ethics/data governance",
+      "leadership"
+    ],
+    "network_relevant": [
+      "multi-agency/multi-function collaboration",
+      "cohort project teams",
+      "consultant-supported team projects",
+      "weekly special lectures",
+      "expert cooperation networks in continuing education",
+      "continuing education for 2023-2025 certificate holders"
+    ]
+  },
+  "user_reported_operations": [
+    {
+      "id": "U1",
+      "reported_on": "2026-10-10",
+      "claim": "교육에 참석하면서 교육생 간 네트워킹과 교류가 이루어진다.",
+      "provenance": "direct user explanation; compatible with the documented cohort/team structure; no measured network outcomes supplied"
+    },
+    {
+      "id": "U2",
+      "reported_on": "2026-10-10",
+      "claim": "2026년 교육에 2025년 인증 챔피언들이 매주 특강을 와서 연도 간 인증자 교류가 이루어진다.",
+      "provenance": "direct user operational account",
+      "document_boundary": "The notice mentions recurring lectures and alumni continuing education, but does not identify all weekly guest lecturers as 2025-certified Champions."
+    }
+  ],
+  "source_cautions": [
+    "Recruitment plans and examples are not evidence that every scheduled activity took place.",
+    "The main schedule contains a first-cohort assessment end-date typo; the appendix lists November 2-3. The simulation does not calibrate calendar dates.",
+    "Certification criteria are multi-part; a correct AI task alone is insufficient evidence of certification."
+  ],
+  "implementation_v0_2": {
+    "population": "12 agents: 9 staff and 3 managers; no dedicated shared reviewer, consultant or universal broker",
+    "prior_cohort": "One synthetic 2025-certified employee per organization is included in the shared initial state; same model/settings as all actors.",
+    "current_cohort": "One different synthetic staff member per organization is a 2026 training candidate; real selection is not simulated.",
+    "counterfactual": "N removes the current-year focal package only; pre-existing certified staff/history are identical in N and I.",
+    "training": "Two abstract scheduled sessions with source-informed researcher-authored excerpts; not 160 hours or real course completion.",
+    "peer_network": "Contacts become available next round only to same-cohort co-attendees; actual communication/artifact exchange remains an LLM choice.",
+    "alumni_lectures": "Prior-year certified staff can offer an LLM-written lecture and optional accessible artifacts; capacity-limited and delivered only to actual attendees next round.",
+    "alumni_network": "Admitted lecturers and actual attendees gain contact opportunities, enabling later questions, reuse and onward teaching.",
+    "certification": "Current-course requests can remain pending; no new certificate awards or automatic skill bonuses.",
+    "ablations": [
+      "training_network: retain content but remove new course/alumni contact introductions",
+      "alumni_lectures: remove guest-lecture opportunities while retaining prior certified staff"
+    ],
+    "not_reproduced": [
+      "official selection tests",
+      "two actual 20-person regional cohorts",
+      "160-hour attendance",
+      "four-person team co-development",
+      "professional consultant guidance",
+      "official project scoring and certificate awards"
+    ]
+  }
+}

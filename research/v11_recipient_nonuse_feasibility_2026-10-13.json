@@ -1,0 +1,905 @@
+{
+  "api_calls": 0,
+  "kind": "post_hoc_code_and_constraint_diagnostics",
+  "exact_replay_responses": 1796,
+  "exact_final_states_match": true,
+  "selection": "All distinct matching-family jobs visible in any post-receipt decision of each of the four recipients; no success-based filtering.",
+  "important_limit": "Assays supply actual case inputs and matching references. Some inputs/references were not yet acquired by the actor. Assay passes are not observed adoption, and do not prove general quality outside these cases.",
+  "recipient_trials": [
+    {
+      "seed": 202,
+      "arm": "N",
+      "actor": "org1-s2",
+      "artifact_id": "artifact-c4dacfaae8252aaf-mentor-1",
+      "capture_state_hash": "ba953a651fb495f57211f2994b6844cea4a118422b2cae80da0b05ae0bec9f26",
+      "prepare_at_first_receipt_guard": {
+        "accepted": false,
+        "error": "request sandbox and wait until ready",
+        "effort_before": 4,
+        "effort_after": 4
+      },
+      "retrospective_compatible_job_trials": [
+        {
+          "candidate": {
+            "job_id": "job-org1-010",
+            "first_call": 1502,
+            "first_line": 3004,
+            "period": 22,
+            "phase": 0,
+            "reference_id": "ref-org1-v1",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 8,
+              "expected_items": 8,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org1-022",
+            "first_call": 1616,
+            "first_line": 3232,
+            "period": 23,
+            "phase": 0,
+            "reference_id": "ref-org1-v2",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 6,
+              "expected_items": 6,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org1-022-extra1",
+            "first_call": 1629,
+            "first_line": 3258,
+            "period": 23,
+            "phase": 1,
+            "reference_id": "ref-org1-v2",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 6,
+              "expected_items": 6,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        }
+      ],
+      "trial_totals": {
+        "unique_visible_matching_jobs": 3,
+        "correct_with_matching_reference": 3,
+        "reference_already_known_at_first_visibility": 3,
+        "source_already_inspected_at_first_visibility": 0
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-c4dacfaae8252aaf-mentor-1",
+      "capture_state_hash": "8737f4cce39da3314a5b006c459cfdf56adea455da5a3fefb1f9a6d51ff519e9",
+      "prepare_at_first_receipt_guard": {
+        "accepted": false,
+        "error": "request sandbox and wait until ready",
+        "effort_before": 4,
+        "effort_after": 4
+      },
+      "retrospective_compatible_job_trials": [
+        {
+          "candidate": {
+            "job_id": "job-org2-005",
+            "first_call": 1373,
+            "first_line": 2746,
+            "period": 20,
+            "phase": 0,
+            "reference_id": "ref-org2-v0",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 8,
+              "expected_items": 8,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-009",
+            "first_call": 1373,
+            "first_line": 2746,
+            "period": 20,
+            "phase": 0,
+            "reference_id": "ref-org2-v1",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 8,
+              "expected_items": 8,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-017-extra1",
+            "first_call": 1373,
+            "first_line": 2746,
+            "period": 20,
+            "phase": 0,
+            "reference_id": "ref-org2-v2",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 8,
+              "expected_items": 8,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-017",
+            "first_call": 1471,
+            "first_line": 2942,
+            "period": 21,
+            "phase": 0,
+            "reference_id": "ref-org2-v2",
+            "reference_known": true,
+            "already_inspected": true,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 8,
+              "expected_items": 8,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-021-extra1",
+            "first_call": 1512,
+            "first_line": 3024,
+            "period": 22,
+            "phase": 1,
+            "reference_id": "ref-org2-v2",
+            "reference_known": true,
+            "already_inspected": true,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 8,
+              "expected_items": 8,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-021",
+            "first_call": 1756,
+            "first_line": 3512,
+            "period": 25,
+            "phase": 0,
+            "reference_id": "ref-org2-v2",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 8,
+              "expected_items": 8,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-025-extra1",
+            "first_call": 1771,
+            "first_line": 3542,
+            "period": 25,
+            "phase": 1,
+            "reference_id": "ref-org2-v3",
+            "reference_known": false,
+            "already_inspected": true,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 8,
+              "expected_items": 8,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          },
+          "without_unacquired_reference": {
+            "runtime_ok": false,
+            "error": "ValueError: A local format dictionary is required",
+            "grade": {
+              "correct": false,
+              "correct_items": 0,
+              "expected_items": 8,
+              "extra_items": 0,
+              "output_shape_valid": false
+            }
+          }
+        }
+      ],
+      "trial_totals": {
+        "unique_visible_matching_jobs": 7,
+        "correct_with_matching_reference": 7,
+        "reference_already_known_at_first_visibility": 6,
+        "source_already_inspected_at_first_visibility": 3
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "actor": "org2-s0",
+      "artifact_id": "artifact-0db8c5872ac9eb6a-mentor-0",
+      "capture_state_hash": "6009d8a972ae9f50367b42af15447b7ea389019d0d87b012f09fc167921a9566",
+      "prepare_at_first_receipt_guard": {
+        "accepted": false,
+        "error": "request sandbox and wait until ready",
+        "effort_before": 4,
+        "effort_after": 4
+      },
+      "retrospective_compatible_job_trials": [
+        {
+          "candidate": {
+            "job_id": "job-org2-002",
+            "first_call": 1723,
+            "first_line": 3446,
+            "period": 25,
+            "phase": 0,
+            "reference_id": "ref-org2-v0",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 12,
+              "expected_items": 12,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-006",
+            "first_call": 1723,
+            "first_line": 3446,
+            "period": 25,
+            "phase": 0,
+            "reference_id": "ref-org2-v0",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 12,
+              "expected_items": 12,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-018-extra1",
+            "first_call": 1723,
+            "first_line": 3446,
+            "period": 25,
+            "phase": 0,
+            "reference_id": "ref-org2-v2",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 12,
+              "expected_items": 12,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        }
+      ],
+      "trial_totals": {
+        "unique_visible_matching_jobs": 3,
+        "correct_with_matching_reference": 3,
+        "reference_already_known_at_first_visibility": 3,
+        "source_already_inspected_at_first_visibility": 0
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "actor": "org2-s1",
+      "artifact_id": "artifact-0db8c5872ac9eb6a-mentor-0",
+      "capture_state_hash": "d9b5d235f5a7c3e731790432a1ff9c85691e6f96e8ae7041eea4996e7cba2369",
+      "prepare_at_first_receipt_guard": {
+        "accepted": true,
+        "error": null,
+        "effort_before": 4,
+        "effort_after": 3
+      },
+      "retrospective_compatible_job_trials": [
+        {
+          "candidate": {
+            "job_id": "job-org2-002",
+            "first_call": 1591,
+            "first_line": 3182,
+            "period": 23,
+            "phase": 0,
+            "reference_id": "ref-org2-v0",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 12,
+              "expected_items": 12,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-006",
+            "first_call": 1591,
+            "first_line": 3182,
+            "period": 23,
+            "phase": 0,
+            "reference_id": "ref-org2-v0",
+            "reference_known": true,
+            "already_inspected": true,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 12,
+              "expected_items": 12,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-022-extra1",
+            "first_call": 1608,
+            "first_line": 3216,
+            "period": 23,
+            "phase": 2,
+            "reference_id": "ref-org2-v2",
+            "reference_known": true,
+            "already_inspected": true,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 12,
+              "expected_items": 12,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        },
+        {
+          "candidate": {
+            "job_id": "job-org2-018-extra1",
+            "first_call": 1732,
+            "first_line": 3464,
+            "period": 25,
+            "phase": 0,
+            "reference_id": "ref-org2-v2",
+            "reference_known": true,
+            "already_inspected": false,
+            "claim": null
+          },
+          "with_matching_reference": {
+            "runtime_ok": true,
+            "error": null,
+            "grade": {
+              "correct": true,
+              "correct_items": 12,
+              "expected_items": 12,
+              "extra_items": 0,
+              "output_shape_valid": true
+            }
+          }
+        }
+      ],
+      "trial_totals": {
+        "unique_visible_matching_jobs": 4,
+        "correct_with_matching_reference": 4,
+        "reference_already_known_at_first_visibility": 4,
+        "source_already_inspected_at_first_visibility": 2
+      }
+    }
+  ],
+  "feasibility_witness": {
+    "kind": "scripted_state_witness_not_observed_agent_behavior",
+    "arm": "I",
+    "actor": "org2-s1",
+    "world_period": 24,
+    "phase_start": 0,
+    "capture_state_hash": "dae273b2cd5f71d8e2e887280b4771be13c4cc7d8d479ee079a9a136d55f0897",
+    "job_id": "job-org2-006",
+    "job_created": 6,
+    "job_deadline": 10,
+    "steps": [
+      {
+        "operation": "prepare_artifact",
+        "target": "artifact-0db8c5872ac9eb6a-mentor-0",
+        "project_id": null,
+        "artifact_ids": [],
+        "content": "",
+        "artifact_kind": null,
+        "scope": null,
+        "description": "",
+        "knowledge_sources": [],
+        "work_id": null,
+        "draft_operation": null,
+        "effort_units": "0"
+      },
+      {
+        "operation": "test_artifact",
+        "target": "artifact-0db8c5872ac9eb6a-mentor-0",
+        "project_id": null,
+        "artifact_ids": [],
+        "content": "job-org2-006",
+        "artifact_kind": null,
+        "scope": null,
+        "description": "",
+        "knowledge_sources": [],
+        "work_id": null,
+        "draft_operation": null,
+        "effort_units": "0"
+      },
+      {
+        "operation": "run_artifact",
+        "target": "job-org2-006",
+        "project_id": null,
+        "artifact_ids": [
+          "artifact-0db8c5872ac9eb6a-mentor-0"
+        ],
+        "content": "",
+        "artifact_kind": null,
+        "scope": null,
+        "description": "",
+        "knowledge_sources": [],
+        "work_id": null,
+        "draft_operation": null,
+        "effort_units": "0"
+      }
+    ],
+    "effort_spent": 3,
+    "effort_remaining": 1,
+    "cognitive_actions": 3,
+    "execution_slots_remaining": 2,
+    "test_passes": 2,
+    "test_cases": 2,
+    "correct": true,
+    "on_time": false,
+    "assumptions": [
+      "Other actors are held fixed during these three diagnostic actions.",
+      "Uses an already-inspected old backlog case with acquired referencev0 and a contextual test, not the current-v3 family test.",
+      "The case is overdue: this proves rule-level feasibility, not timely-service improvement or optimality.",
+      "No model is asked to choose this path; no original world state or outcome is updated."
+    ],
+    "events": [
+      {
+        "id": "e0005726",
+        "round": 24,
+        "kind": "plan",
+        "actor": "org2-s1",
+        "proposal": {
+          "project_state": {
+            "problem": "",
+            "objective": "",
+            "working_hypothesis": "",
+            "next_checkpoint": "",
+            "collaboration_needs": ""
+          },
+          "plan": [
+            {
+              "operation": "prepare_artifact",
+              "target": "artifact-0db8c5872ac9eb6a-mentor-0",
+              "project_id": null,
+              "artifact_ids": [],
+              "content": "",
+              "artifact_kind": null,
+              "scope": null,
+              "description": "",
+              "knowledge_sources": [],
+              "work_id": null,
+              "draft_operation": null,
+              "effort_units": "0"
+            }
+          ],
+          "brief_reason": "Scripted technical-feasibility check, not an LLM choice.",
+          "memory_note": "",
+          "request_followup": true,
+          "improvement_update": null,
+          "scheduled_contribution": {
+            "choice": "none",
+            "content": "",
+            "artifact_ids": []
+          }
+        },
+        "phase": 0
+      },
+      {
+        "id": "e0005727",
+        "round": 24,
+        "kind": "effort_spent",
+        "actor": "org2-s1",
+        "operation": "prepare_artifact",
+        "units": 1
+      },
+      {
+        "id": "e0005728",
+        "round": 24,
+        "kind": "artifact_prepared",
+        "actor": "org2-s1",
+        "artifact_id": "artifact-0db8c5872ac9eb6a-mentor-0"
+      },
+      {
+        "id": "e0005729",
+        "round": 24,
+        "kind": "action_result",
+        "actor": "org2-s1",
+        "operation": "prepare_artifact",
+        "accepted": true,
+        "target": "artifact-0db8c5872ac9eb6a-mentor-0",
+        "phase": 0
+      },
+      {
+        "id": "e0005730",
+        "round": 24,
+        "kind": "plan",
+        "actor": "org2-s1",
+        "proposal": {
+          "project_state": {
+            "problem": "",
+            "objective": "",
+            "working_hypothesis": "",
+            "next_checkpoint": "",
+            "collaboration_needs": ""
+          },
+          "plan": [
+            {
+              "operation": "test_artifact",
+              "target": "artifact-0db8c5872ac9eb6a-mentor-0",
+              "project_id": null,
+              "artifact_ids": [],
+              "content": "job-org2-006",
+              "artifact_kind": null,
+              "scope": null,
+              "description": "",
+              "knowledge_sources": [],
+              "work_id": null,
+              "draft_operation": null,
+              "effort_units": "0"
+            }
+          ],
+          "brief_reason": "Scripted technical-feasibility check, not an LLM choice.",
+          "memory_note": "",
+          "request_followup": true,
+          "improvement_update": null,
+          "scheduled_contribution": {
+            "choice": "none",
+            "content": "",
+            "artifact_ids": []
+          }
+        },
+        "phase": 1
+      },
+      {
+        "id": "e0005731",
+        "round": 24,
+        "kind": "effort_spent",
+        "actor": "org2-s1",
+        "operation": "test_artifact",
+        "units": 1
+      },
+      {
+        "id": "e0005732",
+        "round": 24,
+        "kind": "artifact_tested",
+        "actor": "org2-s1",
+        "artifact_id": "artifact-0db8c5872ac9eb6a-mentor-0",
+        "results": [
+          {
+            "family": "version_lookup",
+            "passed": true,
+            "error": null,
+            "reference_id": "ref-org2-v0",
+            "reference_required": true,
+            "reference_available": true
+          },
+          {
+            "family": "version_lookup",
+            "passed": true,
+            "error": null,
+            "reference_id": "ref-org2-v0",
+            "reference_required": true,
+            "reference_available": true
+          }
+        ],
+        "source_case": "job-org2-006"
+      },
+      {
+        "id": "e0005733",
+        "round": 24,
+        "kind": "test_scope_recorded",
+        "actor": "org2-s1",
+        "artifact_id": "artifact-0db8c5872ac9eb6a-mentor-0",
+        "scope": {
+          "period": 24,
+          "actor": "org2-s1",
+          "passed": 2,
+          "total": 2,
+          "families": [
+            "version_lookup"
+          ],
+          "organization": "org2",
+          "source_case": "job-org2-006",
+          "by_family": {
+            "version_lookup": {
+              "passed": 2,
+              "cases": 2
+            }
+          },
+          "reference_readiness": [
+            {
+              "family": "version_lookup",
+              "reference_id": "ref-org2-v0",
+              "reference_required": true,
+              "reference_available": true
+            },
+            {
+              "family": "version_lookup",
+              "reference_id": "ref-org2-v0",
+              "reference_required": true,
+              "reference_available": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "e0005734",
+        "round": 24,
+        "kind": "action_result",
+        "actor": "org2-s1",
+        "operation": "test_artifact",
+        "accepted": true,
+        "target": "artifact-0db8c5872ac9eb6a-mentor-0",
+        "phase": 1
+      },
+      {
+        "id": "e0005735",
+        "round": 24,
+        "kind": "plan",
+        "actor": "org2-s1",
+        "proposal": {
+          "project_state": {
+            "problem": "",
+            "objective": "",
+            "working_hypothesis": "",
+            "next_checkpoint": "",
+            "collaboration_needs": ""
+          },
+          "plan": [
+            {
+              "operation": "run_artifact",
+              "target": "job-org2-006",
+              "project_id": null,
+              "artifact_ids": [
+                "artifact-0db8c5872ac9eb6a-mentor-0"
+              ],
+              "content": "",
+              "artifact_kind": null,
+              "scope": null,
+              "description": "",
+              "knowledge_sources": [],
+              "work_id": null,
+              "draft_operation": null,
+              "effort_units": "0"
+            }
+          ],
+          "brief_reason": "Scripted technical-feasibility check, not an LLM choice.",
+          "memory_note": "",
+          "request_followup": false,
+          "improvement_update": null,
+          "scheduled_contribution": {
+            "choice": "none",
+            "content": "",
+            "artifact_ids": []
+          }
+        },
+        "phase": 2
+      },
+      {
+        "id": "e0005736",
+        "round": 24,
+        "kind": "effort_spent",
+        "actor": "org2-s1",
+        "operation": "run_artifact",
+        "units": 1
+      },
+      {
+        "id": "e0005737",
+        "round": 24,
+        "kind": "code_execution",
+        "actor": "org2-s1",
+        "artifact_id": "artifact-0db8c5872ac9eb6a-mentor-0",
+        "job_id": "job-org2-006",
+        "result": {
+          "ok": true,
+          "value": {
+            "answers": {
+              "Q0": "88",
+              "Q1": "not_found",
+              "Q2": "not_found",
+              "Q3": "14",
+              "Q4": "60",
+              "Q5": "56",
+              "Q6": "not_found",
+              "Q7": "56",
+              "Q8": "34",
+              "Q9": "32",
+              "Q10": "34",
+              "Q11": "32"
+            }
+          },
+          "executed": [
+            "artifact-0db8c5872ac9eb6a-mentor-0"
+          ]
+        }
+      },
+      {
+        "id": "e0005738",
+        "round": 24,
+        "kind": "service_result",
+        "actor": "org2-s1",
+        "job_id": "job-org2-006",
+        "service_org": "org2",
+        "kind_of_service": "version_lookup",
+        "method": "run_artifact",
+        "correct": true,
+        "output": {
+          "answers": {
+            "Q0": "88",
+            "Q1": "not_found",
+            "Q2": "not_found",
+            "Q3": "14",
+            "Q4": "60",
+            "Q5": "56",
+            "Q6": "not_found",
+            "Q7": "56",
+            "Q8": "34",
+            "Q9": "32",
+            "Q10": "34",
+            "Q11": "32"
+          }
+        },
+        "executed_artifacts": [
+          "artifact-0db8c5872ac9eb6a-mentor-0"
+        ],
+        "contributors": [
+          "mentor-0"
+        ],
+        "on_time": false,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true
+      },
+      {
+        "id": "e0005739",
+        "round": 24,
+        "kind": "action_result",
+        "actor": "org2-s1",
+        "operation": "run_artifact",
+        "accepted": true,
+        "target": "job-org2-006",
+        "phase": 2
+      }
+    ]
+  },
+  "original_sources_unchanged": true
+}

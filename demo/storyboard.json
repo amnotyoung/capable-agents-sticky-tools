@@ -1,0 +1,32 @@
+{
+  "title": "한 사람의 AI 활용, 조직의 변화가 될까?",
+  "duration_seconds": 60,
+  "format": "1920x1080, 30 fps, H.264/AAC",
+  "status": "scripted_concept_demo_not_simulation_output",
+  "disclosure": "연출된 가상 시나리오 · 실제 실험 결과 아님",
+  "scope": "arXiv v0.3: 무개입과 행안부 프로그램 기반 개입의 비교. 정책 제언·실제 설문은 제외.",
+  "scenes": [
+    {"start": 0, "end": 6, "name": "연구 질문"},
+    {"start": 6, "end": 14, "name": "가상 공공조직 사회"},
+    {"start": 14, "end": 24, "name": "제도적 개입"},
+    {"start": 24, "end": 40, "name": "무개입과 개입 비교"},
+    {"start": 40, "end": 52, "name": "기관 내부의 동료 확산"},
+    {"start": 52, "end": 60, "name": "관찰할 집단적 변화"}
+  ],
+  "narration": [
+    {"start": 0.7, "end": 5.7, "text": "한 사람의 에이아이 활용은 조직 전체의 변화로 이어질까요?"},
+    {"start": 6.6, "end": 13.3, "text": "서로 다른 공공기관의 에이전트들이 일하고, 도구와 경험을 나눕니다."},
+    {"start": 14.5, "end": 23.2, "text": "챔피언 교육과 인증, 해커톤과 네트워크, 실험실과 공공 깃랩을 투입합니다."},
+    {"start": 24.6, "end": 31.6, "text": "같은 초기 사회에서 무개입과 개입의 활용 양상을 비교합니다."},
+    {"start": 32.3, "end": 39.4, "text": "연결이 넓어질 수도, 챔피언에게 요청이 몰릴 수도 있습니다."},
+    {"start": 40.6, "end": 51.2, "text": "도움을 받은 동료가 혼자 활용하고, 또 다른 동료에게 전파하는지 관찰합니다."},
+    {"start": 52.6, "end": 59.5, "text": "무엇이 확산을 만들고, 무엇이 의존을 만들까요? 이 영상은 실제 결과가 아닌 연구 구상 데모입니다."}
+  ],
+  "visual_rules": [
+    "All layouts, trajectories and apparent activity differences are scripted illustrative animation.",
+    "No empirical percentages, measured effects or synthetic results are presented.",
+    "Both conditions allow spontaneous learning and sharing.",
+    "Show peer independence and onward teaching, alongside possible dependence and support overload.",
+    "Use no official government seal or suggestion of government endorsement."
+  ]
+}

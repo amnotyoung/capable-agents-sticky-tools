@@ -1,0 +1,289 @@
+{
+  "title": "LLM-MAS 선행연구 확장 검토: 제도 개입, 사회학습, 조직 동학과 검증",
+  "checked_on": "2026-10-13",
+  "request": "선행 연구를 2개만 참고하는 건 편협하다. 선행 연구 자체를 더 찾아봐.",
+  "review_type": "Targeted scoping expansion, not a systematic review or an exhaustive novelty search.",
+  "existing_registers": [
+    "research/literature_map_2026-10-09.json",
+    "research/autonomy_comparison_2026-10-10.json",
+    "paper/research_protocol.tex"
+  ],
+  "new_core_count": 10,
+  "method": {
+    "selection": "기존 문헌 지도와 프로토콜에 없고 제도 개입·자발적 학습·조직 업무·정보 비대칭·성과 검증 중 적어도 하나에 직접 관련된 연구를 우선했다. 긍정적 창발 사례와 실패·타당성 비판을 함께 포함했다.",
+    "sources": "arXiv full-text and abstract pages; ACL Anthology and AAAI publisher records. Search results were used for discovery; design claims were checked against primary sources.",
+    "queries": [
+      "LLM agent society institutional interventions organizational design social simulation empirical validation arxiv 2025 2026",
+      "large language model agent based simulation technology adoption innovation knowledge diffusion institutions paper",
+      "LLM social simulation benchmark validation real human behavior generative agents 1000 people",
+      "site.arxiv.org LLM agents institutional interventions governance organization simulation ProSim",
+      "site.arxiv.org LLM agents social learning tool diffusion innovation society organizations",
+      "site.arxiv.org Concordia generative agent based modelling social simulation SOTOPIA benchmark",
+      "LLM agents social learning knowledge transmission tool sharing innovation diffusion",
+      "LLM multi agent organizations organizational structure workload collaboration simulation",
+      "LLM social simulation validation bias multi agent emergent collective behavior benchmark",
+      "Social Learning Language Models agents knowledge",
+      "LLM innovation diffusion",
+      "LLM organizational learning simulation"
+    ],
+    "coverage_limit": "각 논문의 read_sections만 읽었다. 전체 부록·코드 재현은 수행하지 않았다. 학회 기록과 preprint가 함께 있는 경우 세부 수치는 검토한 버전에 한정한다."
+  },
+  "papers": [
+    {
+      "id": "recursive_social_improvement_2026",
+      "title": "From Solo to Social Learning: Characterizing Recursive Social Improvement in LLMs",
+      "authors": "Kunal Jha, Max Kleiman-Weiner, Natasha Jaques",
+      "year": 2026,
+      "category": "자율적 사회학습·재사용 비용",
+      "url": "https://arxiv.org/abs/2609.38516v1",
+      "fulltext": "https://arxiv.org/html/2609.38516v1",
+      "status": "arXiv preprint",
+      "read_sections": [
+        "§3",
+        "§4–5 relevant result passages",
+        "Appendix E and G selected passages"
+      ],
+      "design": "각 에이전트가 자신의 보상을 추구하며 기술 수정·동료 관찰·학습 생략과 실행을 선택한다. 학습과 실행이 하나의 토큰 예산을 사용하며 독립 학습과 동등 비용으로 비교한다.",
+      "finding": "실험한 자율 LLM 사회학습 조건에서 동등 계산량의 독립 학습을 넘는 우위는 나타나지 않았다. 일부 비용 절감과 성능 개선 시점은 다르며, 관찰 시점을 배정한 별도 실험에서는 모델별 결과가 달랐다.",
+      "relation_to_v09": "선택적 재사용과 개인 처리 경로 유지에 직접 대응한다. v0.9의 가상 노력 비용과 이 논문의 실제 토큰 비용은 서로 다른 자원이며, 우리 N군도 공유 가능하므로 대조군 의미가 다르다.",
+      "limit": "테스트한 모델·과제의 결과다. 인간 공무원의 협업 실패 또는 모든 LLM의 사회학습 불가능으로 일반화하지 않는다.",
+      "priority": 1
+    },
+    {
+      "id": "prosim_2025",
+      "title": "Simulating Prosocial Behavior and Social Contagion in LLM Agents under Institutional Interventions",
+      "authors": "Yujia Zhou, Hexi Wang, Qingyao Ai, Zhen Wu, Yiqun Liu",
+      "year": 2025,
+      "category": "제도 개입·네트워크 확산",
+      "url": "https://arxiv.org/abs/2505.15857v1",
+      "fulltext": "https://arxiv.org/html/2505.15857v1",
+      "status": "2025 preprint; same-author ProSim publisher record also verified",
+      "publisher_title": "Investigating Prosocial Behavior Theory in LLM Agents Under Policy-Induced Inequities",
+      "publisher_url": "https://ojs.aaai.org/index.php/AAAI/article/view/37209",
+      "read_sections": [
+        "§2.1–2.4",
+        "§5.1–5.3",
+        "publisher abstract"
+      ],
+      "design": "인구·심리 특성을 프롬프트로 부여하고 정책의 보상·부담 비대칭을 조작한다. 네트워크 실험은 104명, 30회, 초기 20% 노출, 매회 10% 연결 활성화이며 이웃 행동을 관찰한다.",
+      "finding": "정책 불공정에 노출된 집단에서 친사회적 의향 하락과 네트워크 전파를 보고한다.",
+      "relation_to_v09": "프로그램 직접 참여자와 비참여 동료의 변화를 분리할 직접적인 선례다. 다만 주요 측정은 7점 의향 응답이고, 우리 측정은 실제 제출·실행·정답·재사용이다.",
+      "limit": "상호작용 연결의 활성화는 연구자가 정한다. 자유롭게 교류망이 생성된 결과나 실행 성과와 동일시하지 않는다. 상세 수치는 읽은 preprint 버전에 한정한다.",
+      "priority": 1
+    },
+    {
+      "id": "taskweave_2026",
+      "title": "Can LLM Agents Sustain Long-Horizon Organizational Dynamics?",
+      "authors": "Xuancheng Zhu et al.",
+      "year": 2026,
+      "category": "조직·지속 기억·업무 의존성",
+      "url": "https://arxiv.org/abs/2606.01199v1",
+      "fulltext": "https://arxiv.org/html/2606.01199v1",
+      "status": "arXiv preprint",
+      "read_sections": [
+        "§3",
+        "§4.1",
+        "evaluation passages and appendix evaluation table"
+      ],
+      "design": "15명·3계층·3부서 SaaS 조직에서 연→분기→월→주 계획을 연결한다. 역할과 위임망을 정하고 계획 상태와 산출물·의존관계 기록을 분리해 후속 업무에 사용한다.",
+      "finding": "장기 조직 일관성과 산출물 근거 연결을 평가하며 LLM 평가와 일부 전문가 검토를 사용한다.",
+      "relation_to_v09": "12명이라는 숫자만으로 조직 동학 부재를 설명하기 어렵게 하는 비교 대상이다. 우리에게는 지속 목표·업무 간 의존성·검색 가능한 기억의 설계가 중요하며, 이 논문의 강한 위계적 위임을 그대로 도입하면 자율성 질문이 달라진다.",
+      "limit": "모사한 1년은 실제 기업의 1년 관측이 아니다. 조직 일관성 평가가 인간 조직의 행동적 타당성을 자동 입증하지 않는다.",
+      "priority": 1
+    },
+    {
+      "id": "agentsociety_2025",
+      "title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+      "authors": "Jinghua Piao et al.",
+      "year": 2025,
+      "category": "환경 개입·사회 시뮬레이션",
+      "url": "https://arxiv.org/abs/2502.08691v1",
+      "fulltext": "https://arxiv.org/html/2502.08691v1",
+      "status": "arXiv version reviewed",
+      "read_sections": [
+        "abstract and overview",
+        "§7.4"
+      ],
+      "design": "대규모 사회 환경에서 분극화·메시지 전파·기본소득·재난을 실험한다. 기본소득 사례는 인구구성에 근거한 사회 두 개를 구성해 정책 유무와 경제·사회 지표를 비교한다.",
+      "finding": "특정 현실 실험과 시뮬레이션 패턴의 정합성을 보고한다.",
+      "relation_to_v09": "같은 사회에 제도를 추가해 변화를 관찰하는 연구 구상에는 선례가 있다. 우리의 차이는 공공조직 내부의 업무·AI 활용·산출물 재사용 경로다.",
+      "limit": "보고된 특정 패턴 정합성은 새로운 정책과 한국 공공부문의 예측 정확도 검증이 아니다. 네 사례 모두의 세부 실험을 이번에 재검토하지 않았다.",
+      "priority": 1
+    },
+    {
+      "id": "policysim_2026",
+      "title": "PolicySim: An LLM-Based Agent Social Simulation Sandbox for Proactive Policy Optimization",
+      "authors": "Renhong Huang et al.",
+      "year": 2026,
+      "category": "경험자료 접지·적응적 개입",
+      "url": "https://arxiv.org/abs/2603.19649v1",
+      "fulltext": "https://arxiv.org/html/2603.19649v1",
+      "status": "arXiv version reviewed; venue claim omitted",
+      "read_sections": [
+        "agent training passages",
+        "§4.1",
+        "§4.2–4.3 selected passages"
+      ],
+      "design": "X·Weibo 활동자료로 에이전트를 SFT/DPO하고, 맥락적 밴딧으로 노출·추천 개입을 조정한다. 미시 행동 정합성과 거시 동학을 구분해 평가한다.",
+      "finding": "데이터에 맞춘 에이전트와 적응적 개입의 성능을 평가한다.",
+      "relation_to_v09": "실태조사 비율을 초기 프로필로 넣는 것과 실제 행동자료로 모형을 학습·검증하는 것의 차이를 드러낸다. 우리의 고정된 N/I 프로그램 비교는 정책 최적화 연구와 다르다.",
+      "limit": "소셜미디어 행동자료의 타당성을 공무원 업무행동으로 이전할 수 없다. 이 방법을 참고한다고 현재 LLM-only 실험을 재학습 방식으로 바꿀 필요는 없다.",
+      "priority": 2
+    },
+    {
+      "id": "social_learning_2023",
+      "title": "Social Learning: Towards Collaborative Learning with Large Language Models",
+      "authors": "Amirkeivan Mohtashami et al.",
+      "year": 2023,
+      "version_year": 2024,
+      "category": "교육·언어를 통한 지식 전달",
+      "url": "https://arxiv.org/abs/2312.11441v2",
+      "fulltext": "https://arxiv.org/html/2312.11441",
+      "status": "v2 dated 2024-02-08 reviewed",
+      "read_sections": [
+        "§1",
+        "§2",
+        "§3.2"
+      ],
+      "design": "각 교사가 가진 비공개 예제를 직접 넘기지 않고 지시문·합성 예제를 생성해 학생에게 전달한다. 학생 프롬프트로 합치며 모델 가중치는 갱신하지 않는다.",
+      "finding": "여러 과제에서 언어를 통한 지식 전달과 원자료 암기 정도를 평가한다.",
+      "relation_to_v09": "교육·선배 특강이 전달하는 구체적인 정보와 후속 성과를 연결할 근거다. 전달받았다는 기록만으로 학습 성공이라고 정의해서는 안 된다.",
+      "limit": "교사·학생 역할과 전달 절차가 설계되어 있다. 자발적으로 생긴 교육·네트워킹 효과를 검증한 연구는 아니다.",
+      "priority": 2
+    },
+    {
+      "id": "organized_teams_2024",
+      "title": "Embodied LLM Agents Learn to Cooperate in Organized Teams",
+      "authors": "Xudong Guo et al.",
+      "year": 2024,
+      "category": "조직 구조·의사소통 비용",
+      "url": "https://arxiv.org/abs/2403.12482v2",
+      "fulltext": "https://arxiv.org/html/2403.12482",
+      "status": "arXiv v2 reviewed",
+      "read_sections": [
+        "§3.3",
+        "§4 relevant passages",
+        "Appendix C.2"
+      ],
+      "design": "VirtualHome-Social 가사 과제에서 리더십·의사소통 구조를 프롬프트로 바꾸고 조직 프롬프트를 비판·수정한다. 3·5·7·9명 확장 실험도 제시한다.",
+      "finding": "리더십과 소통 구조가 효율에 영향을 주며, 인원 증가가 항상 과제 완료를 빠르게 하지는 않는다.",
+      "relation_to_v09": "동료 대화와 업무 조정의 비용을 별도로 봐야 한다. 챔피언의 교육 이력과 공식 관리자 권한을 같은 처치로 취급하지 않는 데 유용하다.",
+      "limit": "가사 공동 과제와 설계된 조직 역할의 실험이다. 자발적 도구 확산이나 공공 AX의 직접 선례는 아니다.",
+      "priority": 2
+    },
+    {
+      "id": "concordia_2023",
+      "title": "Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia",
+      "authors": "Alexander Sasha Vezhnevets et al.",
+      "year": 2023,
+      "category": "생성형 ABM·환경과 행동 분리",
+      "url": "https://arxiv.org/abs/2312.03664",
+      "fulltext": "https://arxiv.org/html/2312.03664",
+      "status": "arXiv full-text page accessed 2026-10-13",
+      "read_sections": [
+        "abstract",
+        "§2 overview and grounding responsibilities",
+        "agent/environment architecture passages"
+      ],
+      "design": "에이전트의 기억과 관찰을 행동에 연결하고 Game Master가 환경 상태·관찰·행동의 결과·충돌을 관리한다. 구성에 따라 디지털 도구와 API에도 연결한다.",
+      "relation_to_v09": "LLM 기반 ABM을 MAS로 구현한다는 위치를 뒷받침한다. 우리 환경은 정의된 실행 규칙·코드·정답 검사로 핵심 결과를 결정하고 자유서술만으로 업무 완료를 인정하지 않는다.",
+      "limit": "Concordia 전체를 순수 서사·무검증 환경이라고 단순화하면 안 된다. 구체적 grounding은 실험별 구성이다.",
+      "priority": 2
+    },
+    {
+      "id": "misleading_simulation_2024",
+      "title": "Is this the real life? Is this just fantasy? The Misleading Success of Simulating Social Interactions With LLMs",
+      "authors": "Xuhui Zhou et al.",
+      "year": 2024,
+      "category": "정보 비대칭·타당성",
+      "url": "https://aclanthology.org/2024.emnlp-main.1208/",
+      "fulltext": "https://arxiv.org/html/2403.05020",
+      "status": "EMNLP 2024",
+      "read_sections": [
+        "publisher abstract",
+        "§3.1",
+        "Script/Agents comparison passages"
+      ],
+      "design": "Sotopia의 사회적 상호작용을 한 전지적 모델이 대본으로 생성하는 방식과, 사적 목표·정보가 분리된 에이전트 방식으로 비교한다.",
+      "finding": "전지적 설정에서의 더 좋은 사회적 목표 달성과 자연스러운 대화가 실제 정보 비대칭 하의 능력을 과장할 수 있음을 보인다.",
+      "relation_to_v09": "기관별 접근권한·개인 기억·미공유 자료를 분리하는 근거다. 보기 좋은 대화와 사회 동학의 타당성을 구분해야 한다.",
+      "limit": "정보를 더 제한하기만 하면 모형이 현실적이라는 뜻은 아니다. 필요한 정보 접근 경로의 현실성도 검토해야 한다.",
+      "priority": 1
+    },
+    {
+      "id": "multiagentbench_2025",
+      "title": "MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents",
+      "year": 2025,
+      "category": "협업 과정·성과 측정",
+      "url": "https://aclanthology.org/2025.acl-long.421/",
+      "fulltext": "https://arxiv.org/html/2503.01935v1",
+      "status": "ACL 2025; method read in preprint v1",
+      "read_sections": [
+        "publisher abstract",
+        "§3.1",
+        "Appendix A.10–A.12"
+      ],
+      "design": "여러 협력·경쟁 과제에서 별·사슬·나무·그래프 등의 조정 구조를 비교하고, 최종 완료뿐 아니라 중간 단계와 협업 과정을 평가한다.",
+      "relation_to_v09": "메시지 수를 협업 성과로 동일시하지 않고 자료 전달→수용→실행→반복 사용을 구분할 측정 참고다.",
+      "limit": "조정 구조와 과제가 주어진 성능 벤치마크다. 모든 중간 단계가 독립 실행 검증되는 것은 아니며, 인간 조직 모사 검증과는 다르다.",
+      "priority": 2
+    }
+  ],
+  "additional_screened_candidates": [
+    {
+      "title": "OrgAgent: Organize Your Multi-Agent System like a Company",
+      "url": "https://arxiv.org/abs/2604.01020",
+      "extent": "search abstract only",
+      "reason": "기업형 다중 에이전트 추론 최적화; 조직 사회 시뮬레이션과 구분 필요"
+    },
+    {
+      "title": "Toward an Organizational Science of Multi-Agent LLM Systems: Decoupling Who, How, and Which Algorithm",
+      "url": "https://arxiv.org/abs/2607.25446",
+      "extent": "search abstract only",
+      "reason": "조직·조정·결합 알고리즘 분리"
+    },
+    {
+      "title": "MindForge: Empowering Embodied Agents with Theory of Mind for Lifelong Collaborative Learning",
+      "url": "https://arxiv.org/abs/2411.12977",
+      "extent": "search abstract only",
+      "reason": "관점 추론·기억·공동 학습; 상세 실험 미검토"
+    },
+    {
+      "title": "Dialogic Social Learning for Artificial Agents: Enhancing LLM Ontology Acquisition through Mixed-Initiative Educational Interactions",
+      "url": "https://arxiv.org/abs/2507.21065",
+      "extent": "search abstract only",
+      "reason": "교육 대화와 학습자 질문; 상세 실험 미검토"
+    },
+    {
+      "title": "An Empirical Study of Collective Behaviors and Social Dynamics in Large Language Model Agents",
+      "url": "https://aclanthology.org/2026.eacl-long.344/",
+      "extent": "publisher search abstract only",
+      "reason": "Chirper의 장기간 집단 행동 관측; 실험적 정책 효과와 구분"
+    },
+    {
+      "title": "Language and Experience: A Computational Model of Social Learning in Complex Tasks",
+      "url": "https://openreview.net/pdf?id=UxDu3RFuDV",
+      "extent": "primary PDF search excerpt only",
+      "reason": "언어 조언과 경험을 결합하는 구조화된 추론; LLM-only 설계와의 차이 미검토"
+    }
+  ],
+  "synthesis": [
+    "비교 축을 개방적 기술사회 두 편에서 제도 개입, 사회학습, 조직 업무, 실증 접지, 측정 타당성으로 확대한다.",
+    "제도를 도입한 LLM 사회의 행동 변화라는 구상 자체는 새롭다고 주장하지 않는다. 공공조직 반복 업무에서 프로그램 자원·접촉·정보가 실제 도구 채택과 재사용으로 이어지는 과정의 결합을 기여 후보로 검토한다.",
+    "협업·공유를 허용하면 자동으로 효율이 개선된다는 가정은 선행연구도 지지하지 않는다. 비용, 학습과 실행의 경쟁, 기술 성숙도, 관찰 시점, 모델별 차이를 분리한다.",
+    "12명 규모만으로 동학 부재의 원인을 확정할 수 없다. 작은 집단의 조직 연구도 있으나 그들은 강한 위임·과제 의존성을 설계했다. 우리에게 그 구조를 그대로 강제하라는 결론은 아니다.",
+    "인구·교육 이력의 분포 접지와 인간 행동의 검증을 구분한다. v0.9 초기 진단의 높은 잠재 능력을 숨기지 않는다.",
+    "과정 지표는 사회적 접촉, 전달 내용, 수신, 실제 사용, 검증된 산출물, 지속 사용을 구분하되 동시 관측만으로 인과 매개를 확정하지 않는다."
+  ],
+  "scope": "Literature review only. No runtime, frozen protocol, prompts, simulation results, manuscript or Zotero entries changed.",
+  "next_comparison_axes": [
+    "purpose and unit of analysis",
+    "what agents choose",
+    "what researchers predetermine",
+    "institutional intervention vs coordination algorithm",
+    "knowledge asymmetry and memory",
+    "cost and task interdependence",
+    "individual and collective validation",
+    "control arm and replication unit"
+  ]
+}

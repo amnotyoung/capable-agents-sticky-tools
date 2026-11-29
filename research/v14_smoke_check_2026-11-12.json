@@ -1,0 +1,80 @@
+{
+  "as_of": "2026-11-12",
+  "kind": "v14_smoke_check",
+  "excluded_from_analysis": true,
+  "authorization": "User asked to run the smoke block on battery (2026-11-12); wrapper scripts/run_v14_smoke_on_battery.py reuses the frozen runner and records the override.",
+  "freeze": "research/v14_frozen_protocol_2026-11-12.json",
+  "amendment_committed_before_reading": "782f4c7 (2026-11-12T01:24:12Z); smoke ended 01:29:48Z and was opened after the commit",
+  "seed": 4300,
+  "post_rounds": 8,
+  "directory": "runs/autonomy-v14-smoke-seed4300",
+  "registry": "runs/v14_smoke_registry.json",
+  "status": "completed_and_replayed",
+  "api_attempts": 915,
+  "conservative_usd": 1.331277,
+  "wall_clock_minutes": 38.4,
+  "power": "battery 98% at start, caffeinate -i",
+  "mechanics": {
+    "demand_text_seen_in_model_inputs": {
+      "L0": "Two new requests",
+      "L1": "About 4.5 new requests",
+      "L2": "Six new requests"
+    },
+    "open_jobs_end": {
+      "L0": 9,
+      "L1": 65,
+      "L2": 109
+    }
+  },
+  "behaviour_descriptive_only": {
+    "correct_results": {
+      "L0": 52,
+      "L1": 56,
+      "L2": 48
+    },
+    "accepted_submit": {
+      "L0": 50,
+      "L1": 60,
+      "L2": 52
+    },
+    "focal_request_sandbox": {
+      "L0": 0,
+      "L1": 0,
+      "L2": 1
+    },
+    "python_artifacts_created": {
+      "L0": 0,
+      "L1": 0,
+      "L2": "1 (mentor-1, post 7)"
+    },
+    "decision_stops": {
+      "L0": {
+        "declined_followup": 57,
+        "effort_exhausted": 17,
+        "wait": 6,
+        "decision_cap": 16
+      },
+      "L1": {
+        "declined_followup": 48,
+        "effort_exhausted": 29,
+        "wait": 3,
+        "decision_cap": 16
+      },
+      "L2": {
+        "declined_followup": 67,
+        "effort_exhausted": 13,
+        "wait": 11,
+        "decision_cap": 5
+      }
+    },
+    "note": "8기간 점검의 기술 통계다. L2에서 노력이 남은 채 멈춤과 대기가 많았던 점은 관측일 뿐 효과 판단 근거가 아니며 분석에 쓰지 않는다."
+  },
+  "projection": {
+    "usd_per_society_period": 0.0512,
+    "matrix_society_periods": 2336,
+    "linear_usd": 120,
+    "caveat": "초기 8기간 단가. 후반은 맥락이 길어 더 비쌀 수 있다(동결 추정 115~175, 상한 250).",
+    "duration": "단일 블록 26 사회-기간에 38분. 본 실행 블록당 146 사회-기간, 8블록 병렬 2회차로 대략 7~10시간"
+  },
+  "changes_after_smoke": "없음. 표본 수, 지표, 검정, 코드 변경 없음."
+}

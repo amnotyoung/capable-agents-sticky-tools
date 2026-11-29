@@ -1,0 +1,164 @@
+{
+  "as_of": "2026-10-10",
+  "question": "How much autonomy do recent arXiv agent-society studies give agents, and which constraints remain designed?",
+  "review_type": "targeted comparison of six relevant papers; not a systematic review or a field-wide frequency estimate",
+  "papers": [
+    {
+      "id": "swarmworld",
+      "url": "https://arxiv.org/abs/2608.26081v1",
+      "year": 2026,
+      "local_pdf": "/Users/nomadresearch/Zotero/storage/B2C2AYQI/Pal 등 - 2026 - SwarmWorld Stigmergic technological evolution in societies of language-model agents.pdf",
+      "read_sections": [
+        "2.2",
+        "4.1-4.3",
+        "S2.1",
+        "S2.3-S2.6",
+        "discussion"
+      ],
+      "agent_choices": [
+        "self-authored research state: goals, hypotheses, checkpoints and collaboration needs",
+        "material recipes, artifact designs and controller programs",
+        "communication, reuse, forking and local strategy"
+      ],
+      "fixed_scaffold": [
+        "broad environmental-resilience mission",
+        "physical/resource rules and action/material schemas",
+        "local observations and bounded memory",
+        "at most 12 planned actions per model decision",
+        "1-64 straight-line instructions over 16 registers; no loops/imports/network/files"
+      ],
+      "emergence_claim": "roles and technological portfolios develop without assigned explorer/builder/maintainer roles or a predefined catalog of finished technologies",
+      "evaluation": "independent deterministic consequences; agent-free held-out disturbances; matched world-seed comparisons",
+      "lesson": "restrict execution primitives and resources while permitting long-lived self-directed projects and combinatorial invention"
+    },
+    {
+      "id": "society_of_researchers",
+      "url": "https://arxiv.org/abs/2610.10468v1",
+      "year": 2026,
+      "local_pdf": "/Users/nomadresearch/Zotero/storage/VNQQ9PPU/Asaria 등 - 2026 - A Society of Researchers Designing Institutions for Populations of Autonomous Research Agents.pdf",
+      "read_sections": [
+        "main text sections 1-6",
+        "Table 1"
+      ],
+      "agent_choices": [
+        "research questions and methods",
+        "propose or decline calls",
+        "follow-up studies, replications and new directions"
+      ],
+      "fixed_scaffold": [
+        "lab mandates, PI dispositions and risk tolerances",
+        "finite compute-credit pool",
+        "calls, invitation sets, three-judge panel and grants",
+        "project groups operate as PI-led pipelines after funding"
+      ],
+      "emergence_claim": "research directions and disagreements arise through institutional allocation rather than centrally assigned questions",
+      "evaluation": "early running-deployment evidence; matched-compute society/swarm/planner comparison remains explicitly open in C1",
+      "lesson": "broad purpose plus real allocation consequences; not an absence of role or institutional design"
+    },
+    {
+      "id": "terralingua",
+      "url": "https://arxiv.org/html/2603.16910v1",
+      "year": 2026,
+      "read_sections": [
+        "3.1",
+        "6.1-6.6",
+        "A.3",
+        "action table and agent prompt"
+      ],
+      "agent_choices": [
+        "self-selected goals",
+        "arbitrary text artifacts and their revisions",
+        "communication, cooperation and competition"
+      ],
+      "fixed_scaffold": [
+        "grid, energy, mortality and action affordances",
+        "personality initialization and memory constraints",
+        "one action per turn",
+        "separate minimal/no-motivation/creative-motivation conditions"
+      ],
+      "emergence_claim": "norms, governance attempts and artifact lineages",
+      "evaluation": "external AI Anthropologist and structural/text measures; text artifacts do not directly change physical dynamics",
+      "lesson": "motivation wording is an experimental factor; textual social emergence is not verified tool functionality"
+    },
+    {
+      "id": "project_sid",
+      "url": "https://arxiv.org/html/2411.00114v1",
+      "year": 2024,
+      "read_sections": [
+        "2.2-2.3",
+        "3.1-3.2",
+        "social-goal and role-analysis sections"
+      ],
+      "agent_choices": [
+        "recursive social goals",
+        "specialization and cooperation",
+        "participation in collective rules and cultural transmission"
+      ],
+      "fixed_scaffold": [
+        "Minecraft mechanics",
+        "PIANO modules including goal generation, social awareness, memory and skill execution",
+        "experimental initial goals and scenario design"
+      ],
+      "emergence_claim": "specialized roles, collective rule changes and cultural transmission",
+      "lesson": "broad autonomy is supported by a rich engineered architecture; it is not a single goal-only prompt"
+    },
+    {
+      "id": "ascollab",
+      "url": "https://arxiv.org/html/2510.08619v1",
+      "year": 2025,
+      "read_sections": [
+        "2.2",
+        "3",
+        "implementation details",
+        "ReAct description"
+      ],
+      "agent_choices": [
+        "questions and methods within broad datasets",
+        "research directions and collaboration partners",
+        "use of prior findings"
+      ],
+      "fixed_scaffold": [
+        "agent expertise and epistemic profiles",
+        "shared registry and archive",
+        "review and evaluation norms",
+        "16 agents, 40 rounds and capped research sessions"
+      ],
+      "emergence_claim": "evolving research networks and a portfolio along quality/diversity/novelty dimensions",
+      "lesson": "supply a problem/data domain instead of assigning identical small exercises"
+    },
+    {
+      "id": "govsim_selfgovern",
+      "url": "https://arxiv.org/html/2609.22600v1",
+      "year": 2026,
+      "read_sections": [
+        "abstract",
+        "3.1",
+        "limitations",
+        "A.2"
+      ],
+      "agent_choices": [
+        "write and repair executable Python governance proposals",
+        "deliberate and vote on laws"
+      ],
+      "fixed_scaffold": [
+        "five-agent fishing commons",
+        "resource conservation and a constrained World API",
+        "proposal sandbox, voting and finite horizon"
+      ],
+      "emergence_claim": "agent-authored institutions with observable resource/survival consequences",
+      "evaluation": "controlled scarcity/governance scenarios; mechanism space still excludes arbitrary institutions such as courts",
+      "lesson": "even code-authored institutions remain bounded by the environment API; executable effects matter"
+    }
+  ],
+  "synthesis": "Open-ended purpose and solution choice can coexist with strict resource, action, observation and execution contracts. Novelty claims should identify which outcomes were not prescribed.",
+  "implications_for_next_design": [
+    "Use the same broad public-service purpose in both N and I; do not ask treated agents to achieve diffusion or outperform controls.",
+    "Give organizations durable problems and information/resources; let agents select projects, methods and partners.",
+    "Keep administrative status such as prior certification separate from behavioral roles inferred from traces.",
+    "Allow persistent goals, multi-step plans, executable artifacts and provenance-linked reuse.",
+    "Define time, permissions, execution limits and independent verification rather than preselecting successful solutions.",
+    "Distinguish text-only coordination from functioning artifacts and downstream task effects.",
+    "Use controlled ablations, independent replications and explicit negative findings rather than only narrative highlights."
+  ],
+  "status": "literature/design comparison only; no revised code or new API simulation executed in this review"
+}

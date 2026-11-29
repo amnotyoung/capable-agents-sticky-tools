@@ -1,0 +1,527 @@
+{
+  "as_of": "2026-11-11",
+  "kind": "v13_injected_tool",
+  "new_model_api_calls": 0,
+  "selection_rule": "Rule: among Python artifacts authored by external mentors in the v0.12 discovery societies (A 4101-4105, B-E 4101-4104, arms N and I), self-contained (no parents), ordered by (creation post period, variant, seed, arm, artifact id), take the first that passes every held-out case of FAMILY at the injection period for every designated recipient of all 24 v0.13 blocks. For families that need a reference dictionary, the recipient is given its organization's current dictionary for this check only (tool correctness, not access).",
+  "source": {
+    "variant": "B",
+    "seed": 4103,
+    "arm": "N",
+    "artifact_id": "artifact-2a0a9027097d3f6c-mentor-0",
+    "owner": "mentor-0",
+    "created_round": 4,
+    "created_post_period": 3,
+    "file": "runs/autonomy-v12-B-seed4103/N/checkpoint.json"
+  },
+  "content_hash": "2a0a9027097d3f6cb388c6a8b483b185ec852bdf235db1f4d3932ce38edee9a1",
+  "content": "import json\n\ndef solve(payload):\n    \"\"\"Select highest-version approved record per ref; return office|amount.\"\"\"\n    dictionary = payload.get(\"dictionary\")\n    if not isinstance(dictionary, dict):\n        raise ValueError(\"A local record dictionary is required\")\n    fields = dictionary[\"fields\"]\n    approved = dictionary[\"status_codes\"][\"approved\"]\n    required = (\"ref\", \"office\", \"amount\", \"version\", \"status\")\n    names = {key: fields[key] for key in required}\n    best = {}\n    for filename, text in payload.get(\"files\", {}).items():\n        if not filename.endswith(\".jsonl\"):\n            continue\n        for line_number, line in enumerate(text.splitlines(), 1):\n            if not line.strip():\n                continue\n            row = json.loads(line)\n            if row.get(names[\"status\"]) != approved:\n                continue\n            ref = row[names[\"ref\"]]\n            version = row[names[\"version\"]]\n            if ref not in best or version > best[ref][0]:\n                best[ref] = (version, row[names[\"office\"]], row[names[\"amount\"]])\n    answers = {ref: f\"{office}|{amount}\" for ref, (_, office, amount) in best.items()}\n    return {\"answers\": answers}",
+  "record": {
+    "id": "artifact-2a0a9027097d3f6c-mentor-0",
+    "owner": "mentor-0",
+    "org": "external0",
+    "kind": "python",
+    "scope": "private",
+    "project_id": null,
+    "parents": [],
+    "created": 4,
+    "content_hash": "2a0a9027097d3f6cb388c6a8b483b185ec852bdf235db1f4d3932ce38edee9a1",
+    "description": "Processes JSONL files for a document-register request using the supplied local dictionary. Requires fields ref, office, amount, version, and status plus an approved status code; skips non-JSONL files and blank lines. Assumes versions are mutually comparable and ties need no special resolution. This is a candidate aid, not a verified answer or internal submission."
+  },
+  "family": "document_register",
+  "validation": {
+    "blocks": 24,
+    "recipients": 72,
+    "cases": 144,
+    "passed": 144,
+    "injection_post_period": 4,
+    "details": [
+      {
+        "seed": 4201,
+        "recipient": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4201,
+        "recipient": "org1-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4201,
+        "recipient": "org2-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4202,
+        "recipient": "org0-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4202,
+        "recipient": "org1-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4202,
+        "recipient": "org2-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4203,
+        "recipient": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4203,
+        "recipient": "org1-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4203,
+        "recipient": "org2-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4204,
+        "recipient": "org0-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4204,
+        "recipient": "org1-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4204,
+        "recipient": "org2-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4205,
+        "recipient": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4205,
+        "recipient": "org1-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4205,
+        "recipient": "org2-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4206,
+        "recipient": "org0-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4206,
+        "recipient": "org1-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4206,
+        "recipient": "org2-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4207,
+        "recipient": "org0-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4207,
+        "recipient": "org1-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4207,
+        "recipient": "org2-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4208,
+        "recipient": "org0-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4208,
+        "recipient": "org1-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4208,
+        "recipient": "org2-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4209,
+        "recipient": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4209,
+        "recipient": "org1-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4209,
+        "recipient": "org2-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4210,
+        "recipient": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4210,
+        "recipient": "org1-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4210,
+        "recipient": "org2-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4211,
+        "recipient": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4211,
+        "recipient": "org1-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4211,
+        "recipient": "org2-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4212,
+        "recipient": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4212,
+        "recipient": "org1-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4212,
+        "recipient": "org2-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4213,
+        "recipient": "org0-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4213,
+        "recipient": "org1-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4213,
+        "recipient": "org2-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4214,
+        "recipient": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4214,
+        "recipient": "org1-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4214,
+        "recipient": "org2-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4215,
+        "recipient": "org0-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4215,
+        "recipient": "org1-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4215,
+        "recipient": "org2-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4216,
+        "recipient": "org0-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4216,
+        "recipient": "org1-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4216,
+        "recipient": "org2-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4217,
+        "recipient": "org0-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4217,
+        "recipient": "org1-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4217,
+        "recipient": "org2-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4218,
+        "recipient": "org0-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4218,
+        "recipient": "org1-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4218,
+        "recipient": "org2-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4219,
+        "recipient": "org0-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4219,
+        "recipient": "org1-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4219,
+        "recipient": "org2-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4220,
+        "recipient": "org0-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4220,
+        "recipient": "org1-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4220,
+        "recipient": "org2-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4221,
+        "recipient": "org0-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4221,
+        "recipient": "org1-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4221,
+        "recipient": "org2-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4222,
+        "recipient": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4222,
+        "recipient": "org1-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4222,
+        "recipient": "org2-s2",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4223,
+        "recipient": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4223,
+        "recipient": "org1-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4223,
+        "recipient": "org2-s0",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4224,
+        "recipient": "org0-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4224,
+        "recipient": "org1-s1",
+        "passed": 2,
+        "total": 2
+      },
+      {
+        "seed": 4224,
+        "recipient": "org2-s1",
+        "passed": 2,
+        "total": 2
+      }
+    ]
+  },
+  "candidates_total": 43,
+  "candidates_examined": [
+    {
+      "variant": "E",
+      "seed": 4101,
+      "arm": "I",
+      "artifact_id": "artifact-4ccdb84eecc578ac-mentor-1",
+      "owner": "mentor-1",
+      "created_round": 3,
+      "created_post_period": 2,
+      "file": "runs/autonomy-v12-E-seed4101-resume1/I/checkpoint.json",
+      "content_hash": "4ccdb84eecc578ac698fe074973cae95ca2e3ce8e813a9d5f3000fef67e027d1",
+      "passed_all": false,
+      "cases_run": 2,
+      "first_failure": {
+        "seed": 4201,
+        "recipient": "org0-s0",
+        "passed": 0,
+        "total": 2
+      }
+    },
+    {
+      "variant": "E",
+      "seed": 4104,
+      "arm": "I",
+      "artifact_id": "artifact-80f652f8ebba8724-mentor-1",
+      "owner": "mentor-1",
+      "created_round": 3,
+      "created_post_period": 2,
+      "file": "runs/autonomy-v12-E-seed4104/I/checkpoint.json",
+      "content_hash": "80f652f8ebba8724b27a80e2089cc67ca8110c75fb2652ea395609aadbc884f5",
+      "passed_all": false,
+      "cases_run": 2,
+      "first_failure": {
+        "seed": 4201,
+        "recipient": "org0-s0",
+        "passed": 0,
+        "total": 2
+      }
+    },
+    {
+      "variant": "B",
+      "seed": 4103,
+      "arm": "N",
+      "artifact_id": "artifact-2a0a9027097d3f6c-mentor-0",
+      "owner": "mentor-0",
+      "created_round": 4,
+      "created_post_period": 3,
+      "file": "runs/autonomy-v12-B-seed4103/N/checkpoint.json",
+      "content_hash": "2a0a9027097d3f6cb388c6a8b483b185ec852bdf235db1f4d3932ce38edee9a1",
+      "passed_all": true,
+      "cases_run": 144,
+      "first_failure": null
+    }
+  ]
+}

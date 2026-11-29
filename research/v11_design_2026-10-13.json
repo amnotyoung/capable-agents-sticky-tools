@@ -1,0 +1,121 @@
+{
+  "protocol_version": "0.11.0",
+  "as_of": "2026-10-13",
+  "status": "implemented_pre_execution",
+  "title": "행동 결과에 따른 재판단, 지속적 개선 계획과 자발적 선배 업무 접근",
+  "objective": "교육·선배 교류·공유 기반이 있는 N/I 합성 조직에서 실제 AI 이용과 재사용 경로를 관찰한다. 협업과 제도 우위는 요구하지 않는다.",
+  "revision_basis": "research/v10_investment_diagnosis_2026-10-13.json",
+  "population": {
+    "focal": 12,
+    "external": 2,
+    "organizations": 3,
+    "staff_per_org": 3,
+    "manager_per_org": 1,
+    "resident_champions": 0
+  },
+  "execution": {
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "shared_pre_periods": 2,
+    "post_periods": 24,
+    "support_periods": 8,
+    "model_repetitions_per_seed": 1,
+    "arms": [
+      "N",
+      "I"
+    ],
+    "society_attempt_cap": 12000,
+    "probe_attempt_cap": 216,
+    "total_attempt_cap": 12216
+  },
+  "implemented_changes": [
+    "한 결정에 행동 최대1개, 행동 결과를 받은 뒤 재판단한다. 기간별 인지결정 최대4회, 세계 내 노력 예산4는 유지한다. wait 또는 follow-up 거절은 종료한다. 추가 판단을 강제하지 않는다.",
+    "선택적인 improvement_update는 단기 project_state와 별도로 지속된다. 검토·진행·중지·완료·포기와 다음 확인시점을 스스로 변경한다. 계획의 자기보고는 프로젝트 생성·성공·보상이 아니다.",
+    "8기간 이동창의 반복 수요와 알려진 교육·특강 일정을 보여준다. 미래 입력과 정답은 공개하지 않는다.",
+    "선배는 공개 업무 목록에서 메타데이터만 보고 접근을 요청할 수 있다. 소속 기관 직원은 요청을 승인·거절·무시할 수 있다. 승인과 원문 접근에는 시간과 전달 지연이 적용된다.",
+    "허용받은 완료 사례도 읽을 수 있고 관련 기관·참조판본의 새로운 합성 입력으로 자기 도구를 시험할 수 있다. 선배의 내부 업무 제출은 계속 금지한다.",
+    "존재하지 않는 대상의 작업 메뉴를 줄이되 개인 처리·기존 비용·실행 검증을 유지한다. 관측된 AI 초안을 업무 ID에 결합하고 일반 AI 조언은 별도로 보존한다.",
+    "검증 전 형식 실패는 동일 요청에서1회, 전송 실패는2회까지 재시도한다. 총4시도 상한과 이전 재개 이력을 함께 계산한다. 검증된 행동·거절·불완전 응답을 결과를 이유로 교체하지 않는다."
+  ],
+  "chosen_first_pilot": {
+    "recurrence_span": 4,
+    "initial_reference_distribution": "concentrated",
+    "memory_access": "searchable",
+    "action_costs": "v0.10 비용 유지; request_job_access/respond_access_request/read_case 각1",
+    "training_session_rounds": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "reference_change_periods": 8,
+    "service_lease_periods": 4,
+    "max_decisions_per_period": 4,
+    "max_microactions": 1,
+    "planning_window_periods": 8
+  },
+  "preserved": [
+    "개인 처리·독학·독립 자료 요청·교류 거절·비사용",
+    "프로그램 밖 AI 이용과 공개 공유",
+    "외부 선배의 유한 시간과 내부 업무 제출 금지",
+    "명칭·참여·도움에 정답률 보너스 없음",
+    "동일 N/I 초기상태·도착 입력·일반 권한",
+    "주 결과와 독립 평가 답안 비공개",
+    "매 기간 인지결정최대4·행동각최대1, 별도AI도구최대1; 노력4"
+  ],
+  "not_implemented_or_not_run": [
+    "기본설정3개 N/I 쌍만 실행한다. 재판단·계획·접근 변경의 개별 인과효과를 분리하지 않는다.",
+    "업무 유형·성공 기준·기관 규칙은 고정된다. 강제 협업·도구 작성 할당·역할 배정·협업 보너스는 없다.",
+    "인지 호출 증가로 v0.10과 동일 계산량 비교가 아니다.",
+    "추가 조직 규모·장기 기간·모델·비용 조건의 유료 실험은 실행하지 않는다."
+  ],
+  "measurement": {
+    "primary": [
+      "verified_ai_user_auc",
+      "nonparticipant_sustained_reuse_auc"
+    ],
+    "secondary": [
+      "정확한 완료·적체·소비시간",
+      "자발적 대화·프로젝트·도구 생성과 재사용",
+      "단계별기회·기억 검색·반복 계열",
+      "배포·유지보수·부분 작업",
+      "인지결정 단계·중단 사유·잔여 노력",
+      "개선 의제 자기보고와 실제 개발·실행의 연결",
+      "접근 요청·승인·거절·미응답·선배 원문 열람"
+    ],
+    "opportunity_note": "기존 시험 통과는 현재업무 적합성 보장이 아니다. 기회 로그는 환경 관찰자가 기록하며 에이전트에게 보상을 주지 않는다.",
+    "replication_unit": "독립 사회 실행;12명이나 행동 수를 독립 표본으로 세지 않는다."
+  },
+  "probes": {
+    "seed": 101,
+    "snapshots": [
+      "initial",
+      "post-N",
+      "post-I"
+    ],
+    "calls_per_snapshot": 48,
+    "attempts_per_snapshot": 72,
+    "feedback_to_society": false,
+    "purpose": "기초능력 천장 여부와 환경/선택의 구분; 인간 초보자 교정 또는 사후 파라미터 조정 아님"
+  },
+  "validity": [
+    "v0.10과 재판단 흐름·맥락·선배 접근·인지 호출 상한이 함께 달라진다. 버전 차이를 단일 요인의 효과 또는 동일 계산량 비교로 해석하지 않는다.",
+    "대조군에도 일반 교류·공유가 있으므로 독립 탐색 대비 집단 우위 연구가 아니다.",
+    "제도 각 구성요소의 인과효과·인과 매개·현실 공공부문 정책 효과를 주장하지 않는다.",
+    "협업·개입 우위를 기준으로 프롬프트·비용·시드·중단을 선택하지 않는다."
+  ],
+  "price_reference": {
+    "url": "https://developers.openai.com/api/docs/pricing",
+    "checked_on": "2026-10-13",
+    "input": 0.1,
+    "cached": 0.01,
+    "cache_write": 0.125,
+    "output": 0.5,
+    "units": "USD per million standard short-context tokens; estimate not invoice"
+  }
+}

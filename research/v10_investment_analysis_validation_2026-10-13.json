@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "scope": "Post-hoc analysis and one scripted feasibility witness, no new LLM calls",
+  "frozen_execution_sources_unchanged": 57,
+  "original_branch_state_unchanged": true,
+  "aggregate_consistency": true,
+  "local_report_links_resolve": true,
+  "no_new_model_calls": true,
+  "not_identified": [
+    "causal share of prompt wording",
+    "causal share of agent model",
+    "effect of changing decision phases or costs",
+    "real human policy effects"
+  ]
+}

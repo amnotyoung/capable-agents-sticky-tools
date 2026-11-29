@@ -1,0 +1,891 @@
+{
+  "created_at": "2026-11-28T03:59:39.152815+00:00",
+  "analysis_location": "development machine; analysis and further execution checks not run on this Mac",
+  "frozen_commit": "68db8cffd1661a909ebeb6a00213ffada6266a1b",
+  "host": {
+    "model": null,
+    "model_note": "sysctl hw.model denied by sandbox",
+    "macos": "26.5.2",
+    "architecture": "arm64",
+    "python": "3.14.6",
+    "python_distribution": "uv",
+    "python_executable": "/Users/hermes/.local/bin/python3"
+  },
+  "bundle": {
+    "path": "runs/v20_analysis_inputs.tgz",
+    "bytes": 33069324,
+    "sha256": "2a4c993fc5f7a5dc10b93f3caabb1f75aebf3fc865e5e49abd2442a086fca50a",
+    "input_files": 96,
+    "archive_members": 98,
+    "checksum_file": "runs/v20_analysis_inputs.sha256",
+    "checksum_file_sha256": "ec22558b13894bb420d421ceada53abdd1d5e5b4a38c0176341bdbb62503cbe3",
+    "all_archive_members_hash_verified": true
+  },
+  "folder_checks": {
+    "expected": 23,
+    "actual": 23,
+    "details": [
+      {
+        "folder": "runs/autonomy-v20-seed5001",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5001-resume1",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5002",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5003",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5004",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5005",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5006",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5007",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5008",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5009",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5010",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5011",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5012",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5013",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5014",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5014-resume1",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5015",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5016",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5017",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5018",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5019",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5019-resume1",
+        "files": 4,
+        "missing": []
+      },
+      {
+        "folder": "runs/autonomy-v20-seed5020",
+        "files": 4,
+        "missing": []
+      }
+    ],
+    "recorded_timeout_replay_folders": []
+  },
+  "blocks": [
+    {
+      "folder": "runs/autonomy-v20-seed5001",
+      "status": "incomplete",
+      "started_at": "2026-11-26T13:26:38.847956+00:00",
+      "ended_at": "2026-11-26T16:27:06.808095+00:00",
+      "calls": 1288,
+      "unbilled_flex_429_attempts": 354,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5001-resume1",
+      "status": "completed",
+      "started_at": "2026-11-26T21:35:10.134482+00:00",
+      "ended_at": "2026-11-27T01:42:22.248613+00:00",
+      "calls": 4369,
+      "unbilled_flex_429_attempts": 358,
+      "resume": {
+        "source": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5001",
+        "prior_api_attempts": 1288,
+        "reused_completed_responses": 933
+      }
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5002",
+      "status": "completed",
+      "started_at": "2026-11-26T13:26:38.843553+00:00",
+      "ended_at": "2026-11-26T20:27:20.344099+00:00",
+      "calls": 4374,
+      "unbilled_flex_429_attempts": 374,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5003",
+      "status": "completed",
+      "started_at": "2026-11-26T13:26:38.847783+00:00",
+      "ended_at": "2026-11-26T20:34:13.146487+00:00",
+      "calls": 4376,
+      "unbilled_flex_429_attempts": 339,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5004",
+      "status": "completed",
+      "started_at": "2026-11-26T13:26:38.847683+00:00",
+      "ended_at": "2026-11-26T20:28:31.467076+00:00",
+      "calls": 4295,
+      "unbilled_flex_429_attempts": 326,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5005",
+      "status": "completed",
+      "started_at": "2026-11-27T02:47:24.459639+00:00",
+      "ended_at": "2026-11-27T07:18:13.101641+00:00",
+      "calls": 3889,
+      "unbilled_flex_429_attempts": 31,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5006",
+      "status": "completed",
+      "started_at": "2026-11-27T02:47:24.466639+00:00",
+      "ended_at": "2026-11-27T07:25:43.957127+00:00",
+      "calls": 3986,
+      "unbilled_flex_429_attempts": 19,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5007",
+      "status": "completed",
+      "started_at": "2026-11-27T02:47:24.463655+00:00",
+      "ended_at": "2026-11-27T07:17:21.229618+00:00",
+      "calls": 3961,
+      "unbilled_flex_429_attempts": 21,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5008",
+      "status": "completed",
+      "started_at": "2026-11-27T02:47:24.460264+00:00",
+      "ended_at": "2026-11-27T07:22:18.659940+00:00",
+      "calls": 3986,
+      "unbilled_flex_429_attempts": 31,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5009",
+      "status": "completed",
+      "started_at": "2026-11-27T07:20:18.290537+00:00",
+      "ended_at": "2026-11-27T13:42:17.125832+00:00",
+      "calls": 4103,
+      "unbilled_flex_429_attempts": 142,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5010",
+      "status": "completed",
+      "started_at": "2026-11-27T07:20:34.914424+00:00",
+      "ended_at": "2026-11-27T13:27:51.589901+00:00",
+      "calls": 4051,
+      "unbilled_flex_429_attempts": 152,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5011",
+      "status": "completed",
+      "started_at": "2026-11-27T07:24:12.608297+00:00",
+      "ended_at": "2026-11-27T13:49:20.048479+00:00",
+      "calls": 4213,
+      "unbilled_flex_429_attempts": 174,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5012",
+      "status": "completed",
+      "started_at": "2026-11-27T07:27:29.622989+00:00",
+      "ended_at": "2026-11-27T13:43:52.756739+00:00",
+      "calls": 4104,
+      "unbilled_flex_429_attempts": 145,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5013",
+      "status": "completed",
+      "started_at": "2026-11-27T13:29:30.885245+00:00",
+      "ended_at": "2026-11-27T19:48:06.402019+00:00",
+      "calls": 4199,
+      "unbilled_flex_429_attempts": 335,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5014",
+      "status": "incomplete",
+      "started_at": "2026-11-27T13:45:05.263211+00:00",
+      "ended_at": "2026-11-27T18:16:55.216854+00:00",
+      "calls": 2599,
+      "unbilled_flex_429_attempts": 253,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5014-resume1",
+      "status": "incomplete",
+      "started_at": "2026-11-28T01:05:59.891930+00:00",
+      "ended_at": "2026-11-28T01:06:25.842796+00:00",
+      "calls": 2599,
+      "unbilled_flex_429_attempts": 253,
+      "resume": {
+        "source": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5014",
+        "prior_api_attempts": 2599,
+        "reused_completed_responses": 2345
+      }
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5015",
+      "status": "completed",
+      "started_at": "2026-11-27T13:45:40.044478+00:00",
+      "ended_at": "2026-11-27T20:08:23.160009+00:00",
+      "calls": 4332,
+      "unbilled_flex_429_attempts": 361,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5016",
+      "status": "completed",
+      "started_at": "2026-11-27T13:51:09.959565+00:00",
+      "ended_at": "2026-11-27T20:06:31.547952+00:00",
+      "calls": 4261,
+      "unbilled_flex_429_attempts": 345,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5017",
+      "status": "completed",
+      "started_at": "2026-11-27T18:16:55.294574+00:00",
+      "ended_at": "2026-11-27T23:06:21.943736+00:00",
+      "calls": 4307,
+      "unbilled_flex_429_attempts": 195,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5018",
+      "status": "completed",
+      "started_at": "2026-11-27T19:49:47.529101+00:00",
+      "ended_at": "2026-11-28T00:00:55.025313+00:00",
+      "calls": 4172,
+      "unbilled_flex_429_attempts": 142,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5019",
+      "status": "incomplete",
+      "started_at": "2026-11-27T20:08:10.554601+00:00",
+      "ended_at": "2026-11-27T21:47:13.512966+00:00",
+      "calls": 1445,
+      "unbilled_flex_429_attempts": 54,
+      "resume": null
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5019-resume1",
+      "status": "completed",
+      "started_at": "2026-11-28T01:05:43.575371+00:00",
+      "ended_at": "2026-11-28T03:47:34.014111+00:00",
+      "calls": 4049,
+      "unbilled_flex_429_attempts": 115,
+      "resume": {
+        "source": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5019",
+        "prior_api_attempts": 1445,
+        "reused_completed_responses": 1390
+      }
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5020",
+      "status": "completed",
+      "started_at": "2026-11-27T20:10:12.464343+00:00",
+      "ended_at": "2026-11-28T00:26:53.219513+00:00",
+      "calls": 4157,
+      "unbilled_flex_429_attempts": 158,
+      "resume": null
+    }
+  ],
+  "compressed_transport_archives": [
+    {
+      "folder": "runs/autonomy-v20-seed5001",
+      "archive_sha256": null,
+      "note": "inventory absent; incomplete/source records retained"
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5001-resume1",
+      "archive_sha256": "4aa6630fb8bd9c57487aa83ce4bf3b72e804ebe4ba41b44d82cdcba2c3d1bf67",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5002",
+      "archive_sha256": "588ddb3fbd22ee086649870e4dffaf51128e90306de0f649230959366d669ec9",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5003",
+      "archive_sha256": "9ef119aefb0dc6e93a1352056918c7661ecb1a2e46f73ca7b0e628056a7ff092",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5004",
+      "archive_sha256": "9042259ad059782e68b9f4981fbdd7f5db35105ddcfb3c79ea767112ea909a6f",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5005",
+      "archive_sha256": "2289936c1fa1441af5207b0f5495ca16bce6a3dc9e8a153c7dec88d2d4546fc7",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5006",
+      "archive_sha256": "8872f02087653c02a5af38383905f3d62eeefebdfd151b42d412779fd0b5b784",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5007",
+      "archive_sha256": "c87874bf8e32139ae8ef6a30cc18e71aca0fc3aeaa0317c7a046cdaa1255060d",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5008",
+      "archive_sha256": "53b2617801bf90765fcbafe753f955ea4743717a7e9681792998b812ab0b9d3d",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5009",
+      "archive_sha256": "481c00922821360cef282bf91154b1f468f11621818b4e06992548e269c9e9c3",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5010",
+      "archive_sha256": "d35ade01360c16d29e136c508e5753f8e9d1d69f6738194c4195f1850ae42e36",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5011",
+      "archive_sha256": "54d3e4f8a51263179633f94958d6fbf9faf16452d03929e8acbd2f83e447bbd9",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5012",
+      "archive_sha256": "922bd6f9b174f3d2a22b6bea7f05c2f6a0b09dccfd4af3cb535cd0d294820df6",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5013",
+      "archive_sha256": "20a3141ec83ac268358be10b3796ea816d688b854ef35cf2a320e3a68dfa0574",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5014",
+      "archive_sha256": null,
+      "note": "inventory absent; incomplete/source records retained"
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5014-resume1",
+      "archive_sha256": null,
+      "note": "inventory absent; incomplete/source records retained"
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5015",
+      "archive_sha256": "c7781103a6c92a226a0cdcd3094e0212b52a481266f7fb694b700a3d7adc4da8",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5016",
+      "archive_sha256": "1588cb262fe18eb385b7d36b9ec8b82a5c3679539351af56051906bcd1458ad0",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5017",
+      "archive_sha256": "4e13e0e2692b1e1a97adde9b8c71b65f7f9b86858439e734e85ed32a7718b642",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5018",
+      "archive_sha256": "1d89b776eda7d8f79bbeee8f9ff0e8b85365d6fbdb84af6e5cdaa3b92432faae",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5019",
+      "archive_sha256": null,
+      "note": "inventory absent; incomplete/source records retained"
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5019-resume1",
+      "archive_sha256": "7027f50c269f7f39e026cce231d30a12b4736d215af0897a89db67dd32b141cb",
+      "lossless_verified": true
+    },
+    {
+      "folder": "runs/autonomy-v20-seed5020",
+      "archive_sha256": "b3f0e1bee68112bde7c1de7d67a3a43b002ab3808070542bb59d1b4e7c15bf0c",
+      "lossless_verified": true
+    }
+  ],
+  "stages": {
+    "v20_matrix_registry.json": {
+      "started_at": "2026-11-26T13:26:38.786385+00:00",
+      "ended_at": "2026-11-26T20:35:58.481831+00:00",
+      "status": "incomplete",
+      "pid": 8443,
+      "budget": {
+        "attempts": 13810,
+        "conservative_usd": 13.0011789375,
+        "unknown_or_inflight_attempts": 1,
+        "cap_usd": 130.0
+      },
+      "completed": [
+        {
+          "seed": 5002,
+          "calls": 4374,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 374,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5002",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5004,
+          "calls": 4295,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 326,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5004",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5003,
+          "calls": 4376,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 339,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5003",
+          "strict_replay": "match"
+        }
+      ],
+      "failures": [
+        {
+          "seed": 5001,
+          "type": "ProviderError",
+          "message": "API HTTP 400 (invalid_prompt); pair is incomplete"
+        }
+      ]
+    },
+    "v20_resume_registry.json": {
+      "started_at": "2026-11-28T01:05:32.226382+00:00",
+      "ended_at": "2026-11-28T03:49:05.745411+00:00",
+      "status": "incomplete",
+      "pid": 82496,
+      "budget": {
+        "attempts": 78637,
+        "conservative_usd": 75.599536375,
+        "unknown_or_inflight_attempts": 4,
+        "cap_usd": 130.0
+      },
+      "completed": [
+        {
+          "seed": 5003,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5003"
+        },
+        {
+          "seed": 5002,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5002"
+        },
+        {
+          "seed": 5004,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5004"
+        },
+        {
+          "seed": 5001,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5001-resume1"
+        },
+        {
+          "seed": 5005,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5005"
+        },
+        {
+          "seed": 5007,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5007"
+        },
+        {
+          "seed": 5006,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5006"
+        },
+        {
+          "seed": 5008,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5008"
+        },
+        {
+          "seed": 5009,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5009"
+        },
+        {
+          "seed": 5011,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5011"
+        },
+        {
+          "seed": 5012,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5012"
+        },
+        {
+          "seed": 5010,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5010"
+        },
+        {
+          "seed": 5015,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5015"
+        },
+        {
+          "seed": 5013,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5013"
+        },
+        {
+          "seed": 5016,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5016"
+        },
+        {
+          "seed": 5017,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5017"
+        },
+        {
+          "seed": 5018,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5018"
+        },
+        {
+          "seed": 5020,
+          "status": "already_completed",
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5020"
+        },
+        {
+          "seed": 5019,
+          "calls": 4049,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 115,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5019-resume1",
+          "strict_replay": "match"
+        }
+      ],
+      "failures": [
+        {
+          "seed": 5014,
+          "type": "ProviderError",
+          "message": "Logical request retry budget exhausted; no new request sent"
+        }
+      ]
+    },
+    "v20_matrix_registry_stage2.json": {
+      "started_at": "2026-11-27T02:47:24.390959+00:00",
+      "ended_at": "2026-11-28T00:28:49.717383+00:00",
+      "status": "incomplete",
+      "pid": 30160,
+      "budget": {
+        "attempts": 76094,
+        "conservative_usd": 73.00167375,
+        "unknown_or_inflight_attempts": 4,
+        "cap_usd": 130.0
+      },
+      "completed": [
+        {
+          "seed": 5007,
+          "calls": 3961,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 21,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5007",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5005,
+          "calls": 3889,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 31,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5005",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5008,
+          "calls": 3986,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 31,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5008",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5006,
+          "calls": 3986,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 19,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5006",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5010,
+          "calls": 4051,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 152,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5010",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5009,
+          "calls": 4103,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 142,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5009",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5012,
+          "calls": 4104,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 145,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5012",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5011,
+          "calls": 4213,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 174,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5011",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5013,
+          "calls": 4199,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 335,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5013",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5016,
+          "calls": 4261,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 345,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5016",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5015,
+          "calls": 4332,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 361,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5015",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5017,
+          "calls": 4307,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 195,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5017",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5018,
+          "calls": 4172,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 142,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5018",
+          "strict_replay": "match"
+        },
+        {
+          "seed": 5020,
+          "calls": 4157,
+          "status": "completed",
+          "unbilled_flex_429_attempts": 158,
+          "directory": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5020",
+          "strict_replay": "match"
+        }
+      ],
+      "failures": [
+        {
+          "seed": 5014,
+          "type": "ProviderError",
+          "message": "API response incomplete or refused; no behavioral fallback"
+        },
+        {
+          "seed": 5019,
+          "type": "ProviderError",
+          "message": "API HTTP 503; pair is incomplete"
+        }
+      ]
+    }
+  },
+  "first_stage_resume_registry_history": {
+    "pid": 18486,
+    "started_at_approx_utc": "2026-11-26T21:35:00Z",
+    "ended_at": "2026-11-27T01:43:48.062973+00:00",
+    "note": "historical registry overwritten by original subsequent --resume; times retained from prior reports"
+  },
+  "final_budget": {
+    "attempts": 78637,
+    "conservative_usd": 75.599536375,
+    "unknown_or_inflight_attempts": 4,
+    "cap_usd": 130.0
+  },
+  "ledger_status_totals": [
+    [
+      "reserved_or_unknown",
+      4,
+      0.018021812499999998
+    ],
+    [
+      "returned_usage_upper_estimate",
+      78633,
+      75.5815145625
+    ]
+  ],
+  "excluded_seed5014": {
+    "reason": "incomplete response at output token cap; frozen terminal retry policy prohibits repeat",
+    "arm": "N",
+    "round": 29,
+    "phase": 3,
+    "kind": "feedback",
+    "actor": "org1-m",
+    "output_tokens": 4096,
+    "max_output_tokens": 4096,
+    "reasoning_tokens": 3866,
+    "output_text_chars": 975,
+    "last_completed_log_periods": {
+      "N": 28,
+      "I": 29
+    }
+  },
+  "resume_reasons": {
+    "5001": "HTTP400",
+    "5019": "HTTP503",
+    "5014": "terminal incomplete; original resume stopped without resending terminal request"
+  },
+  "smoke_report_caveat": "Mechanical reporter included None values from error attempts in model/tier lists. Read-only compressed transport metadata confirmed all 870 completed responses gpt-6-luna/flex; frozen code not modified.",
+  "monitoring_gaps": [
+    {
+      "interval": "exact boundaries unavailable",
+      "reason": "earlier automatic monitoring interruption from usage/approval limitation; not reconstructed as continuous monitoring"
+    },
+    {
+      "start_utc": "2026-11-27T21:00:00Z",
+      "end_utc": "2026-11-28T01:05:32Z",
+      "reason": "sandbox process query unavailable; registry/log/check continued; escalated process checks subsequently succeeded"
+    }
+  ],
+  "ledger_note": "No manual ledger changes. Original HTTP400/transport_error reservations retained. Registry calls may include replay/prefix counters and are not equal to ledger attempts.",
+  "remaining_reservations": [
+    {
+      "id": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5001:1287",
+      "bound": 0.0043293125,
+      "status": "reserved_or_unknown"
+    },
+    {
+      "id": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5001-resume1:2002",
+      "bound": 0.0046394375,
+      "status": "reserved_or_unknown"
+    },
+    {
+      "id": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5016:2235",
+      "bound": 0.004524375,
+      "status": "reserved_or_unknown"
+    },
+    {
+      "id": "/Users/hermes/Documents/ChatGPT/ai-champ-mas/runs/autonomy-v20-seed5019:1430",
+      "bound": 0.0045286875,
+      "status": "reserved_or_unknown"
+    }
+  ],
+  "smoke": {
+    "started_at": "2026-11-26T10:45:03.498803+00:00",
+    "ended_at": "2026-11-26T12:43:00.175027+00:00",
+    "calls": 1034,
+    "unbilled_flex_429_attempts": 164,
+    "status": "completed",
+    "strict_replay": "match"
+  },
+  "historical_first_four_replay": {
+    "seeds": [
+      5001,
+      5002,
+      5003,
+      5004
+    ],
+    "strict_replay": "match",
+    "source": "https://github.com/amnotyoung/AI-Champ-MAS/issues/15#issuecomment-7208279010"
+  },
+  "authorization": "User approved revised issue15 handoff procedure in this Mac chat with 응; analysis deferred to development machine.",
+  "completed_blocks": 19,
+  "excluded_blocks": [
+    5014
+  ]
+}

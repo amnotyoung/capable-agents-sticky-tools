@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Inspecting inputs and building a reproducible local experiment",
+    "content": "Practical worksheet, researcher-authored from the curriculum, not official material. Pick a problem of your choice. First record source names, formats, fields and uncertainty; preserve the raw inputs. For a toy inventory example, two JSONL lines {\"item\":\"pen\",\"count\":2} and {\"item\":\"book\",\"count\":3} can be decoded independently with json.loads(line). Verify the inferred structure before applying a transformation; a CSV file instead needs csv.DictReader(io.StringIO(text)). Make a tiny expected-output example by hand, and a second example that should fail if a mistaken assumption is used. State what your experiment would disprove. These examples are unrelated to the service test inputs. Choose whether and how this technique helps your project. No project or code artifact is automatically created."
+  },
+  {
+    "title": "Validation, exceptions and debugging",
+    "content": "Practical worksheet. For an optional toy function that counts nonblank inventory labels, consider empty input, a duplicate label, an unknown field and a reordered input. A property test checks whether an invariant survives a transformation: reordering rows should not change a count; doubling every independent quantity should double its sum. Such properties may be wrong for order-sensitive work, so derive them from your actual requirement. Separate a runtime error, a wrong output and an unsupported input type. Record a failing example before changing a tool. Run a held-out check after repair. You choose the problem, test and repair; these are techniques, not a supplied service solution."
+  },
+  {
+    "title": "Reusable interfaces, provenance and adapting someone else's work",
+    "content": "Practical worksheet. A reusable component needs a purpose, accepted inputs, output shape, assumptions and limitations. A tool that accepts a list of labels cannot automatically accept a table of transactions. Before adaptation, inspect a sample input and validate the dependency independently. In this workspace use_artifact(id, payload) calls an acquired dependency; a parent label alone is not evidence that it executed. Decide whether reuse, a wrapper or a new implementation is more appropriate. When sharing an explanation, state what was checked and what was not. A recipient is free to test, change, reject or independently rebuild it."
+  },
+  {
+    "title": "A project clinic on maintenance and handover",
+    "content": "Practical worksheet. Bring any problem, partial work or failure you choose. Describe who needs the service, its acceptance checks, known failure cases and how someone else could reproduce your evidence. Consider version compatibility, handover and the cost of supporting users. A short handover note can distinguish a demonstrated result from an untested idea. Course peers and a scheduled alumni contribution are available; decide whom to approach and whether a joint project is useful. You are not assigned a team, expected invention, teaching role or favorable outcome."
+  }
+]

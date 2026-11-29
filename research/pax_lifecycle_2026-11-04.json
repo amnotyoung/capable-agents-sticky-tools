@@ -1,0 +1,47 @@
+{
+  "checked_on": "2026-11-04",
+  "source_notes": "Selected public technical lifecycle metadata, not a claim of independent performance validation. Account identities are not mapped to persons or employers.",
+  "pull164": {
+    "url": "https://github.com/chrisryugj/kordoc/pull/164",
+    "title": "feat(ocr): 수기 서류용 손글씨 인식 모델 프리셋 ocrRec: \"handwriting\"",
+    "author_account": "VerifiedIdiot",
+    "created_at": "2026-10-17T10:14:29Z",
+    "merged_at": "2026-10-17T11:12:45Z",
+    "merge_commit": "94115b9901490c6026a489116d06a38d695e8c14"
+  },
+  "issue165": {
+    "url": "https://github.com/chrisryugj/kordoc/issues/165",
+    "author_account": "simonsez9510",
+    "created_at": "2026-10-18T02:45:06Z",
+    "state": "closed",
+    "closed_at": "2026-10-18T03:14:32Z"
+  },
+  "comments165": [
+    {
+      "url": "https://github.com/chrisryugj/kordoc/issues/165#issuecomment-6245085665",
+      "author_account": "chrisryugj",
+      "created_at": "2026-10-18T03:14:43Z"
+    },
+    {
+      "url": "https://github.com/chrisryugj/kordoc/issues/165#issuecomment-6246165374",
+      "author_account": "chrisryugj",
+      "created_at": "2026-10-18T05:37:00Z"
+    }
+  ],
+  "commit": {
+    "url": "https://github.com/chrisryugj/kordoc/commit/85af25b196b858550bb8f41c70f43fc0bd1cc46c",
+    "sha": "85af25b196b858550bb8f41c70f43fc0bd1cc46c",
+    "changed_files": [
+      "CHANGELOG.md",
+      "docs/usage-en.md",
+      "docs/usage.md",
+      "src/mcp/tools-parse.ts",
+      "tests/mcp-parse-ocr-models.test.ts"
+    ]
+  },
+  "release": {
+    "url": "https://github.com/chrisryugj/kordoc/releases/tag/v4.22.10",
+    "tag": "v4.22.10",
+    "published_at": "2026-10-18T05:33:13Z"
+  }
+}

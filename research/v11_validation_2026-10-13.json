@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-10-13T06:11:28.788765+00:00",
+  "source_hashes_unchanged": 65,
+  "prior_v10_source_hashes_unchanged": 57,
+  "software_checks": 182,
+  "archival_v09_design_checks": 37,
+  "software_test_log_sha256": "69077b942f8dd01749eec132c7c574b5abef2189b00c41263087d29cde74b285",
+  "society_states_exact_replayed": 6,
+  "probe_sets_exact_replayed": 3,
+  "society_api_attempts": 5214,
+  "total_api_attempts": 5358,
+  "failed_attempts": 0,
+  "full_attempt_usage_reconciled": true,
+  "result_counts_reconciled": true,
+  "cited_event_ids_resolved": true,
+  "archives": [
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v11-seed101.zip",
+      "bytes": 75123129,
+      "sha256": "396fbc83dd9fc682394aae4154274e118ca2a120559d226609f78d7f2cb114bd",
+      "files": 1887,
+      "part": 1,
+      "total_parts": 1,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v11-seed202-part01.zip",
+      "bytes": 76941484,
+      "sha256": "fd112ea52b5b1af51b85f1f742390377a3ca7bc018bd44fc2167ad13199d6772",
+      "files": 1854,
+      "part": 1,
+      "total_parts": 2,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v11-seed202-part02.zip",
+      "bytes": 3069733,
+      "sha256": "1c4cc20f869c05e54b4b6f689401b3b83d54068904dd1505158838b714c43ee3",
+      "files": 57,
+      "part": 2,
+      "total_parts": 2,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v11-seed303.zip",
+      "bytes": 71403243,
+      "sha256": "12368f6d99d9561e553538f774e239098a5e2e53bc07a208ecee654d11f8d404",
+      "files": 1761,
+      "part": 1,
+      "total_parts": 1,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v11-capability-probes.zip",
+      "bytes": 903124,
+      "sha256": "b57868ab9d97d6aceb7c6e88f28ac1bbe14831a30e601e2ae19f69643b3ed46e",
+      "files": 245,
+      "part": 1,
+      "total_parts": 1,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    }
+  ],
+  "latex_compiled": true,
+  "plot_visually_checked": true,
+  "html_parsed": true,
+  "claim": "Descriptive synthetic N/I comparisons. Voluntary cooperation; no human policy effect, single-factor causal estimate or compute-matched cross-version comparison."
+}

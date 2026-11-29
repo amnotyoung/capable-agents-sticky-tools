@@ -1,0 +1,146 @@
+{
+  "status": "cause_confirmed_with_offline_controls",
+  "new_model_api_calls": 0,
+  "root_cause": "The replay harness reuses model responses but re-executes Python tools. Live 5-second wall-clock execution_timeout outcomes became successful tool outcomes in replay, changing subsequent observations; strict request equality then correctly halted replay.",
+  "cases": [
+    {
+      "pair": "A-seed4102",
+      "arm": "I",
+      "first_tool_event": "e0010846",
+      "world_round": 48,
+      "post_period": 47,
+      "first_mismatched_request_world_round": 48,
+      "first_mismatched_request_post_period": 47,
+      "first_mismatched_request_actor": "org0-s0",
+      "phase": 3,
+      "first_difference": "예산 대조 도구 시험: 0/2 → 2/2 통과",
+      "changed_observation_paths": [
+        "$.known_artifacts[2].tests[0].by_family.budget_reconciliation.passed",
+        "$.known_artifacts[2].tests[0].passed",
+        "$.organization_artifacts[3].tests[0].by_family.budget_reconciliation.passed",
+        "$.organization_artifacts[3].tests[0].passed",
+        "$.recent_outcomes[5].results[0].error",
+        "$.recent_outcomes[5].results[0].passed",
+        "$.recent_outcomes[5].results[1].error",
+        "$.recent_outcomes[5].results[1].passed",
+        "$.recent_outcomes[6].scope.by_family.budget_reconciliation.passed",
+        "$.recent_outcomes[6].scope.passed"
+      ],
+      "exact_prior_event_prefix": 10846,
+      "metadata_system_schema_unchanged": true
+    },
+    {
+      "pair": "C-seed4102",
+      "arm": "N",
+      "first_tool_event": "e0010427",
+      "world_round": 43,
+      "post_period": 42,
+      "first_mismatched_request_world_round": 43,
+      "first_mismatched_request_post_period": 42,
+      "first_mismatched_request_actor": "org1-s2",
+      "phase": 3,
+      "first_difference": "업무용 코드 실행: 시간 초과 → 정확한 완료",
+      "changed_observation_paths": [
+        "$.public_problem_directory[2].status"
+      ],
+      "exact_prior_event_prefix": 10427,
+      "metadata_system_schema_unchanged": true
+    },
+    {
+      "pair": "B-seed4103",
+      "arm": "I",
+      "first_tool_event": "e0006614",
+      "world_round": 31,
+      "post_period": 30,
+      "first_mismatched_request_world_round": 31,
+      "first_mismatched_request_post_period": 30,
+      "first_mismatched_request_actor": "mentor-1",
+      "phase": 3,
+      "first_difference": "문서대장 도구 시험: 1/2 → 2/2 통과",
+      "changed_observation_paths": [
+        "$.known_artifacts[1].tests[1].by_family.document_register.passed",
+        "$.known_artifacts[1].tests[1].passed",
+        "$.organization_artifacts[1].tests[1].by_family.document_register.passed",
+        "$.organization_artifacts[1].tests[1].passed",
+        "$.recent_outcomes[5].results[1].error",
+        "$.recent_outcomes[5].results[1].passed",
+        "$.recent_outcomes[6].scope.by_family.document_register.passed",
+        "$.recent_outcomes[6].scope.passed"
+      ],
+      "exact_prior_event_prefix": 6614,
+      "metadata_system_schema_unchanged": true
+    },
+    {
+      "pair": "E-seed4102",
+      "arm": "N",
+      "first_tool_event": "e0008595",
+      "world_round": 31,
+      "post_period": 30,
+      "first_mismatched_request_world_round": 32,
+      "first_mismatched_request_post_period": 31,
+      "first_mismatched_request_actor": "mentor-1",
+      "phase": 0,
+      "first_difference": "버전 조회 도구 시험: 0/2 → 2/2 통과",
+      "changed_observation_paths": [
+        "$.known_artifacts[0].tests[3].by_family.version_lookup.passed",
+        "$.known_artifacts[0].tests[3].passed",
+        "$.organization_artifacts[0].tests[3].by_family.version_lookup.passed",
+        "$.organization_artifacts[0].tests[3].passed",
+        "$.readiness.artifacts[0].visible_tests[3].by_family.version_lookup.passed",
+        "$.readiness.artifacts[0].visible_tests[3].passed"
+      ],
+      "exact_prior_event_prefix": 8595,
+      "metadata_system_schema_unchanged": true
+    }
+  ],
+  "evidence": {
+    "historical_and_current_first_mismatch_agree": 4,
+    "identical_historical_checkpoint24_states": 8,
+    "stored_responses_integrity_checked": 14337,
+    "recorded_timeout_returns_in_diagnostic_control": 11,
+    "matching_suffix_requests": 6917,
+    "matching_original_final_state_hashes": 8,
+    "isolated_unchanged_timeout_probes": 11,
+    "independently_correct_probes": 11,
+    "probe_seconds_range": [
+      0.028943125158548355,
+      0.05714570777490735
+    ],
+    "original_data_and_model_unchanged": true
+  },
+  "classification": {
+    "record_order_or_wrong_response_selection": "Not supported: metadata, system, schema and logical identities match at all four first mismatches; retaining original tool failures restores all suffix requests.",
+    "state_restoration": "Not supported as the cause: all eight historical checkpoint24 states are identical, and all eight diagnostic control final states match original manifests.",
+    "tool_execution": "Confirmed: historic timeouts versus successful replay executions are the first event differences in all four pairs.",
+    "exact_host_cause": "Undetermined: no live per-invocation startup/CPU/wall-time/filesystem telemetry. CPU contention, cloud hydration, and scheduling are plausible contributors, not demonstrated individual causes."
+  },
+  "interpretation_limits": [
+    "Fresh successful code probes do not overwrite historical failures. They do not establish the counterfactual agent behavior that would have followed successful live executions.",
+    "The 8-state match is a separately labelled diagnostic control using recorded timeout returns. Original failed replay manifests remain failed and are not relabelled as validated results.",
+    "The diagnostic exposes host execution noise inside agent-visible feedback; it cannot establish that public-sector AI users would experience the same failures or effects."
+  ],
+  "next_technical_steps_not_implemented": [
+    "For every sandbox invocation, durably record input/code hashes, returned result/error, timing and environment before the outcome changes world state.",
+    "An exact event replay should verify tool-input identity and reuse the recorded tool return, alongside existing model-response replay.",
+    "Run fresh-code correctness/capability checks as separate assays with their own labels.",
+    "Keep the frozen model and old outcomes unchanged; any production replay repair needs a separately reviewed, versioned validation path."
+  ],
+  "source_locations": {
+    "strict_model_request_comparison": "ai_champ_mas/provider.py:132-155",
+    "fresh_Python_execution": "ai_champ_mas/autonomy.py:192-193",
+    "five_second_wall_clock_deadline": "ai_champ_mas/sandbox.py:43-55",
+    "contextual_test_loop": "ai_champ_mas/autonomy_v11.py:190-214"
+  },
+  "budget_ledger_snapshot": [
+    57639,
+    103.605085
+  ],
+  "user_operating_context": {
+    "recorded_at_utc": "2026-10-18T02:44:30.649348+00:00",
+    "source": "User report in this conversation",
+    "reported_fact": "The user closed the laptop lid while moving between locations during the simulation.",
+    "user_hypothesis": "Closing the lid may have contributed to the interruption problems.",
+    "timing": "Exact lid-close/wake times for the11sandbox timeouts were not supplied.",
+    "interpretation": "Relevant operational context and a plausible contributor, not confirmation of the upstream cause of all four replay mismatches."
+  }
+}

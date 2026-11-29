@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-12",
+  "status": "passed_before_live_calls",
+  "full_suite_tests": 128,
+  "additional_audit_tests": 2,
+  "additional_probe_test": 1,
+  "new_v09_runtime_tests": 19,
+  "total_distinct_checks": 131,
+  "latest_v09_config_specific_tests": 19,
+  "api_calls": 0,
+  "legacy_v08_source_hashes_unchanged": 41,
+  "python": "3.14.6",
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "log_hashes": {
+    "ai-champ-v09-final-tests.log": "a26b78c9bf96a44e804e74f1e6b7cbc4782e218216652ce364f0cd999c93ff05",
+    "ai-champ-v09-audit-tests.log": "6c78d8d47db88563fefa403546b240e79744cce419430c5f49f6f9c78f145272",
+    "ai-champ-v09-probe-tests.log": "f5961981813af41b028775c7c036c2b0d198f83dc29a95d51efc3d68fa08eccd",
+    "ai-champ-v09-last-specific-tests.log": "8bb009cd64458ab85d2942fa29e4be5973f2fc9e970fc2bab1c2539b1b197772"
+  },
+  "fixture_note": "Deterministic test clients are software tests only and are not research behavior."
+}

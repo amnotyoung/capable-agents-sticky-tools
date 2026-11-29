@@ -1,0 +1,7 @@
+Researcher-authored instructional excerpt, project session v2. This compresses the course outline's individual/team projects, web-app development, coding agents, Git, RAG, automation and leadership topics into a prototype briefing. It does not implement a real multi-month project or certification assessment.
+
+Individual project: identify a concrete problem in your own organization, map the current process, define acceptance checks, and design a limited prototype with a feasible implementation plan.
+Team project: colleagues may have different requirements or expertise. If useful, ask a known course peer about their problem or method; sharing, collaboration, refusal and direct work are all possible. Meeting someone does not guarantee cooperation or transferable knowledge.
+Reuse and versioning: inspect an accessible workflow before adapting it. Record parent artifact IDs, clarify the change and test against the receiving organization's task. An artifact can require adaptation or fail after transfer.
+Deployment and support: distinguish a demonstration from an operational service. Record limits, data permissions, maintenance responsibilities and an implementation plan. Help offered to colleagues costs time, and they may choose another method.
+Assessment: the recruitment outline specifies full course attendance and a comprehensive evaluation including projects and leader responsibilities. The prototype cannot award the real certificate or a Black grade.

@@ -1,0 +1,18 @@
+test_cost_cap_stops_before_request (test_autonomy_v12.BudgetTests.test_cost_cap_stops_before_request) ... ok
+test_durable_caps_and_unknown_usage (test_autonomy_v12.BudgetTests.test_durable_caps_and_unknown_usage) ... ok
+test_A_observations_and_events_equal_v11 (test_autonomy_v12.MinimalTests.test_A_observations_and_events_equal_v11) ... ok
+test_all_40_fixed_configs_and_schema (test_autonomy_v12.MinimalTests.test_all_40_fixed_configs_and_schema) ... ok
+test_empty_plan_wait_and_success_do_not_force_feedback (test_autonomy_v12.MinimalTests.test_empty_plan_wait_and_success_do_not_force_feedback) ... ok
+test_failures_are_symmetric_and_slots_bounded (test_autonomy_v12.MinimalTests.test_failures_are_symmetric_and_slots_bounded) ... ok
+test_full_48period_fixture_exact_replay_and_checkpoint (test_autonomy_v12.MinimalTests.test_full_48period_fixture_exact_replay_and_checkpoint) ... ok
+test_horizon_does_not_enter_observation_or_workload (test_autonomy_v12.MinimalTests.test_horizon_does_not_enter_observation_or_workload) ... ok
+test_initial_states_and_workload_matching_all_variants (test_autonomy_v12.MinimalTests.test_initial_states_and_workload_matching_all_variants) ... ok
+test_no_feedback_without_resources_except_existing_funded_commit (test_autonomy_v12.MinimalTests.test_no_feedback_without_resources_except_existing_funded_commit) ... ok
+test_readiness_is_pure_and_preserves_every_underlying_field (test_autonomy_v12.MinimalTests.test_readiness_is_pure_and_preserves_every_underlying_field) ... ok
+test_receipt_log_first_version_only_and_no_receipts_is_NA (test_autonomy_v12.MinimalTests.test_receipt_log_first_version_only_and_no_receipts_is_NA) ... ok
+test_rejection_followup_does_not_force_cooperation_or_add_effort (test_autonomy_v12.MinimalTests.test_rejection_followup_does_not_force_cooperation_or_add_effort) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 21.467s
+
+OK

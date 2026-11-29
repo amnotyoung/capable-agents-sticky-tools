@@ -1,0 +1,111 @@
+{
+  "kind": "v20_analysis_record",
+  "analysis_plan_issue": 17,
+  "execution_issue": 15,
+  "analysed_on": {
+    "role": "development machine (not the execution host)",
+    "machine": "arm64",
+    "macos": "26.5.1",
+    "python": "3.14.6"
+  },
+  "analysis_started_utc": "2026-11-28T04:13:57Z",
+  "analysis_finished_utc": "2026-11-28T04:13:58Z",
+  "runs_of_the_analysis": 1,
+  "command": "python3 scripts/analyze_v20.py --output research/v20_results.json",
+  "frozen_commit": "68db8cf",
+  "branch_head_before_results": "7f8d281",
+  "checks_before_the_run": {
+    "frozen_source_and_script_hashes": "86 files, no mismatch",
+    "plan_hash": "match",
+    "configuration_files": "20 match the freeze",
+    "analysis_script_hash": "7b9817366be3ed068073f24d6622237c3c9854efcec98874d9b766bae5c7777b",
+    "analysis_script_hash_matches_working_file": true,
+    "input_bundle_sha256": "2a4c993fc5f7a5dc10b93f3caabb1f75aebf3fc865e5e49abd2442a086fca50a",
+    "input_bundle_matches_execution_host_report": true,
+    "per_file_checksums": "96 of 96 match, verified after extraction and again in place",
+    "checksum_list_sha256": "ec22558b13894bb420d421ceada53abdd1d5e5b4a38c0176341bdbb62503cbe3",
+    "manifests": "all 20 latest block folders carry the frozen configuration and source hashes at commit 68db8cf",
+    "completion": "19 blocks completed with both arms at post-period 48; seed 5014 incomplete",
+    "control_arm": "no workshop or exchange event in any N arm"
+  },
+  "exclusion": {
+    "seed": 5014,
+    "decided_before_the_analysis_by": "principal investigator",
+    "reason": "One response in arm N ended incomplete at the output token cap (4096, of which 3866 reasoning). The frozen retry policy does not repeat incomplete or refused responses, and the frozen inclusion rule lists such blocks without imputing or replacing them.",
+    "last_events": {
+      "N_post_period": 27,
+      "I_post_period": 28
+    },
+    "unit_note": "The execution record gives rounds 28 and 29; a round is the post-period plus one."
+  },
+  "disclosures": [
+    "Before the analysis, arm_metrics was run on the excluded block 5014 only, to confirm the frozen code runs on real logs. No value was printed or stored.",
+    "Seen before the analysis: mechanical reports, and the first four blocks' execution checks, longest observations and trimming counts. No outcome metric was seen.",
+    "The smoke report function counted empty model and tier fields of 429 records as None; the raw records were checked instead (870 completed responses, all gpt-6-luna on flex).",
+    "The execution host ran the uv distribution of CPython 3.14.6; this machine runs the Homebrew distribution of the same version."
+  ],
+  "results_file": "research/v20_results.json",
+  "results_sha256": "fdd6b6f0f1dca01274351551469e05bd26c3b5316bdf4908e9f18849bb862331",
+  "headline": {
+    "blocks_analysed": 19,
+    "primary_P1": {
+      "metric": "e1_self",
+      "mean_N": 0.10526315789473684,
+      "mean_I": 0.2631578947368421,
+      "mean_difference": 0.15789473684210525,
+      "positive_I_gt_N": 3,
+      "negative_I_lt_N": 2,
+      "ties": 14,
+      "p_two_sided": 0.6875,
+      "reject_at_0.05": false,
+      "prespecified_reading": "Inconclusive at this number of blocks: the additional effect of the current-programme bundle cannot be judged. This is not evidence of no effect. Execution checks fell below the prespecified thresholds, so the treatment may not have been taken up."
+    },
+    "secondary_Holm": [
+      {
+        "id": "S1",
+        "metric": "e1_hub",
+        "mean_N": 0.10526315789473684,
+        "mean_I": 0.42105263157894735,
+        "mean_difference": 0.3157894736842105,
+        "p_two_sided": 0.265625,
+        "holm_threshold": 0.05,
+        "holm_reject": false
+      },
+      {
+        "id": "S2",
+        "metric": "non_nominee_staff_reusers",
+        "mean_N": 0.05263157894736842,
+        "mean_I": 0.3684210526315789,
+        "mean_difference": 0.3157894736842105,
+        "p_two_sided": 0.25,
+        "holm_threshold": 0.025,
+        "holm_reject": false
+      },
+      {
+        "id": "S3",
+        "metric": "cross_org_reuse_events",
+        "mean_N": 0.0,
+        "mean_I": 7.421052631578948,
+        "mean_difference": 7.421052631578948,
+        "p_two_sided": 0.00390625,
+        "holm_threshold": 0.0125,
+        "holm_reject": true
+      },
+      {
+        "id": "S4",
+        "metric": "completed_internal_9_48",
+        "mean_N": 242.42105263157896,
+        "mean_I": 237.47368421052633,
+        "mean_difference": -4.947368421052632,
+        "p_two_sided": 0.187713623046875,
+        "holm_threshold": 0.016666666666666666,
+        "holm_reject": false
+      }
+    ],
+    "execution_checks_below_threshold": [
+      "exchange_participation.champions",
+      "exchange_participation.alumni"
+    ]
+  },
+  "after_the_analysis": "No rerun and no change to the script. Any further analysis is post hoc and reported separately. No further simulation run (hard stop)."
+}

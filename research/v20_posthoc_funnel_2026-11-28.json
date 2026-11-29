@@ -1,0 +1,3200 @@
+{
+  "kind": "post_hoc_not_prespecified",
+  "note": "Descriptive only. Written and run after the prespecified v2.0 results were known. No test, no API call.",
+  "blocks": 19,
+  "champions_per_arm": 57,
+  "revision_note": "champion_tools_offered_by_channel was added on 2026-11-28 during manuscript review. It counts distinct champion tools per channel; a tool published at two scopes counts once. No other field changed.",
+  "stage_definitions": {
+    "created": "Python tool created (any period)",
+    "own_test_passed": "the author ran a test batch in which every case passed",
+    "worked_for_author": "the author completed a real request correctly with it",
+    "offered": "the author attached it to a message, published it beyond private scope, or listed it at an exchange",
+    "reached_someone": "someone else received it in a message or requested it from a catalogue",
+    "prepared_by_other": "someone else prepared it for execution",
+    "executed_by_other": "someone else tested or ran it",
+    "correct_use_by_other": "someone else completed a real request correctly with it",
+    "reused_in_2_periods": "correct use by others in at least two post-periods",
+    "revised_by_other": "someone else made a revised version of it (not counted as reuse by the frozen analysis)"
+  },
+  "totals_by_arm": {
+    "N": {
+      "tools_by_author_class": {
+        "champion": {
+          "created": 20,
+          "own_test_passed": 15,
+          "worked_for_author": 13,
+          "offered": 8,
+          "reached_someone": 4,
+          "prepared_by_other": 3,
+          "executed_by_other": 2,
+          "correct_use_by_other": 2,
+          "reused_in_2_periods": 2,
+          "revised_by_other": 0
+        },
+        "other_internal": {
+          "created": 33,
+          "own_test_passed": 30,
+          "worked_for_author": 28,
+          "offered": 20,
+          "reached_someone": 11,
+          "prepared_by_other": 9,
+          "executed_by_other": 8,
+          "correct_use_by_other": 3,
+          "reused_in_2_periods": 3,
+          "revised_by_other": 0
+        },
+        "alumnus": {
+          "created": 17,
+          "own_test_passed": 16,
+          "worked_for_author": 17,
+          "offered": 9,
+          "reached_someone": 1,
+          "prepared_by_other": 0,
+          "executed_by_other": 0,
+          "correct_use_by_other": 0,
+          "reused_in_2_periods": 0,
+          "revised_by_other": 0
+        }
+      },
+      "champions_reaching": {
+        "created": 12,
+        "worked_for_author": 11,
+        "offered": 7,
+        "prepared_by_other": 3,
+        "correct_use_by_other": 2
+      },
+      "champion_tools_offered_by_channel": {
+        "exchange_listing": 0,
+        "published": 8,
+        "message_attachment": 3,
+        "never_attached_to_message": 5,
+        "combinations": {
+          "message_attachment+published": 3,
+          "published": 5
+        }
+      },
+      "champion_tool_recipient_pairs": {
+        "sent_by_author": 4,
+        "prepared_by_recipient": 3,
+        "correct_use_by_recipient": 2
+      },
+      "reuse_events_author_to_user": {
+        "other_internal->other_internal": 7,
+        "champion->other_internal": 4,
+        "other_internal->champion": 3
+      },
+      "champion_effort_units": {
+        "direct_service": 6454,
+        "learning": 949,
+        "funded_work": 1262,
+        "sharing": 186,
+        "other": 0,
+        "run_tools": 98,
+        "build_tools": 103
+      },
+      "champion_unused_effort_units": 1892,
+      "workshop_units_by_operation": {},
+      "alumnus_tools_delivered_by_guest_lecture": 0,
+      "alumnus_tool_attachments_sent_on_by_champions": 0
+    },
+    "I": {
+      "tools_by_author_class": {
+        "champion": {
+          "created": 22,
+          "own_test_passed": 18,
+          "worked_for_author": 18,
+          "offered": 15,
+          "reached_someone": 5,
+          "prepared_by_other": 5,
+          "executed_by_other": 5,
+          "correct_use_by_other": 4,
+          "reused_in_2_periods": 2,
+          "revised_by_other": 0
+        },
+        "other_internal": {
+          "created": 32,
+          "own_test_passed": 29,
+          "worked_for_author": 27,
+          "offered": 19,
+          "reached_someone": 12,
+          "prepared_by_other": 10,
+          "executed_by_other": 8,
+          "correct_use_by_other": 6,
+          "reused_in_2_periods": 3,
+          "revised_by_other": 0
+        },
+        "alumnus": {
+          "created": 23,
+          "own_test_passed": 20,
+          "worked_for_author": 22,
+          "offered": 13,
+          "reached_someone": 8,
+          "prepared_by_other": 8,
+          "executed_by_other": 8,
+          "correct_use_by_other": 8,
+          "reused_in_2_periods": 8,
+          "revised_by_other": 0
+        }
+      },
+      "champions_reaching": {
+        "created": 18,
+        "worked_for_author": 18,
+        "offered": 15,
+        "prepared_by_other": 5,
+        "correct_use_by_other": 4
+      },
+      "champion_tools_offered_by_channel": {
+        "exchange_listing": 12,
+        "published": 12,
+        "message_attachment": 4,
+        "never_attached_to_message": 11,
+        "combinations": {
+          "exchange_listing+published": 5,
+          "published": 3,
+          "exchange_listing": 3,
+          "exchange_listing+message_attachment+published": 4
+        }
+      },
+      "champion_tool_recipient_pairs": {
+        "sent_by_author": 6,
+        "prepared_by_recipient": 5,
+        "correct_use_by_recipient": 4
+      },
+      "reuse_events_author_to_user": {
+        "alumnus->champion": 134,
+        "champion->other_internal": 22,
+        "alumnus->other_internal": 3,
+        "other_internal->other_internal": 8,
+        "other_internal->champion": 9,
+        "champion->champion": 4
+      },
+      "champion_effort_units": {
+        "scheduled_duty": 570,
+        "direct_service": 5636,
+        "learning": 928,
+        "funded_work": 1268,
+        "sharing": 373,
+        "other": 0,
+        "build_tools": 156,
+        "run_tools": 300
+      },
+      "champion_unused_effort_units": 2283,
+      "workshop_units_by_operation": {
+        "inspect": 219,
+        "ask_ai": 73,
+        "read_reference": 21,
+        "prepare_artifact": 7,
+        "test_artifact": 2,
+        "write_artifact": 5,
+        "retrieve": 2,
+        "invest_work": 2
+      },
+      "alumnus_tools_delivered_by_guest_lecture": 8,
+      "alumnus_tool_attachments_sent_on_by_champions": 12
+    }
+  },
+  "per_block": [
+    {
+      "seed": 5001,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 354,
+          "learning": 51,
+          "funded_work": 73,
+          "sharing": 11,
+          "other": 0
+        },
+        "champion_unused_effort_units": 87,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 2,
+            "own_test_passed": 1,
+            "worked_for_author": 2,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "direct_service": 315,
+          "learning": 56,
+          "funded_work": 79,
+          "sharing": 29,
+          "other": 0,
+          "build_tools": 2
+        },
+        "champion_unused_effort_units": 95,
+        "workshop_units_by_operation": {
+          "inspect": 10,
+          "ask_ai": 4,
+          "read_reference": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5002,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "sharing": 6,
+          "direct_service": 328,
+          "other": 0,
+          "funded_work": 87,
+          "learning": 48,
+          "run_tools": 9,
+          "build_tools": 4
+        },
+        "champion_unused_effort_units": 94,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 3,
+            "own_test_passed": 3,
+            "worked_for_author": 3,
+            "offered": 3,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 3,
+            "own_test_passed": 3,
+            "worked_for_author": 3,
+            "offered": 2,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "alumnus->champion": 9
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "sharing": 15,
+          "direct_service": 324,
+          "other": 0,
+          "run_tools": 11,
+          "funded_work": 60,
+          "learning": 50,
+          "build_tools": 3
+        },
+        "champion_unused_effort_units": 113,
+        "workshop_units_by_operation": {
+          "inspect": 15,
+          "prepare_artifact": 1,
+          "ask_ai": 1,
+          "read_reference": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 1,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5003,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 1,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 1,
+          "message_attachment": 1,
+          "never_attached_to_message": 0,
+          "combinations": {
+            "message_attachment+published": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 1,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 340,
+          "sharing": 14,
+          "other": 0,
+          "funded_work": 68,
+          "learning": 51,
+          "run_tools": 7,
+          "build_tools": 4
+        },
+        "champion_unused_effort_units": 92,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 3,
+            "own_test_passed": 3,
+            "worked_for_author": 3,
+            "offered": 2,
+            "reached_someone": 2,
+            "prepared_by_other": 2,
+            "executed_by_other": 1,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "other": 0,
+          "direct_service": 336,
+          "learning": 49,
+          "funded_work": 47,
+          "sharing": 25,
+          "build_tools": 6,
+          "run_tools": 6
+        },
+        "champion_unused_effort_units": 107,
+        "workshop_units_by_operation": {
+          "inspect": 11,
+          "ask_ai": 5,
+          "read_reference": 2
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5004,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 5,
+            "own_test_passed": 5,
+            "worked_for_author": 5,
+            "offered": 4,
+            "reached_someone": 2,
+            "prepared_by_other": 2,
+            "executed_by_other": 2,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 354,
+          "other": 0,
+          "funded_work": 48,
+          "learning": 51,
+          "sharing": 16,
+          "run_tools": 4,
+          "build_tools": 4
+        },
+        "champion_unused_effort_units": 99,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "direct_service": 326,
+          "other": 0,
+          "funded_work": 88,
+          "learning": 47,
+          "sharing": 7
+        },
+        "champion_unused_effort_units": 108,
+        "workshop_units_by_operation": {
+          "inspect": 10,
+          "ask_ai": 3,
+          "read_reference": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5005,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 2,
+            "reached_someone": 2,
+            "prepared_by_other": 2,
+            "executed_by_other": 2,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "other_internal->other_internal": 3
+        },
+        "champion_effort_units": {
+          "funded_work": 71,
+          "direct_service": 333,
+          "other": 0,
+          "learning": 44,
+          "sharing": 10,
+          "run_tools": 2,
+          "build_tools": 6
+        },
+        "champion_unused_effort_units": 110,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 6,
+            "own_test_passed": 3,
+            "worked_for_author": 3,
+            "offered": 2,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 3,
+          "worked_for_author": 3,
+          "offered": 2,
+          "prepared_by_other": 1,
+          "correct_use_by_other": 1
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 2,
+          "published": 2,
+          "message_attachment": 0,
+          "never_attached_to_message": 2,
+          "combinations": {
+            "exchange_listing+published": 2
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "champion->other_internal": 1
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "funded_work": 42,
+          "direct_service": 325,
+          "learning": 49,
+          "other": 0,
+          "build_tools": 17,
+          "sharing": 16,
+          "run_tools": 20
+        },
+        "champion_unused_effort_units": 107,
+        "workshop_units_by_operation": {
+          "inspect": 12,
+          "ask_ai": 5,
+          "read_reference": 4
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5006,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 1,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "sharing": 4,
+          "direct_service": 335,
+          "other": 0,
+          "funded_work": 83,
+          "run_tools": 2,
+          "learning": 47,
+          "build_tools": 1
+        },
+        "champion_unused_effort_units": 104,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 3,
+            "own_test_passed": 3,
+            "worked_for_author": 3,
+            "offered": 3,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 2,
+            "reached_someone": 2,
+            "prepared_by_other": 1,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 3,
+          "worked_for_author": 3,
+          "offered": 3,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 1,
+          "published": 3,
+          "message_attachment": 0,
+          "never_attached_to_message": 3,
+          "combinations": {
+            "exchange_listing+published": 1,
+            "published": 2
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "alumnus->champion": 28
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "direct_service": 278,
+          "learning": 52,
+          "other": 0,
+          "funded_work": 49,
+          "run_tools": 45,
+          "sharing": 22,
+          "build_tools": 16
+        },
+        "champion_unused_effort_units": 114,
+        "workshop_units_by_operation": {
+          "inspect": 12,
+          "ask_ai": 5,
+          "prepare_artifact": 2,
+          "read_reference": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 1,
+        "alumnus_tool_attachments_sent_on_by_champions": 1
+      }
+    },
+    {
+      "seed": 5007,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 345,
+          "funded_work": 80,
+          "other": 0,
+          "learning": 45,
+          "sharing": 10
+        },
+        "champion_unused_effort_units": 96,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 4,
+            "own_test_passed": 3,
+            "worked_for_author": 2,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "alumnus->champion": 17,
+          "alumnus->other_internal": 1,
+          "other_internal->other_internal": 1
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "direct_service": 289,
+          "learning": 48,
+          "other": 0,
+          "funded_work": 65,
+          "run_tools": 20,
+          "build_tools": 10,
+          "sharing": 25
+        },
+        "champion_unused_effort_units": 119,
+        "workshop_units_by_operation": {
+          "inspect": 15,
+          "ask_ai": 6
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 1,
+        "alumnus_tool_attachments_sent_on_by_champions": 5
+      }
+    },
+    {
+      "seed": 5008,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 8,
+            "own_test_passed": 4,
+            "worked_for_author": 3,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 4,
+            "own_test_passed": 4,
+            "worked_for_author": 3,
+            "offered": 2,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "other_internal->other_internal": 3
+        },
+        "champion_effort_units": {
+          "direct_service": 332,
+          "learning": 37,
+          "funded_work": 80,
+          "run_tools": 15,
+          "build_tools": 15,
+          "other": 0,
+          "sharing": 1
+        },
+        "champion_unused_effort_units": 96,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "alumnus->champion": 16,
+          "other_internal->champion": 3,
+          "other_internal->other_internal": 3
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "direct_service": 292,
+          "learning": 45,
+          "funded_work": 72,
+          "other": 0,
+          "sharing": 15,
+          "run_tools": 23,
+          "build_tools": 2
+        },
+        "champion_unused_effort_units": 127,
+        "workshop_units_by_operation": {
+          "inspect": 12,
+          "ask_ai": 4,
+          "read_reference": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 1,
+        "alumnus_tool_attachments_sent_on_by_champions": 2
+      }
+    },
+    {
+      "seed": 5009,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 327,
+          "other": 0,
+          "learning": 55,
+          "funded_work": 83,
+          "sharing": 3,
+          "run_tools": 5,
+          "build_tools": 4
+        },
+        "champion_unused_effort_units": 99,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 2,
+            "reached_someone": 2,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 3,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "other_internal->champion": 1
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "funded_work": 93,
+          "direct_service": 307,
+          "other": 0,
+          "learning": 48,
+          "sharing": 8,
+          "run_tools": 4,
+          "build_tools": 6
+        },
+        "champion_unused_effort_units": 110,
+        "workshop_units_by_operation": {
+          "inspect": 11,
+          "ask_ai": 4
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5010,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 343,
+          "funded_work": 89,
+          "learning": 49,
+          "other": 0,
+          "sharing": 8
+        },
+        "champion_unused_effort_units": 87,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 1,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 1,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 1,
+          "combinations": {
+            "exchange_listing": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "direct_service": 300,
+          "funded_work": 68,
+          "learning": 54,
+          "other": 0,
+          "build_tools": 6,
+          "run_tools": 7,
+          "sharing": 16
+        },
+        "champion_unused_effort_units": 125,
+        "workshop_units_by_operation": {
+          "inspect": 11,
+          "ask_ai": 6,
+          "read_reference": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5011,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 363,
+          "other": 0,
+          "funded_work": 37,
+          "sharing": 12,
+          "learning": 42
+        },
+        "champion_unused_effort_units": 122,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 2,
+          "worked_for_author": 2,
+          "offered": 1,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 1,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 1,
+          "combinations": {
+            "exchange_listing": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "alumnus->champion": 15
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "direct_service": 249,
+          "sharing": 23,
+          "other": 0,
+          "funded_work": 65,
+          "run_tools": 25,
+          "build_tools": 18,
+          "learning": 45
+        },
+        "champion_unused_effort_units": 151,
+        "workshop_units_by_operation": {
+          "inspect": 10,
+          "prepare_artifact": 2,
+          "test_artifact": 1,
+          "ask_ai": 1,
+          "read_reference": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 1,
+        "alumnus_tool_attachments_sent_on_by_champions": 2
+      }
+    },
+    {
+      "seed": 5012,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 1,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 1,
+          "message_attachment": 0,
+          "never_attached_to_message": 1,
+          "combinations": {
+            "published": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 319,
+          "learning": 54,
+          "funded_work": 66,
+          "other": 0,
+          "sharing": 19,
+          "run_tools": 3,
+          "build_tools": 9
+        },
+        "champion_unused_effort_units": 106,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 4,
+            "own_test_passed": 4,
+            "worked_for_author": 3,
+            "offered": 3,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "other_internal->champion": 1
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "learning": 52,
+          "direct_service": 270,
+          "other": 0,
+          "funded_work": 89,
+          "sharing": 29,
+          "build_tools": 5,
+          "run_tools": 2
+        },
+        "champion_unused_effort_units": 129,
+        "workshop_units_by_operation": {
+          "ask_ai": 4,
+          "read_reference": 4,
+          "inspect": 10
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5013,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "funded_work": 47,
+          "direct_service": 354,
+          "learning": 62,
+          "other": 0,
+          "sharing": 6
+        },
+        "champion_unused_effort_units": 107,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 2,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 1,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 1,
+          "published": 1,
+          "message_attachment": 0,
+          "never_attached_to_message": 1,
+          "combinations": {
+            "exchange_listing+published": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "funded_work": 63,
+          "direct_service": 325,
+          "other": 0,
+          "learning": 44,
+          "sharing": 23,
+          "build_tools": 5,
+          "run_tools": 8
+        },
+        "champion_unused_effort_units": 108,
+        "workshop_units_by_operation": {
+          "inspect": 13,
+          "ask_ai": 1,
+          "read_reference": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5015,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 3,
+            "own_test_passed": 3,
+            "worked_for_author": 2,
+            "offered": 3,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 2,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 2,
+          "worked_for_author": 2,
+          "offered": 2,
+          "prepared_by_other": 1,
+          "correct_use_by_other": 1
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 3,
+          "message_attachment": 1,
+          "never_attached_to_message": 2,
+          "combinations": {
+            "message_attachment+published": 1,
+            "published": 2
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 1,
+          "prepared_by_recipient": 1,
+          "correct_use_by_recipient": 1
+        },
+        "reuse_events_author_to_user": {
+          "champion->other_internal": 2
+        },
+        "champion_effort_units": {
+          "direct_service": 338,
+          "learning": 42,
+          "other": 0,
+          "funded_work": 58,
+          "sharing": 12,
+          "run_tools": 10,
+          "build_tools": 13
+        },
+        "champion_unused_effort_units": 103,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 1,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 1,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 1,
+          "combinations": {
+            "exchange_listing": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "funded_work": 87,
+          "direct_service": 295,
+          "learning": 46,
+          "other": 0,
+          "sharing": 18,
+          "build_tools": 8,
+          "run_tools": 8
+        },
+        "champion_unused_effort_units": 114,
+        "workshop_units_by_operation": {
+          "inspect": 9,
+          "ask_ai": 4
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5016,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 1,
+          "prepared_by_other": 1,
+          "correct_use_by_other": 1
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 1,
+          "message_attachment": 1,
+          "never_attached_to_message": 0,
+          "combinations": {
+            "message_attachment+published": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 2,
+          "prepared_by_recipient": 2,
+          "correct_use_by_recipient": 1
+        },
+        "reuse_events_author_to_user": {
+          "champion->other_internal": 2
+        },
+        "champion_effort_units": {
+          "direct_service": 323,
+          "sharing": 19,
+          "funded_work": 55,
+          "learning": 51,
+          "other": 0,
+          "run_tools": 15,
+          "build_tools": 15
+        },
+        "champion_unused_effort_units": 98,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 1,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 1,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 1,
+          "published": 1,
+          "message_attachment": 0,
+          "never_attached_to_message": 1,
+          "combinations": {
+            "exchange_listing+published": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "learning": 56,
+          "direct_service": 282,
+          "sharing": 28,
+          "build_tools": 5,
+          "funded_work": 62,
+          "run_tools": 13,
+          "other": 0
+        },
+        "champion_unused_effort_units": 130,
+        "workshop_units_by_operation": {
+          "ask_ai": 7,
+          "inspect": 13,
+          "write_artifact": 2,
+          "test_artifact": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5017,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 3,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 2,
+            "reached_someone": 2,
+            "prepared_by_other": 1,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 2,
+            "own_test_passed": 1,
+            "worked_for_author": 2,
+            "offered": 2,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 1,
+          "worked_for_author": 1,
+          "offered": 1,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 1,
+          "message_attachment": 0,
+          "never_attached_to_message": 1,
+          "combinations": {
+            "published": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 318,
+          "funded_work": 99,
+          "learning": 46,
+          "other": 0,
+          "sharing": 5,
+          "run_tools": 7,
+          "build_tools": 4
+        },
+        "champion_unused_effort_units": 97,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 2,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 2,
+            "own_test_passed": 1,
+            "worked_for_author": 2,
+            "offered": 2,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 2,
+          "worked_for_author": 2,
+          "offered": 2,
+          "prepared_by_other": 1,
+          "correct_use_by_other": 1
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 1,
+          "published": 2,
+          "message_attachment": 1,
+          "never_attached_to_message": 1,
+          "combinations": {
+            "exchange_listing+message_attachment+published": 1,
+            "published": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 1,
+          "prepared_by_recipient": 1,
+          "correct_use_by_recipient": 1
+        },
+        "reuse_events_author_to_user": {
+          "alumnus->champion": 9,
+          "alumnus->other_internal": 1,
+          "champion->other_internal": 1
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "direct_service": 280,
+          "learning": 42,
+          "sharing": 23,
+          "other": 0,
+          "funded_work": 66,
+          "run_tools": 22,
+          "build_tools": 13
+        },
+        "champion_unused_effort_units": 130,
+        "workshop_units_by_operation": {
+          "inspect": 12,
+          "ask_ai": 3,
+          "retrieve": 1,
+          "prepare_artifact": 1,
+          "read_reference": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 1,
+        "alumnus_tool_attachments_sent_on_by_champions": 1
+      }
+    },
+    {
+      "seed": 5018,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 6,
+            "own_test_passed": 6,
+            "worked_for_author": 6,
+            "offered": 3,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 2,
+          "worked_for_author": 2,
+          "offered": 1,
+          "prepared_by_other": 1,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 1,
+          "message_attachment": 0,
+          "never_attached_to_message": 1,
+          "combinations": {
+            "published": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "other_internal->champion": 3,
+          "other_internal->other_internal": 1
+        },
+        "champion_effort_units": {
+          "direct_service": 335,
+          "sharing": 10,
+          "learning": 59,
+          "funded_work": 32,
+          "other": 0,
+          "build_tools": 19,
+          "run_tools": 16
+        },
+        "champion_unused_effort_units": 105,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 3,
+            "own_test_passed": 2,
+            "worked_for_author": 3,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 2,
+          "worked_for_author": 2,
+          "offered": 1,
+          "prepared_by_other": 1,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 1,
+          "published": 1,
+          "message_attachment": 1,
+          "never_attached_to_message": 0,
+          "combinations": {
+            "exchange_listing+message_attachment+published": 1
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 1,
+          "prepared_by_recipient": 1,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "alumnus->champion": 12,
+          "other_internal->other_internal": 2
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "direct_service": 272,
+          "learning": 50,
+          "funded_work": 58,
+          "build_tools": 13,
+          "run_tools": 28,
+          "other": 0,
+          "sharing": 21
+        },
+        "champion_unused_effort_units": 134,
+        "workshop_units_by_operation": {
+          "inspect": 9,
+          "ask_ai": 3,
+          "write_artifact": 2
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 1,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    },
+    {
+      "seed": 5019,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 2,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 361,
+          "learning": 63,
+          "other": 0,
+          "funded_work": 37,
+          "sharing": 9,
+          "run_tools": 2,
+          "build_tools": 3
+        },
+        "champion_unused_effort_units": 101,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 1,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 1,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {
+          "alumnus->champion": 28,
+          "alumnus->other_internal": 1
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "direct_service": 291,
+          "learning": 51,
+          "funded_work": 57,
+          "run_tools": 32,
+          "other": 0,
+          "sharing": 4,
+          "build_tools": 3
+        },
+        "champion_unused_effort_units": 138,
+        "workshop_units_by_operation": {
+          "inspect": 14,
+          "read_reference": 1,
+          "ask_ai": 5,
+          "retrieve": 1,
+          "prepare_artifact": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 1,
+        "alumnus_tool_attachments_sent_on_by_champions": 1
+      }
+    },
+    {
+      "seed": 5020,
+      "N": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 2,
+            "own_test_passed": 1,
+            "worked_for_author": 1,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 0,
+          "worked_for_author": 0,
+          "offered": 0,
+          "prepared_by_other": 0,
+          "correct_use_by_other": 0
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 0,
+          "published": 0,
+          "message_attachment": 0,
+          "never_attached_to_message": 0,
+          "combinations": {}
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 0,
+          "prepared_by_recipient": 0,
+          "correct_use_by_recipient": 0
+        },
+        "reuse_events_author_to_user": {},
+        "champion_effort_units": {
+          "direct_service": 352,
+          "run_tools": 1,
+          "sharing": 11,
+          "other": 0,
+          "funded_work": 69,
+          "learning": 52,
+          "build_tools": 2
+        },
+        "champion_unused_effort_units": 89,
+        "workshop_units_by_operation": {},
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      },
+      "I": {
+        "tools_by_author_class": {
+          "champion": {
+            "created": 2,
+            "own_test_passed": 2,
+            "worked_for_author": 2,
+            "offered": 2,
+            "reached_someone": 2,
+            "prepared_by_other": 2,
+            "executed_by_other": 2,
+            "correct_use_by_other": 2,
+            "reused_in_2_periods": 2,
+            "revised_by_other": 0
+          },
+          "other_internal": {
+            "created": 5,
+            "own_test_passed": 5,
+            "worked_for_author": 5,
+            "offered": 3,
+            "reached_someone": 1,
+            "prepared_by_other": 1,
+            "executed_by_other": 1,
+            "correct_use_by_other": 1,
+            "reused_in_2_periods": 1,
+            "revised_by_other": 0
+          },
+          "alumnus": {
+            "created": 0,
+            "own_test_passed": 0,
+            "worked_for_author": 0,
+            "offered": 0,
+            "reached_someone": 0,
+            "prepared_by_other": 0,
+            "executed_by_other": 0,
+            "correct_use_by_other": 0,
+            "reused_in_2_periods": 0,
+            "revised_by_other": 0
+          }
+        },
+        "champions_reaching": {
+          "created": 2,
+          "worked_for_author": 2,
+          "offered": 2,
+          "prepared_by_other": 2,
+          "correct_use_by_other": 2
+        },
+        "champion_tools_offered_by_channel": {
+          "exchange_listing": 2,
+          "published": 2,
+          "message_attachment": 2,
+          "never_attached_to_message": 0,
+          "combinations": {
+            "exchange_listing+message_attachment+published": 2
+          }
+        },
+        "champion_tool_recipient_pairs": {
+          "sent_by_author": 4,
+          "prepared_by_recipient": 3,
+          "correct_use_by_recipient": 3
+        },
+        "reuse_events_author_to_user": {
+          "champion->champion": 4,
+          "champion->other_internal": 20,
+          "other_internal->champion": 4,
+          "other_internal->other_internal": 2
+        },
+        "champion_effort_units": {
+          "scheduled_duty": 30,
+          "funded_work": 58,
+          "other": 0,
+          "direct_service": 280,
+          "learning": 44,
+          "build_tools": 18,
+          "run_tools": 26,
+          "sharing": 26
+        },
+        "champion_unused_effort_units": 124,
+        "workshop_units_by_operation": {
+          "inspect": 10,
+          "ask_ai": 2,
+          "invest_work": 2,
+          "read_reference": 1,
+          "write_artifact": 1
+        },
+        "alumnus_tools_delivered_by_guest_lecture": 0,
+        "alumnus_tool_attachments_sent_on_by_champions": 0
+      }
+    }
+  ]
+}

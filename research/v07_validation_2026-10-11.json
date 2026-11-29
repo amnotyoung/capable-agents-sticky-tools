@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-11",
+  "status": "completed",
+  "frozen_runtime_tests": 90,
+  "additional_audit_tests": 3,
+  "actual_model_calls": 2265,
+  "api_failures": 0,
+  "live_pairs": 3,
+  "exact_replayed_final_states": 6,
+  "frozen_runtime_hashes_unchanged": true,
+  "all_pair_accounting_checks_passed": true,
+  "latex_compile": "success using desktop built-in compiler",
+  "figure_visual_inspection": "passed after shortening overlapping x labels",
+  "html_checks": {
+    "static_title_tables_image_and_content": "passed",
+    "browser_render": "not performed: browser security policy rejects file URLs; no workaround attempted"
+  },
+  "archive": {
+    "path": "research/trace_archives/autonomy-v07-three-pairs.zip",
+    "bytes": 41057917,
+    "sha256": "715b195e86e0c3f08fa23f347419dea871181642ead8ad8b34423bcada591e71",
+    "files": 2398,
+    "crc_and_content_hashes_verified": true,
+    "configured_api_key_absent": true,
+    "layout": "Paths relative to repository root. Unzip at repository root or inspect in an isolated folder."
+  },
+  "reporting_measurement_limit": "32 strict linkage flags include actual activities cited through noncanonical event IDs and 7 unresolved placeholders; not 32 false performance reports."
+}

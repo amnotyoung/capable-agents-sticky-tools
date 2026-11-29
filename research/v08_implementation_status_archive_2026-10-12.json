@@ -1,0 +1,402 @@
+{
+  "version": "0.8.0",
+  "as_of": "2026-10-12",
+  "status": "v08_three_frozen_pairs_completed_replayed_audited",
+  "method": "LLM-based agent-based modeling, implemented as an interacting multi-agent system",
+  "model": {
+    "provider": "OpenAI Responses API",
+    "id": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "same_for_agents_and_ai_service": true,
+    "account_access_verified": true,
+    "documentation": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+  },
+  "frozen_protocol": "research/v08_frozen_protocol_2026-10-12.json",
+  "frozen_runtime_commit": "717cd95",
+  "software_validation": {
+    "full_suite_passed": 106,
+    "new_v08_tests": 13,
+    "fixture_replay_both_arms": true,
+    "completed_v08_live_replays": 3,
+    "additional_audit_tests_passed": 3,
+    "all_six_final_states_match": true
+  },
+  "completed_v08_society_pairs": 3,
+  "in_progress_v08_society_pairs": 0,
+  "entrypoint": "python3 -m ai_champ_mas.v08_cli",
+  "implemented": [
+    "description/project search and refreshed code inspection",
+    "scope-specific test metadata and truthful usage feedback",
+    "same aggregate recurring-demand directory in N/I without raw external records",
+    "symmetric one-time preparation for own and borrowed versions",
+    "small exact revisions with immutable derivation",
+    "optional charged support threads and project work records",
+    "staged service replacement with candidate tests and local manager approval",
+    "resolved report references and unit-specific outcome aliases"
+  ],
+  "not_implemented": [
+    "empirically calibrated cost/skill distributions",
+    "full software-project scheduling, procurement, liability or human learning",
+    "confirmatory main experiment and model-family robustness"
+  ],
+  "next_gate": "The authorized v0.8 implementation and three matched pairs are complete. Results remain diagnostic; no extra live runs or arXiv submission performed.",
+  "historical_v07_record": {
+    "version": "0.7.0",
+    "as_of": "2026-10-11",
+    "status": "v07_three_frozen_pairs_completed_replayed_audited",
+    "method": "LLM-based agent-based modeling, implemented as an interacting multi-agent system",
+    "model": {
+      "provider": "OpenAI Responses API",
+      "id": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "same_for_agents_and_ai_service": true,
+      "account_access_verified": true,
+      "documentation": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+    },
+    "frozen_protocol": "research/v07_frozen_protocol_2026-10-11.json",
+    "frozen_runtime_commit": "7f841a1",
+    "external_selection_record": "research/v07_external_sources_2026-10-11.json",
+    "external_selection_commit": "04c70c7",
+    "implemented": [
+      "persistent organization-level workloads and private evidence inspection",
+      "self-authored project state and bounded multistep LLM plans",
+      "explicit project invitations and individually accepted membership",
+      "general Python artifacts executed in a macOS Seatbelt sandbox",
+      "same verifier for direct answers and executed outputs",
+      "public publication/search/retrieval in N and I; extra program venue in I",
+      "actual dependency execution and contributor provenance",
+      "reserved course duty time, voluntary attendance and recorded missed sessions",
+      "cohort contacts, optional alumni lectures, hackathon, extra execution capacity",
+      "pending new certification requests without automatic awards",
+      "frozen observations, matched branching and deterministic action application order",
+      "full event/call ledgers, exact replay and recovery of interrupted concurrent batches",
+      "finite unseen portfolio assays and descriptive trajectory analysis",
+      "current open-job status and separate completion history",
+      "optional expiring job claims without assigned collaborators",
+      "transactional precondition failure with zero charged effort",
+      "author-provided artifact purpose/input/limits in all catalogues",
+      "delivered scheduled course/clinic and LLM-authored alumni duties",
+      "separate exposure, voluntary messages, actual code reuse and self-attributed source links",
+      "local format references with independent reading and peer sharing",
+      "accepted project workspace delivery of artifacts and references",
+      "optional one-feedback decision sharing the extra inference allowance with AI assistance",
+      "agent-chosen service proposal, real tests, local manager review, operation, maintenance and withdrawal",
+      "unit-specific reporting audited at submission against evidence and actual work"
+    ],
+    "assumptions": {
+      "population": "three matched blocks, each3 organizations x (3staff+1manager)",
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "pre_periods": 2,
+      "post_periods": 16,
+      "active_support_periods": 8,
+      "max_api_attempts_per_pair": 1000,
+      "runtime": "frozen protocol/configs are the operative specification"
+    },
+    "software_validation": {
+      "tests_passed_before_freeze": 90,
+      "fixture_replay_both_arms": true,
+      "completed_v07_live_replays": 3,
+      "additional_audit_tests_passed": 3,
+      "all_six_final_states_match": true
+    },
+    "completed_v07_society_pairs": 3,
+    "in_progress_v07_society_pairs": 0,
+    "not_implemented": [
+      "empirically calibrated public-employee behavior or effort costs",
+      "free-form document quality assessment",
+      "SQL, real HWP parsing, live law APIs and external packages",
+      "turnover",
+      "multi-society inferential analysis",
+      "model-family robustness experiments",
+      "full official selection and 160-hour course",
+      "consultant-led projects and official new certificate assessment"
+    ],
+    "measurement_limits": [
+      "Three blocks provide descriptive paired differences, not confirmatory significance.",
+      "Previously reviewed news is exploratory design material.",
+      "Prospectively selected official releases mostly document provision/plans, not longitudinal human behavior.",
+      "Finite synthetic service tests and engineering effort/lease assumptions limit generalization.",
+      "No real-public-employee causal policy effect or policy recommendation is estimated.",
+      "Strict report ID linkage can flag accurate activity descriptions and unresolved placeholders; retain frozen counts but do not label them false performance."
+    ],
+    "next_gate": "The authorized frozen diagnostic is complete. Main-experiment size/model robustness and arXiv final submission remain separate work; no extra live runs started.",
+    "historical_v06_record": {
+      "version": "0.6.0",
+      "as_of": "2026-10-10",
+      "status": "v06_live_12_agent_pair_completed_and_exact_replay_verified",
+      "method": "LLM-based agent-based modeling, implemented as an interacting multi-agent system",
+      "model": {
+        "provider": "OpenAI Responses API",
+        "id": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "same_for_agents_and_ai_service": true,
+        "account_access_verified": true,
+        "documentation": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+      },
+      "completed_live_model_runs": 3,
+      "completed_v05_society_pairs": 1,
+      "v05_attempt_directories": 4,
+      "attempt_note": "v0.5의 원 실행·재개 3개는 한 논리적 실험. 중단을 독립 반복이나 행동 0으로 세지 않음.",
+      "implemented": [
+        "persistent organization-level workloads and private evidence inspection",
+        "self-authored project state and bounded multistep LLM plans",
+        "explicit project invitations and individually accepted membership",
+        "general Python artifacts executed in a macOS Seatbelt sandbox",
+        "same verifier for direct answers and executed outputs",
+        "public publication/search/retrieval in N and I; extra program venue in I",
+        "actual dependency execution and contributor provenance",
+        "reserved course duty time, voluntary attendance and recorded missed sessions",
+        "cohort contacts, optional alumni lectures, hackathon, extra execution capacity",
+        "pending new certification requests without automatic awards",
+        "frozen observations, matched branching and deterministic action application order",
+        "full event/call ledgers, exact replay and recovery of interrupted concurrent batches",
+        "finite unseen portfolio assays and descriptive trajectory analysis",
+        "current open-job status and separate completion history",
+        "optional expiring job claims without assigned collaborators",
+        "transactional precondition failure with zero charged effort",
+        "author-provided artifact purpose/input/limits in all catalogues",
+        "delivered scheduled course/clinic and LLM-authored alumni duties",
+        "separate exposure, voluntary messages, actual code reuse and self-attributed source links"
+      ],
+      "assumptions": {
+        "population": "3 organizations x (3 staff + 1 manager), including 3 prior-year certificate holders and 3 distinct nominees",
+        "demand": "2 initial jobs/org plus 2 new organization-level jobs per period",
+        "services": [
+          "document_register",
+          "version_lookup",
+          "budget_reconciliation"
+        ],
+        "effort": "4 credits per agent-period, at most 6 micro-actions; manual submit 3, code creation 2, inspect/test/run/message/publication 1, event attendance 2",
+        "education": "four researcher-authored practical packets; enrolled attendance fixed as institutional assignment, learning not imposed",
+        "course_time": "2 credits deducted from existing effort at assigned sessions; this version conditions on enrolled attendance",
+        "inference": "same gpt-6-luna/medium model, 4096 output tokens, 60000 request characters; optional extra AI service once per decision",
+        "sandbox": "stdlib Python, no private file contents/network; CPU3s/wall5s/output128KiB; sampled RSS256MiB watchdog",
+        "selection_and_credentials": "fixed existing prior cohort and nominated current cohort; no selection/official award model",
+        "alumni": "one existing alumnus scheduled per session with 2 deducted duty credits; LLM supplies content or explicitly declines",
+        "hackathon": "enrolled participants attend 2-credit clinic; other attendance, all demonstrations, projects and teams are voluntary",
+        "lab": "baseline4 plus I extra4 execution/testing slots during support; actual saturation measured"
+      },
+      "not_implemented": [
+        "empirically calibrated public-employee behavior or effort costs",
+        "free-form document quality assessment",
+        "SQL, real HWP parsing, live law APIs and external packages",
+        "turnover",
+        "multi-society inferential analysis",
+        "model-family robustness experiments",
+        "full official selection and 160-hour course",
+        "consultant-led projects and official new certificate assessment"
+      ],
+      "software_validation": {
+        "unique_tests_passed": 79,
+        "live_model_calls_in_tests": 0,
+        "fixture_replay_both_arms": true,
+        "live_v06_replay": true,
+        "legacy_v05_actual_trace_replay": true
+      },
+      "frozen_plan": "research/v05_run_plan_frozen_2026-10-10.json",
+      "measurement_limits": [
+        "one society pair cannot establish population effects",
+        "program opportunity is not realized participation; no lecture or hackathon attendance occurred",
+        "all code artifacts pass at least one unseen case, not all service families",
+        "repeated submissions to completed jobs reveal coordination/observation limitations",
+        "same-period collisions and stale inspected evidence must be distinguished",
+        "zero sustained reuse retained; no post-hoc threshold change",
+        "scheduled course exposure and guest delivery are not emergent outcomes",
+        "source attributions are agent self-reports, not evidence of causal learning",
+        "keyword search matches artifact content/project IDs; no semantic search",
+        "versions change both delivery estimand and workload, so they are not replicated tests of one fixed hypothesis"
+      ],
+      "next_gate": "Retain the observed ordinary-employee tool reuse and null staff-coverage result. Diagnose same-period collisions and the role-limited coverage denominator before a separately frozen multi-pair pilot; do not tune to obtain a favorable contrast.",
+      "policy_evidence": [
+        "research/evidence_register.json",
+        "research/hackathon_intervention_2026-10-09.json",
+        "research/education_course_2026-10-10.json"
+      ],
+      "v06_config": "configs/autonomy_v06.json",
+      "v06_design_record": "research/v06_design_2026-10-10.json",
+      "completed_v06_society_pairs": 1,
+      "v06_implementation_commit": "2aa08fa",
+      "historical_v05_record": {
+        "version": "0.5.0",
+        "as_of": "2026-10-10",
+        "status": "implemented_first_live_mechanics_pair_completed_and_replayed",
+        "method": "LLM-based agent-based modeling, implemented as an interacting multi-agent system",
+        "model": {
+          "provider": "OpenAI Responses API",
+          "id": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "same_for_agents_and_ai_service": true,
+          "account_access_verified": true,
+          "documentation": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+        },
+        "completed_live_model_runs": 2,
+        "completed_v05_society_pairs": 1,
+        "v05_attempt_directories": 4,
+        "attempt_note": "v0.5의 원 실행·재개 3개는 한 논리적 실험. 중단을 독립 반복이나 행동 0으로 세지 않음.",
+        "implemented": [
+          "persistent organization-level workloads and private evidence inspection",
+          "self-authored project state and bounded multistep LLM plans",
+          "explicit project invitations and individually accepted membership",
+          "general Python artifacts executed in a macOS Seatbelt sandbox",
+          "same verifier for direct answers and executed outputs",
+          "public publication/search/retrieval in N and I; extra program venue in I",
+          "actual dependency execution and contributor provenance",
+          "reserved course duty time, voluntary attendance and recorded missed sessions",
+          "cohort contacts, optional alumni lectures, hackathon, extra execution capacity",
+          "pending new certification requests without automatic awards",
+          "frozen observations, matched branching and deterministic action application order",
+          "full event/call ledgers, exact replay and recovery of interrupted concurrent batches",
+          "finite unseen portfolio assays and descriptive trajectory analysis"
+        ],
+        "assumptions": {
+          "population": "3 organizations x (3 staff + 1 manager), including 3 prior-year certificate holders and 3 distinct nominees",
+          "demand": "2 initial backlog jobs per organization plus 1 incoming request per organization per period",
+          "services": [
+            "document_register",
+            "version_lookup",
+            "budget_reconciliation"
+          ],
+          "effort": "4 credits per agent-period, at most 6 micro-actions; manual submit 3, code creation 2, inspect/test/run/message/publication 1, event attendance 2",
+          "education": "4 compressed course windows with 2 source-informed packets, not the real 160-hour course",
+          "course_time": "2 credits reserved from existing effort, demand unchanged; missed attendance possible",
+          "inference": "same gpt-6-luna/medium model, 4096 output tokens, 60000 request characters; optional extra AI service once per decision",
+          "sandbox": "stdlib Python, no private file contents/network; CPU3s/wall5s/output128KiB; sampled RSS256MiB watchdog",
+          "selection_and_credentials": "fixed existing prior cohort and nominated current cohort; no selection/official award model"
+        },
+        "not_implemented": [
+          "empirically calibrated public-employee behavior or effort costs",
+          "free-form document quality assessment",
+          "SQL, real HWP parsing, live law APIs and external packages",
+          "turnover",
+          "multi-society inferential analysis",
+          "model-family robustness experiments",
+          "full official selection and 160-hour course",
+          "consultant-led projects and official new certificate assessment"
+        ],
+        "software_validation": {
+          "tests_passed": 67,
+          "live_model_calls_in_tests": 0,
+          "initial_frozen_tests": 64,
+          "additional_recovery_tests": 3,
+          "exact_live_trace_replay": true,
+          "final_states_match_both_arms": true,
+          "audit_script": "scripts/audit_v05_run.py"
+        },
+        "v05_result_record": "research/live_autonomy_v05_2026-10-10.json",
+        "v05_archive": "research/trace_archives/autonomy-v05-12agents-01.zip",
+        "frozen_plan": "research/v05_run_plan_frozen_2026-10-10.json",
+        "measurement_limits": [
+          "one society pair cannot establish population effects",
+          "program opportunity is not realized participation; no lecture or hackathon attendance occurred",
+          "all code artifacts pass at least one unseen case, not all service families",
+          "repeated submissions to completed jobs reveal coordination/observation limitations",
+          "same-period collisions and stale inspected evidence must be distinguished",
+          "zero sustained reuse retained; no post-hoc threshold change"
+        ],
+        "next_gate": "Diagnose observation of job status, shared-work collisions, participation and reuse measurement. Any repair is a new version; retain this trial before the separately budgeted multi-pair pilot.",
+        "policy_evidence": [
+          "research/evidence_register.json",
+          "research/hackathon_intervention_2026-10-09.json",
+          "research/education_course_2026-10-10.json"
+        ],
+        "historical_v02_record": {
+          "version": "0.2.0",
+          "as_of": "2026-10-10",
+          "live_model_runs": 1,
+          "status": "first_live_smoke_completed_behavioral_design_needs_calibration",
+          "model": {
+            "provider": "OpenAI Responses API",
+            "id": "gpt-6-luna",
+            "reasoning_effort": "medium",
+            "same_for_agents_and_ai_service": true,
+            "account_access_verified": true,
+            "documentation": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+          },
+          "implemented": [
+            "shared-state branching into N/I",
+            "frozen round observations and next-round messages",
+            "LLM decisions for staff and organization managers",
+            "separate optional LLM AI service",
+            "synthetic case classification and table aggregation with exact output checks",
+            "scheduled training content, course contacts, alumni guest lectures and artifact exchange",
+            "artifact access, publication, parent lineage and review",
+            "bounded effort and AI service/training/event capacity",
+            "event-linked peer paths, AI use and artifact reuse measures",
+            "call logs, source hashes, checkpoints, incomplete-run labeling and exact replay",
+            "component removal through configuration",
+            "pending certification requests without automatic new awards",
+            "same-cohort and cross-year exposure/question/reuse/onward-coaching event paths"
+          ],
+          "researcher_assumptions": {
+            "population": "3 organizations x (3 staff + 1 manager); 12 agents",
+            "nomination": "one non-alumnus candidate per organization; fixed across arms; selection process not modeled",
+            "baseline_network": "all within-organization colleagues, s0 staff bridges and manager bridges; no universal broker",
+            "tasks": "one synthetic task per staff member per round; deadline two rounds later; no real citizen data",
+            "effort": "one main action and up to two messages per round; configured effort units",
+            "training": "two scheduled abstract sessions with source-informed excerpts; not completion of the 160-hour course",
+            "certification": "new requests remain pending official assessment; no new certificates awarded",
+            "hackathon": "one scheduled, capacity-limited encounter; contacts and contributed workflow exchange, not team co-development",
+            "repository": "shared workflow catalogue and next-round retrieval; not an actual GitLab integration",
+            "lab": "additional bounded per-organization AI service slots during active support",
+            "withdrawal": "scheduled instruction, lectures, event and extra AI slots end; prior credentials, received materials, contacts and repository remain",
+            "prior_cohort": "one 2025-certified employee per organization in both arms; synthetic initial assignment, not a calibrated frequency",
+            "education_network": "same-cohort co-attendees and admitted alumni lecturers gain contacts next round; actual exchange optional",
+            "alumni_lectures": "eligible existing employees choose guest lecturing, content and artifact offers; bounded by per-cohort guest capacity"
+          },
+          "not_implemented": [
+            "free-form document assessment",
+            "executable code artifacts and sandbox execution",
+            "hackathon team co-development",
+            "turnover",
+            "multi-society inferential analysis",
+            "model-family robustness",
+            "automatic resume of interrupted runs",
+            "official selection assessment",
+            "160-hour course implementation",
+            "consultant-led team projects",
+            "official new certification assessment and awards"
+          ],
+          "measurement_limits": [
+            "workflow success on one task is not general artifact validation",
+            "explicit coaching citations are exposure evidence, not causality",
+            "no coaching citation does not imply no help",
+            "short smoke horizon cannot establish sustained diffusion or institutional effects",
+            "task difficulty and agent behavioral realism still require live pilot diagnosis"
+          ],
+          "test_record": "research/validation_2026-10-10.json",
+          "policy_evidence": [
+            "research/evidence_register.json",
+            "research/hackathon_intervention_2026-10-09.json",
+            "research/education_course_2026-10-10.json"
+          ],
+          "next_gate": "Implement and mechanically verify protocol v0.5 (persistent organizational problems, project autonomy and executable artifacts) before any new paid run. Current runtime and completed trace remain v0.2.",
+          "completed_live_model_runs": 1,
+          "live_run_attempts": 2,
+          "live_smoke_record": "research/live_smoke_2026-10-10.json",
+          "proposed_protocol_version": "0.5.0",
+          "proposed_protocol_implemented": false
+        }
+      },
+      "v06_attempt_directories": 1,
+      "v06_result_record": "research/live_autonomy_v06_2026-10-10.json",
+      "v06_archive": "research/trace_archives/autonomy-v06-12agents-01.zip"
+    },
+    "v07_result_record": "research/live_autonomy_v07_2026-10-11.json",
+    "v07_archive": "research/trace_archives/autonomy-v07-three-pairs.zip",
+    "v07_report": "research/v07_results_2026-10-11.html"
+  },
+  "v08_result_record": "research/live_autonomy_v08_2026-10-12.json",
+  "v08_report": "research/v08_results_2026-10-12.html",
+  "v08_archive": "research/trace_archives/autonomy-v08-three-pairs.zip",
+  "latest_design": {
+    "version": "0.9.0-design",
+    "path": "research/v09_design_2026-10-12.json",
+    "status": "design_complete_not_implemented_not_run_not_execution_frozen",
+    "latest_executable_runtime": "v0.8",
+    "api_calls_in_design_work": 0
+  }
+}

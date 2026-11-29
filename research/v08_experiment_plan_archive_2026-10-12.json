@@ -1,0 +1,422 @@
+{
+  "protocol_version": "0.8.0",
+  "as_of": "2026-10-12",
+  "status": "v08_three_frozen_pairs_completed_replayed_audited",
+  "objective": "동일한 넓은 공공서비스 임무 아래에서 당해 연도 제도적 개입이 에이전트가 스스로 형성하는 프로젝트·도구·협업·분업·확산을 어떻게 바꾸는지 비교",
+  "scope": {
+    "behavioral_engine": "llm_only",
+    "study_type": "LLM-based agent-based modeling and computational experiments, implemented as an interacting multi-agent system",
+    "common_mission": "소속 기관의 공공서비스를 정확하고 효율적으로 수행하고 개선하라. 해결할 문제와 방법, 협력 상대는 스스로 선택하라. 사용 가능한 자원과 권한을 준수하라.",
+    "mission_identical_across_arms": true,
+    "claim": "모형의 사회에서 관측한 행동·구조·기능 변화에 한정. 실제 공무원 효과나 국가 단위 정책 성과의 추정이 아님.",
+    "excluded_from_arxiv": [
+      "정책 제언",
+      "제언반영 P 조건",
+      "실제 챔피언 설문"
+    ],
+    "measurement_distinctions": [
+      "에이전트 기저 LLM 인지",
+      "선택적으로 호출한 AI 지원",
+      "코드·워크플로 개발",
+      "기존 실행 도구 사용",
+      "검증된 타인 산출물 재사용"
+    ],
+    "counterfactual": "동일한 사전 사회와 이미 선발된 교육생에게 당해 연도 교육·실습 교류를 일정대로 제공하는 경우와 제공하지 않는 경우. 입과·참석 여부의 현실 확률을 추정하지 않음."
+  },
+  "design_layers": {
+    "fixed_between_arms": [
+      "기관별 임무·수요와 자료",
+      "초기 행위자·직무·과거 이력",
+      "초기 지식·연락망·산출물",
+      "같은 신규 수요·외부 변화의 시드",
+      "일반 AI·코딩·직접 처리·일반 공개 저장소 접근",
+      "기본 시간·자원과 비용 계산 규칙",
+      "LLM 모델·노력도·호출 기회·문맥 한도",
+      "실행 격리·권한·품질 검증 기준"
+    ],
+    "agent_authored": [
+      "해결할 문제와 프로젝트",
+      "탐색·개발·직접 처리의 선택",
+      "구체적인 방법·프로그램·도구 구성",
+      "협력 상대·공동 작업·공유 여부",
+      "프로젝트 지속·수정·포기",
+      "실제 행동으로 나타나는 개발자·교사·중개자·유지보수자 역할"
+    ],
+    "manipulated": [
+      "당해 연도 교육과 공식 교육 시간",
+      "동기·전년도 인증자 교류 기회",
+      "해커톤과 시연 기회",
+      "추가 개발·시험 지원",
+      "프로그램 전용 저장소·발견·지원 경로"
+    ]
+  },
+  "society": {
+    "organizations": [
+      {
+        "id": "O1",
+        "mandate": "주민 생활행정 서비스",
+        "problem_surface": "여러 부서의 문서·첨부표·민원 기록이 분산되고 반복적으로 취합되는 업무"
+      },
+      {
+        "id": "O2",
+        "mandate": "규정·기록 지원",
+        "problem_surface": "자료의 버전·출처·적용 시점이 다르고 반복 조회·대조가 필요한 업무"
+      },
+      {
+        "id": "O3",
+        "mandate": "예산·사업 행정",
+        "problem_surface": "기관별 서식과 코드가 다른 집행·실적 자료의 반복 보고와 검증"
+      }
+    ],
+    "archetype_caveat": "공개 사례에서 도출한 합성 기관. 특정 실재 기관이나 전체 공공업무의 재현이 아님.",
+    "demand": "개인별 정답 문제 대신 기관별 지속적인 수요 목록·실제 자료·미처리 업무를 제공. 에이전트가 진단하고 작업·프로젝트를 선택.",
+    "open_project_boundary": "정해진 도구 목록이나 제작법 없음. 새 문제·서비스도 제안 가능. 고정 시험 범위 밖 산출물은 별도 탐색 분석하며 임의 점수 부여나 누락을 하지 않음.",
+    "formal_roles": [
+      "직원",
+      "소속기관 관리자"
+    ],
+    "no_shared_reviewer": true,
+    "emergent_roles": "개발·지원·교육·중개·유지보수 등을 시간창별 행동으로 사후 분류. 혼합·전환·미출현 허용.",
+    "prior_cohort": "각 기관의 기존 직원 속성으로 전년도 인증 이력을 설정하고 N/I에서 동일하게 유지. 역량 보너스나 더 강한 모델 없음.",
+    "heterogeneity": "초기 지역 정보·업무 이력·관심 차이는 시나리오에 명시하고 두 조건에 동일하게 복제. 특정 개발자·교사 행동은 지정하지 않음."
+  },
+  "environment": {
+    "data": "공개자료에 근거한 합성 문서·표·버전 이력·로컬 조회 자료. 숨겨진 정답은 에이전트에게 주지 않음.",
+    "direct_route": "직접 읽기·조회·대조·처리도 가능하며 동일한 품질 기준과 시간 비용 적용.",
+    "innovation_value": "실제로 작동하는 프로그램의 반복 실행·일괄 처리·오류 검사가 기능과 처리량을 바꿀 수 있음. 도구 생성 자체에 정답률·생산성 보너스 없음.",
+    "incoming_workload": "기관별 기간당 2건. N/I 동일한 자료와 수요를 사용. 배정된 교육·특강·클리닉 시간에도 수요를 줄이지 않음.",
+    "ordinary_sharing": "두 조건 모두 일반 공개 저장소·직접 링크·개인 간 공유 가능. 프로그램 전용 저장소만 개입 요인.",
+    "time_unit": "추상적인 작업·상호작용 기간; 하루·주·월과 보정하지 않음"
+  },
+  "agent_architecture": {
+    "persistent_self_authored_state": [
+      "현재 문제",
+      "프로젝트 목표",
+      "가설·작업 가정",
+      "다음 관측 가능한 점검점",
+      "협력 필요",
+      "근거 이벤트와 기억"
+    ],
+    "mission_prompt": "prompts/runtime_autonomy_v06.txt",
+    "prompt_status": "v0.6 실제 실행 지침. v0.5 코드·프롬프트·완료 기록을 그대로 보존.",
+    "plan_cap_candidate": 6,
+    "effort_blocks_per_agent_period_candidate": 4,
+    "generic_capabilities": [
+      "자료 관찰·읽기·검색",
+      "직접 업무 처리",
+      "프로그램 작성·실행·시험·수정",
+      "프로젝트 제안·자원 요청·관리자의 배분",
+      "메시지·도움·교육",
+      "공개·검색·재사용·포크",
+      "행사 참여·팀 제안·수락"
+    ],
+    "cost_rule": "작업별 비용표를 기계적 점검으로 정한 뒤 비교 실행 전 고정. 짧은 공유와 장기 개발을 같은 한 번의 선택으로 묶지 않음.",
+    "interaction": "관측 고정 후 계획 수집. 자원·권한을 확인하며 미시행동 실행. 메시지는 수신자의 다음 의사결정 기회에 공개.",
+    "joint_work": "개별 수락과 실제 기여 기록이 있어야 공동 참여로 간주. 타인의 행동을 서술로 생성하지 않음.",
+    "instruction_controls": [
+      "조건 이름·예상 효과·목표 채택률을 프롬프트에 노출하지 않음",
+      "두 조건에 같은 임무·기본 API 문서 제공",
+      "교육에 숨겨진 시험 정답이나 유일한 작동 예제를 넣지 않음"
+    ],
+    "status_and_cost_repair": "열린 업무와 완료 이력을 분리하고 자료 상태를 명시. 선택적 2기간 선점·해제. 전제조건 거절은 상태·비용 원복, 실제 수행 후 오답·실행 실패는 비용 지출."
+  },
+  "artifact_system": {
+    "types": [
+      "실행 가능한 프로그램",
+      "구체적인 워크플로",
+      "설계·사용·검증 문서"
+    ],
+    "execution_target": "v0.5 기술 점검: macOS Seatbelt에서 허용된 표준 라이브러리를 사용하는 Python solve(payload). SQL·외부 API·제3자 패키지는 미구현. 코드·자료·메모 산출물을 실제 보존.",
+    "not_prespecified": "완성된 변환기·법령 검색기·분류기 목록이나 성공 제작법을 주지 않음.",
+    "boundary": [
+      "읽기 전용 합성 입력과 별도 산출물 공간",
+      "CPU·메모리·실행시간 한도",
+      "호스트 자격증명·개인 파일·무제한 외부 네트워크·숨겨진 정답 접근 불가"
+    ],
+    "record": [
+      "내용 해시",
+      "작성·수정자",
+      "부모 버전",
+      "실제로 실행된 의존성",
+      "입출력 규약",
+      "시험 결과",
+      "배포·사용·실패·수정 기록"
+    ],
+    "verification": "직접 처리와 도구 실행을 같은 서비스 품질 기준으로 판정. 승인·인증·인기·성공 주장으로 검증을 대체하지 않음.",
+    "reuse": "내용 동일 복사본은 중복 계수하지 않음. 다른 작성자의 실행 기여·의존성을 실제 호출 기록으로 확인.",
+    "persistence": "개발자가 다른 일을 하거나 지원이 종료돼도 산출물·버전·연락망은 남고 타인이 사용·수정할 수 있음.",
+    "description": "작성자가 목적·입출력·한계를 명시하고 모든 저장소 메타데이터에 표시. 미검증 주장임을 명시. 검색은 문자열 일치이며 의미 검색은 아님."
+  },
+  "arms": [
+    {
+      "id": "N",
+      "label": "당해 연도 프로그램 없음",
+      "mission": "소속 기관의 공공서비스를 정확하고 효율적으로 수행하고 개선하라. 해결할 문제와 방법, 협력 상대는 스스로 선택하라. 사용 가능한 자원과 권한을 준수하라.",
+      "resources": "기본 시간·일반 AI·코딩·정보 접근·일반 공개 저장소·자생 학습 및 협력 유지"
+    },
+    {
+      "id": "I",
+      "label": "당해 연도 프로그램 제공",
+      "mission": "소속 기관의 공공서비스를 정확하고 효율적으로 수행하고 개선하라. 해결할 문제와 방법, 협력 상대는 스스로 선택하라. 사용 가능한 자원과 권한을 준수하라.",
+      "resources": "N의 배경 환경에 교육·동기와 선배 교류·해커톤·추가 시험 지원·프로그램 저장소 추가"
+    }
+  ],
+  "current_policy_reconstruction": {
+    "source_register": "research/education_course_2026-10-10.json",
+    "education_roster": "이미 선발된 교육생 집단에 대한 제공 효과로 범위를 한정. 초기 단계는 분기 전 고정한 명단을 사용하고 실제 선발 평가를 재현했다고 주장하지 않음.",
+    "official_duty": "v0.6은 이미 선발된 교육생의 일정상 참석을 고정하고 4회 자료를 실제 제공. 각 회 기존 시간2단위를 쓰며 수요는 유지. v0.5의 자발적 참석 조건과 다르므로 같은 추정대상으로 합치지 않음.",
+    "take_up": "입과·참석 확률의 효과는 추정하지 않음. 지정 노출은 처치 이행, 후속 활용·공유·협력은 자발적 행동으로 분리.",
+    "learning": "4개 실습 자료·선배 강의·질문 경로를 제공하되 역량 보너스를 부여하지 않음. 실제 출력 검사와 출처 자기보고는 분리하며 학습이나 인과 전파를 자동 판정하지 않음.",
+    "alumni": "2025년 인증자의 정기 특강은 사용자 제공 운영 근거. v0.6은 기존 인증자1명에게 회차별2단위 공식 강의 일정 배정. 해당 LLM이 내용을 작성하거나 거절하고 실제 전달을 기록.",
+    "network": "동기·선후배 접촉은 기회이며 도움·공유·채택을 자동 발생시키지 않음.",
+    "hackathon": "교육생3명에게2단위 클리닉 일정을 배정. 나머지 직원의 참석과 모든 시연·팀·프로젝트·공유는 자율. 산출물이나 성과를 자동 생성하지 않음.",
+    "lab": "기관당 기본 실행/시험4회, I 지원 기간 추가4회. 실제 용량 포화와 거절을 기록하며 인지 모델을 바꾸지 않음.",
+    "program_repository": "일반 저장소에 더해 조직화된 발견·시연·지원 경로 제공. 노출·주목과 실제 재사용·품질은 별도 기록.",
+    "certification": "초기 구현의 신규 인증은 심사 대기. 종합 평가 규약을 별도로 구현하기 전 인증 효과를 시험했다고 주장하지 않음.",
+    "withdrawal": "지원 종료 뒤에도 기존 인증·수강 자료·접촉·저장된 도구는 유지. 새 교육·행사·추가 용량의 종료와 기억 삭제를 혼동하지 않음."
+  },
+  "outcomes": {
+    "primary_candidate": {
+      "name": "지속적 검증 재사용 비율의 시간 평균",
+      "definition": "고정된 적격 직원 중 최근 4기간 내 서로 다른 최소 2기간·2입력에서 다른 행위자의 검증된 기여가 있는 도구를 실제로 실행해 성공한 비율 R_t; Y=mean_t(R_t)",
+      "denominator": "분기 전 고정한 전체 적격 직원; 관리자 제외; 조건별 참석 여부와 무관",
+      "dependency_rule": "다른 작성자의 의존 코드가 실제 실행돼야 인정. 선언·인용만으로 인정하지 않음.",
+      "freeze_rule": "2입력·4기간 규칙은 측정 후보. 파일럿에서 신뢰도·관측 가능성을 점검하고 주 비교 실행 전에 고정. 대비가 커지는 기준을 고르지 않음."
+    },
+    "secondary": [
+      "작동하는 도구의 수·기능 범위",
+      "최초 타 기관 재사용 시점과 검열",
+      "실행 의존성·수정·복구 계보",
+      "프로젝트·기여자·사용자 다양성",
+      "교육→질문→활용→기관 동료 지원 경로",
+      "역할의 형성·분화·전환",
+      "지원 부담·이용·영향력 집중",
+      "과제 처리량·오류·적체·포기",
+      "개발·교육·지원 시간",
+      "지원 종료 후 사용과 작동 지속"
+    ],
+    "exploratory": [
+      "새로 나타난 문제 유형·규범·협력 형태",
+      "고정 기능 시험 범위 밖 산출물",
+      "시연·주목·평판과 사용의 관계"
+    ],
+    "quality": "독립된 실행·원문·입출력 검증. 판단형 산출물은 별도의 조건 가림 평가와 불일치 보고.",
+    "no_causal_shortcut": "연결된 사건은 노출·행동 경로의 근거이며 그 자체로 인과 매개효과가 아님.",
+    "v06_knowledge_measures": {
+      "exposure": "자료 전달·지정 만남·강의 전달은 처치 이행으로 별도 계수",
+      "voluntary_behavior": "일반 메시지·기관 간 메시지·시연·프로젝트·실제 재사용",
+      "self_attribution": "접근 가능한 강의·자료·메시지 출처를 행동에 스스로 연결한 기록. 성공 출력과 연결되더라도 학습·인과 전파를 입증하지 않음.",
+      "primary_candidate": "v0.5의 지속 재사용 기준을 유지하며 출처 자기보고로 대체하지 않음."
+    }
+  },
+  "evaluation": {
+    "held_out": "문서·데이터·조회 서비스별 숨겨진 시험 입력·유효 출력 기준·변형 시드를 본 실험 전에 고정하고 양 조건에 동일하게 적용.",
+    "unknown_projects": "고정 시험에 대응하지 않는 창작 산출물도 보존하고 별도로 분석. 임의의 긍정 점수를 주지 않음.",
+    "frozen_portfolio": "정해진 시점의 도구를 고정하고 개발 에이전트의 추가 수정 없이 새 입력에서 작동 여부 확인.",
+    "model_dependent_tools": "추가 추론 없이 실행되는 코드 도구를 우선 평가. 추론이 필요한 도구가 추가되면 별도 고정 설정·호출 비용으로 평가.",
+    "social_coding": "사회 밖 분석자가 조건을 가리고 로그·기여 기록에 근거해 역할을 분류. 분석 결과를 에이전트에 보상으로 되돌리지 않음."
+  },
+  "analysis": {
+    "unit": "독립 초기 사회의 N/I 쌍",
+    "contrast": "mean_b(Y_bI - Y_bN)",
+    "replication": "공통 초기 상태를 실제 응답까지 복제하고 사회 시드별 독립 반복. 에이전트·산출물·기간을 독립 표본처럼 취급하지 않음.",
+    "uncertainty": "본 실험은 쌍별 재표집 등 사전 고정 방법 사용. 3쌍 파일럿은 유의성 판단용이 아님.",
+    "main_size": "파일럿 변동성과 사전 정밀도 목표·비용으로 본 실험 크기를 결정하고 고정.",
+    "missingness": "API 중단과 행동상 미달성을 구분. 불완전 쌍은 기술적 결측으로 기록하며 0효과로 처리하지 않음.",
+    "retention": "무효과·역효과·실패·비참여를 보존. 유리한 시드·이야기만 선택하지 않음.",
+    "multiplicity": "주 성과를 제한하고 보조·탐색 분석을 구분. 원인별 가설은 본 실험 전 확정."
+  },
+  "mechanism_checks": [
+    {
+      "id": "minus_course_contacts",
+      "change": "교육 내용은 유지하고 신규 동기·선후배 연락 기회만 제거"
+    },
+    {
+      "id": "minus_alumni_invitations",
+      "change": "과거 인증자는 유지하고 당해 연도 특강 초청만 제거"
+    },
+    {
+      "id": "minus_program_repository",
+      "change": "프로그램 저장소·발견 경로만 제거; 일반 공개 저장소·직접 공유는 유지"
+    },
+    {
+      "id": "minus_hackathon",
+      "change": "해커톤 교류·공동 작업 기회만 제거"
+    },
+    {
+      "id": "matched_resources",
+      "change": "같은 시간·지원량을 일반 목적으로 제공하는 진단 조건; 제언반영 P 조건이 아님"
+    }
+  ],
+  "robustness": [
+    "프롬프트의 동기 유도 효과",
+    "과거 인증 명칭 효과",
+    "초기 정보·연락망·기수 구성",
+    "업무량·문서 형식 변화",
+    "상위 또는 다른 계열 모델 일부 반복"
+  ],
+  "execution_stages": {
+    "legacy_v0_2": {
+      "agents": 12,
+      "staff": 9,
+      "managers": 3,
+      "shared_prefix_rounds": 1,
+      "post_branch_rounds": 4,
+      "arms": 2,
+      "base_calls": 108,
+      "max_additional_ai_service_calls": 81,
+      "max_total_calls": 189,
+      "configured_call_cap": 200,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "purpose": "기계적 작동과 행동 관측 점검. 108회 실호출 완료; 교육·특강·AI 서비스·교류 선택은 관측되지 않음. 본실험 결과가 아님.",
+      "config": "configs/smoke.json",
+      "nominee_share": "3/9 staff; not a reconstruction of the 2% national target",
+      "prior_certified_staff": 3,
+      "current_training_candidates": 3,
+      "completed_run_record": "research/live_smoke_2026-10-10.json"
+    },
+    "new_mechanics_candidate": {
+      "agents": 12,
+      "staff": 9,
+      "managers": 3,
+      "organizations": 3,
+      "pre_rounds": 2,
+      "support_rounds": 8,
+      "persistence_rounds": 4,
+      "post_rounds_per_arm": 12,
+      "matched_pairs": 1,
+      "model_decision_slots": 312,
+      "max_model_calls_per_slot": 2,
+      "max_model_calls_including_retries": 624,
+      "budget_status": "provisional_planning_envelope_not_executed"
+    },
+    "diagnostic_pilot_candidate": {
+      "agents": 36,
+      "staff": 30,
+      "managers": 6,
+      "organizations": 3,
+      "pre_rounds": 4,
+      "support_rounds": 16,
+      "persistence_rounds": 8,
+      "post_rounds_per_arm": 24,
+      "matched_pairs": 3,
+      "model_decision_slots": 5616,
+      "max_model_calls_per_slot": 2,
+      "max_model_calls_including_retries": 11232,
+      "budget_status": "provisional_planning_envelope_not_executed"
+    },
+    "main": {
+      "status": "not_sized_or_preregistered",
+      "former_165_agent_candidate": "역사 기록에 보존; 새 설계의 의무적 규모가 아님"
+    },
+    "model": {
+      "id": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "max_output_tokens_per_call_candidate": 4096,
+      "max_input_chars_per_call_candidate": 60000
+    },
+    "microactions_per_slot_candidate": 6,
+    "course_windows_mechanics_post_periods_1_based": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "hackathon_window_mechanics_post_periods_1_based": [
+      8
+    ],
+    "cost_separation": "세계 내 시간·시험 자원과 실제 API 호출·토큰·청구 비용은 별도 기록. 실제 단가·예상 사용량은 실행 배치 전에 확인.",
+    "extra_budgets": "사후 해석·추가 모델·구성요소 제거 실험은 위 상한에 포함하지 않으며 별도 산정"
+  },
+  "implementation_sequence": [
+    "기관 수요·정보 접근·자원과 직접 처리 경로",
+    "지속 프로젝트 상태·다단계 계획·격리 실행·버전·일반 공유",
+    "교육 업무·동기/선배 접촉·행사·프로그램 저장소 규칙",
+    "접근·회계·분기·실행·숨겨진 시험·재생 검증",
+    "새 기술 점검 1쌍",
+    "수정 버전 명시와 진단 파일럿",
+    "본 실험 규약·비용 동결과 실행"
+  ],
+  "acceptance": {
+    "mechanical": [
+      "접근 금지 자료가 프롬프트에 누출되지 않음",
+      "자원 차감·동시 충돌·분기 상태 일치",
+      "작동·실패한 코드와 시험 결과가 재생됨",
+      "기여·재사용을 서술로 위조할 수 없음"
+    ],
+    "not_required": [
+      "개입 조건 우위",
+      "교육·교류 참여율의 최소값",
+      "특정 역할 출현",
+      "예정한 도구의 발명"
+    ],
+    "calibration": "실제 업무·참여 규칙과 실행 가능성에 맞춰 수정하되 첫 실행을 지우거나 긍정 대비를 목표로 조정하지 않음."
+  },
+  "planned_outputs": [
+    "조건별 재사용·적체 궤적",
+    "시간에 따른 행위자-도구-기관 관계망",
+    "실패와 수정을 포함한 도구 계보",
+    "독립 사회 쌍별 대비와 불확실성",
+    "입력·프롬프트·설정·출처 해시·전체 호출·시험·행동 기록"
+  ],
+  "evidence_records": [
+    "research/autonomy_comparison_2026-10-10.json",
+    "research/education_course_2026-10-10.json",
+    "research/hackathon_intervention_2026-10-09.json",
+    "research/axboard_observation_2026-10-09.json",
+    "research/open_source_cases_2026-10-10.json"
+  ],
+  "implementation_record": "research/implementation_status.json",
+  "future_work_record": "research/future_extensions.json",
+  "supersedes": "관측·비용·개입 전달·지식 출처 기록을 v0.6으로 개정. v0.2/v0.5 원본 결과는 보존. 교육·협업의 성공 또는 유리한 I-N 차이를 강제하지 않음.",
+  "implementation_snapshot": {
+    "config": "configs/autonomy_v06.json",
+    "frozen_record": "research/v06_design_2026-10-10.json",
+    "behavior_commit": "2aa08fa",
+    "status": "completed_and_exact_replay_verified",
+    "version_boundary": "v0.5의 추가 반복으로 합치지 않는 새로운 진단 환경",
+    "course_delivery": "사전 지정 교육생 3명에게 4회 실습 자료와 만남 제공. 2단위의 기존 시간을 사용. 프로젝트·활용·협력 선택은 자유.",
+    "alumni": "각 교육 기간에 기존 인증자 1명에게 2단위의 공식 강의 일정 배정; LLM이 내용을 작성하거나 거절.",
+    "clinic": "지원 마지막 기간에 교육생의 2단위 공식 프로젝트 클리닉. 다른 직원의 참석과 모든 시연·팀 결성은 자율.",
+    "resources": "기관별 기본 실행/시험 용량4, I 지원 중 추가4. 업무량·용량의 산술 민감도만 사전 점검했으며 행동 민감도는 별도 후속 실험.",
+    "validation": "79개 검증; 실제 v0.6의312응답 재생과 기존v0.5원본재생에서 양쪽 최종 상태 일치.",
+    "result_record": "research/live_autonomy_v06_2026-10-10.json",
+    "observations": "N/I 업무77/78건, 새Python도구10/7개, 타인코드재사용0/5회. I의5회는 동일기관 관리자4회·교육생1회이며 일반직원 작성 도구의 기관 저장소 조회 경로. 직원 한정 지속재사용0/0. 정책효과나 일반적 우위를 주장하지 않음."
+  },
+  "v05_history": {
+    "git_commit": "ef15190",
+    "result_record": "research/live_autonomy_v05_2026-10-10.json",
+    "frozen_record": "research/v05_run_plan_frozen_2026-10-10.json"
+  },
+  "operative_v07_protocol": "research/v07_frozen_protocol_2026-10-11.json",
+  "v07_external_sources": "research/v07_external_sources_2026-10-11.json",
+  "version_note": "The v0.8 frozen protocol is operative; older configurations and completed results below are historical, not additional authorized runs.",
+  "v07_completed_diagnostic": {
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "api_attempts": 2265,
+    "api_errors": 0,
+    "exact_replay_final_states": 6,
+    "result_record": "research/live_autonomy_v07_2026-10-11.json",
+    "external_comparison": "research/v07_external_comparison_2026-10-11.json",
+    "report_measurement_caveat": "research/v07_measurement_notes_2026-10-11.json",
+    "main_confirmatory_experiment_completed": false
+  },
+  "operative_v08_protocol": "research/v08_frozen_protocol_2026-10-12.json",
+  "v08_completed_diagnostic": {
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "api_attempts": 2147,
+    "api_failures": 0,
+    "exact_replayed_final_states": 6,
+    "result_record": "research/live_autonomy_v08_2026-10-12.json",
+    "main_confirmatory_experiment_completed": false
+  }
+}

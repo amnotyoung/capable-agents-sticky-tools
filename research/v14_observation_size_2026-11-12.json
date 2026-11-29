@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-11-12",
+  "kind": "v14_worst_case_observation_size",
+  "new_model_api_calls": 0,
+  "seed": 4301,
+  "post_rounds": 48,
+  "cap_chars": 90000,
+  "levels": {
+    "L0": {
+      "max_chars": 19466,
+      "under_cap": true,
+      "open_jobs_end": 306,
+      "chars_at_post_periods_1_24_48": [
+        18341,
+        19173,
+        19466
+      ]
+    },
+    "L1": {
+      "max_chars": 19542,
+      "under_cap": true,
+      "open_jobs_end": 666,
+      "chars_at_post_periods_1_24_48": [
+        18653,
+        19209,
+        19500
+      ]
+    },
+    "L2": {
+      "max_chars": 19484,
+      "under_cap": true,
+      "open_jobs_end": 882,
+      "chars_at_post_periods_1_24_48": [
+        18901,
+        19193,
+        19484
+      ]
+    }
+  }
+}

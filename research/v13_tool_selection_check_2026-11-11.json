@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-11-11",
+  "kind": "v13_tool_selection_check",
+  "new_model_api_calls": 0,
+  "status": "decision_pending",
+  "design_draft": "research/v13_delivery_experiment_design_draft_2026-11-11.json",
+  "finding": "승인된 규칙(문서 브리핑 유형)을 만족하는 선배 도구가 탐색 집합에 없다.",
+  "document_brief_rule": {
+    "candidates": 43,
+    "passed": 0,
+    "script": "scripts/select_v13_tool.py --family document_brief"
+  },
+  "discovery_mentor_tools_full_pass_family": {
+    "document_register": 34,
+    "version_lookup": 9,
+    "budget_reconciliation": 7,
+    "none": 4,
+    "note": "내용 해시 기준 중복 제거 전 54개; 부모 없는 자기완결 도구는 43개"
+  },
+  "discovery_reuse_events_by_family": {
+    "document_register": 66,
+    "version_lookup": 21,
+    "budget_reconciliation": 6
+  },
+  "alternative_document_register": {
+    "script": "scripts/select_v13_tool.py --family document_register",
+    "selected_if_adopted": {
+      "variant": "B",
+      "seed": 4103,
+      "arm": "N",
+      "artifact_id": "artifact-2a0a9027097d3f6c-mentor-0",
+      "owner": "mentor-0",
+      "created_round": 4,
+      "created_post_period": 3,
+      "file": "runs/autonomy-v12-B-seed4103/N/checkpoint.json"
+    },
+    "content_hash": "2a0a9027097d3f6cb388c6a8b483b185ec852bdf235db1f4d3932ce38edee9a1",
+    "injection_period_check": {
+      "cases": 144,
+      "passed": 144,
+      "condition": "수신자에게 현재 자기 기관 참조 사전을 준 상태(도구 정확성 확인용)"
+    },
+    "window_check": {
+      "rounds": [
+        5,
+        13,
+        21,
+        29
+      ],
+      "dictionary_versions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cases_with_current_dictionary": 576,
+      "passed": 576,
+      "passed_without_dictionary": 40,
+      "note": "사전 없이 통과한 40건은 처음부터 자기 기관 사전을 가진 직원이다. 실험에서는 수신자가 기존 규칙(문서 요청·공유)으로 사전을 직접 구해야 한다."
+    },
+    "examined_before": [
+      {
+        "variant": "E",
+        "seed": 4101,
+        "arm": "I",
+        "created_post_period": 2,
+        "passed_all": false
+      },
+      {
+        "variant": "E",
+        "seed": 4104,
+        "arm": "I",
+        "created_post_period": 2,
+        "passed_all": false
+      },
+      {
+        "variant": "B",
+        "seed": 4103,
+        "arm": "N",
+        "created_post_period": 3,
+        "passed_all": true
+      }
+    ]
+  },
+  "not_adopted_yet": "사용자 판단 전에는 research/v13_injected_tool_2026-11-11.json을 만들지 않고 동결하지 않는다."
+}

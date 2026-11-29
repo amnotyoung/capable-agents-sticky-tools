@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-10-12T23:19:35.727776+00:00",
+  "source_hashes_unchanged": 57,
+  "society_states_exact_replayed": 6,
+  "probe_sets_exact_replayed": 3,
+  "software_checks": 163,
+  "archival_v09_design_checks": 37,
+  "society_api_attempts": 3211,
+  "total_api_attempts": 3355,
+  "recovered_invalid_response": 1,
+  "full_attempt_usage_reconciled": true,
+  "runtime_manifest_usage_subtotal_caveat": "Per-attempt ledger includes the rejected response. Resumed manifest cached-response usage subtotal excludes its7539input and765output tokens; aggregate costs use the full ledger.",
+  "archives": [
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v10-seed101.zip",
+      "bytes": 42288887,
+      "sha256": "463c9f6fb847e32d02986a3231d4bb1449962ae88e615e88347684b23f5bbc40",
+      "files": 1171,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v10-seed202.zip",
+      "bytes": 42299141,
+      "sha256": "e8464b9e39072bc2407020f665e0c9e1a623c916c2769702dfd92ddfe26c32bb",
+      "files": 1178,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v10-seed303.zip",
+      "bytes": 53596982,
+      "sha256": "a68c51c43a027777d6839d2edbf099d2e5f3a818b6ecb3073a948c2ed563fce5",
+      "files": 1183,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    },
+    {
+      "path": "/Users/nomadresearch/Documents/ChatGPT/AI-Champ-MAS/research/trace_archives/autonomy-v10-capability-probes.zip",
+      "bytes": 852161,
+      "sha256": "5c66ec3d217da869dd0b6a7742a76b5fcfc1b12cf9ec8cfa4cdc57ba932eb69a",
+      "files": 233,
+      "crc_and_hashes_verified": true,
+      "configured_key_absent": true
+    }
+  ],
+  "latex_compiled": true,
+  "citation_keys_resolved": true,
+  "plot_visually_checked": true,
+  "claim": "No collaboration imposed; three descriptive contexts, no factor-specific or human policy causal estimate."
+}

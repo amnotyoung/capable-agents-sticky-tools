@@ -1,0 +1,170 @@
+{
+  "as_of": "2026-11-11",
+  "kind": "recorded_host_failure_replay_validation",
+  "new_model_api_calls": 0,
+  "script": "scripts/replay_v12_recorded_tools.py",
+  "script_sha256": "65128fc4845be450e6fcbb61b47e6d3a68b1dfad411df9485ff5112bccaaaa78",
+  "scope": "Full replay from the initial state of the four pairs whose frozen replay mismatched. Stored model responses and recorded execution_timeout returns are reused; every other tool call is executed fresh under the unchanged strict request equality.",
+  "frozen_sources_and_scripts_unchanged": true,
+  "pairs": [
+    {
+      "pair": "A-seed4102",
+      "status": "completed",
+      "stored_responses_consumed": 3310,
+      "stored_responses": 3310,
+      "final_state_hashes": {
+        "N": "10335449cbfc0aa6419ede2b7e2bede2986bf3238a9bf2cb1b952e3440bfd2fd",
+        "I": "76ba1c683f037c07f80a6f49196d4f71ff477af85f5a39df432c1591a768aeb1"
+      },
+      "matches_original_final_state_hashes": true,
+      "recorded_host_failures": {
+        "N": 0,
+        "I": 2
+      },
+      "substituted": [
+        {
+          "arm": "I",
+          "event_id": "e0010846",
+          "round": 48,
+          "actor": "org0-s0"
+        },
+        {
+          "arm": "I",
+          "event_id": "e0010846",
+          "round": 48,
+          "actor": "org0-s0"
+        }
+      ],
+      "unused_recorded_failures": 0,
+      "tool_invocations": 38,
+      "frozen_replay_status_unchanged": "incomplete",
+      "frozen_replay_calls_before_mismatch": 3246
+    },
+    {
+      "pair": "C-seed4102",
+      "status": "completed",
+      "stored_responses_consumed": 3861,
+      "stored_responses": 3861,
+      "final_state_hashes": {
+        "N": "e5d335f7f00f43d7d986e36522704aad3c9fa7578f0e5b627c089023e9c71770",
+        "I": "d89d768a0ca7c70f6f724e50482f27f02f03bcb8c8e6d74d44f427a756081131"
+      },
+      "matches_original_final_state_hashes": true,
+      "recorded_host_failures": {
+        "N": 1,
+        "I": 0
+      },
+      "substituted": [
+        {
+          "arm": "N",
+          "event_id": "e0010427",
+          "round": 43,
+          "actor": "org0-s0"
+        }
+      ],
+      "unused_recorded_failures": 0,
+      "tool_invocations": 44,
+      "frozen_replay_status_unchanged": "incomplete",
+      "frozen_replay_calls_before_mismatch": 3370
+    },
+    {
+      "pair": "B-seed4103",
+      "status": "completed",
+      "stored_responses_consumed": 3152,
+      "stored_responses": 3152,
+      "final_state_hashes": {
+        "N": "cdc1c309611711f21ae3b384808cb2348ae6e96f55ab3a55451bb7cb7566c92c",
+        "I": "6cc8bf69a68ccb06aa5d018f8f6a1ec79b65ef17b00b698d6c13bcbb0d02f8de"
+      },
+      "matches_original_final_state_hashes": true,
+      "recorded_host_failures": {
+        "N": 1,
+        "I": 3
+      },
+      "substituted": [
+        {
+          "arm": "I",
+          "event_id": "e0006614",
+          "round": 31,
+          "actor": "mentor-1"
+        },
+        {
+          "arm": "I",
+          "event_id": "e0006639",
+          "round": 31,
+          "actor": "mentor-1"
+        },
+        {
+          "arm": "I",
+          "event_id": "e0006639",
+          "round": 31,
+          "actor": "mentor-1"
+        },
+        {
+          "arm": "N",
+          "event_id": "e0008066",
+          "round": 38,
+          "actor": "org1-s2"
+        }
+      ],
+      "unused_recorded_failures": 0,
+      "tool_invocations": 107,
+      "frozen_replay_status_unchanged": "incomplete",
+      "frozen_replay_calls_before_mismatch": 2004
+    },
+    {
+      "pair": "E-seed4102",
+      "status": "completed",
+      "stored_responses_consumed": 4014,
+      "stored_responses": 4014,
+      "final_state_hashes": {
+        "N": "3a6b1dd85795162fa926c27e9c46048df85fb7cd9698c5ddb2a071f1b46d38cd",
+        "I": "306975a9fec6856fbdca90a5aeb3d9a70827c74a9b1a893e286d24731ba1b726"
+      },
+      "matches_original_final_state_hashes": true,
+      "recorded_host_failures": {
+        "N": 4,
+        "I": 0
+      },
+      "substituted": [
+        {
+          "arm": "N",
+          "event_id": "e0008595",
+          "round": 31,
+          "actor": "org1-s1"
+        },
+        {
+          "arm": "N",
+          "event_id": "e0008595",
+          "round": 31,
+          "actor": "org1-s1"
+        },
+        {
+          "arm": "N",
+          "event_id": "e0010084",
+          "round": 37,
+          "actor": "org2-s2"
+        },
+        {
+          "arm": "N",
+          "event_id": "e0010111",
+          "round": 37,
+          "actor": "org2-m"
+        }
+      ],
+      "unused_recorded_failures": 0,
+      "tool_invocations": 96,
+      "frozen_replay_status_unchanged": "incomplete",
+      "frozen_replay_calls_before_mismatch": 2584
+    }
+  ],
+  "all_pairs_match": true,
+  "total_substituted": 11,
+  "limits": [
+    "The frozen replay results for these pairs remain failed; this is a separately labelled validation path, not a relabelling.",
+    "Matching shows the stored responses and recorded tool failures reproduce the original final states. It does not show what agents would have done had the live executions succeeded.",
+    "Only execution_timeout is treated as host-dependent. Other recorded tool errors were reproduced by fresh execution.",
+    "The three pairs that passed the frozen replay were not rerun here; they contain no recorded timeout to substitute.",
+    "First run of this script failed on all four pairs because of a method-binding bug in the script itself; fixed before these results and covered by a regression test."
+  ]
+}

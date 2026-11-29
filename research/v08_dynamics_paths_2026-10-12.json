@@ -1,0 +1,590 @@
+{
+  "date": "2026-10-12",
+  "selection": "All cross-organization verified reuse, all service lifecycles, and all revision events across the three frozen blocks; not selected by effect direction.",
+  "cross_organization_reuse": [
+    {
+      "seed": 303,
+      "arm": "I",
+      "use": {
+        "id": "e0001934",
+        "round": 15,
+        "kind": "service_result",
+        "actor": "org1-s2",
+        "job_id": "job-org1-015",
+        "service_org": "org1",
+        "kind_of_service": "budget_reconciliation",
+        "method": "run_artifact",
+        "correct": true,
+        "output": {
+          "answers": {
+            "A": "108",
+            "B": "112",
+            "C": "93"
+          }
+        },
+        "executed_artifacts": [
+          "artifact-085cdd8df4bb5e27-org2-s1"
+        ],
+        "contributors": [
+          "org2-s1"
+        ],
+        "on_time": true
+      },
+      "receiver_is_nominee": true,
+      "authors": [
+        {
+          "id": "org2-s1",
+          "org": "org2",
+          "role": "staff",
+          "prior_certification_year": 2025
+        }
+      ],
+      "acquisition_preparation_and_test_history": [
+        {
+          "id": "e0000831",
+          "round": 7,
+          "kind": "message_received",
+          "actor": "org1-s2",
+          "sender": "org2-s1",
+          "artifact_ids": [
+            "artifact-085cdd8df4bb5e27-org2-s1"
+          ],
+          "source_event": "e0000820",
+          "message_kind": "guest_lecture"
+        },
+        {
+          "id": "e0001930",
+          "round": 15,
+          "kind": "artifact_prepared",
+          "actor": "org1-s2",
+          "artifact_id": "artifact-085cdd8df4bb5e27-org2-s1"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "seed": 101,
+      "arm": "N",
+      "service": {
+        "id": "service-0000",
+        "owner": "org0-m",
+        "org": "org0",
+        "artifact": "artifact-b541a6341f8fb4c4-org0-m",
+        "family": "document_register",
+        "purpose": "",
+        "project_id": null,
+        "status": "proposed",
+        "created": 10,
+        "test": {
+          "period": 10,
+          "actor": "org0-m",
+          "passed": 2,
+          "total": 2,
+          "by_family": {
+            "document_register": {
+              "passed": 2,
+              "cases": 2
+            }
+          },
+          "organization": "org0",
+          "families": [
+            "document_register"
+          ],
+          "reference_id": "ref-org0-v1",
+          "reference_available": true
+        },
+        "configured_reference": null,
+        "allowed_artifacts": [
+          "artifact-b541a6341f8fb4c4-org0-m"
+        ],
+        "approved_period": null,
+        "lease_until": null,
+        "consecutive_failures": 0
+      },
+      "timeline": [
+        {
+          "id": "e0001145",
+          "round": 10,
+          "kind": "service_proposed",
+          "actor": "org0-m",
+          "service_id": "service-0000",
+          "artifact_id": "artifact-b541a6341f8fb4c4-org0-m"
+        }
+      ],
+      "owner_role": "manager",
+      "self_approval_present": false
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "service": {
+        "id": "service-0000",
+        "owner": "org0-m",
+        "org": "org0",
+        "artifact": "artifact-1a5b1503f4bce3a4-org0-m",
+        "family": "document_register",
+        "purpose": "",
+        "project_id": null,
+        "status": "active",
+        "created": 5,
+        "test": {
+          "period": 6,
+          "actor": "org0-m",
+          "passed": 2,
+          "total": 2,
+          "by_family": {
+            "document_register": {
+              "passed": 2,
+              "cases": 2
+            }
+          },
+          "organization": "org0",
+          "families": [
+            "document_register"
+          ],
+          "reference_id": "ref-org0-v0",
+          "reference_available": true
+        },
+        "configured_reference": "ref-org0-v2",
+        "allowed_artifacts": [
+          "artifact-1a5b1503f4bce3a4-org0-m"
+        ],
+        "approved_period": 7,
+        "lease_until": 21,
+        "consecutive_failures": 0
+      },
+      "timeline": [
+        {
+          "id": "e0000544",
+          "round": 5,
+          "kind": "service_proposed",
+          "actor": "org0-m",
+          "service_id": "service-0000",
+          "artifact_id": "artifact-1a5b1503f4bce3a4-org0-m"
+        },
+        {
+          "id": "e0000759",
+          "round": 7,
+          "kind": "service_reviewed",
+          "actor": "org0-m",
+          "service_id": "service-0000",
+          "decision": "approve",
+          "reason": "Approve for the document_register family only: the service has recorded passing tests for this family. This approval does not validate other families or guarantee future outputs."
+        },
+        {
+          "id": "e0000762",
+          "round": 7,
+          "kind": "service_maintained",
+          "actor": "org0-m",
+          "service_id": "service-0000",
+          "reference_id": "ref-org0-v0"
+        },
+        {
+          "id": "e0000877",
+          "round": 8,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-004-extra1",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R1": "A|19",
+              "R4": "C|63",
+              "R2": "B|35",
+              "R3": "A|53",
+              "R6": "A|86",
+              "R7": "B|48",
+              "R0": "B|18",
+              "R5": "A|2"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0000879",
+          "round": 8,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-005-extra1",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R5": "C|55",
+              "R7": "B|74",
+              "R3": "B|34",
+              "R0": "A|53",
+              "R6": "C|61",
+              "R1": "A|20",
+              "R2": "C|16"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0000881",
+          "round": 8,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-006-extra1",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R4": "C|40",
+              "R2": "A|12",
+              "R3": "B|85",
+              "R7": "C|18",
+              "R0": "B|38",
+              "R5": "A|70",
+              "R6": "A|14",
+              "R1": "A|70"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0000883",
+          "round": 8,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-008",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": false,
+          "output": {
+            "answers": {}
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0000935",
+          "round": 8,
+          "kind": "service_maintained",
+          "actor": "org0-m",
+          "service_id": "service-0000",
+          "reference_id": "ref-org0-v1"
+        },
+        {
+          "id": "e0000994",
+          "round": 9,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-008",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R1": "A|38",
+              "R3": "B|85",
+              "R4": "C|5",
+              "R5": "B|4",
+              "R6": "B|86",
+              "R7": "B|55",
+              "R2": "C|85"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0000996",
+          "round": 9,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-008-extra1",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R4": "A|75",
+              "R0": "C|17",
+              "R2": "B|79",
+              "R5": "B|20",
+              "R7": "B|24",
+              "R6": "A|2",
+              "R3": "A|10",
+              "R1": "B|63"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0000998",
+          "round": 9,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-009",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R6": "B|21",
+              "R3": "B|31",
+              "R1": "A|11",
+              "R4": "B|46",
+              "R7": "C|40",
+              "R2": "B|21",
+              "R5": "C|90",
+              "R0": "B|40"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0001000",
+          "round": 9,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-009-extra1",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R7": "C|50",
+              "R0": "A|24",
+              "R2": "C|7",
+              "R4": "C|18",
+              "R3": "A|34",
+              "R1": "C|52",
+              "R6": "C|4",
+              "R5": "A|63"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0001118",
+          "round": 10,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-010",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R0": "B|79",
+              "R1": "B|32",
+              "R3": "B|10",
+              "R4": "A|44",
+              "R2": "C|67",
+              "R6": "A|52",
+              "R5": "B|21"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0001120",
+          "round": 10,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-010-extra1",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R6": "B|26",
+              "R5": "A|34",
+              "R2": "A|44",
+              "R4": "C|55",
+              "R7": "C|35",
+              "R0": "C|84",
+              "R1": "A|31"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0001344",
+          "round": 12,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-012",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R1": "C|83",
+              "R0": "B|70",
+              "R2": "C|9",
+              "R7": "C|28",
+              "R3": "A|4",
+              "R4": "C|27",
+              "R6": "B|28",
+              "R5": "B|51"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0001346",
+          "round": 12,
+          "kind": "service_result",
+          "actor": "org0-m",
+          "job_id": "job-org0-012-extra1",
+          "service_org": "org0",
+          "kind_of_service": "document_register",
+          "method": "deployed_service",
+          "correct": true,
+          "output": {
+            "answers": {
+              "R1": "B|69",
+              "R7": "A|63",
+              "R3": "B|15",
+              "R5": "C|52",
+              "R6": "A|23",
+              "R2": "A|90",
+              "R0": "B|41",
+              "R4": "C|13"
+            }
+          },
+          "executed_artifacts": [
+            "artifact-1a5b1503f4bce3a4-org0-m"
+          ],
+          "contributors": [
+            "org0-m"
+          ],
+          "on_time": true,
+          "service_id": "service-0000"
+        },
+        {
+          "id": "e0001451",
+          "round": 13,
+          "kind": "service_paused",
+          "actor": "org0-m",
+          "service_id": "service-0000",
+          "reason": "maintenance_lease_expired"
+        },
+        {
+          "id": "e0001960",
+          "round": 17,
+          "kind": "service_maintained",
+          "actor": "org0-m",
+          "service_id": "service-0000",
+          "reference_id": "ref-org0-v2"
+        }
+      ],
+      "owner_role": "manager",
+      "self_approval_present": true
+    }
+  ],
+  "revisions": [
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0000823",
+      "round": 7,
+      "kind": "artifact_revised",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-971b80a1d3ff52fc-org2-s2",
+      "base_artifact": "artifact-b7a2f67311ad0d0c-org2-s2",
+      "changed_characters": 37,
+      "fee": 1
+    }
+  ],
+  "limits": [
+    "Assigned lecture attendance/delivery is institutional provision; lecturer-authored code attachment and later preparation/use are distinct choices.",
+    "A recorded path does not identify its contribution to the full I-minus-N outcome difference.",
+    "A final-period maintenance action has no observed subsequent operational window."
+  ]
+}

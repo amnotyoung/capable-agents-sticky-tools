@@ -1,0 +1,76 @@
+{
+  "purpose": "Values the v2.0 plan leaves open until the freeze. scripts/freeze_v20.py refuses to freeze while any required value is null or the wording review is not approved. Nothing in the code supplies a default for these.",
+  "plan": "research/v20_self_built_champion_design_draft_2026-11-26.md",
+  "decided": {
+    "blocks": 20,
+    "service_tier": "flex",
+    "primary_metric": "E1_self",
+    "note": "Fixed by the principal investigator on 2026-11-26; the collaborator raised no objection to D1 and D3 (relayed by the principal investigator)."
+  },
+  "matrix_seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020
+  ],
+  "smoke_seed": 5000,
+  "smoke_post_rounds": 10,
+  "smoke_post_rounds_note": "Reaches all five workshop periods and the first exchange (post-period 9).",
+  "budget_cap_usd": 130.0,
+  "budget_cap_note": "Cap on the conservative Flex ledger bound, not on the invoice. Bound estimate for 20 blocks is USD 85-120; the rest covers the smoke block and a margin.",
+  "parallel_blocks": 4,
+  "parallel_blocks_note": "Provisional. Confirm on the execution host that sandbox execution timeouts stay at zero at this value; lower it otherwise (1 to 4).",
+  "flex_timeout_seconds": 600,
+  "flex_timeout_note": "The 2026-11-26 probe answered full-size requests in 14-16 s on Flex; the slowest standard-tier v0.16 response took 37 s.",
+  "flex_429_max_retries": 8,
+  "flex_429_backoff_seconds": [
+    10,
+    600
+  ],
+  "flex_429_backoff_note": "[base, cap] in seconds; wait is min(cap, base * 2**retry). Eight retries wait about 30 minutes in all before the block stops for a later resume.",
+  "max_observation_chars": 90000,
+  "max_observation_chars_note": "Same as v0.16. scripts/check_v20_observation_size.py --cap 90000 completes 48 periods in both arms on the worst offline state.",
+  "staged_first_blocks": 4,
+  "staged_first_blocks_note": "Four blocks run first and the run stops for a review of execution checks only (never outcome metrics); --matrix --continue-after-review runs the other sixteen. What follows the review is fixed in staged_review_rule.",
+  "staged_review_rule": "After the first four blocks only execution checks are read (scripts/check_v20_execution.py --first-stage). The remaining sixteen blocks run whether or not those checks meet the thresholds; an inconclusive result with checks below the thresholds is reported with the take-up note of plan section 5.3. The run stops after the first stage only for a mechanical or operational fault: budget cap, exhausted quota, an unexpected model or service tier, an observation that does not fit, or a sandbox failure.",
+  "staged_review_rule_note": "Decided by the principal investigator on 2026-11-26. The first stage serves to confirm cost, duration and faults before the rest is approved, not to gate the study on take-up: the thresholds have no empirical basis, four blocks cannot be tested, and low take-up is itself a result about a programme without protected time.",
+  "manipulation_thresholds": {
+    "workshop_use_rate_min": 0.5,
+    "exchange_participation_min": {
+      "champions": 0.4,
+      "alumni": 0.25,
+      "others": 0.1
+    },
+    "note": "Proposed values without an empirical basis, accepted by the principal investigator on 2026-11-26 and open to the collaborator's revision until the freeze. Below these, an inconclusive result is reported together with the possibility that the treatment was not taken up (plan section 5.3)."
+  },
+  "text_neutrality_review": {
+    "approved": true,
+    "reviewers": [
+      "principal investigator"
+    ],
+    "date": "2026-11-26",
+    "texts_hash": "45979519a36501736f2689742927705de76d54b453fdf72c4fb621108f828a23",
+    "note": "Approval of the wording in ai_champ_mas_v20/texts.py by the principal investigator. The collaborator has not reviewed the wording; the plan's section 7.4 calls the review independent, so this approval is the principal investigator's own. Any change to the wording changes the hash and needs a new approval."
+  },
+  "values_recorded": {
+    "on": "2026-11-26",
+    "by": "principal investigator, accepting the proposed values",
+    "still_open": "parallel_blocks is provisional until checked on the execution host"
+  }
+}

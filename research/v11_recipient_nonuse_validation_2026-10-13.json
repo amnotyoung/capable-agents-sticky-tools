@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-10-13T06:44:35.792625+00:00",
+  "recipients": 4,
+  "recipient_periods": 14,
+  "decisions_examined": 42,
+  "code_fully_visible": 42,
+  "context_truncations": 0,
+  "effort_conserved": {
+    "available": 56,
+    "spent": 43,
+    "unused": 13
+  },
+  "unique_artifact_job_assays": 14,
+  "recipient_job_assays": 17,
+  "correct_with_reference": 17,
+  "ready_guard_passes": 1,
+  "unready_guard_rejections": 3,
+  "unexpected_failure_then_stop_cases": 2,
+  "exact_replayed_responses": 1796,
+  "exact_replayed_final_states": 2,
+  "new_model_calls": 0,
+  "frozen_sources_unchanged": 65,
+  "recorded_original_traces_unchanged": true,
+  "html_parsed": true,
+  "interpretation": "Post-hoc descriptive and mechanical diagnostics; not a new LLM society result or a causal mechanism estimate."
+}

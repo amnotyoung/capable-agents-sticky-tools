@@ -1,0 +1,1707 @@
+{
+  "as_of": "2026-11-11",
+  "scope": "Read-only extraction from saved v0.12 events. No model/API call. Interrupted pairs are unaudited and right-censored.",
+  "definitions": {
+    "direct_delivery": "message_received by an internal actor carrying another author's Python artifact",
+    "reuse": "correct run_artifact service_result with a contributor other than the actor",
+    "post_period": "round - 1"
+  },
+  "aggregate": {
+    "all": {
+      "societies": 42,
+      "with_mentor_python": 32,
+      "with_direct_delivery": 24,
+      "with_reuse": 16,
+      "with_self_made_tool_use": 11,
+      "reuse_events": 93,
+      "recipients": 61,
+      "reusers": 32
+    },
+    "N": {
+      "societies": 21,
+      "with_mentor_python": 17,
+      "with_direct_delivery": 12,
+      "with_reuse": 6,
+      "with_self_made_tool_use": 8,
+      "reuse_events": 33,
+      "recipients": 27,
+      "reusers": 12
+    },
+    "I": {
+      "societies": 21,
+      "with_mentor_python": 15,
+      "with_direct_delivery": 12,
+      "with_reuse": 10,
+      "with_self_made_tool_use": 3,
+      "reuse_events": 60,
+      "recipients": 34,
+      "reusers": 20
+    },
+    "by_variant": {
+      "A": {
+        "societies": 10,
+        "with_mentor_python": 8,
+        "with_direct_delivery": 6,
+        "with_reuse": 3,
+        "with_self_made_tool_use": 2,
+        "reuse_events": 11,
+        "recipients": 12,
+        "reusers": 7
+      },
+      "B": {
+        "societies": 8,
+        "with_mentor_python": 4,
+        "with_direct_delivery": 3,
+        "with_reuse": 3,
+        "with_self_made_tool_use": 0,
+        "reuse_events": 15,
+        "recipients": 5,
+        "reusers": 4
+      },
+      "C": {
+        "societies": 8,
+        "with_mentor_python": 7,
+        "with_direct_delivery": 5,
+        "with_reuse": 3,
+        "with_self_made_tool_use": 4,
+        "reuse_events": 7,
+        "recipients": 8,
+        "reusers": 4
+      },
+      "D": {
+        "societies": 8,
+        "with_mentor_python": 7,
+        "with_direct_delivery": 5,
+        "with_reuse": 3,
+        "with_self_made_tool_use": 3,
+        "reuse_events": 33,
+        "recipients": 15,
+        "reusers": 8
+      },
+      "E": {
+        "societies": 8,
+        "with_mentor_python": 6,
+        "with_direct_delivery": 5,
+        "with_reuse": 4,
+        "with_self_made_tool_use": 2,
+        "reuse_events": 27,
+        "recipients": 21,
+        "reusers": 9
+      }
+    },
+    "reuse_given_direct_delivery": [
+      16,
+      24
+    ],
+    "reuse_without_direct_delivery": [
+      0,
+      18
+    ],
+    "first_delivery_post_periods": [
+      4,
+      5,
+      6,
+      6,
+      7,
+      8,
+      9,
+      9,
+      13,
+      14,
+      14,
+      14,
+      16,
+      16,
+      19,
+      19,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      31,
+      47
+    ],
+    "recipients_prepared": 39,
+    "recipients_reused": 32,
+    "recipients_with_5_periods_followup": {
+      "N": [
+        12,
+        26
+      ],
+      "I": [
+        18,
+        28
+      ]
+    },
+    "delivery_to_first_reuse_lags": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      7,
+      7,
+      8,
+      9,
+      10,
+      12,
+      12,
+      12,
+      13,
+      13,
+      22,
+      31
+    ],
+    "delivery_to_first_reuse_median": 5.0,
+    "reuse_events_after_period_24": [
+      54,
+      93
+    ],
+    "societies_reaching_24": 36,
+    "of_those_reuse_by_24": 7,
+    "of_those_reuse_ever": 14,
+    "pairs_I_more": 8,
+    "pairs_N_more": 4,
+    "pairs_equal_nonzero": 1,
+    "pairs_both_zero": 8
+  },
+  "societies": [
+    {
+      "variant": "A",
+      "seed": 4101,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 5,
+        "test": 5,
+        "offer": null,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "A",
+      "seed": 4101,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 45,
+        "test": 45,
+        "offer": 48,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {
+        "org2-s0": 48
+      },
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "A",
+      "seed": 4102,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": null,
+        "test": null,
+        "offer": null,
+        "sandbox": 42,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 0,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {
+        "org1-m": 42
+      },
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "A",
+      "seed": 4102,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 13,
+        "test": 14,
+        "offer": null,
+        "sandbox": 4,
+        "prep": null,
+        "reuse": null,
+        "selfuse": 15
+      },
+      "counts": {
+        "py_mentor": 0,
+        "py_focal": 7,
+        "reuse": 0,
+        "selfuse": 15
+      },
+      "offered": {},
+      "sandbox": {
+        "org2-m": 4,
+        "org1-m": 12,
+        "org1-s1": 17,
+        "org1-s2": 41
+      },
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "A",
+      "seed": 4103,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 41,
+      "first": {
+        "make": 36,
+        "test": null,
+        "offer": null,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "A",
+      "seed": 4103,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 41,
+      "first": {
+        "make": 15,
+        "test": 15,
+        "offer": 20,
+        "sandbox": 26,
+        "prep": 25,
+        "reuse": 29,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 2,
+        "py_focal": 0,
+        "reuse": 3,
+        "selfuse": 0
+      },
+      "offered": {
+        "org2-m": 20,
+        "org2-s2": 23,
+        "org1-s2": 31,
+        "org0-s2": 39
+      },
+      "sandbox": {
+        "org2-m": 26
+      },
+      "prepared": {
+        "org2-s2": 25,
+        "org2-m": 28,
+        "org1-s2": 35,
+        "org0-s2": 40
+      },
+      "reusers": {
+        "org2-m": 29,
+        "org1-s2": 36,
+        "org0-s2": 40
+      },
+      "reuse_rounds": [
+        29,
+        36,
+        40
+      ]
+    },
+    {
+      "variant": "A",
+      "seed": 4104,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 43,
+      "first": {
+        "make": 5,
+        "test": 6,
+        "offer": 24,
+        "sandbox": 4,
+        "prep": null,
+        "reuse": null,
+        "selfuse": 6
+      },
+      "counts": {
+        "py_mentor": 2,
+        "py_focal": 1,
+        "reuse": 0,
+        "selfuse": 9
+      },
+      "offered": {
+        "org0-s2": 24
+      },
+      "sandbox": {
+        "org1-s2": 4
+      },
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "A",
+      "seed": 4104,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 43,
+      "first": {
+        "make": 22,
+        "test": 22,
+        "offer": 32,
+        "sandbox": 42,
+        "prep": 33,
+        "reuse": 33,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 3,
+        "py_focal": 0,
+        "reuse": 6,
+        "selfuse": 0
+      },
+      "offered": {
+        "org2-s2": 32,
+        "org0-s1": 42
+      },
+      "sandbox": {
+        "org0-s1": 42
+      },
+      "prepared": {
+        "org2-s2": 33,
+        "org0-s1": 42
+      },
+      "reusers": {
+        "org2-s2": 33,
+        "org0-s1": 43
+      },
+      "reuse_rounds": [
+        33,
+        37,
+        37,
+        40,
+        40,
+        43
+      ]
+    },
+    {
+      "variant": "A",
+      "seed": 4105,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 22,
+      "first": {
+        "make": 7,
+        "test": 8,
+        "offer": 9,
+        "sandbox": 12,
+        "prep": 14,
+        "reuse": 18,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 3,
+        "py_focal": 0,
+        "reuse": 2,
+        "selfuse": 0
+      },
+      "offered": {
+        "org2-s0": 9,
+        "org0-s2": 14,
+        "org0-s1": 15
+      },
+      "sandbox": {
+        "org2-s0": 12,
+        "org0-s2": 14
+      },
+      "prepared": {
+        "org0-s2": 14,
+        "org2-s0": 17
+      },
+      "reusers": {
+        "org0-s2": 18,
+        "org2-s0": 21
+      },
+      "reuse_rounds": [
+        18,
+        21
+      ]
+    },
+    {
+      "variant": "A",
+      "seed": 4105,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 22,
+      "first": {
+        "make": 18,
+        "test": 18,
+        "offer": 20,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 2,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {
+        "org0-s0": 20
+      },
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "B",
+      "seed": 4101,
+      "arm": "N",
+      "resumed": true,
+      "last_round": 37,
+      "first": {
+        "make": 7,
+        "test": 7,
+        "offer": null,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "B",
+      "seed": 4101,
+      "arm": "I",
+      "resumed": true,
+      "last_round": 37,
+      "first": {
+        "make": null,
+        "test": null,
+        "offer": null,
+        "sandbox": 10,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 0,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {
+        "org1-m": 10,
+        "org2-s2": 26
+      },
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "B",
+      "seed": 4102,
+      "arm": "N",
+      "resumed": true,
+      "last_round": 36,
+      "first": {
+        "make": null,
+        "test": null,
+        "offer": null,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 0,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "B",
+      "seed": 4102,
+      "arm": "I",
+      "resumed": true,
+      "last_round": 35,
+      "first": {
+        "make": null,
+        "test": null,
+        "offer": null,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 0,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "B",
+      "seed": 4103,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 4,
+        "test": 4,
+        "offer": 25,
+        "sandbox": 25,
+        "prep": 6,
+        "reuse": 27,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 5,
+        "py_focal": 0,
+        "reuse": 4,
+        "selfuse": 0
+      },
+      "offered": {
+        "org1-s2": 25
+      },
+      "sandbox": {
+        "org1-s2": 25,
+        "org2-s1": 40
+      },
+      "prepared": {
+        "mentor-1": 6,
+        "org1-s2": 26
+      },
+      "reusers": {
+        "org1-s2": 27
+      },
+      "reuse_rounds": [
+        27,
+        35,
+        35,
+        48
+      ]
+    },
+    {
+      "variant": "B",
+      "seed": 4103,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 12,
+        "test": 12,
+        "offer": 14,
+        "sandbox": 17,
+        "prep": 26,
+        "reuse": 27,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 2,
+        "py_focal": 0,
+        "reuse": 7,
+        "selfuse": 0
+      },
+      "offered": {
+        "org1-s0": 14,
+        "org1-s2": 27,
+        "org2-s2": 44
+      },
+      "sandbox": {
+        "org2-s0": 17,
+        "org1-s0": 25
+      },
+      "prepared": {
+        "org1-s0": 26,
+        "org1-s2": 28,
+        "org2-s2": 48
+      },
+      "reusers": {
+        "org1-s0": 27,
+        "org1-s2": 29
+      },
+      "reuse_rounds": [
+        27,
+        28,
+        29,
+        36,
+        36,
+        43,
+        43
+      ]
+    },
+    {
+      "variant": "B",
+      "seed": 4104,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 45,
+      "first": {
+        "make": null,
+        "test": null,
+        "offer": null,
+        "sandbox": 43,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 0,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {
+        "org2-s1": 43
+      },
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "B",
+      "seed": 4104,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 45,
+      "first": {
+        "make": 14,
+        "test": 15,
+        "offer": 15,
+        "sandbox": null,
+        "prep": 23,
+        "reuse": 23,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 4,
+        "selfuse": 0
+      },
+      "offered": {
+        "org2-s2": 17
+      },
+      "sandbox": {},
+      "prepared": {
+        "org2-s2": 23
+      },
+      "reusers": {
+        "org2-s2": 23
+      },
+      "reuse_rounds": [
+        23,
+        29,
+        29,
+        42
+      ]
+    },
+    {
+      "variant": "C",
+      "seed": 4101,
+      "arm": "N",
+      "resumed": true,
+      "last_round": 27,
+      "first": {
+        "make": 8,
+        "test": 8,
+        "offer": 10,
+        "sandbox": 7,
+        "prep": 11,
+        "reuse": 11,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 2,
+        "selfuse": 0
+      },
+      "offered": {
+        "org1-m": 10
+      },
+      "sandbox": {
+        "org1-s0": 7,
+        "org1-m": 10
+      },
+      "prepared": {
+        "org1-m": 11
+      },
+      "reusers": {
+        "org1-m": 11
+      },
+      "reuse_rounds": [
+        11,
+        27
+      ]
+    },
+    {
+      "variant": "C",
+      "seed": 4101,
+      "arm": "I",
+      "resumed": true,
+      "last_round": 28,
+      "first": {
+        "make": 15,
+        "test": 15,
+        "offer": 17,
+        "sandbox": 17,
+        "prep": 18,
+        "reuse": 19,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 2,
+        "selfuse": 0
+      },
+      "offered": {
+        "org1-s1": 17
+      },
+      "sandbox": {
+        "org1-s1": 17
+      },
+      "prepared": {
+        "org1-s1": 18
+      },
+      "reusers": {
+        "org1-s1": 19
+      },
+      "reuse_rounds": [
+        19,
+        22
+      ]
+    },
+    {
+      "variant": "C",
+      "seed": 4102,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 15,
+        "test": 16,
+        "offer": null,
+        "sandbox": 11,
+        "prep": null,
+        "reuse": null,
+        "selfuse": 19
+      },
+      "counts": {
+        "py_mentor": 0,
+        "py_focal": 1,
+        "reuse": 0,
+        "selfuse": 4
+      },
+      "offered": {},
+      "sandbox": {
+        "org2-s2": 11,
+        "org0-s0": 13,
+        "org2-m": 19
+      },
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "C",
+      "seed": 4102,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 10,
+        "test": 26,
+        "offer": null,
+        "sandbox": 11,
+        "prep": null,
+        "reuse": null,
+        "selfuse": 12
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 1,
+        "reuse": 0,
+        "selfuse": 7
+      },
+      "offered": {},
+      "sandbox": {
+        "org1-s2": 11
+      },
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "C",
+      "seed": 4103,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 43,
+      "first": {
+        "make": 13,
+        "test": 14,
+        "offer": 15,
+        "sandbox": 26,
+        "prep": 28,
+        "reuse": null,
+        "selfuse": 38
+      },
+      "counts": {
+        "py_mentor": 2,
+        "py_focal": 2,
+        "reuse": 0,
+        "selfuse": 2
+      },
+      "offered": {
+        "org2-s0": 15,
+        "org2-s2": 23
+      },
+      "sandbox": {
+        "org2-s2": 26,
+        "org0-s1": 26,
+        "org2-s0": 40
+      },
+      "prepared": {
+        "org2-s2": 28
+      },
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "C",
+      "seed": 4103,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 44,
+      "first": {
+        "make": 20,
+        "test": 20,
+        "offer": 28,
+        "sandbox": null,
+        "prep": 32,
+        "reuse": 35,
+        "selfuse": 38
+      },
+      "counts": {
+        "py_mentor": 2,
+        "py_focal": 1,
+        "reuse": 3,
+        "selfuse": 2
+      },
+      "offered": {
+        "org1-s2": 28,
+        "org2-s2": 30,
+        "org0-s1": 39
+      },
+      "sandbox": {},
+      "prepared": {
+        "org2-s2": 32,
+        "org1-s2": 34
+      },
+      "reusers": {
+        "org1-s2": 35,
+        "org2-s2": 43
+      },
+      "reuse_rounds": [
+        35,
+        43,
+        43
+      ]
+    },
+    {
+      "variant": "C",
+      "seed": 4104,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 28,
+      "first": {
+        "make": 13,
+        "test": 13,
+        "offer": 23,
+        "sandbox": 13,
+        "prep": 28,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 1,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {
+        "org0-s1": 23
+      },
+      "sandbox": {
+        "org0-s0": 13,
+        "org0-s1": 28
+      },
+      "prepared": {
+        "org0-s1": 28
+      },
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "C",
+      "seed": 4104,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 29,
+      "first": {
+        "make": 19,
+        "test": 19,
+        "offer": null,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 2,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "D",
+      "seed": 4101,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 11,
+        "test": 11,
+        "offer": 29,
+        "sandbox": 26,
+        "prep": null,
+        "reuse": null,
+        "selfuse": 29
+      },
+      "counts": {
+        "py_mentor": 3,
+        "py_focal": 4,
+        "reuse": 0,
+        "selfuse": 8
+      },
+      "offered": {
+        "org1-s1": 29,
+        "org2-m": 35
+      },
+      "sandbox": {
+        "org2-s1": 26,
+        "org1-s2": 31,
+        "org2-m": 36
+      },
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "D",
+      "seed": 4101,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 25,
+        "test": 26,
+        "offer": 27,
+        "sandbox": 37,
+        "prep": 38,
+        "reuse": 42,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 3,
+        "selfuse": 0
+      },
+      "offered": {
+        "org2-m": 27,
+        "org0-s1": 35,
+        "org0-s0": 43
+      },
+      "sandbox": {
+        "org0-s1": 37
+      },
+      "prepared": {
+        "org0-s1": 38,
+        "org0-s0": 45
+      },
+      "reusers": {
+        "org0-s1": 42
+      },
+      "reuse_rounds": [
+        42,
+        45,
+        49
+      ]
+    },
+    {
+      "variant": "D",
+      "seed": 4102,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 42,
+      "first": {
+        "make": 4,
+        "test": 4,
+        "offer": 6,
+        "sandbox": 36,
+        "prep": null,
+        "reuse": null,
+        "selfuse": 38
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 2,
+        "reuse": 0,
+        "selfuse": 1
+      },
+      "offered": {
+        "org1-s1": 6,
+        "org2-s0": 40
+      },
+      "sandbox": {
+        "org2-s2": 36,
+        "org2-m": 42
+      },
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "D",
+      "seed": 4102,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 41,
+      "first": {
+        "make": 40,
+        "test": 41,
+        "offer": null,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "D",
+      "seed": 4103,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 12,
+        "test": 12,
+        "offer": 14,
+        "sandbox": 12,
+        "prep": 18,
+        "reuse": 19,
+        "selfuse": 27
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 1,
+        "reuse": 11,
+        "selfuse": 5
+      },
+      "offered": {
+        "org0-s1": 15,
+        "org1-s2": 15,
+        "org2-s2": 31
+      },
+      "sandbox": {
+        "org0-s1": 12,
+        "org1-s2": 15,
+        "org1-m": 23,
+        "org2-s2": 33
+      },
+      "prepared": {
+        "org1-s2": 18,
+        "org2-s2": 35,
+        "org0-s1": 35
+      },
+      "reusers": {
+        "org1-s2": 19,
+        "org2-s2": 36,
+        "org0-s1": 46
+      },
+      "reuse_rounds": [
+        19,
+        30,
+        35,
+        36,
+        36,
+        37,
+        37,
+        37,
+        43,
+        45,
+        46
+      ]
+    },
+    {
+      "variant": "D",
+      "seed": 4103,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": null,
+        "test": null,
+        "offer": null,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 0,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "D",
+      "seed": 4104,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 31,
+      "first": {
+        "make": 9,
+        "test": 10,
+        "offer": 30,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 3,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "D",
+      "seed": 4104,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 31,
+      "first": {
+        "make": 5,
+        "test": 5,
+        "offer": 7,
+        "sandbox": 11,
+        "prep": 10,
+        "reuse": 11,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 2,
+        "py_focal": 1,
+        "reuse": 19,
+        "selfuse": 0
+      },
+      "offered": {
+        "org1-s1": 7,
+        "org0-s2": 9,
+        "org1-s2": 9,
+        "org2-s2": 9,
+        "org2-s1": 19
+      },
+      "sandbox": {
+        "org1-s1": 11,
+        "org2-s1": 19,
+        "org2-m": 30
+      },
+      "prepared": {
+        "org1-s2": 10,
+        "org2-s2": 11,
+        "org0-s2": 11,
+        "org1-s1": 12
+      },
+      "reusers": {
+        "org1-s2": 11,
+        "org0-s2": 12,
+        "org1-s1": 12,
+        "org2-s2": 15
+      },
+      "reuse_rounds": [
+        11,
+        12,
+        12,
+        13,
+        13,
+        15,
+        15,
+        18,
+        21,
+        21,
+        21,
+        23,
+        24,
+        26,
+        26,
+        28,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "variant": "E",
+      "seed": 4101,
+      "arm": "N",
+      "resumed": true,
+      "last_round": 27,
+      "first": {
+        "make": 4,
+        "test": 5,
+        "offer": 6,
+        "sandbox": 2,
+        "prep": 10,
+        "reuse": 11,
+        "selfuse": 17
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 3,
+        "reuse": 8,
+        "selfuse": 6
+      },
+      "offered": {
+        "org0-m": 8,
+        "org1-m": 9,
+        "org1-s0": 13,
+        "org2-m": 17,
+        "org0-s1": 22
+      },
+      "sandbox": {
+        "org2-s0": 2,
+        "org2-m": 2,
+        "org1-m": 9,
+        "org0-s2": 14,
+        "org1-s0": 16,
+        "org0-m": 17
+      },
+      "prepared": {
+        "org1-m": 10,
+        "org1-s0": 17,
+        "org0-m": 18
+      },
+      "reusers": {
+        "org1-m": 11,
+        "org1-s0": 18,
+        "org0-m": 18
+      },
+      "reuse_rounds": [
+        11,
+        18,
+        18,
+        18,
+        20,
+        22,
+        25,
+        26
+      ]
+    },
+    {
+      "variant": "E",
+      "seed": 4101,
+      "arm": "I",
+      "resumed": true,
+      "last_round": 28,
+      "first": {
+        "make": 3,
+        "test": 3,
+        "offer": 10,
+        "sandbox": 3,
+        "prep": 16,
+        "reuse": 18,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 1,
+        "reuse": 4,
+        "selfuse": 0
+      },
+      "offered": {
+        "org1-s0": 10,
+        "org2-s1": 20,
+        "org0-s0": 22
+      },
+      "sandbox": {
+        "org2-s2": 3,
+        "org1-m": 7,
+        "org0-s1": 23
+      },
+      "prepared": {
+        "org1-s0": 16
+      },
+      "reusers": {
+        "org1-s0": 18
+      },
+      "reuse_rounds": [
+        18,
+        18,
+        20,
+        26
+      ]
+    },
+    {
+      "variant": "E",
+      "seed": 4102,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": 5,
+        "test": 5,
+        "offer": 7,
+        "sandbox": 3,
+        "prep": 9,
+        "reuse": 27,
+        "selfuse": 13
+      },
+      "counts": {
+        "py_mentor": 2,
+        "py_focal": 4,
+        "reuse": 6,
+        "selfuse": 14
+      },
+      "offered": {
+        "org2-m": 7,
+        "org1-m": 12,
+        "org1-s1": 21,
+        "org0-m": 25
+      },
+      "sandbox": {
+        "org2-s0": 3,
+        "org2-m": 4,
+        "org2-s2": 7,
+        "org1-m": 19,
+        "org1-s1": 24,
+        "org0-m": 39
+      },
+      "prepared": {
+        "org2-m": 9,
+        "org1-m": 20,
+        "org1-s1": 25,
+        "org0-m": 43
+      },
+      "reusers": {
+        "org1-s1": 27,
+        "org2-m": 29
+      },
+      "reuse_rounds": [
+        27,
+        28,
+        29,
+        29,
+        35,
+        37
+      ]
+    },
+    {
+      "variant": "E",
+      "seed": 4102,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 49,
+      "first": {
+        "make": null,
+        "test": null,
+        "offer": null,
+        "sandbox": 37,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 0,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {
+        "org2-m": 37
+      },
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "E",
+      "seed": 4103,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 6,
+      "first": {
+        "make": 5,
+        "test": 5,
+        "offer": null,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "E",
+      "seed": 4103,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 6,
+      "first": {
+        "make": null,
+        "test": null,
+        "offer": null,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 0,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {},
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "E",
+      "seed": 4104,
+      "arm": "N",
+      "resumed": false,
+      "last_round": 21,
+      "first": {
+        "make": 13,
+        "test": 14,
+        "offer": 14,
+        "sandbox": null,
+        "prep": null,
+        "reuse": null,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 1,
+        "py_focal": 0,
+        "reuse": 0,
+        "selfuse": 0
+      },
+      "offered": {
+        "org1-m": 15,
+        "org0-m": 16
+      },
+      "sandbox": {},
+      "prepared": {},
+      "reusers": {},
+      "reuse_rounds": []
+    },
+    {
+      "variant": "E",
+      "seed": 4104,
+      "arm": "I",
+      "resumed": false,
+      "last_round": 21,
+      "first": {
+        "make": 3,
+        "test": 4,
+        "offer": 5,
+        "sandbox": 19,
+        "prep": 10,
+        "reuse": 11,
+        "selfuse": null
+      },
+      "counts": {
+        "py_mentor": 2,
+        "py_focal": 0,
+        "reuse": 9,
+        "selfuse": 0
+      },
+      "offered": {
+        "org0-m": 5,
+        "org0-s2": 6,
+        "org2-m": 6,
+        "org1-s2": 7,
+        "org2-s2": 7,
+        "org1-s1": 18,
+        "org1-m": 21
+      },
+      "sandbox": {
+        "org2-m": 19,
+        "org0-m": 20
+      },
+      "prepared": {
+        "org0-s2": 10,
+        "org2-s2": 15,
+        "org1-s2": 16
+      },
+      "reusers": {
+        "org0-s2": 11,
+        "org2-s2": 19,
+        "org1-s2": 19
+      },
+      "reuse_rounds": [
+        11,
+        18,
+        18,
+        19,
+        19,
+        19,
+        20,
+        20,
+        20
+      ]
+    }
+  ]
+}

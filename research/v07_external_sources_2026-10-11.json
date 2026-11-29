@@ -1,0 +1,528 @@
+{
+  "registered_at_utc": "2026-10-10T23:45:40.608Z",
+  "freeze_commit": "7f841a1",
+  "protocol": "research/v07_frozen_protocol_2026-10-11.json",
+  "status": "selected_before_paid_v07_calls",
+  "query_template": "{institution} 생성형 AI 업무 활용 2026",
+  "window": [
+    "2025-10-11",
+    "2026-10-11"
+  ],
+  "search_order_note": "Rank is order returned by web search, capped at ten entries; search engine may relax query. Selection stops at first eligible source.",
+  "cases": [
+    {
+      "institution": "강릉시",
+      "query": "강릉시 생성형 AI 업무 활용 2026",
+      "status": "unassessable_under_frozen_search",
+      "candidates": [
+        {
+          "rank": 1,
+          "title": "WORK.AI-대한상공회의소",
+          "url": "https://www.korcham-workai.net/course/course_view.jsp?id=863",
+          "screening": "excluded",
+          "reason": "민간 기업교육"
+        },
+        {
+          "rank": 2,
+          "title": "강릉시, 과기부 소형 AI 데이터센터 구축 공모 선정 | 연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20260708062400062",
+          "screening": "excluded",
+          "reason": "산업지원 데이터센터; 직원 업무 활용 아님"
+        },
+        {
+          "rank": 3,
+          "title": "강릉시, '소형 데이터센터 기반 AI산업 성장 지원사업' 선정...인프라 수요 증가 대응",
+          "url": "https://www.newspim.com/news/view/20260708000886",
+          "screening": "excluded",
+          "reason": "같은 산업지원 데이터센터"
+        },
+        {
+          "rank": 4,
+          "title": "강릉시, 소형 AI데이터센터(AIDC) 공모 선정",
+          "url": "https://www.klan.co.kr/news_gisa/gisa_view.htm?date_m=07&date_y=2026&gisa_category=05000000&gisa_idx=282134",
+          "screening": "excluded",
+          "reason": "같은 산업지원 데이터센터"
+        },
+        {
+          "rank": 5,
+          "title": "기업훈련과정상세 | 사업주 훈련과정 | 훈련 찾기·신청 | 직업능력개발",
+          "url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl2.do?crseTracseSe=C0041&tracseId=ABA20263001361322&tracseTme=2&trainstCstmrId=500047482733",
+          "screening": "excluded",
+          "reason": "민간 교육과정"
+        },
+        {
+          "rank": 6,
+          "title": "강릉상공회의소",
+          "url": "https://gangneungcci.korcham.net/front/boardlink/boardlinkContentsView.do?boardId=13&contId=20120944234&menuId=9959",
+          "screening": "excluded",
+          "reason": "민간 근로자 조사"
+        },
+        {
+          "rank": 7,
+          "title": "강릉시, 과기부 ‘소형 AI데이터센터(AIDC)’ 공모 최종 선정 - 강원일보",
+          "url": "https://www.kwnews.co.kr/article/20260708500495",
+          "screening": "excluded",
+          "reason": "같은 산업지원 데이터센터"
+        },
+        {
+          "rank": 8,
+          "title": "강릉시, '소형 데이터센터 기반 AI산업 성장 지원사업' 선정...인프라 수요 증가 대응",
+          "url": "https://mobile2.newspim.com/news/view/20260708000886",
+          "screening": "excluded",
+          "reason": "중복 기사"
+        },
+        {
+          "rank": 9,
+          "title": "가이드라인",
+          "url": "https://arch.hsc.ac.kr/vc/community/notice.do?articleNo=217086&attachNo=198122&mode=download",
+          "screening": "excluded",
+          "reason": "다른 기관 지침"
+        },
+        {
+          "rank": 10,
+          "title": "강릉상공회의소",
+          "url": "https://gangneungcci.korcham.net/front/boardlink/boardlinkContentsView.do?boardId=13&contId=20120944934&menuId=9959",
+          "screening": "excluded",
+          "reason": "민간 근로자 조사"
+        }
+      ],
+      "selected": null
+    },
+    {
+      "institution": "안양시",
+      "query": "안양시 생성형 AI 업무 활용 2026",
+      "status": "selected",
+      "candidates": [
+        {
+          "rank": 1,
+          "title": "보도자료 - 안양시청",
+          "url": "https://anyang.go.kr/main/selectPressRelease.do?bbsNo=1687&key=4107&nttNo=436671",
+          "screening": "selected_first_eligible",
+          "reason": "dated official staff-facing implementation source"
+        },
+        {
+          "rank": 2,
+          "title": "안양비전 뉴스 - 안양시 소통시장실",
+          "url": "https://www.anyang.go.kr/mayor/selectPressRelease.do?bbsNo=1687&integrDeptCode=&key=4113&nttNo=441485&pageIndex=3&searchCnd=all&searchCtgry=CTG000401&searchKrwd=&searchNttType=visn",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 3,
+          "title": "프로그램 안내 - 안양시 베이비부머",
+          "url": "https://www.anyang.go.kr/5060/selectBbsNttView.do?bbsNo=2144&integrDeptCode=&key=4971&nttNo=433215&pageIndex=1&searchCnd=all&searchCtgry=&searchKrwd=",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 4,
+          "title": "보도자료 - 안양시청",
+          "url": "https://anyang.go.kr/main/selectPressRelease.do?bbsNo=1687&key=4107&nttNo=441603",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 5,
+          "title": "기업 SOS>알림 및 정보마당>공지사항",
+          "url": "https://www.giupsos.or.kr/portal/lay1/bbs/S122T158C160/F/13/view.do?article_seq=4200&cat=&condition=&cpage=3&keyword=&rows=10&show=",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 6,
+          "title": "행사교육 - 안양시청",
+          "url": "https://m.anyang.go.kr/main/selectBbsNttView.do?bbsNo=63&integrDeptCode=&key=261&nttNo=433198&pageIndex=1&searchCnd=all&searchCtgry=&searchKrwd=",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 7,
+          "title": "국민내일배움카드 훈련과정상세 | 국민내일배움카드 훈련과정 | 훈련 찾기·신청 | 직업능력개발",
+          "url": "https://m.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0041&tracseId=ABA20263001378903&tracseTme=1&trainstCstmrId=500047390119",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 8,
+          "title": "안양시, 인공지능 기반 스마트 행정 혁신 추진",
+          "url": "https://www.newspim.com/news/view/20260323000849",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 9,
+          "title": "기업마당>정책정보>지원사업 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124084",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 10,
+          "title": "경기도 안양시 동안구 시민대로401 대륭테크노타운 15차 604호",
+          "url": "https://itskorea.kr/downloadFile.do?fileId=FILE_000000000108383&fileSn=0",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        }
+      ],
+      "selected": {
+        "id": "E02",
+        "date": "2026-03-23",
+        "title": "안양시, AI 업무비서 전면 도입…전 직원 실무교육으로 행정혁신 박차",
+        "access": "Official page read through in-app browser after web extraction timed out.",
+        "facts": [
+          "여러 생성형 AI를 통합한 업무비서와 구독 서비스 도입을 발표했다.",
+          "3월19일~4월30일 전 직원 실습교육 13회를 계획하고, 프롬프트·엑셀·보고서·보안을 다뤘다."
+        ],
+        "evidence_stage": "institutional provision and ongoing/planned training; benefits expected",
+        "modeled_condition": "training and access opportunities; platform competition and security workflow are outside v0.7",
+        "behavioral_comparison": "No independently observed diffusion, sustained adoption, maintenance or report discrepancy in this source.",
+        "url": "https://anyang.go.kr/main/selectPressRelease.do?bbsNo=1687&key=4107&nttNo=436671"
+      }
+    },
+    {
+      "institution": "한국수자원공사",
+      "query": "한국수자원공사 생성형 AI 업무 활용 2026",
+      "status": "unassessable_under_frozen_search",
+      "candidates": [
+        {
+          "rank": 1,
+          "title": "고용노동부",
+          "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19850",
+          "screening": "excluded",
+          "reason": "검색 결과가 해당 기관의 직원 업무 활용 자료가 아님"
+        },
+        {
+          "rank": 2,
+          "title": "기업마당>정책정보>지원사업 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?cpage=10&pblancId=PBLN_000000000124320&rows=15&schEndAt=N",
+          "screening": "excluded",
+          "reason": "검색 결과가 해당 기관의 직원 업무 활용 자료가 아님"
+        },
+        {
+          "rank": 3,
+          "title": "기업훈련과정상세 | 사업주 훈련과정 | 훈련 찾기·신청 | 직업능력개발",
+          "url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl2.do?crseTracseSe=C0041&tracseId=ABA20263001246954&tracseTme=25&trainstCstmrId=500042875601",
+          "screening": "excluded",
+          "reason": "검색 결과가 해당 기관의 직원 업무 활용 자료가 아님"
+        },
+        {
+          "rank": 4,
+          "title": "고용노동부",
+          "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19253",
+          "screening": "excluded",
+          "reason": "검색 결과가 해당 기관의 직원 업무 활용 자료가 아님"
+        },
+        {
+          "rank": 5,
+          "title": "가이드라인",
+          "url": "https://arch.hsc.ac.kr/vc/community/notice.do?articleNo=217086&attachNo=198122&mode=download",
+          "screening": "excluded",
+          "reason": "검색 결과가 해당 기관의 직원 업무 활용 자료가 아님"
+        },
+        {
+          "rank": 6,
+          "title": "K-디지털 훈련 | 훈련 찾기·신청 | 직업능력개발",
+          "url": "https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf2.do?action=trnnCrsInf2Post.do&currentMenuId=EBG020000000313&menuPurpSecd=EBM01&pageId=6&programMenuIdentification=EBG020000000308&redirectUrl=%2Fa%2Fa%2F1100%2FtrnnCrsInf2Post.do",
+          "screening": "excluded",
+          "reason": "검색 결과가 해당 기관의 직원 업무 활용 자료가 아님"
+        },
+        {
+          "rank": 7,
+          "title": "기업마당>정책정보>지원사업 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123685&rows=15&schEndAt=N",
+          "screening": "excluded",
+          "reason": "검색 결과가 해당 기관의 직원 업무 활용 자료가 아님"
+        },
+        {
+          "rank": 8,
+          "title": "3",
+          "url": "https://site.hanyang.ac.kr/documents/portlet_file_entry/11012809/%28%EA%B3%B5%EA%B3%A0%EB%AC%B8%29%E3%80%8E2026%2B%EA%B4%80%EA%B4%91%EB%8D%B0%EC%9D%B4%ED%84%B0%2B%ED%99%9C%EC%9A%A9%2B%EA%B3%B5%EB%AA%A8%EC%A0%84%E3%80%8F%2B%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf/801471ad-5c07-6e01-b438-40e23d0cec3f?download=true&status=0",
+          "screening": "excluded",
+          "reason": "검색 결과가 해당 기관의 직원 업무 활용 자료가 아님"
+        },
+        {
+          "rank": 9,
+          "title": "기업마당>정책정보>지원사업 공고",
+          "url": "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123187",
+          "screening": "excluded",
+          "reason": "검색 결과가 해당 기관의 직원 업무 활용 자료가 아님"
+        },
+        {
+          "rank": 10,
+          "title": "기업훈련과정상세 | 사업주 훈련과정 | 훈련 찾기·신청 | 직업능력개발",
+          "url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl2.do?crseTracseSe=C0041&tracseId=ABA20263001191385&tracseTme=1&trainstCstmrId=500037517077",
+          "screening": "excluded",
+          "reason": "검색 결과가 해당 기관의 직원 업무 활용 자료가 아님"
+        }
+      ],
+      "selected": null
+    },
+    {
+      "institution": "부산항만공사",
+      "query": "부산항만공사 생성형 AI 업무 활용 2026",
+      "status": "selected",
+      "candidates": [
+        {
+          "rank": 1,
+          "title": "국민소통 > 보도자료 > 보도자료 > 부산항만공사, 국내 최초 항만건설용 인공지능(AI) 챗봇 도입, 건설행정 디지털 전환 가속화 | 부산항만공사 홈페이지",
+          "url": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=36348&menuCd=DOM_000000105002001000",
+          "screening": "selected_first_eligible",
+          "reason": "dated official staff-facing implementation source"
+        },
+        {
+          "rank": 2,
+          "title": "국민소통 > 보도자료 > 보도자료 > 부산항만공사, 국내 최초 항만건설용 인공지능(AI) 챗봇 도입, 건설행정 디지털 전환 가속화 | 부산항만공사 홈페이지",
+          "url": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=36348&menuCd=DOM_000000105002001000&paging=ok&startPage=11",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 3,
+          "title": "국민소통 > 보도자료 > 보도자료 > 부산항만공사, “부산항 AX(AI 대전환) 추진계획” 본격 실행 | 부산항만공사 홈페이지",
+          "url": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=34815&menuCd=DOM_000000105002001000&paging=ok&startPage=2",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 4,
+          "title": "부산항만공사, 항만건설용 AI 챗봇 개발…보안 리스크 해소 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20260528049900051",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 5,
+          "title": "부산시, 전국 최초 \"생성형 인공지능(AI) 행정서비스\" 개시 : 부산소식 : 보도·해명자료 : 보도자료 : 부산광역시",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1712030?curPage=2&srchBeginDt=&srchEndDt=&srchKey=&srchText=",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 6,
+          "title": "부산시, 전국 최초 \"생성형 인공지능(AI) 행정서비스\" 개시 : 부산소식 : 보도·해명자료 : 보도자료 : 부산광역시",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1712030?curPage=4&srchBeginDt=&srchEndDt=&srchKey=sj&srchText=AI",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 7,
+          "title": "부산시, 전국 최초 \"생성형 인공지능(AI) 행정서비스\" 개시 : 부산소식 : 보도·해명자료 : 보도자료 : 부산광역시",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1712030?curPage=126&srchBeginDt=&srchEndDt=&srchKey=&srchText=",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 8,
+          "title": "상세보기 | 유망산업 | 지원사업안내 | 부산경제진흥원",
+          "url": "https://www.bepa.kr/kor/view.do?idx=19375&no=1506&view=view",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 9,
+          "title": "국민소통 > 보도자료 > 보도자료 > 부산항만공사-HD현대삼호, 실물 인공지능(AI) 기반 항만장비 및 미래기술 개발 업무협약 체결 | 부산항만공사 홈페이지",
+          "url": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=36635&menuCd=DOM_000000105002001000&paging=ok&startPage=6",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 10,
+          "title": "ESG경영 > 사회(S) > 동반성장 > 참여하는 동반성장 > 공지사항 > 「2026년 부산항만공사 상생형 스마트공장 구축 지원사업」 참여기업 모집 공고 | 부산항만공사 홈페이지",
+          "url": "https://busanpa.com/board/view.bpa?boardId=BBS_0000116&dataSid=36542&menuCd=DOM_000000106003003013&paging=ok&startPage=1",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        }
+      ],
+      "selected": {
+        "id": "E04",
+        "date": "2026-05-28",
+        "title": "부산항만공사, 국내 최초 항만건설용 인공지능(AI) 챗봇 도입, 건설행정 디지털 전환 가속화",
+        "access": "Official release body read using web extraction.",
+        "facts": [
+          "항만건설용 챗봇 개발 완료와 6월 실무 도입 계획을 발표했다.",
+          "폐쇄형 시스템으로 보안 제약에 대응하고, 직원 의견을 반영한 고도화를 계획했다."
+        ],
+        "evidence_stage": "development completion self-reported; operation and feedback planned",
+        "modeled_condition": "prototype-to-operation transition and maintenance; closed security architecture is outside v0.7",
+        "behavioral_comparison": "No observed ongoing operation, failure rate or sustained employee use in this source.",
+        "url": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=36348&menuCd=DOM_000000105002001000"
+      }
+    },
+    {
+      "institution": "경상남도교육청",
+      "query": "경상남도교육청 생성형 AI 업무 활용 2026",
+      "status": "unassessable_under_frozen_search",
+      "candidates": [
+        {
+          "rank": 1,
+          "title": "의안검색 | 의안정보",
+          "url": "https://m.ggc.go.kr/site/agendaif/app/agndsrchList/DetailView/10427",
+          "screening": "excluded",
+          "reason": "다른 교육청"
+        },
+        {
+          "rank": 2,
+          "title": "2026. 작은학교 개별 맞춤형 수업 실현을 위한 생성형 AI 활용 교원 직무연수 위탁 용역 — 경상남도교육청 입찰공고 | 입찰24",
+          "url": "https://bid24.kr/b/R26BK01629184",
+          "screening": "excluded",
+          "reason": "입찰 집계; 허용된 보도자료·언론 기사 아님"
+        },
+        {
+          "rank": 3,
+          "title": "2026. 작은학교 개별 맞춤형 수업 실현을 위한 생성형 AI 활용 교원 직무연수 위탁 용역 - 입찰 상세",
+          "url": "https://daparatoy.com/detail.php?id=3341168",
+          "screening": "excluded",
+          "reason": "입찰 집계; 허용된 보도자료·언론 기사 아님"
+        },
+        {
+          "rank": 4,
+          "title": "경남교육홍보관 : HOME > 도교육청소식 > 보도자료 - 상세",
+          "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsDocNo=20260611153850043&q_bbsSn=1350",
+          "screening": "excluded",
+          "reason": "학생 경진대회; 직원 업무 활용 아님"
+        },
+        {
+          "rank": 5,
+          "title": "보도자료 | 경기도교육청",
+          "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&nttSn=2345473&searchAt1=&searchValue1=",
+          "screening": "excluded",
+          "reason": "다른 교육청"
+        },
+        {
+          "rank": 6,
+          "title": "강남구, 지자체 최초 ‘현장 실무형’ 중장년 AI 컨설턴트 양성 | 강남구청 > 강남소식 > 보도자료 > 보도자료",
+          "url": "https://www.gangnam.go.kr/board/B_000031/1075008/view.do?mid=ID01_0313",
+          "screening": "excluded",
+          "reason": "다른 기관"
+        },
+        {
+          "rank": 7,
+          "title": "직업능력개발원 > 경기남부직업능력개발원 > 공지사항 > 공지사항 | 한국장애인고용공단",
+          "url": "https://www.kead.or.kr/campus/bbs/gnvnnotice/bbsView.do?adt1Code=&adt1CodeArr=&adt2Code=&bbsCnId=214668&bbsCode=gnvnnotice&bbsNm=%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80%EC%A7%81%EC%97%85%EB%8A%A5%EB%A0%A5%EA%B0%9C%EB%B0%9C%EC%9B%90+%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD&menuId=MENU2167&pageIndex=1&recordCountPerPage=10&searchCondition=sjcn&searchKeyword=",
+          "screening": "excluded",
+          "reason": "다른 기관"
+        },
+        {
+          "rank": 8,
+          "title": "기업마당>정책정보>지원사업 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?cpage=24&pblancId=PBLN_000000000124320&rows=15&schEndAt=N",
+          "screening": "excluded",
+          "reason": "민간 기업 지원"
+        },
+        {
+          "rank": 9,
+          "title": "2026년 AI활용 역",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01346759&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=03",
+          "screening": "excluded",
+          "reason": "입찰 제안요청서; 해당 기관 확인 안 됨, 허용 자료 유형 아님"
+        },
+        {
+          "rank": 10,
+          "title": "국민내일배움카드 훈련과정상세 | 국민내일배움카드 훈련과정 | 훈련 찾기·신청 | 직업능력개발",
+          "url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&cstmConsTme=&focusId=&tracseId=AIG20240000459066&tracseReqstsCd=&tracseTme=14&trainstCstmrId=500020056026",
+          "screening": "excluded",
+          "reason": "민간 교육과정"
+        }
+      ],
+      "selected": null
+    },
+    {
+      "institution": "한국산업인력공단",
+      "query": "한국산업인력공단 생성형 AI 업무 활용 2026",
+      "status": "selected",
+      "candidates": [
+        {
+          "rank": 1,
+          "title": "고용노동부",
+          "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=19187",
+          "screening": "selected_first_eligible",
+          "reason": "dated official staff-facing implementation source"
+        },
+        {
+          "rank": 2,
+          "title": "고용노동부",
+          "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19187",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 3,
+          "title": "공지사항 < 소식 < HRDK 소식 홍보 < 한국산업인력공단 2026년 중소기업AI훈련확산센터 추가모집 공고 <",
+          "url": "https://www.hrdkorea.or.kr/3/1/1?k=55394",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 4,
+          "title": "공지사항 < 소식 < HRDK 소식 홍보 < 한국산업인력공단 2026년도 AI 특화 공동훈련센터 선정 결과 공고 <",
+          "url": "https://www.hrdkorea.or.kr/3/1/1?k=55584",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 5,
+          "title": "생성형 AI와 기업의 생산성: 현실과 과제 | 국내연구자료 | KDI 경제교육·정보센터",
+          "url": "https://eiec.kdi.re.kr/policy/domesticView.do?ac=0000202572&issus=O&pg=&pp=",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 6,
+          "title": "중소기업 ‘인공지능(AI) 전환’ 이제는 현장에서 배운다! | 경제정책자료 |KDI 경제교육·정보센터",
+          "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=278134",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 7,
+          "title": "금융정책 - 정책일반 - 정책마당 - 금융위원회",
+          "url": "https://www.fsc.go.kr/po010101/86712?curPage=14&srchBeginDt=&srchCtgry=1&srchEndDt=&srchKey=&srchText=",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 8,
+          "title": "한국생산성본부",
+          "url": "https://smartgenius.kpc.or.kr/kpc/PTWHP003_theme_001.do",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 9,
+          "title": "기업마당>정책정보>지원사업 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?cpage=10&pblancId=PBLN_000000000124320&rows=15&schEndAt=N",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        },
+        {
+          "rank": 10,
+          "title": "고용노동부",
+          "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=19087",
+          "screening": "not_selected_after_first_eligible",
+          "reason": "selection stopped at rank1"
+        }
+      ],
+      "selected": {
+        "id": "E06",
+        "date": "2026-04-06",
+        "title": "한국산업인력공단, ‘HRDK AI Lab’ 통해 조직 전반 AI 혁신 시동",
+        "access": "Official release body on Ministry of Employment and Labor site read using web extraction.",
+        "facts": [
+          "울산 본부에 직원이 AI를 실습할 수 있는 공간을 개소했다.",
+          "여러 도구 구독과 회의 요약·보고서 초안 기능을 제공하며 업무 부담 감소를 기대했다."
+        ],
+        "evidence_stage": "workspace opening and tool provision self-reported; gains expected",
+        "modeled_condition": "institutional access/lab and practical training; video/music production outside synthetic task families",
+        "behavioral_comparison": "No observed endogenous collaboration, sustained adoption, maintenance or reporting discrepancy in this source.",
+        "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=19187"
+      }
+    }
+  ],
+  "limitations": [
+    "These are prospective source selections after code freeze, not independently measured human trajectories.",
+    "Plans and institutional press-release claims do not establish realized effects or validate autonomous dynamics.",
+    "No eligible hit in ten results means search-limited non-observation, not absence of institutional AI use.",
+    "Cases published before model training may be familiar to the LLM; pretraining independence is not guaranteed.",
+    "Sources remain external to agent prompts and do not modify the frozen runtime."
+  ]
+}

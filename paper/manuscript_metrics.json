@@ -1,0 +1,2085 @@
+{
+  "version_summary": {
+    "v0.5": {
+      "societies": 2,
+      "comp_ratio_min": 1.1667,
+      "comp_ratio_max": 1.1944,
+      "comp_ratio_mean": 1.1805,
+      "auto_share_min": 0.6429,
+      "auto_share_max": 0.6977,
+      "auto_share_mean": 0.6703,
+      "unused_min": null,
+      "unused_max": null,
+      "unused_mean": null,
+      "reuse_events": 2,
+      "mean_I_minus_N_completed": 1.0
+    },
+    "v0.6": {
+      "societies": 2,
+      "comp_ratio_min": 1.0694,
+      "comp_ratio_max": 1.0833,
+      "comp_ratio_mean": 1.0763,
+      "auto_share_min": 0.7922,
+      "auto_share_max": 0.7949,
+      "auto_share_mean": 0.7935,
+      "unused_min": null,
+      "unused_max": null,
+      "unused_mean": null,
+      "reuse_events": 5,
+      "mean_I_minus_N_completed": 1.0
+    },
+    "v0.7": {
+      "societies": 6,
+      "comp_ratio_min": 0.9375,
+      "comp_ratio_max": 1.0417,
+      "comp_ratio_mean": 0.9774,
+      "auto_share_min": 0.1538,
+      "auto_share_max": 0.5,
+      "auto_share_mean": 0.2971,
+      "unused_min": null,
+      "unused_max": null,
+      "unused_mean": null,
+      "reuse_events": 10,
+      "mean_I_minus_N_completed": 2.33
+    },
+    "v0.8": {
+      "societies": 6,
+      "comp_ratio_min": 0.8438,
+      "comp_ratio_max": 1.0938,
+      "comp_ratio_mean": 0.9792,
+      "auto_share_min": 0.284,
+      "auto_share_max": 0.5769,
+      "auto_share_mean": 0.4433,
+      "unused_min": null,
+      "unused_max": null,
+      "unused_mean": null,
+      "reuse_events": 3,
+      "mean_I_minus_N_completed": -10.67
+    },
+    "v0.9": {
+      "societies": 6,
+      "comp_ratio_min": 0.6806,
+      "comp_ratio_max": 0.75,
+      "comp_ratio_mean": 0.7165,
+      "auto_share_min": 0.0,
+      "auto_share_max": 0.0,
+      "auto_share_mean": 0.0,
+      "unused_min": 0.3898,
+      "unused_max": 0.4444,
+      "unused_mean": 0.4121,
+      "reuse_events": 0,
+      "mean_I_minus_N_completed": 1.67
+    },
+    "v0.10": {
+      "societies": 6,
+      "comp_ratio_min": 0.7292,
+      "comp_ratio_max": 0.8958,
+      "comp_ratio_mean": 0.8125,
+      "auto_share_min": 0.0,
+      "auto_share_max": 0.0,
+      "auto_share_mean": 0.0,
+      "unused_min": 0.388,
+      "unused_max": 0.4167,
+      "unused_mean": 0.4026,
+      "reuse_events": 0,
+      "mean_I_minus_N_completed": -11.33
+    },
+    "v0.11": {
+      "societies": 6,
+      "comp_ratio_min": 0.8264,
+      "comp_ratio_max": 0.9931,
+      "comp_ratio_mean": 0.9144,
+      "auto_share_min": 0.0,
+      "auto_share_max": 0.0373,
+      "auto_share_mean": 0.0062,
+      "unused_min": 0.2196,
+      "unused_max": 0.2743,
+      "unused_mean": 0.2449,
+      "reuse_events": 0,
+      "mean_I_minus_N_completed": -2.67
+    },
+    "v0.12 (24p)": {
+      "societies": 28,
+      "comp_ratio_min": 0.8403,
+      "comp_ratio_max": 1.0486,
+      "comp_ratio_mean": 0.9628,
+      "auto_share_min": 0.0,
+      "auto_share_max": 0.0956,
+      "auto_share_mean": 0.0091,
+      "unused_min": 0.1562,
+      "unused_max": 0.2925,
+      "unused_mean": 0.2292,
+      "reuse_events": 18,
+      "mean_I_minus_N_completed": -1.57
+    }
+  },
+  "probes": {
+    "by_version": {
+      "v0.9": {
+        "initial": {
+          "passed": 47,
+          "total": 48,
+          "by_domain": {
+            "facts": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "review": {
+              "passed_all": 11,
+              "n": 12
+            },
+            "development": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "maintenance": {
+              "passed_all": 12,
+              "n": 12
+            }
+          }
+        },
+        "N": {
+          "passed": 48,
+          "total": 48,
+          "by_domain": {
+            "facts": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "review": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "development": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "maintenance": {
+              "passed_all": 12,
+              "n": 12
+            }
+          }
+        },
+        "I": {
+          "passed": 48,
+          "total": 48,
+          "by_domain": {
+            "facts": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "review": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "development": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "maintenance": {
+              "passed_all": 12,
+              "n": 12
+            }
+          }
+        }
+      },
+      "v0.10": {
+        "initial": {
+          "passed": 46,
+          "total": 48,
+          "by_domain": {
+            "facts": {
+              "passed_all": 11,
+              "n": 12
+            },
+            "review": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "development": {
+              "passed_all": 11,
+              "n": 12
+            },
+            "maintenance": {
+              "passed_all": 12,
+              "n": 12
+            }
+          }
+        },
+        "N": {
+          "passed": 47,
+          "total": 48,
+          "by_domain": {
+            "facts": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "review": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "development": {
+              "passed_all": 11,
+              "n": 12
+            },
+            "maintenance": {
+              "passed_all": 12,
+              "n": 12
+            }
+          }
+        },
+        "I": {
+          "passed": 46,
+          "total": 48,
+          "by_domain": {
+            "facts": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "review": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "development": {
+              "passed_all": 10,
+              "n": 12
+            },
+            "maintenance": {
+              "passed_all": 12,
+              "n": 12
+            }
+          }
+        }
+      },
+      "v0.11": {
+        "initial": {
+          "passed": 45,
+          "total": 48,
+          "by_domain": {
+            "facts": {
+              "passed_all": 11,
+              "n": 12
+            },
+            "review": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "development": {
+              "passed_all": 10,
+              "n": 12
+            },
+            "maintenance": {
+              "passed_all": 12,
+              "n": 12
+            }
+          }
+        },
+        "N": {
+          "passed": 48,
+          "total": 48,
+          "by_domain": {
+            "facts": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "review": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "development": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "maintenance": {
+              "passed_all": 12,
+              "n": 12
+            }
+          }
+        },
+        "I": {
+          "passed": 46,
+          "total": 48,
+          "by_domain": {
+            "facts": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "review": {
+              "passed_all": 12,
+              "n": 12
+            },
+            "development": {
+              "passed_all": 11,
+              "n": 12
+            },
+            "maintenance": {
+              "passed_all": 11,
+              "n": 12
+            }
+          }
+        }
+      }
+    },
+    "initial_passed": 138,
+    "initial_total": 144,
+    "overall_passed": 421,
+    "overall_total": 432
+  },
+  "v12_funnel_aggregate": {
+    "all": {
+      "societies": 42,
+      "with_mentor_python": 32,
+      "with_direct_delivery": 24,
+      "with_reuse": 16,
+      "with_self_made_tool_use": 11,
+      "reuse_events": 93,
+      "recipients": 61,
+      "reusers": 32
+    },
+    "N": {
+      "societies": 21,
+      "with_mentor_python": 17,
+      "with_direct_delivery": 12,
+      "with_reuse": 6,
+      "with_self_made_tool_use": 8,
+      "reuse_events": 33,
+      "recipients": 27,
+      "reusers": 12
+    },
+    "I": {
+      "societies": 21,
+      "with_mentor_python": 15,
+      "with_direct_delivery": 12,
+      "with_reuse": 10,
+      "with_self_made_tool_use": 3,
+      "reuse_events": 60,
+      "recipients": 34,
+      "reusers": 20
+    },
+    "by_variant": {
+      "A": {
+        "societies": 10,
+        "with_mentor_python": 8,
+        "with_direct_delivery": 6,
+        "with_reuse": 3,
+        "with_self_made_tool_use": 2,
+        "reuse_events": 11,
+        "recipients": 12,
+        "reusers": 7
+      },
+      "B": {
+        "societies": 8,
+        "with_mentor_python": 4,
+        "with_direct_delivery": 3,
+        "with_reuse": 3,
+        "with_self_made_tool_use": 0,
+        "reuse_events": 15,
+        "recipients": 5,
+        "reusers": 4
+      },
+      "C": {
+        "societies": 8,
+        "with_mentor_python": 7,
+        "with_direct_delivery": 5,
+        "with_reuse": 3,
+        "with_self_made_tool_use": 4,
+        "reuse_events": 7,
+        "recipients": 8,
+        "reusers": 4
+      },
+      "D": {
+        "societies": 8,
+        "with_mentor_python": 7,
+        "with_direct_delivery": 5,
+        "with_reuse": 3,
+        "with_self_made_tool_use": 3,
+        "reuse_events": 33,
+        "recipients": 15,
+        "reusers": 8
+      },
+      "E": {
+        "societies": 8,
+        "with_mentor_python": 6,
+        "with_direct_delivery": 5,
+        "with_reuse": 4,
+        "with_self_made_tool_use": 2,
+        "reuse_events": 27,
+        "recipients": 21,
+        "reusers": 9
+      }
+    },
+    "reuse_given_direct_delivery": [
+      16,
+      24
+    ],
+    "reuse_without_direct_delivery": [
+      0,
+      18
+    ],
+    "first_delivery_post_periods": [
+      4,
+      5,
+      6,
+      6,
+      7,
+      8,
+      9,
+      9,
+      13,
+      14,
+      14,
+      14,
+      16,
+      16,
+      19,
+      19,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      31,
+      47
+    ],
+    "recipients_prepared": 39,
+    "recipients_reused": 32,
+    "recipients_with_5_periods_followup": {
+      "N": [
+        12,
+        26
+      ],
+      "I": [
+        18,
+        28
+      ]
+    },
+    "delivery_to_first_reuse_lags": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      7,
+      7,
+      8,
+      9,
+      10,
+      12,
+      12,
+      12,
+      13,
+      13,
+      22,
+      31
+    ],
+    "delivery_to_first_reuse_median": 5.0,
+    "reuse_events_after_period_24": [
+      54,
+      93
+    ],
+    "societies_reaching_24": 36,
+    "of_those_reuse_by_24": 7,
+    "of_those_reuse_ever": 14,
+    "pairs_I_more": 8,
+    "pairs_N_more": 4,
+    "pairs_equal_nonzero": 1,
+    "pairs_both_zero": 8
+  },
+  "v12_first_delivery_median": 15.0,
+  "v12_role_funnel": {
+    "N": {
+      "nominee_slots": 63,
+      "nominee_offered": 7,
+      "nominee_prepared": 5,
+      "nominee_reused": 4,
+      "other_staff_slots": 126,
+      "other_staff_offered": 10,
+      "other_staff_prepared": 5,
+      "other_staff_reused": 4,
+      "manager_slots": 63,
+      "manager_offered": 10,
+      "manager_prepared": 6,
+      "manager_reused": 4
+    },
+    "I": {
+      "nominee_slots": 63,
+      "nominee_offered": 20,
+      "nominee_prepared": 17,
+      "nominee_reused": 14,
+      "other_staff_slots": 126,
+      "other_staff_offered": 9,
+      "other_staff_prepared": 5,
+      "other_staff_reused": 5,
+      "manager_slots": 63,
+      "manager_offered": 5,
+      "manager_prepared": 1,
+      "manager_reused": 1
+    }
+  },
+  "v12_paired_nominee_contrasts": {
+    "pairs": 21,
+    "offer_net_I_minus_N": 13,
+    "offer_I_greater": 10,
+    "offer_N_greater": 2,
+    "offer_ties": 9,
+    "reuse_net_I_minus_N": 10,
+    "reuse_I_greater": 6,
+    "reuse_N_greater": 1,
+    "reuse_ties": 14
+  },
+  "v12_contextual_delivery_audit": {
+    "hash_faithful_societies_inspected": 30,
+    "total_societies": 42,
+    "delivery_messages": 127,
+    "unique_recipients": 45,
+    "tested_on_recipient_org": 41,
+    "tested_only_external": 0,
+    "arm_N_staff_recipients": 14,
+    "arm_N_staff_with_prior_grant": 12
+  },
+  "v12_48p_totals": {
+    "all_48_period_arms": {
+      "arms": 14,
+      "reuse_total": 34,
+      "reuse_after_24_periods": 30,
+      "reuse_in_N": 24,
+      "reuse_in_I": 10
+    },
+    "replay_passed_pairs_only": {
+      "arms": 6,
+      "reuse_total": 14,
+      "reuse_after_24_periods": 13,
+      "reuse_in_N": 11,
+      "reuse_in_I": 3
+    }
+  },
+  "v12_replay_validation": {
+    "mismatch_pairs": 4,
+    "stored_responses_verified": 14337,
+    "tool_invocations_in_mismatch_pairs": 285,
+    "substituted_timeouts": 11,
+    "all_final_hashes_matched": true
+  },
+  "post_v12_smokes": {
+    "v0.13": {
+      "post_rounds": 6,
+      "attempts": 688,
+      "usd": 0.98
+    },
+    "v0.14": {
+      "post_rounds": 8,
+      "attempts": 915,
+      "usd": 1.33
+    },
+    "v0.15": {
+      "post_rounds": 8,
+      "attempts": 675,
+      "usd": 0.98
+    },
+    "total_usd": 3.29
+  },
+  "v16_study2": {
+    "blocks_completed_48p": 7,
+    "excluded_blocks": [
+      {
+        "seed": 4506,
+        "status": "incomplete"
+      }
+    ],
+    "api_attempts": 30545,
+    "conservative_usd": 67.23,
+    "mean_unused_effort_N": 0.2039,
+    "mean_unused_effort_I": 0.1983,
+    "primary_P1": {
+      "metric": "completed_post_9_48",
+      "contrast": "I-N",
+      "blocks": 7,
+      "mean_N": 238.71428571428572,
+      "mean_I": 232.57142857142858,
+      "mean_difference": -6.142857142857143,
+      "positive_I_gt_N": 3,
+      "negative_I_lt_N": 4,
+      "ties": 0,
+      "p_two_sided": 0.390625,
+      "differences": [
+        -20,
+        3,
+        -3,
+        16,
+        6,
+        -29,
+        -16
+      ],
+      "reject_at_0.05": false,
+      "prespecified_reading": "Inconclusive (NOT evidence of zero effect): the 8-block exact sign-flip design is powered (80%) only for large paired effects (standardized dz >= 1.18) and requires at least 6 non-tied blocks."
+    },
+    "secondary_Holm": [
+      {
+        "id": "S1",
+        "metric": "completed_post_1_48",
+        "contrast": "I-N",
+        "blocks": 7,
+        "mean_N": 299.42857142857144,
+        "mean_I": 288.14285714285717,
+        "mean_difference": -11.285714285714286,
+        "positive_I_gt_N": 2,
+        "negative_I_lt_N": 5,
+        "ties": 0,
+        "p_two_sided": 0.171875,
+        "differences": [
+          -25,
+          -3,
+          -5,
+          11,
+          4,
+          -34,
+          -27
+        ],
+        "holm_threshold": 0.016666666666666666,
+        "holm_reject": false
+      },
+      {
+        "id": "S2",
+        "metric": "reusers_1_48",
+        "contrast": "I-N",
+        "blocks": 7,
+        "mean_N": 2.857142857142857,
+        "mean_I": 4.142857142857143,
+        "mean_difference": 1.2857142857142858,
+        "positive_I_gt_N": 5,
+        "negative_I_lt_N": 2,
+        "ties": 0,
+        "p_two_sided": 0.140625,
+        "differences": [
+          1,
+          -1,
+          3,
+          -1,
+          3,
+          2,
+          2
+        ],
+        "holm_threshold": 0.0125,
+        "holm_reject": false
+      },
+      {
+        "id": "S3",
+        "metric": "nominee_reusers_1_48",
+        "contrast": "I-N",
+        "blocks": 7,
+        "mean_N": 0.5714285714285714,
+        "mean_I": 1.5714285714285714,
+        "mean_difference": 1.0,
+        "positive_I_gt_N": 4,
+        "negative_I_lt_N": 1,
+        "ties": 2,
+        "p_two_sided": 0.25,
+        "differences": [
+          1,
+          -1,
+          3,
+          0,
+          1,
+          3,
+          0
+        ],
+        "holm_threshold": 0.025,
+        "holm_reject": false
+      },
+      {
+        "id": "S4",
+        "metric": "non_nominee_staff_reusers_1_48",
+        "contrast": "I-N",
+        "blocks": 7,
+        "mean_N": 1.5714285714285714,
+        "mean_I": 1.2857142857142858,
+        "mean_difference": -0.2857142857142857,
+        "positive_I_gt_N": 1,
+        "negative_I_lt_N": 3,
+        "ties": 3,
+        "p_two_sided": 0.625,
+        "differences": [
+          -1,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          -1
+        ],
+        "holm_threshold": 0.05,
+        "holm_reject": false
+      }
+    ],
+    "prespecified_descriptives": {
+      "D1_training_payback_mean_trajectory": {
+        "first_catchup_post_period_ge9": "not_recovered_by_48",
+        "sustained_catchup_post_period_ge9": "not_recovered_by_48",
+        "net_cumulative_I_minus_N_at_8": -5.143,
+        "net_cumulative_I_minus_N_at_24": -8.857,
+        "net_cumulative_I_minus_N_at_48": -11.286
+      },
+      "D1_blocks_reaching_sustained_payback_by_48": 2,
+      "D2_open_backlog_end": {
+        "mean_N": 575.8571428571429,
+        "mean_I": 587.1428571428571,
+        "mean_I_minus_N": 11.285714285714286,
+        "per_block_I_minus_N": [
+          25,
+          3,
+          5,
+          -11,
+          -4,
+          34,
+          27
+        ]
+      }
+    },
+    "totals_by_arm": {
+      "N": {
+        "arrivals_1_48": 6048,
+        "completed_post_9_48": 1671,
+        "completed_post_1_48": 2096,
+        "completed_support_1_8": 425,
+        "automated_completions_1_48": 248,
+        "reuse_events_1_48": 95,
+        "reusers_1_48": 20,
+        "nominee_reusers_1_48": 4,
+        "non_nominee_staff_reusers_1_48": 11,
+        "self_tool_events_1_48": 140,
+        "self_tool_users_1_48": 16,
+        "mentor_python_created": 19,
+        "focal_python_created": 26,
+        "direct_delivery_recipients": 32,
+        "nominee_recipients": 6,
+        "internal_peer_deliveries": 37,
+        "prepared_other_python_actors": 28,
+        "open_backlog_end": 4031,
+        "execution_timeouts": 0
+      },
+      "I": {
+        "arrivals_1_48": 6048,
+        "completed_post_9_48": 1628,
+        "completed_post_1_48": 2017,
+        "completed_support_1_8": 389,
+        "automated_completions_1_48": 209,
+        "reuse_events_1_48": 101,
+        "reusers_1_48": 29,
+        "nominee_reusers_1_48": 11,
+        "non_nominee_staff_reusers_1_48": 9,
+        "self_tool_events_1_48": 108,
+        "self_tool_users_1_48": 18,
+        "mentor_python_created": 22,
+        "focal_python_created": 32,
+        "direct_delivery_recipients": 42,
+        "nominee_recipients": 12,
+        "internal_peer_deliveries": 40,
+        "prepared_other_python_actors": 37,
+        "open_backlog_end": 4110,
+        "execution_timeouts": 0
+      }
+    },
+    "pathways_by_arm": {
+      "N": {
+        "reusers_via_mentor_msg": 10,
+        "reusers_via_internal_msg_only": 7,
+        "reusers_via_repo_only": 3,
+        "manager_reusers": 5,
+        "reuse_events_mentor_authored": 34,
+        "reuse_events_nominee_authored": 21,
+        "reuse_events_other_internal_authored": 40,
+        "workflow_completions": 13
+      },
+      "I": {
+        "reusers_via_mentor_msg": 22,
+        "reusers_via_internal_msg_only": 5,
+        "reusers_via_repo_only": 2,
+        "manager_reusers": 9,
+        "reuse_events_mentor_authored": 75,
+        "reuse_events_nominee_authored": 6,
+        "reuse_events_other_internal_authored": 20,
+        "workflow_completions": 0
+      }
+    },
+    "common_prefix_8block_p41_sensitivity": {
+      "completed_post_9_48": {
+        "metric": "completed_post_9_48",
+        "contrast": "I-N",
+        "blocks": 8,
+        "mean_N": 194.625,
+        "mean_I": 190.25,
+        "mean_difference": -4.375,
+        "positive_I_gt_N": 3,
+        "negative_I_lt_N": 5,
+        "ties": 0,
+        "p_two_sided": 0.453125,
+        "differences": [
+          -13,
+          -14,
+          -4,
+          10,
+          9,
+          16,
+          -30,
+          -9
+        ]
+      },
+      "completed_post_1_48": {
+        "metric": "completed_post_1_48",
+        "contrast": "I-N",
+        "blocks": 8,
+        "mean_N": 255.0,
+        "mean_I": 245.0,
+        "mean_difference": -10.0,
+        "positive_I_gt_N": 3,
+        "negative_I_lt_N": 5,
+        "ties": 0,
+        "p_two_sided": 0.1171875,
+        "differences": [
+          -18,
+          -20,
+          -6,
+          5,
+          7,
+          7,
+          -35,
+          -20
+        ]
+      },
+      "reusers_1_48": {
+        "metric": "reusers_1_48",
+        "contrast": "I-N",
+        "blocks": 8,
+        "mean_N": 2.25,
+        "mean_I": 3.0,
+        "mean_difference": 0.75,
+        "positive_I_gt_N": 5,
+        "negative_I_lt_N": 2,
+        "ties": 1,
+        "p_two_sided": 0.265625,
+        "differences": [
+          1,
+          0,
+          3,
+          -1,
+          1,
+          1,
+          -1,
+          2
+        ]
+      },
+      "nominee_reusers_1_48": {
+        "metric": "nominee_reusers_1_48",
+        "contrast": "I-N",
+        "blocks": 8,
+        "mean_N": 0.375,
+        "mean_I": 1.25,
+        "mean_difference": 0.875,
+        "positive_I_gt_N": 4,
+        "negative_I_lt_N": 1,
+        "ties": 3,
+        "p_two_sided": 0.25,
+        "differences": [
+          1,
+          -1,
+          3,
+          0,
+          0,
+          3,
+          1,
+          0
+        ]
+      },
+      "non_nominee_staff_reusers_1_48": {
+        "metric": "non_nominee_staff_reusers_1_48",
+        "contrast": "I-N",
+        "blocks": 8,
+        "mean_N": 1.125,
+        "mean_I": 0.75,
+        "mean_difference": -0.375,
+        "positive_I_gt_N": 2,
+        "negative_I_lt_N": 6,
+        "ties": 0,
+        "p_two_sided": 0.5625,
+        "differences": [
+          -1,
+          1,
+          2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      }
+    },
+    "mean_cum_diff_by_period": [
+      -0.857,
+      0.143,
+      -1.857,
+      -2.571,
+      -3.0,
+      -2.0,
+      -4.429,
+      -5.143,
+      -6.143,
+      -6.714,
+      -6.714,
+      -6.143,
+      -6.286,
+      -6.429,
+      -7.857,
+      -7.714,
+      -6.857,
+      -8.143,
+      -8.143,
+      -8.714,
+      -8.286,
+      -8.714,
+      -8.286,
+      -8.857,
+      -9.286,
+      -9.286,
+      -11.0,
+      -10.857,
+      -9.857,
+      -11.429,
+      -12.429,
+      -12.714,
+      -11.0,
+      -10.857,
+      -10.857,
+      -11.143,
+      -12.143,
+      -12.143,
+      -12.143,
+      -12.429,
+      -12.429,
+      -11.286,
+      -11.857,
+      -12.429,
+      -11.714,
+      -11.143,
+      -11.286,
+      -11.286
+    ],
+    "block_cum_diff_trajectories": [
+      {
+        "seed": 4501,
+        "diff_by_period": [
+          -2,
+          1,
+          -1,
+          1,
+          -1,
+          0,
+          -4,
+          -5,
+          -5,
+          -4,
+          -2,
+          -4,
+          -4,
+          -5,
+          -5,
+          -4,
+          -6,
+          -11,
+          -8,
+          -10,
+          -8,
+          -8,
+          -11,
+          -11,
+          -13,
+          -12,
+          -14,
+          -15,
+          -16,
+          -14,
+          -16,
+          -19,
+          -15,
+          -16,
+          -16,
+          -19,
+          -20,
+          -17,
+          -15,
+          -16,
+          -18,
+          -15,
+          -20,
+          -22,
+          -20,
+          -22,
+          -23,
+          -25
+        ]
+      },
+      {
+        "seed": 4502,
+        "diff_by_period": [
+          -1,
+          0,
+          -1,
+          -3,
+          -4,
+          -5,
+          -5,
+          -6,
+          -5,
+          -6,
+          -4,
+          -5,
+          -8,
+          -8,
+          -8,
+          -11,
+          -10,
+          -12,
+          -14,
+          -15,
+          -19,
+          -19,
+          -17,
+          -19,
+          -21,
+          -20,
+          -22,
+          -23,
+          -23,
+          -26,
+          -26,
+          -23,
+          -23,
+          -23,
+          -23,
+          -24,
+          -22,
+          -20,
+          -21,
+          -23,
+          -20,
+          -16,
+          -11,
+          -14,
+          -12,
+          -8,
+          -5,
+          -3
+        ]
+      },
+      {
+        "seed": 4503,
+        "diff_by_period": [
+          -1,
+          0,
+          -4,
+          -4,
+          -3,
+          -2,
+          -3,
+          -2,
+          -7,
+          -7,
+          -9,
+          -4,
+          -2,
+          -1,
+          -1,
+          1,
+          -1,
+          3,
+          1,
+          1,
+          1,
+          -1,
+          -3,
+          -4,
+          -3,
+          -3,
+          -8,
+          -7,
+          -7,
+          -12,
+          -13,
+          -14,
+          -12,
+          -11,
+          -9,
+          -8,
+          -4,
+          -7,
+          -7,
+          -4,
+          -6,
+          -5,
+          -6,
+          -5,
+          -4,
+          -3,
+          -4,
+          -5
+        ]
+      },
+      {
+        "seed": 4504,
+        "diff_by_period": [
+          -1,
+          -1,
+          -3,
+          -5,
+          -6,
+          -5,
+          -7,
+          -5,
+          -5,
+          -3,
+          0,
+          1,
+          -1,
+          -1,
+          -4,
+          -5,
+          -4,
+          -7,
+          -8,
+          -2,
+          -2,
+          -2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          5,
+          1,
+          2,
+          1,
+          0,
+          1,
+          2,
+          3,
+          7,
+          8,
+          8,
+          7,
+          5,
+          4,
+          5,
+          7,
+          10,
+          11,
+          10,
+          11
+        ]
+      },
+      {
+        "seed": 4505,
+        "diff_by_period": [
+          0,
+          2,
+          -2,
+          -2,
+          2,
+          2,
+          -1,
+          -2,
+          -2,
+          -7,
+          -10,
+          -8,
+          -6,
+          -3,
+          -6,
+          -3,
+          -2,
+          -1,
+          1,
+          -3,
+          1,
+          2,
+          4,
+          3,
+          5,
+          2,
+          4,
+          7,
+          10,
+          9,
+          10,
+          12,
+          15,
+          14,
+          14,
+          13,
+          7,
+          7,
+          3,
+          3,
+          7,
+          7,
+          7,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "seed": 4507,
+        "diff_by_period": [
+          -1,
+          -1,
+          1,
+          1,
+          -3,
+          0,
+          -3,
+          -5,
+          -7,
+          -8,
+          -10,
+          -12,
+          -10,
+          -14,
+          -14,
+          -16,
+          -13,
+          -16,
+          -18,
+          -22,
+          -22,
+          -22,
+          -22,
+          -23,
+          -23,
+          -22,
+          -24,
+          -25,
+          -25,
+          -24,
+          -29,
+          -29,
+          -27,
+          -27,
+          -29,
+          -29,
+          -36,
+          -37,
+          -36,
+          -35,
+          -35,
+          -35,
+          -34,
+          -34,
+          -37,
+          -36,
+          -35,
+          -34
+        ]
+      },
+      {
+        "seed": 4508,
+        "diff_by_period": [
+          0,
+          0,
+          -3,
+          -6,
+          -6,
+          -4,
+          -8,
+          -11,
+          -12,
+          -12,
+          -12,
+          -11,
+          -13,
+          -13,
+          -17,
+          -16,
+          -12,
+          -13,
+          -11,
+          -10,
+          -9,
+          -11,
+          -9,
+          -10,
+          -10,
+          -11,
+          -13,
+          -13,
+          -13,
+          -14,
+          -15,
+          -17,
+          -15,
+          -14,
+          -15,
+          -14,
+          -17,
+          -19,
+          -17,
+          -19,
+          -20,
+          -19,
+          -24,
+          -23,
+          -23,
+          -24,
+          -26,
+          -27
+        ]
+      }
+    ],
+    "seed4506_diff_p41": [
+      -1,
+      -5,
+      -6,
+      -9,
+      -7,
+      -8,
+      -6,
+      -9,
+      -13,
+      -15,
+      -17,
+      -16,
+      -21,
+      -19,
+      -18,
+      -14,
+      -11,
+      -11,
+      -13,
+      -13,
+      -9,
+      -11,
+      -12,
+      -9,
+      -9,
+      -9,
+      -6,
+      -4,
+      -3,
+      -5,
+      -3,
+      -2,
+      1,
+      -3,
+      1,
+      0,
+      2,
+      5,
+      6,
+      6,
+      7
+    ],
+    "posthoc_inverted_sign_flip_95ci": {
+      "P1": [
+        -22.5,
+        9.5
+      ],
+      "S1": [
+        -29.5,
+        4.0
+      ],
+      "S2": [
+        -1.0,
+        3.0
+      ],
+      "S3": [
+        -0.5,
+        3.0
+      ],
+      "S4": [
+        -1.0,
+        0.5
+      ]
+    }
+  },
+  "v20_study3": {
+    "blocks_completed_48p": 19,
+    "excluded_blocks": [
+      {
+        "seed": 5014,
+        "status": "incomplete"
+      }
+    ],
+    "excluded_seed5014": {
+      "reason": "incomplete response at output token cap; frozen terminal retry policy prohibits repeat",
+      "arm": "N",
+      "round": 29,
+      "phase": 3,
+      "kind": "feedback",
+      "actor": "org1-m",
+      "output_tokens": 4096,
+      "max_output_tokens": 4096,
+      "reasoning_tokens": 3866,
+      "output_text_chars": 975,
+      "last_completed_log_periods": {
+        "N": 28,
+        "I": 29
+      }
+    },
+    "exclusion_record": {
+      "seed": 5014,
+      "decided_before_the_analysis_by": "principal investigator",
+      "reason": "One response in arm N ended incomplete at the output token cap (4096, of which 3866 reasoning). The frozen retry policy does not repeat incomplete or refused responses, and the frozen inclusion rule lists such blocks without imputing or replacing them.",
+      "last_events": {
+        "N_post_period": 27,
+        "I_post_period": 28
+      },
+      "unit_note": "The execution record gives rounds 28 and 29; a round is the post-period plus one."
+    },
+    "flex_probe_calls": 3,
+    "smoke_billed_attempts": 870,
+    "smoke_unbilled_429": 164,
+    "matrix_billed_attempts": 77767,
+    "matrix_unbilled_429": 4016,
+    "ledger_attempts_total": 78637,
+    "unbilled_429_total": 4180,
+    "conservative_flex_usd": 75.6,
+    "budget_cap_usd": 130.0,
+    "primary_P1": {
+      "metric": "e1_self",
+      "contrast": "I-N",
+      "blocks": 19,
+      "mean_N": 0.10526315789473684,
+      "mean_I": 0.2631578947368421,
+      "mean_difference": 0.15789473684210525,
+      "positive_I_gt_N": 3,
+      "negative_I_lt_N": 2,
+      "ties": 14,
+      "p_two_sided": 0.6875,
+      "differences": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "reject_at_0.05": false,
+      "prespecified_reading": "Inconclusive at this number of blocks: the additional effect of the current-programme bundle cannot be judged. This is not evidence of no effect. Execution checks fell below the prespecified thresholds, so the treatment may not have been taken up."
+    },
+    "secondary_Holm": [
+      {
+        "id": "S1",
+        "metric": "e1_hub",
+        "contrast": "I-N",
+        "blocks": 19,
+        "mean_N": 0.10526315789473684,
+        "mean_I": 0.42105263157894735,
+        "mean_difference": 0.3157894736842105,
+        "positive_I_gt_N": 5,
+        "negative_I_lt_N": 2,
+        "ties": 12,
+        "p_two_sided": 0.265625,
+        "differences": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          2,
+          0,
+          1,
+          3
+        ],
+        "holm_threshold": 0.05,
+        "holm_reject": false
+      },
+      {
+        "id": "S2",
+        "metric": "non_nominee_staff_reusers",
+        "contrast": "I-N",
+        "blocks": 19,
+        "mean_N": 0.05263157894736842,
+        "mean_I": 0.3684210526315789,
+        "mean_difference": 0.3157894736842105,
+        "positive_I_gt_N": 3,
+        "negative_I_lt_N": 0,
+        "ties": 16,
+        "p_two_sided": 0.25,
+        "differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        "holm_threshold": 0.025,
+        "holm_reject": false
+      },
+      {
+        "id": "S3",
+        "metric": "cross_org_reuse_events",
+        "contrast": "I-N",
+        "blocks": 19,
+        "mean_N": 0.0,
+        "mean_I": 7.421052631578948,
+        "mean_difference": 7.421052631578948,
+        "positive_I_gt_N": 9,
+        "negative_I_lt_N": 0,
+        "ties": 10,
+        "p_two_sided": 0.00390625,
+        "differences": [
+          0,
+          9,
+          0,
+          0,
+          0,
+          28,
+          18,
+          16,
+          0,
+          0,
+          15,
+          0,
+          0,
+          0,
+          0,
+          10,
+          12,
+          29,
+          4
+        ],
+        "holm_threshold": 0.0125,
+        "holm_reject": true
+      },
+      {
+        "id": "S4",
+        "metric": "completed_internal_9_48",
+        "contrast": "I-N",
+        "blocks": 19,
+        "mean_N": 242.42105263157896,
+        "mean_I": 237.47368421052633,
+        "mean_difference": -4.947368421052632,
+        "positive_I_gt_N": 4,
+        "negative_I_lt_N": 12,
+        "ties": 3,
+        "p_two_sided": 0.187713623046875,
+        "differences": [
+          -11,
+          26,
+          -4,
+          0,
+          -1,
+          28,
+          -2,
+          -24,
+          -28,
+          -30,
+          0,
+          -5,
+          0,
+          -22,
+          -7,
+          -9,
+          6,
+          -17,
+          6
+        ],
+        "holm_threshold": 0.016666666666666666,
+        "holm_reject": false
+      }
+    ],
+    "posthoc_inverted_sign_flip_95ci": {
+      "P1": [
+        -0.2,
+        0.57
+      ],
+      "S1": [
+        -0.12,
+        0.77
+      ],
+      "S2": [
+        0.0,
+        0.66
+      ],
+      "S3": [
+        2.75,
+        12.2
+      ],
+      "S4": [
+        -12.42,
+        2.62
+      ]
+    },
+    "execution_checks": {
+      "workshop_use_rate": 0.5807017543859649,
+      "exchange_participation": {
+        "champions": 0.312280701754386,
+        "alumni": 0.042105263157894736,
+        "others": 0.3309941520467836
+      },
+      "exchange_events_held": 95,
+      "thresholds": {
+        "workshop_use_rate_min": 0.5,
+        "exchange_participation_min": {
+          "champions": 0.4,
+          "alumni": 0.25,
+          "others": 0.1
+        }
+      },
+      "below_threshold": [
+        "exchange_participation.champions",
+        "exchange_participation.alumni"
+      ]
+    },
+    "descriptives_no_tests": {
+      "totals_by_arm": {
+        "N": {
+          "champion_python_created_1_8": 2,
+          "champion_python_created_9_48": 18,
+          "other_internal_python_created": 33,
+          "mentor_python_created": 0,
+          "reuse_events": 14,
+          "reuse_events_champion_authored": 4,
+          "reuse_events_mentor_authored": 0,
+          "reuse_events_other_internal_authored": 10,
+          "self_tool_events": 317,
+          "e1_self_same_org": 2,
+          "e1_self_other_org": 0,
+          "e1_hub_same_org": 2,
+          "e1_hub_other_org": 0,
+          "champion_deliveries_reused": 2,
+          "champion_deliveries_reused_after_request": 1,
+          "champion_deliveries_reused_unsolicited": 1,
+          "champion_messages": 163,
+          "champion_messages_with_tools": 10,
+          "champion_sharing_effort": 179,
+          "completed_by_champions_1_48": 1432,
+          "completed_internal_1_48": 5792,
+          "completed_external_1_48": 1516,
+          "open_backlog_internal_end": 6520,
+          "open_backlog_external_end": 536,
+          "workshop_units_granted": 0,
+          "workshop_units_spent": 0,
+          "execution_timeouts": 0
+        },
+        "I": {
+          "champion_python_created_1_8": 5,
+          "champion_python_created_9_48": 17,
+          "other_internal_python_created": 32,
+          "mentor_python_created": 6,
+          "reuse_events": 180,
+          "reuse_events_champion_authored": 26,
+          "reuse_events_mentor_authored": 137,
+          "reuse_events_other_internal_authored": 17,
+          "self_tool_events": 349,
+          "e1_self_same_org": 5,
+          "e1_self_other_org": 0,
+          "e1_hub_same_org": 8,
+          "e1_hub_other_org": 0,
+          "champion_deliveries_reused": 6,
+          "champion_deliveries_reused_after_request": 0,
+          "champion_deliveries_reused_unsolicited": 6,
+          "champion_messages": 169,
+          "champion_messages_with_tools": 29,
+          "champion_sharing_effort": 366,
+          "completed_by_champions_1_48": 1371,
+          "completed_internal_1_48": 5630,
+          "completed_external_1_48": 1489,
+          "open_backlog_internal_end": 6682,
+          "open_backlog_external_end": 563,
+          "workshop_units_granted": 570,
+          "workshop_units_spent": 331,
+          "execution_timeouts": 0
+        }
+      },
+      "training_payback_mean_trajectory": {
+        "first_catchup_post_period_ge9": "not_recovered_by_48",
+        "sustained_catchup_post_period_ge9": "not_recovered_by_48",
+        "net_cumulative_I_minus_N_at_8": -3.5789473684210478,
+        "net_cumulative_I_minus_N_at_end": -8.5263157894737
+      },
+      "blocks_reaching_sustained_payback": 5,
+      "delivery_definition": "A reused champion delivery counts as requested when, before the champion sent it, the recipient had messaged that champion or granted that champion access to a case; otherwise unsolicited.",
+      "author_class_definition": "A reuse event is champion-authored if any author other than the executor is a nominee, else mentor-authored if any such author is an alumnus, else other-internal."
+    },
+    "mean_cum_diff_by_period": [
+      -0.737,
+      -0.684,
+      -2.0,
+      -2.316,
+      -2.579,
+      -2.789,
+      -3.737,
+      -3.579,
+      -4.526,
+      -5.947,
+      -5.789,
+      -6.263,
+      -6.105,
+      -5.053,
+      -5.842,
+      -6.105,
+      -6.263,
+      -6.474,
+      -6.526,
+      -5.474,
+      -5.684,
+      -6.211,
+      -7.0,
+      -7.579,
+      -7.895,
+      -7.421,
+      -7.526,
+      -7.211,
+      -6.737,
+      -6.526,
+      -7.211,
+      -7.474,
+      -7.684,
+      -7.211,
+      -7.842,
+      -6.632,
+      -6.737,
+      -7.053,
+      -7.684,
+      -7.684,
+      -8.421,
+      -7.842,
+      -8.368,
+      -7.842,
+      -8.421,
+      -7.526,
+      -8.105,
+      -8.526
+    ],
+    "cross_org_reuse_totals": {
+      "N": 0,
+      "I": 141
+    },
+    "actor_totals": {
+      "e1_self_N": 2,
+      "e1_self_I": 5,
+      "e1_hub_N": 2,
+      "e1_hub_I": 8,
+      "staff_reusers_N": 1,
+      "staff_reusers_I": 7
+    },
+    "mean_internal_completed_1_48": {
+      "N": 304.84,
+      "I": 296.32
+    },
+    "mean_internal_backlog_end": {
+      "N": 343.16,
+      "I": 351.68
+    },
+    "mean_external_completed_1_48": {
+      "N": 79.79,
+      "I": 78.37
+    },
+    "mean_external_backlog_end": {
+      "N": 28.21,
+      "I": 29.63
+    },
+    "v16_posthoc_e1_baseline": {
+      "N": 4,
+      "I": 2
+    },
+    "posthoc_funnel": {
+      "champions_per_arm": 57,
+      "totals_by_arm": {
+        "N": {
+          "tools_by_author_class": {
+            "champion": {
+              "created": 20,
+              "own_test_passed": 15,
+              "worked_for_author": 13,
+              "offered": 8,
+              "reached_someone": 4,
+              "prepared_by_other": 3,
+              "executed_by_other": 2,
+              "correct_use_by_other": 2,
+              "reused_in_2_periods": 2,
+              "revised_by_other": 0
+            },
+            "other_internal": {
+              "created": 33,
+              "own_test_passed": 30,
+              "worked_for_author": 28,
+              "offered": 20,
+              "reached_someone": 11,
+              "prepared_by_other": 9,
+              "executed_by_other": 8,
+              "correct_use_by_other": 3,
+              "reused_in_2_periods": 3,
+              "revised_by_other": 0
+            },
+            "alumnus": {
+              "created": 17,
+              "own_test_passed": 16,
+              "worked_for_author": 17,
+              "offered": 9,
+              "reached_someone": 1,
+              "prepared_by_other": 0,
+              "executed_by_other": 0,
+              "correct_use_by_other": 0,
+              "reused_in_2_periods": 0,
+              "revised_by_other": 0
+            }
+          },
+          "champions_reaching": {
+            "created": 12,
+            "worked_for_author": 11,
+            "offered": 7,
+            "prepared_by_other": 3,
+            "correct_use_by_other": 2
+          },
+          "champion_tools_offered_by_channel": {
+            "exchange_listing": 0,
+            "published": 8,
+            "message_attachment": 3,
+            "never_attached_to_message": 5,
+            "combinations": {
+              "message_attachment+published": 3,
+              "published": 5
+            }
+          },
+          "champion_tool_recipient_pairs": {
+            "sent_by_author": 4,
+            "prepared_by_recipient": 3,
+            "correct_use_by_recipient": 2
+          },
+          "reuse_events_author_to_user": {
+            "other_internal->other_internal": 7,
+            "champion->other_internal": 4,
+            "other_internal->champion": 3
+          },
+          "champion_effort_units": {
+            "direct_service": 6454,
+            "learning": 949,
+            "funded_work": 1262,
+            "sharing": 186,
+            "other": 0,
+            "run_tools": 98,
+            "build_tools": 103
+          },
+          "champion_unused_effort_units": 1892,
+          "workshop_units_by_operation": {},
+          "alumnus_tools_delivered_by_guest_lecture": 0,
+          "alumnus_tool_attachments_sent_on_by_champions": 0
+        },
+        "I": {
+          "tools_by_author_class": {
+            "champion": {
+              "created": 22,
+              "own_test_passed": 18,
+              "worked_for_author": 18,
+              "offered": 15,
+              "reached_someone": 5,
+              "prepared_by_other": 5,
+              "executed_by_other": 5,
+              "correct_use_by_other": 4,
+              "reused_in_2_periods": 2,
+              "revised_by_other": 0
+            },
+            "other_internal": {
+              "created": 32,
+              "own_test_passed": 29,
+              "worked_for_author": 27,
+              "offered": 19,
+              "reached_someone": 12,
+              "prepared_by_other": 10,
+              "executed_by_other": 8,
+              "correct_use_by_other": 6,
+              "reused_in_2_periods": 3,
+              "revised_by_other": 0
+            },
+            "alumnus": {
+              "created": 23,
+              "own_test_passed": 20,
+              "worked_for_author": 22,
+              "offered": 13,
+              "reached_someone": 8,
+              "prepared_by_other": 8,
+              "executed_by_other": 8,
+              "correct_use_by_other": 8,
+              "reused_in_2_periods": 8,
+              "revised_by_other": 0
+            }
+          },
+          "champions_reaching": {
+            "created": 18,
+            "worked_for_author": 18,
+            "offered": 15,
+            "prepared_by_other": 5,
+            "correct_use_by_other": 4
+          },
+          "champion_tools_offered_by_channel": {
+            "exchange_listing": 12,
+            "published": 12,
+            "message_attachment": 4,
+            "never_attached_to_message": 11,
+            "combinations": {
+              "exchange_listing+published": 5,
+              "published": 3,
+              "exchange_listing": 3,
+              "exchange_listing+message_attachment+published": 4
+            }
+          },
+          "champion_tool_recipient_pairs": {
+            "sent_by_author": 6,
+            "prepared_by_recipient": 5,
+            "correct_use_by_recipient": 4
+          },
+          "reuse_events_author_to_user": {
+            "alumnus->champion": 134,
+            "champion->other_internal": 22,
+            "alumnus->other_internal": 3,
+            "other_internal->other_internal": 8,
+            "other_internal->champion": 9,
+            "champion->champion": 4
+          },
+          "champion_effort_units": {
+            "scheduled_duty": 570,
+            "direct_service": 5636,
+            "learning": 928,
+            "funded_work": 1268,
+            "sharing": 373,
+            "other": 0,
+            "build_tools": 156,
+            "run_tools": 300
+          },
+          "champion_unused_effort_units": 2283,
+          "workshop_units_by_operation": {
+            "inspect": 219,
+            "ask_ai": 73,
+            "read_reference": 21,
+            "prepare_artifact": 7,
+            "test_artifact": 2,
+            "write_artifact": 5,
+            "retrieve": 2,
+            "invest_work": 2
+          },
+          "alumnus_tools_delivered_by_guest_lecture": 8,
+          "alumnus_tool_attachments_sent_on_by_champions": 12
+        }
+      },
+      "champion_effort_budget_per_arm": 10944
+    }
+  },
+  "raw_series_for_plots": {
+    "first_delivery_post_periods": [
+      4,
+      5,
+      6,
+      6,
+      7,
+      8,
+      9,
+      9,
+      13,
+      14,
+      14,
+      14,
+      16,
+      16,
+      19,
+      19,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      31,
+      47
+    ],
+    "delivery_to_first_reuse_lags": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      7,
+      7,
+      8,
+      9,
+      10,
+      12,
+      12,
+      12,
+      13,
+      13,
+      22,
+      31
+    ]
+  }
+}

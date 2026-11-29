@@ -1,0 +1,41 @@
+{
+  "environment": "autonomous_v06",
+  "name": "autonomous-society-mechanics-v06",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "seed": 41,
+  "organizations": 3,
+  "staff_per_organization": 3,
+  "pre_rounds": 2,
+  "post_rounds": 12,
+  "active_rounds": 8,
+  "effort_per_round": 4,
+  "max_microactions": 6,
+  "training_session_rounds": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "hackathon_round": 7,
+  "training_slots_per_round": 3,
+  "guest_slots_per_cohort": 1,
+  "hackathon_capacity": 6,
+  "execution_slots_per_org": 4,
+  "lab_extra_slots_per_org": 4,
+  "components": [
+    "training",
+    "training_network",
+    "alumni_lectures",
+    "hackathon",
+    "repository",
+    "lab",
+    "certification"
+  ],
+  "max_calls": 624,
+  "max_output_tokens": 4096,
+  "max_input_chars": 60000,
+  "timeout_seconds": 180,
+  "jobs_per_org_period": 2,
+  "claim_duration_periods": 2
+}

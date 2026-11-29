@@ -1,0 +1,570 @@
+{
+  "stage": "postprocessing_stopped",
+  "complete": false,
+  "started_at": "2026-10-13T22:23:44.363133+00:00",
+  "expected_pairs": 40,
+  "completed_pairs": 3,
+  "frozen_commit": "4fa5741",
+  "draft_pr": "https://github.com/amnotyoung/AI-Champ-MAS/pull/7",
+  "postprocessing": "scripts/finalize_v12_matrix.py",
+  "notice": "This status is not a completed result. Local execution and API requests are in progress.",
+  "updated_at": "2026-10-14T07:17:43.926152+00:00",
+  "postprocessor_started_at": "2026-10-14T04:51:26.052409+00:00",
+  "failures": [
+    {
+      "variant": "B",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4101,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4101,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4101,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "Replay request mismatch"
+    },
+    {
+      "variant": "A",
+      "seed": 4103,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "Replay request mismatch"
+    },
+    {
+      "variant": "E",
+      "seed": 4103,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4103,
+      "type": "ProviderError",
+      "message": "Replay request mismatch"
+    },
+    {
+      "variant": "E",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "Replay request mismatch"
+    },
+    {
+      "variant": "C",
+      "seed": 4104,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4105,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4104,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4105,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4105,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4104,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4103,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4104,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4106,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4106,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4106,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4106,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4105,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4107,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4107,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4108,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4107,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4108,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4108,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4105,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4104,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4108,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4107,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4108,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4107,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4106,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    }
+  ],
+  "budget": {
+    "attempts": 57639,
+    "conservative_usd": 103.605085,
+    "unknown_or_inflight_attempts": 393,
+    "cap_usd": 400.0
+  },
+  "original_failure_history": [
+    {
+      "variant": "B",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4101,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4101,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4101,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "Replay request mismatch"
+    },
+    {
+      "variant": "A",
+      "seed": 4103,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "Replay request mismatch"
+    },
+    {
+      "variant": "E",
+      "seed": 4103,
+      "type": "ProviderError",
+      "message": "API HTTP 520; pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4103,
+      "type": "ProviderError",
+      "message": "Replay request mismatch"
+    },
+    {
+      "variant": "E",
+      "seed": 4102,
+      "type": "ProviderError",
+      "message": "Replay request mismatch"
+    },
+    {
+      "variant": "C",
+      "seed": 4104,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4105,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4104,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4105,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4105,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4104,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4103,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4104,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4106,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4106,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4106,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4106,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4105,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4107,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4107,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "B",
+      "seed": 4108,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4107,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4108,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4108,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4105,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "D",
+      "seed": 4104,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "E",
+      "seed": 4108,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "C",
+      "seed": 4107,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4108,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4107,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    },
+    {
+      "variant": "A",
+      "seed": 4106,
+      "type": "ProviderError",
+      "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+    }
+  ],
+  "recovery": {
+    "status": "incomplete",
+    "completed": [],
+    "failures": [
+      {
+        "label": "C-seed4101",
+        "type": "ProviderError",
+        "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+      },
+      {
+        "label": "B-seed4102",
+        "type": "ProviderError",
+        "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+      },
+      {
+        "label": "B-seed4101",
+        "type": "ProviderError",
+        "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+      },
+      {
+        "label": "E-seed4101",
+        "type": "ProviderError",
+        "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+      }
+    ],
+    "active_pids": [],
+    "targets": [
+      "B-seed4101",
+      "B-seed4102",
+      "C-seed4101",
+      "E-seed4101"
+    ],
+    "registries": [
+      {
+        "status": "incomplete",
+        "started_at": "2026-10-14T04:14:22.907153+00:00",
+        "pid": 84948,
+        "targets": [
+          "B-seed4101",
+          "B-seed4102",
+          "C-seed4101"
+        ],
+        "completed": [],
+        "failures": [
+          {
+            "label": "C-seed4101",
+            "type": "ProviderError",
+            "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+          },
+          {
+            "label": "B-seed4102",
+            "type": "ProviderError",
+            "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+          },
+          {
+            "label": "B-seed4101",
+            "type": "ProviderError",
+            "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+          }
+        ],
+        "active_limit": 3,
+        "transport_workers_per_pair": 1,
+        "iterations": {},
+        "outputs": {},
+        "updated_at": "2026-10-14T07:17:17.932884+00:00",
+        "budget": {
+          "attempts": 57639,
+          "conservative_usd": 103.605085,
+          "unknown_or_inflight_attempts": 393,
+          "cap_usd": 400.0
+        }
+      },
+      {
+        "status": "incomplete",
+        "pid": 1222,
+        "started_at": "2026-10-14T04:51:19.958447+00:00",
+        "targets": [
+          "E-seed4101"
+        ],
+        "completed": [],
+        "failures": [
+          {
+            "label": "E-seed4101",
+            "type": "ProviderError",
+            "message": "API HTTP 429 (credit_balance_exhausted); pair is incomplete"
+          }
+        ],
+        "active_limit": 1,
+        "transport_workers_per_pair": 1,
+        "max_recovery_sessions": 1,
+        "authorization_protocol": "research/v12_E4101_recovery_protocol_2026-10-14.json",
+        "updated_at": "2026-10-14T07:03:25.926379+00:00",
+        "budget": {
+          "attempts": 57594,
+          "conservative_usd": 103.376155625,
+          "unknown_or_inflight_attempts": 357,
+          "cap_usd": 400.0
+        }
+      }
+    ]
+  },
+  "failure_type": "RuntimeError",
+  "failure_message": "Unresolved cells remain; preserve evidence without replacement"
+}

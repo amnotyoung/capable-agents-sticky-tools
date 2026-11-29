@@ -1,0 +1,1007 @@
+{
+  "title": "v0.11 규칙 감사: 필수 기능과 임의 구체화",
+  "as_of": "2026-10-13",
+  "status": "documentation_only",
+  "audited_commit": "087f2a080de8df60a7f06ad2d187825450fa201f",
+  "scope": "v0.11 inherited runtime, active prompt, seed101 template plus seed202/303 rotations; no new model execution.",
+  "classification_rule": "필수는 연구질문·검증에 필요한 기능을 뜻한다. 같은 기능을 구현하는 특정 수치·절차·표현까지 필수나 실증 사실이 되는 것은 아니다.",
+  "evidence_legend": {
+    "document_or_survey": "원자료가 확인하는 형태·주변분포와 모형이 추가한 수치를 분리한다.",
+    "user_report": "사용자 운영 설명은 출처를 표시하고 독립 관측으로 재분류하지 않는다.",
+    "assumption": "근거 없음이 거짓이라는 뜻은 아니다. 선택한 값의 근거와 결과 민감도를 공개한다.",
+    "optional_extension": "처음 질문보다 연구 범위를 넓히는 모듈; 미사용만을 이유로 삭제한 것이 아니라 최소 연구 범위를 명시해 제외한다."
+  },
+  "rows": [
+    {
+      "id": "R01",
+      "topic": "개인 선택·종료",
+      "essential_function": "개인 처리, 독학, 도움·공유·사용 여부와 종료를 스스로 선택한다.",
+      "v11_assumed_realization": "현재의 선택은 주어진 네 업무 유형과 권한 안의 선택이다.",
+      "evidence_status": "research_scope",
+      "minimal_decision": "keep",
+      "reason": "협업·채택 횟수를 목표로 만들거나 보상하지 않는다.",
+      "source_locations": [
+        {
+          "path": "prompts/runtime_autonomy_v11.txt",
+          "line": 1,
+          "anchor": "Independent work"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R02",
+      "topic": "인구·조직·역할",
+      "essential_function": "복수 기관, 내부 직원과 외부 선배를 구별한다.",
+      "v11_assumed_realization": "3기관×(직원3+관리자1), 외부2명; 전국의 축소 표본이 아니다.",
+      "evidence_status": "synthetic_scale",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "12+2 규모를 유지해 설계 변경과 규모 변경을 혼합하지 않는다. 관리자의 자원 이전·서비스 승인 기능은 최소 범위에서 제외한다.",
+      "source_locations": [
+        {
+          "path": "configs/autonomy_v11_seed101.json",
+          "line": 7,
+          "anchor": "\"organizations\""
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 45,
+          "anchor": "self.focal_agents ="
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R03",
+      "topic": "초기 개인 이력",
+      "essential_function": "AI 노출·교육 이력·개발 경험을 서로 구분한다.",
+      "v11_assumed_realization": "노출8명·교육5명·겹침3명·개발경험1명, 내부 기존 인증자0명. 개인의 working_priority도 신뢰성·업무량 관리·학습/기여 인정 등 연구자 작성 문구 중 시드로 배정한 맥락이다.",
+      "evidence_status": "survey_marginals_plus_unidentified_joint_distribution",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "공개 설문은 두 주변분포의 앵커일 뿐 교차분포·개인 수행능력을 식별하지 않는다. 1명의 개발 이력도 임의 설정이다. 이 우선순위 문구를 실제 직원의 관측된 성격으로 취급하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 59,
+          "anchor": "experienced = set"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 62,
+          "anchor": "coding = set"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v07.py",
+          "line": 34,
+          "anchor": "self.agents[aid]['working_priority']"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R04",
+      "topic": "기관 준비도",
+      "essential_function": "조직 환경과 개인 능력을 구분할 수 있다.",
+      "v11_assumed_realization": "우수·보통·미흡 각1기관; 환경 대기0/1/2, 문서 대기1/2/3, 문서목록 완전/부분/분절을 한 묶음으로 배정.",
+      "evidence_status": "institutional_dimension_grounded_but_numbers_uncalibrated",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "평가등급이 이 지연·목록 값을 의미하지 않는다. 동일 기관번호에 묶인 조건의 개별 효과는 식별되지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 47,
+          "anchor": "'sandbox_delay': i"
+        }
+      ],
+      "test_factor": "Q"
+    },
+    {
+      "id": "R05",
+      "topic": "외부 선배의 자원·권한",
+      "essential_function": "외부인의 정보와 내부 직원의 제출 권한을 구분하고 선배 비용도 계상한다.",
+      "v11_assumed_realization": "선배2명 모두 사전 실행환경과 일반 개발·유지보수 이력, 기간별 노력4. 자기 기관의 일상 업무는 없다.",
+      "evidence_status": "scope_boundary_and_uncalibrated_availability",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "양군 모두 같은 외부 지원 잠재량을 둔다. 외부 선배는 자료·도구를 제공할 수 있지만 내부 업무의 완료자로 집계하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 30,
+          "anchor": "EXTERNAL_DISALLOWED"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 90,
+          "anchor": "sandbox_ready_at=0"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R06",
+      "topic": "반복 업무·독립 해결 경로",
+      "essential_function": "도구가 반복 적용될 수 있고 타인의 도움 없이도 처리 가능해야 한다.",
+      "v11_assumed_realization": "등록·날짜조회·예산·문서추출 네 유형; 기관별 기간당2건, 유형 순환; 4요청 연속 자료; 기한+4; 초기 적체6건.",
+      "evidence_status": "domain_informed_engineering_tasks",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "업무를 더 어렵게 만들어 협업을 강요하지 않는다. 문서추출은 자유 글쓰기 품질 전체를 대표하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10_data.py",
+          "line": 17,
+          "anchor": "def make_request"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10_data.py",
+          "line": 104,
+          "anchor": "'deadline': period+4"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 114,
+          "anchor": "for period in [-2, -1]"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R07",
+      "topic": "정답·완료 검증",
+      "essential_function": "에이전트 주장과 독립적인 검증을 분리하고 같은 업무는 한 번만 완료한다.",
+      "v11_assumed_realization": "구조화 답안 전체 일치·항목 정확도·정시 여부를 기록한다.",
+      "evidence_status": "verification_invariant",
+      "minimal_decision": "keep",
+      "reason": "직접 처리, AI 검토, 자기 코드, 타인 코드에 같은 검사기를 적용한다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 439,
+          "anchor": "def _result"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 423,
+          "anchor": "def _job_preconditions"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R08",
+      "topic": "모형 내 노력 예산",
+      "essential_function": "현재 업무와 학습·개선이 유한 자원을 놓고 경쟁한다.",
+      "v11_assumed_realization": "모든 행위자 기간당4단위. 단위는 실제 노동시간이 아니다.",
+      "evidence_status": "uncalibrated_cost_model",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "기준 값을 보존해 결과에 맞춘 비용 인하를 피한다. 비용 계수는 사실이 아닌 모형 가정으로 공개한다.",
+      "source_locations": [
+        {
+          "path": "configs/autonomy_v11_seed101.json",
+          "line": 12,
+          "anchor": "\"effort_per_round\""
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 381,
+          "anchor": "'cost_note':"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R09",
+      "topic": "행동별 비용",
+      "essential_function": "개발·읽기·실행의 비용을 구분하고 자기/타인 도구를 대칭 취급한다.",
+      "v11_assumed_realization": "읽기·실행·준비·메시지1, 직접제출3, 작성2, 참조문서2, 작은 수정1/큰 수정2 등.",
+      "evidence_status": "uncalibrated_cost_model",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "첫 사용과 반복 사용의 비용을 모두 보여주되 알려지지 않은 정확도·절감시간을 보장하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 17,
+          "anchor": "COST ="
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v08.py",
+          "line": 22,
+          "anchor": "def edit_content"
+        }
+      ],
+      "test_factor": "Q"
+    },
+    {
+      "id": "R10",
+      "topic": "노력 이월·분할 작업",
+      "essential_function": "여러 기간에 걸친 개선을 시작·보류·포기할 수 있어야 한다.",
+      "v11_assumed_realization": "일반 미사용 노력은 소멸하고 특정 작업에 투자한 노력만 보존한다. 자금 충족 뒤 별도 완료 행동, 오래된 초안 재열람 비용1.",
+      "evidence_status": "uncalibrated_work_accounting",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "교류·교육 때문에 남은 시간이 적어도 개인 개발을 분할할 수 있게 한다. 이 회계와 복잡한 문자열 인터페이스가 필수는 아니다. 첫 비교에서는 의미를 그대로 유지한다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 488,
+          "anchor": "if op == 'invest_work':"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 526,
+          "anchor": "if op in ['finish_work', 'discard_work']:"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R11",
+      "topic": "모형 실행환경 진입",
+      "essential_function": "도구 획득과 실제 실행 준비를 구분할 수 있다.",
+      "v11_assumed_realization": "개인별 환경 신청1·기관별 지연0/1/2, 수강자는 I의 lab을 통해 즉시 확보.",
+      "evidence_status": "uncalibrated_adoption_friction",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "이를 제거해 채택을 만들지 않는다. 실제 기관 준비도가 곧 이 비용·지연이라는 주장은 하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 555,
+          "anchor": "if op == 'request_sandbox':"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 219,
+          "anchor": "if self.feature('lab'):"
+        }
+      ],
+      "test_factor": "Q"
+    },
+    {
+      "id": "R12",
+      "topic": "호스트 코드 격리",
+      "essential_function": "에이전트 코드의 파일·네트워크·자원 접근을 격리하고 독립 검증한다.",
+      "v11_assumed_realization": "OS 격리와 실행 제한은 모형의 개인 환경 대기와 별개다.",
+      "evidence_status": "execution_integrity",
+      "minimal_decision": "keep",
+      "reason": "모형의 진입비·지연을 바꾸더라도 실제 실행 격리는 항상 유지한다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/sandbox.py",
+          "line": 14,
+          "anchor": "def execute_python"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R13",
+      "topic": "산출물 준비·시험",
+      "essential_function": "획득, 준비, 시험, 실제 사용을 별개 사건으로 기록한다.",
+      "v11_assumed_realization": "버전당 준비1; 같은 문맥 시험2사례; 개인 실행은 시험·관리자 승인 필수가 아님.",
+      "evidence_status": "functional_separation_plus_uncalibrated_fee",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "자기/타인 버전에 동일 준비 조건. 과거 시험 통과는 새 업무 정답 보장이 아니다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 415,
+          "anchor": "def require_prepared"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 191,
+          "anchor": "def test_cases"
+        }
+      ],
+      "test_factor": "Q"
+    },
+    {
+      "id": "R14",
+      "topic": "합성 자료와 사전",
+      "essential_function": "원자료·형식 참조와 정답을 구분하고 독립적으로 필요한 자료를 구할 수 있다.",
+      "v11_assumed_realization": "참조 사전은8기간마다 바뀜; 초기 기관당1명 보유; 독립 요청2단위·1/2/3기간 지연.",
+      "evidence_status": "information_asymmetry_design",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "코드 품질과 입력 준비도를 구분하되 암호화 필드·갱신 주기를 실제 공문 환경의 보정값으로 취급하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 107,
+          "anchor": "custodian = seeded"
+        },
+        {
+          "path": "configs/autonomy_v11_seed101.json",
+          "line": 41,
+          "anchor": "\"reference_change_periods\""
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 464,
+          "anchor": "if op == 'read_reference':"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R15",
+      "topic": "외부 사례 접근",
+      "essential_function": "권한 없는 원자료와 외부인의 정보 접근 경로를 분리한다.",
+      "v11_assumed_realization": "최신 기관×업무별 메타데이터→요청1→직원 승인/거절1→다음기간 전달→원문읽기1.",
+      "evidence_status": "epistemic_boundary_with_uncalibrated_procedure",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "독립 처리·원문 비공유·요청 무응답도 가능하다. 이 단계 수와 비용은 행안부 절차를 실측한 값이 아니다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 32,
+          "anchor": "def problem_directory"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 141,
+          "anchor": "if op == 'request_job_access':"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 153,
+          "anchor": "if op == 'respond_access_request':"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R16",
+      "topic": "연락·전달·공유",
+      "essential_function": "기관 밖 교류가 가능하되 연락처, 내용 수신, 사용을 구분한다.",
+      "v11_assumed_realization": "초기 기관 내부 전체 연락망에 더해 관리자들끼리, 각 기관의 -s0 직원들끼리 기관 간 연결을 상속한다. 외부 선배끼리 연결; 외부 연락처 탐색1, 메시지·첨부·권한은 다음기간 전달.",
+      "evidence_status": "network_and_delay_assumptions",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "초기 연결은 실제 교류망 측정치가 아니며 행위자 ID/직함에 의존한 가정이다. N도 이미 기관 간 연결과 외부 접촉 경로가 있다. I의 소개는 추가 연락 기회이지 대화·신뢰·채택의 자동 생성이 아니다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 561,
+          "anchor": "if op == 'discover_contact':"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 143,
+          "anchor": "def _deliver"
+        },
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 195,
+          "anchor": "def _pending"
+        },
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 69,
+          "anchor": "a['role']==b['role']=='manager'"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R17",
+      "topic": "자발적 선점·동시 충돌",
+      "essential_function": "여러 직원이 같은 업무를 선택할 수 있고 조정 여부를 선택한다.",
+      "v11_assumed_realization": "같은 단계의 관측을 먼저 고정, 시드 순서로 적용; 선점은0단위·2기간.",
+      "evidence_status": "scheduling_and_coordination_assumptions",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "개인 처리 경로와 선택적 충돌 회피를 함께 유지한다. 모형이 자동 분업·최적 배정하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 257,
+          "anchor": "def step"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v06.py",
+          "line": 19,
+          "anchor": "'claim_job':"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R18",
+      "topic": "판단 횟수·AI 호출",
+      "essential_function": "인지·도구 호출과 세계 내 노력을 따로 기록하고 유한하게 제한한다.",
+      "v11_assumed_realization": "기간별 최초 포함 최대4판단, 판단당 행동1, 별도 AI 도구1; gpt-6-luna/medium.",
+      "evidence_status": "computational_budget_assumption",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "같은 최대 한도라도 실현 토큰·비용은 다르다. 기본 LLM 인지는 모형 내 AI 도구 이용으로 계수하지 않는다.",
+      "source_locations": [
+        {
+          "path": "configs/autonomy_v11_seed101.json",
+          "line": 67,
+          "anchor": "\"max_decisions_per_period\""
+        },
+        {
+          "path": "prompts/runtime_autonomy_v11.txt",
+          "line": 3,
+          "anchor": "The separate optional AI-tool allowance"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R19",
+      "topic": "실패 후 재판단",
+      "essential_function": "행동 결과에 반응할 수 있어야 하지만 계속 행동하도록 강제하지 않는다.",
+      "v11_assumed_realization": "결과 전에 고른 request_followup=false가 실행 거절 뒤에도 적용됨.",
+      "evidence_status": "agent_control_choice",
+      "minimal_decision": "factor",
+      "reason": "F0/F1로 분리한다. 구현 오류로 단정하거나 개입군만 추가 판단을 주지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 278,
+          "anchor": "'declined_followup' if not plan['request_followup']"
+        }
+      ],
+      "test_factor": "F"
+    },
+    {
+      "id": "R20",
+      "topic": "실행 준비 정보",
+      "essential_function": "자신의 현재 상태·정당한 선택과 비용을 이해할 정보가 있어야 한다.",
+      "v11_assumed_realization": "환경·사전·준비·행동 비용이 여러 필드에 분산됨.",
+      "evidence_status": "observation_design",
+      "minimal_decision": "factor",
+      "reason": "R0/R1로 분리한다. 숨겨진 정답·미획득 자료나 추천 순위를 추가하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 86,
+          "anchor": "def observe"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 322,
+          "anchor": "'resources': {'effort'"
+        }
+      ],
+      "test_factor": "R"
+    },
+    {
+      "id": "R21",
+      "topic": "지속 계획·기억",
+      "essential_function": "이미 얻은 정보와 미완료 의도를 보존하고 다시 참고할 수 있어야 한다.",
+      "v11_assumed_realization": "단기 project_state와 선택적 improvement_agenda, 기억 검색1단위·최대5결과.",
+      "evidence_status": "cognitive_scaffold_not_behavioral_fact",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "짧은 계획과 장기 의제의 현재 형식은 호환성을 위해 유지한다. 이를 자동 실행하거나 생성만으로 개선 성과를 인정하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 102,
+          "anchor": "obs['improvement_agenda']"
+        },
+        {
+          "path": "configs/autonomy_v11_seed101.json",
+          "line": 53,
+          "anchor": "\"memory_max_results\""
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R22",
+      "topic": "관측·검색 상한",
+      "essential_function": "유한한 맥락과 비공유 정보를 명시하고 잘림을 기록한다.",
+      "v11_assumed_realization": "업무목록8, 접근요청8, 산출물 본문3, 사전5, 의제갱신3; 관측90,000자.",
+      "evidence_status": "implementation_choice_with_possible_behavioral_effect",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "정보가 없어서 못 한 경우와 거절을 구분한다. 첫 비교에서 상한을 같이 바꾸지 않고 노출·잘림을 보고한다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 330,
+          "anchor": "for j in jobs[:8]"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 128,
+          "anchor": "and r['created'] < self.round][-8:]"
+        },
+        {
+          "path": "configs/autonomy_v11_seed101.json",
+          "line": 48,
+          "anchor": "\"max_observation_chars\""
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R23",
+      "topic": "미래 업무 전망",
+      "essential_function": "반복 업무와 알려진 의무를 인식할 수 있다.",
+      "v11_assumed_realization": "8기간의 정확한 업무 유형별 도착 수와 수업 일정을 제공; 미래 원자료·정답은 비공개.",
+      "evidence_status": "forecast_information_assumption",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "연장 종료일을 알려주는 장치가 아니다. 전망8은 예측 정확도를 실측한 값이 아니며 첫 비교에서는 고정한다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 104,
+          "anchor": "window = range"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v11.py",
+          "line": 119,
+          "anchor": "obs['planning_context']"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R24",
+      "topic": "프로그램 대상 선정",
+      "essential_function": "추가 프로그램의 대상과 비대상자를 사전에 구별한다.",
+      "v11_assumed_realization": "기관별 직원1명, 총3명 무작위 지명; 실제 선발은 지원·심사 등이다.",
+      "evidence_status": "policy_form_grounded_selection_synthetic",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "N에도 같은 잠재 지명자 집합을 분석용으로 보존해 비참여자 분모를 고정한다. N 행위자에게 가상의 교육 배정을 알려 주는 것은 아니다. 전국 선발률이나 실제 선발효과를 추정하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 100,
+          "anchor": "self.nominees ="
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R25",
+      "topic": "교육 내용·시간",
+      "essential_function": "교육은 구체적 정보와 시간 사용을 제공하며 정답률 보너스가 아니다.",
+      "v11_assumed_realization": "사후1·3·5·7의4회 수업, 1회2단위; 연구자 작성 축약자료.",
+      "evidence_status": "documented_course_form_synthetic_dose",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "실제160시간·20일·5개월 과정과 같다고 하지 않는다. 실습 내용·시간 형식만 참고한다. training_slots_per_round=3 값도 있지만 현재 예정 수강은 지명자 목록을 직접 순회하므로 그 숫자만으로 별도 자발적 수강/정원 선택 효과가 구현됐다고 보지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 208,
+          "anchor": "self.spend(aid, 'scheduled_training', 2)"
+        },
+        {
+          "path": "prompts/training_v06.txt",
+          "line": 1,
+          "anchor": "["
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R26",
+      "topic": "교육생·선배 접촉",
+      "essential_function": "제도가 접촉 기회를 제공하되 후속 대화·협력은 선택이다.",
+      "v11_assumed_realization": "교육생 연락처 제공, 선배2명 교대4회 강의 의무2단위; 실제 내용·첨부는 LLM이 선택/거절.",
+      "evidence_status": "documented_network_form_and_user_report",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "매주2025 인증자 방문은 사용자 운영 설명이다. 모든 교육에 일반화하거나 경험적으로 측정한 네트워크 효과로 취급하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 216,
+          "anchor": "self.scheduled_lecturer = self.alumni"
+        },
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 334,
+          "anchor": "'alumni_lecture'"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R27",
+      "topic": "해커톤/클리닉",
+      "essential_function": "일시적 시연·교류 기회를 제공한다.",
+      "v11_assumed_realization": "사후8에 지명자3명 각2단위; 추가 참가 선택; 정원6; 시연 제출1.",
+      "evidence_status": "policy_inspired_abstraction",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "실제 과정의4인 팀과제를 재현하지 않는다. 강제 팀·동료 과제 배정을 생략한 자율적 워크숍 모형이다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 227,
+          "anchor": "self.spend(aid, 'scheduled_clinic', 2)"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v06.py",
+          "line": 21,
+          "anchor": "'contribute_demo':"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R28",
+      "topic": "프로그램 저장소",
+      "essential_function": "작성자가 공개 여부를 고르고 타인이 발견·획득·실행을 선택한다.",
+      "v11_assumed_realization": "N에도 public/organization 공유 존재. I에는 program 게시 공간과 showcase가 추가됨.",
+      "evidence_status": "documented_platform_form_specific_affordances_assumed",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "저장소 유무 전체의 효과가 아니라 추가된 전용 공유 경로를 포함한 패키지 비교다. 비공개 산출물도 명시적 첨부로 전송 가능하다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 97,
+          "anchor": "def catalogue"
+        },
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 282,
+          "anchor": "scope!='program'"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R29",
+      "topic": "프로그램 실행 자원",
+      "essential_function": "교육과 실제 사용에 필요한 자원을 분리해 제공할 수 있다.",
+      "v11_assumed_realization": "I 지원기간 지명자 환경 즉시 제공, 기관 실행 슬롯4 추가; 기본4.",
+      "evidence_status": "uncalibrated_program_resource_mapping",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "수업 실습환경이 기관의 실운영 권한을 자동 부여한다는 실증 근거는 없다. 민감한 모형 가정으로 남기며 본 비교에서 몰래 없애지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 219,
+          "anchor": "if self.feature('lab'):"
+        },
+        {
+          "path": "configs/autonomy_v11_seed101.json",
+          "line": 25,
+          "anchor": "\"lab_extra_slots_per_org\""
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R30",
+      "topic": "현재 인증 신청",
+      "essential_function": "교육 노출과 공식 인증 상태를 혼동하지 않아야 한다.",
+      "v11_assumed_realization": "4회 수업 뒤 pending_assessment 신청1; 실제 신규 인증 부여 없음.",
+      "evidence_status": "out_of_scope_administrative_extension",
+      "minimal_decision": "remove",
+      "reason": "과거 선배 인증 이력은 보존하되 신규 신청 행동·상태는 최소안에서 제외한다. 공식 인증효과는 연구하지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 309,
+          "anchor": "elif op=='request_certification':"
+        }
+      ],
+      "test_factor": "S"
+    },
+    {
+      "id": "R31",
+      "topic": "등록 프로젝트·초대·업무항목",
+      "essential_function": "공유 목표와 공동 산출물을 제안할 자유는 필요하다.",
+      "v11_assumed_realization": "별도 프로젝트 가입·초대·탈퇴·업무항목 상태 엔진.",
+      "evidence_status": "optional_organizational_module",
+      "minimal_decision": "remove",
+      "reason": "자유 메시지·의제·도구 버전과 명시적 공유로 공동 개선을 제안할 수 있게 한다. 형식적인 프로젝트 등록·멤버십 효과는 범위 밖이다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 17,
+          "anchor": "'create_project':"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v08.py",
+          "line": 17,
+          "anchor": "'open_work_item':"
+        }
+      ],
+      "test_factor": "S"
+    },
+    {
+      "id": "R32",
+      "topic": "서비스 배포·관리자 심사·갱신",
+      "essential_function": "실행 산출물과 검증된 결과를 구분해야 한다.",
+      "v11_assumed_realization": "공유 상주 서비스 제안·시험·심사·유지·철회·교체, 4기간 lease.",
+      "evidence_status": "optional_deployment_module",
+      "minimal_decision": "remove",
+      "reason": "최소 질문은 개인 도구 사용과 타인 재사용이다. 상주 공공서비스 운영·관리자 결재·배포 수명 효과는 제외한다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v07.py",
+          "line": 15,
+          "anchor": "'propose_service':"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v08.py",
+          "line": 19,
+          "anchor": "'stage_service_revision':"
+        },
+        {
+          "path": "configs/autonomy_v11_seed101.json",
+          "line": 42,
+          "anchor": "\"service_lease_periods\""
+        }
+      ],
+      "test_factor": "S"
+    },
+    {
+      "id": "R33",
+      "topic": "지원 이슈·성과 보고",
+      "essential_function": "도움을 요청하고 실패·오류를 전달할 수 있어야 한다.",
+      "v11_assumed_realization": "전용 issue/response 상태와 자기보고 수치 제출·감사.",
+      "evidence_status": "optional_workflow_module",
+      "minimal_decision": "remove",
+      "reason": "일반 메시지로 도움·오류를 알릴 수 있고 객관적 사건 기록은 연구자가 유지한다. 공식 보고행태·성과 부풀리기는 이번 최소 범위에서 제외한다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v08.py",
+          "line": 15,
+          "anchor": "'open_issue':"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v07.py",
+          "line": 20,
+          "anchor": "'submit_report':"
+        }
+      ],
+      "test_factor": "S"
+    },
+    {
+      "id": "R34",
+      "topic": "관리자의 노력 이전",
+      "essential_function": "조직 내 권한과 자원을 구분할 수 있다.",
+      "v11_assumed_realization": "allocate로 다른 사람에게 노력 이전; 일반 일정의 내생 재배분.",
+      "evidence_status": "optional_resource_governance_module",
+      "minimal_decision": "remove",
+      "reason": "12명의 직함·제도상 대상 자격은 유지하되 자원 이전과 리더십 효과는 연구하지 않는다. 삭제 효과는 S 묶음으로만 해석한다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 19,
+          "anchor": "'allocate':"
+        },
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 297,
+          "anchor": "elif op=='allocate':"
+        }
+      ],
+      "test_factor": "S"
+    },
+    {
+      "id": "R35",
+      "topic": "주 결과 정의",
+      "essential_function": "노출·획득·준비·실행·반복 사용과 실제 AI 이용을 구분한다.",
+      "v11_assumed_realization": "최근4기간 AI 정확사용 비율 평균; 비참여 직원이 서로 다른2기간·2업무에서 타인 도구로 정답.",
+      "evidence_status": "operational_measurement_assumption",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "최근4·2회 기준은 고정된 연구 정의이며 인간 채택의 유일한 정의가 아니다. 전달과 준비도 함께 보고한다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 747,
+          "anchor": "sustained = [a for a in eligible"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 751,
+          "anchor": "verified_ai_user_coverage="
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R36",
+      "topic": "실행·관측 기간",
+      "essential_function": "짧은 추적과 영구적 비사용을 구분한다.",
+      "v11_assumed_realization": "공통 사전2, 사후24, 지원8.",
+      "evidence_status": "observation_design",
+      "minimal_decision": "factor",
+      "reason": "공통48기간을 후보로 두고24시점과48시점을 같은 궤적에서 읽는다. 재사용이 생길 때까지 늘리지 않는다.",
+      "source_locations": [
+        {
+          "path": "configs/autonomy_v11_seed101.json",
+          "line": 10,
+          "anchor": "\"post_rounds\""
+        },
+        {
+          "path": "configs/autonomy_v11_seed101.json",
+          "line": 11,
+          "anchor": "\"active_rounds\""
+        }
+      ],
+      "test_factor": "H"
+    },
+    {
+      "id": "R37",
+      "topic": "재시도·오류 처리",
+      "essential_function": "전송 오류·형식 실패·모형 내 행동 실패를 분리한다.",
+      "v11_assumed_realization": "동일 요청 전송 재시도2, 형식 재시도1, 총4시도; 유효 행동은 재추첨하지 않음.",
+      "evidence_status": "protocol_choice",
+      "minimal_decision": "keep",
+      "reason": "F는 유효 행동 결과를 본 다음의 새 결정이다. 통신/형식 재시도와 합치지 않는다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v11_transport.py",
+          "line": 10,
+          "anchor": "class PrefixThenLive"
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R38",
+      "topic": "동결·이력·재생·정답 격리",
+      "essential_function": "원본 보존, 코드·프롬프트 해시, 비용 원장과 재생이 필요하다.",
+      "v11_assumed_realization": "v0.11의65개 동결 소스와 기존 결과를 변경하지 않음.",
+      "evidence_status": "reproducibility_invariant",
+      "minimal_decision": "keep",
+      "reason": "모형 개발 이력과 새로운 비교 실험의 증거를 분리한다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy_v11_runner.py",
+          "line": 72,
+          "anchor": "def execute"
+        },
+        {
+          "path": "research/v11_frozen_protocol_2026-10-13.json",
+          "line": 217,
+          "anchor": "\"source_hashes\""
+        }
+      ],
+      "test_factor": null
+    },
+    {
+      "id": "R39",
+      "topic": "기관 간 내부 직원의 제출 권한",
+      "essential_function": "관측·자료 읽기·업무 제출 권한을 명확히 구별하고 역할별 실제 계약을 공개한다.",
+      "v11_assumed_realization": "코드의 knows_job는 소속 기관 또는 readers 등록을 허용한다. 내부 직원은 접근·열람·열린 상태·선점 조건을 충족한 타 기관 업무에도 제출 경로가 있으며 외부 선배는 제출 행동이 제외된다.",
+      "evidence_status": "static_code_authority_assumption_not_real_administrative_law",
+      "minimal_decision": "keep_as_assumption",
+      "reason": "최소안에서도 현재 엔진의 권한을 몰래 강화/완화하지 않는다. 접근 허가가 제출 권한을 부여하지 않는다는 일반 문구를 모든 역할의 동일 규칙으로 해석하면 코드와 어긋날 수 있다. R의 역할별 준비 표시와 향후 기술 검사에서 이 차이를 확인해야 한다. 이는 실제 행정 결재권한을 재현한 주장이 아니다.",
+      "source_locations": [
+        {
+          "path": "ai_champ_mas/autonomy.py",
+          "line": 92,
+          "anchor": "def knows_job"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v06.py",
+          "line": 169,
+          "anchor": "if op in ['submit', 'run_artifact', 'claim_job']:"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 423,
+          "anchor": "def _job_preconditions"
+        },
+        {
+          "path": "ai_champ_mas/autonomy_v10.py",
+          "line": 30,
+          "anchor": "EXTERNAL_DISALLOWED"
+        }
+      ],
+      "test_factor": "R"
+    }
+  ],
+  "operation_inventory": {
+    "schema_entries": 53,
+    "removed_entries": [
+      "create_project",
+      "join_project",
+      "invite",
+      "leave_project",
+      "open_work_item",
+      "update_work_item",
+      "open_issue",
+      "respond_issue",
+      "propose_service",
+      "test_service",
+      "review_service",
+      "maintain_service",
+      "withdraw_service",
+      "stage_service_revision",
+      "submit_report",
+      "allocate",
+      "request_certification",
+      "attend_training",
+      "give_guest_lecture"
+    ],
+    "already_unavailable_legacy_entries": [
+      "attend_training",
+      "give_guest_lecture"
+    ],
+    "active_extension_entries_removed": 17,
+    "retained_entries": [
+      "inspect",
+      "submit",
+      "ask_ai",
+      "submit_ai",
+      "run_artifact",
+      "run_workflow",
+      "claim_job",
+      "release_job",
+      "write_artifact",
+      "revise_artifact",
+      "prepare_artifact",
+      "test_artifact",
+      "test_workflow",
+      "request_sandbox",
+      "read_reference",
+      "study_material",
+      "discover_contact",
+      "message",
+      "share_job",
+      "share_reference",
+      "request_job_access",
+      "respond_access_request",
+      "read_case",
+      "search",
+      "retrieve",
+      "publish",
+      "search_memory",
+      "invest_work",
+      "finish_work",
+      "discard_work",
+      "read_work",
+      "join_hackathon",
+      "contribute_demo",
+      "wait"
+    ],
+    "retained_count": 34,
+    "note": "53은 스키마 전체 목록이며 한 행위자의 순간 메뉴 수가 아니다. 최소안은 행동 이름의 절대 최소가 아니라 주변 제도 모듈을 줄인 보수적 최소안이다. 유지 행동은 이름·비용·계약을 그대로 두어 새 문법 효과를 추가하지 않는다. 여기서 활성17개란 구현상 이용 가능할 수 있는 항목이며, 실제로 사용됐거나 모든 순간 메뉴에 보였다는 뜻이 아니다."
+  },
+  "source_evidence": [
+    "research/v09_initial_conditions_evidence_2026-10-12.json",
+    "research/education_course_2026-10-10.json",
+    "research/v11_recipient_nonuse_diagnosis_2026-10-13.json"
+  ],
+  "no_runtime_change": true,
+  "configuration_key_coverage": {
+    "environment": "R38",
+    "name": "R38",
+    "seed": "R38",
+    "organizations": "R02",
+    "staff_per_organization": "R02",
+    "external_mentors": "R02",
+    "exposure_training_overlap": "R03",
+    "coding_history_people": "R03",
+    "initialization_source": "R03",
+    "jobs_per_org_period": "R06",
+    "recurrence_span": "R06",
+    "task_rotation": "R06",
+    "reference_change_periods": "R14",
+    "initial_reference_distribution": "R14",
+    "effort_per_round": "R08",
+    "action_costs": "R09",
+    "claim_duration_periods": "R17",
+    "model": "R18",
+    "reasoning_effort": "R18",
+    "max_microactions": "R18",
+    "max_decisions_per_period": "R18",
+    "max_output_tokens": "R18",
+    "max_input_chars": "R18",
+    "memory_access": "R21",
+    "memory_max_results": "R21",
+    "memory_result_chars": "R21",
+    "max_observation_chars": "R22",
+    "planning_window_periods": "R23",
+    "training_session_rounds": "R25",
+    "training_slots_per_round": "R25",
+    "guest_slots_per_cohort": "R26",
+    "hackathon_round": "R27",
+    "hackathon_capacity": "R27",
+    "execution_slots_per_org": "R29",
+    "lab_extra_slots_per_org": "R29",
+    "service_lease_periods": "R32",
+    "pre_rounds": "R36",
+    "post_rounds": "R36",
+    "active_rounds": "R36",
+    "max_calls": "R37",
+    "timeout_seconds": "R37",
+    "transport_concurrency": "R37",
+    "components": "R24"
+  }
+}

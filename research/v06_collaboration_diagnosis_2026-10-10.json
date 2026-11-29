@@ -1,0 +1,137 @@
+{
+  "as_of": "2026-10-10",
+  "source_run": "runs/autonomy-v06-12agents-01",
+  "scope": "Post-hoc design diagnosis; no new model calls, causal ablation or population-size experiment.",
+  "arms": {
+    "N": {
+      "decisions": 144,
+      "proposed_social_actions": {
+        "message": 0,
+        "create_project": 0,
+        "invite": 0,
+        "join_project": 0,
+        "share_job": 0,
+        "contribute_demo": 0,
+        "join_hackathon": 0
+      },
+      "undirected_contact_pairs_at_end": 24,
+      "min_degree": 3,
+      "max_degree": 5,
+      "correct_code_service_outputs": 61,
+      "attempted_code_service_outputs": 61,
+      "median_code_characters": 612.5,
+      "record_counts_per_job": [
+        24
+      ],
+      "registered_projects": 0,
+      "decisions_with_nonempty_authored_objective": 131,
+      "example_public_state_statements": [
+        {
+          "actor": "org2-s1",
+          "round": 2,
+          "collaboration_needs": "No immediate collaboration needed; inspect the budget source records and reconcile them against the request rules."
+        },
+        {
+          "actor": "org0-s1",
+          "round": 2,
+          "collaboration_needs": "None identified; source records can be processed with a small reusable parser."
+        },
+        {
+          "actor": "org1-s1",
+          "round": 2,
+          "collaboration_needs": "No additional collaboration identified; prioritize inspecting source evidence and answering open requests accurately."
+        }
+      ]
+    },
+    "I": {
+      "decisions": 144,
+      "proposed_social_actions": {
+        "message": 0,
+        "create_project": 0,
+        "invite": 0,
+        "join_project": 0,
+        "share_job": 0,
+        "contribute_demo": 0,
+        "join_hackathon": 0
+      },
+      "undirected_contact_pairs_at_end": 33,
+      "min_degree": 3,
+      "max_degree": 9,
+      "correct_code_service_outputs": 62,
+      "attempted_code_service_outputs": 62,
+      "median_code_characters": 610,
+      "record_counts_per_job": [
+        24
+      ],
+      "registered_projects": 0,
+      "decisions_with_nonempty_authored_objective": 113,
+      "example_public_state_statements": [
+        {
+          "actor": "org2-s1",
+          "round": 2,
+          "collaboration_needs": "No immediate collaboration need; the selected budget request can be reviewed from its source records."
+        },
+        {
+          "actor": "org1-s1",
+          "round": 2,
+          "collaboration_needs": "No additional collaboration identified; inspect the source records before deciding whether assistance is needed."
+        },
+        {
+          "actor": "org2-s1",
+          "round": 3,
+          "collaboration_needs": "No immediate collaboration need; the next request can be handled from its source records."
+        }
+      ]
+    }
+  },
+  "structural_findings": [
+    {
+      "finding": "Independent work is informationally complete",
+      "evidence": "autonomy_data.make_request supplies the full requirement and 24 records; one inspect returns all source files. Same-organization staff and managers have the same basic access.",
+      "implication": "No colleague-exclusive input or complementary deliverable is needed for the three scored service families.",
+      "strength": "code-confirmed structure; causal effect on behavior untested"
+    },
+    {
+      "finding": "Project registration has costs but little distinct operational benefit",
+      "evidence": "create_project, invite and join_project each cost1; writing/testing/running/publishing tools does not require a project.",
+      "implication": "Zero create_project is not evidence that agents performed no improvement work. It measures use of an optional organizational container.",
+      "strength": "code-confirmed structure"
+    },
+    {
+      "finding": "Dialogue requires effort and delayed feedback",
+      "evidence": "message costs1 of4 credits; delivery is next period, a reply is visible another period later. One frozen plan per agent-period cannot revise after a same-period conflict.",
+      "implication": "For a short self-contained job, asking another equally capable colleague may offer little advantage.",
+      "strength": "structural hypothesis, not identified causally"
+    },
+    {
+      "finding": "Contacts exist at this population size",
+      "evidence": "N has24 and I33 undirected contact pairs at end; proposed voluntary messages are0 in both.",
+      "implication": "Twelve agents is not sufficient evidence that lack of communication is caused by small population. Increasing agents with unchanged organization demand reduces per-person workload.",
+      "strength": "observed diagnostic; size effects remain untested"
+    },
+    {
+      "finding": "Artifact-mediated reuse exists without dialogue",
+      "evidence": "I has5 verified other-author executions through organization-catalogue retrieval.",
+      "implication": "Direct conversation, formal projects, independent tool invention and indirect social reuse must be measured separately.",
+      "strength": "event-confirmed"
+    }
+  ],
+  "proposed_discriminating_checks": [
+    {
+      "question": "Does the environment make cooperation useful?",
+      "comparison": "12 agents: current self-contained workload versus a version with distributed but discoverable information and meaningful multi-stage artifacts; solo paths remain feasible.",
+      "avoid": "Do not force teaming or award an automatic cooperation bonus."
+    },
+    {
+      "question": "Does population size matter independently?",
+      "comparison": "12 versus a larger population within each fixed environment, scaling incoming workload and resources per person and specifying contact topology.",
+      "avoid": "Do not change size, task difficulty, prompt and workload simultaneously and attribute the result to size."
+    },
+    {
+      "question": "Does dialogue latency matter?",
+      "comparison": "Frozen full-period plans versus a bounded observation/action feedback opportunity, with matched model-call budgets.",
+      "avoid": "Do not count extra inference as a free institutional benefit."
+    }
+  ],
+  "measurement_correction": "Prior wording of no new projects referred only to zero create_project events. Nonempty authored objectives and real tool development exist, but are not automatically counted as novel collaborative projects."
+}

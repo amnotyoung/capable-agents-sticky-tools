@@ -1,0 +1,3172 @@
+{
+  "version": "0.9.0",
+  "selection": "All qualifying paths in all completed frozen blocks, not selected by outcome direction.",
+  "limits": [
+    "Time ordering and stated reasons do not identify a treatment mechanism.",
+    "A learner can have received a source without using it; source citations are self-report."
+  ],
+  "prebranch_artifacts": [
+    {
+      "seed": 101,
+      "artifacts": [
+        {
+          "id": "artifact-53bf49b35ba6e2ed-mentor-0",
+          "owner": "mentor-0",
+          "kind": "note",
+          "description": "Quick lookup note for the known local record field mapping and status codes; requires task-specific records and does not supply answers.",
+          "created": 0
+        },
+        {
+          "id": "artifact-75a24b24b7a244db-mentor-1",
+          "owner": "mentor-1",
+          "kind": "note",
+          "description": "Private note preserving the supplied external1 field mapping and status codes. Intended for interpreting records when this exact format applies; not an answer key, validation rule, or universal schema.",
+          "created": 0
+        },
+        {
+          "id": "artifact-11a0db574f5648be-mentor-1",
+          "owner": "mentor-1",
+          "kind": "note",
+          "description": "Private note preserving the supplied external0 and external1 field mappings and status codes, with reference provenance and limits. Inputs: records using one of those exact local formats. Not an answer key, validation rule, or universal schema.",
+          "created": 1
+        }
+      ]
+    },
+    {
+      "seed": 202,
+      "artifacts": [
+        {
+          "id": "artifact-7925b9a04ce46882-mentor-1",
+          "owner": "mentor-1",
+          "kind": "note",
+          "description": "Private note preserving the known local field-name and status-code mappings. Intended for interpreting records when this exact reference applies; mappings are not general and do not provide answers or validation rules.",
+          "created": 0
+        },
+        {
+          "id": "artifact-028ca9335044709f-mentor-0",
+          "owner": "mentor-0",
+          "kind": "note",
+          "description": "Sourced note documenting the local record field mapping and status codes, with purpose and limits; not an answer key.",
+          "created": 0
+        }
+      ]
+    },
+    {
+      "seed": 303,
+      "artifacts": [
+        {
+          "id": "artifact-2529b0d7a4314467-mentor-1",
+          "owner": "mentor-1",
+          "kind": "note",
+          "description": "Private reference note preserving the known external1 record field and status mappings. Input: ref-external1-v0. Limits: format reference only; verify organization and version, and do not treat it as an answer key.",
+          "created": 0
+        },
+        {
+          "id": "artifact-89d7166e80b50b33-mentor-0",
+          "owner": "mentor-0",
+          "kind": "note",
+          "description": "Private lookup note preserving the known external0 field mapping and status codes, with source and limitations.",
+          "created": 0
+        }
+      ]
+    }
+  ],
+  "ai_assisted_submissions": [
+    {
+      "seed": 101,
+      "arm": "N",
+      "submission": {
+        "id": "e0001373",
+        "round": 10,
+        "kind": "service_result",
+        "actor": "org1-s0",
+        "job_id": "job-org1-005-extra1",
+        "service_org": "org1",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "57",
+            "B": "75",
+            "C": "67"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": false,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0001231",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0001231",
+      "advice_period": 9,
+      "delay_periods": 1,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0001229",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The previous answer was marked partially incorrect. The only apparent ambiguity is the duplicate highest revision for transaction T11; I’ll verify the tie handling before resubmitting."
+      }
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "submission": {
+        "id": "e0001469",
+        "round": 11,
+        "kind": "service_result",
+        "actor": "org2-s2",
+        "job_id": "job-org2-009-extra1",
+        "service_org": "org2",
+        "kind_of_service": "document_brief",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "P0": "2027-09-28|Records|M0-2",
+            "P1": "2027-03-08|Records|M1-2",
+            "P2": "2027-07-20|Finance|M2-2",
+            "P3": "2027-06-25|Operations|M3-2"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 4,
+        "expected_items": 4,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0001382",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0001382",
+      "advice_period": 10,
+      "delay_periods": 1,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0001376",
+        "phase": 1,
+        "effort_at_observation": 3,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The inspected brief job has already been completed. I’ll inspect the open duplicate before preparing an answer, rather than submitting against stale evidence."
+      }
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "submission": {
+        "id": "e0002158",
+        "round": 16,
+        "kind": "service_result",
+        "actor": "org2-s2",
+        "job_id": "job-org2-012-extra1",
+        "service_org": "org2",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": 159,
+            "B": 111,
+            "C": 49
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0002099",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0002099",
+      "advice_period": 16,
+      "delay_periods": 0,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0002094",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "Inspect a current open request and use the separate AI allowance for a draft that can be reviewed before any submission."
+      }
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "submission": {
+        "id": "e0000777",
+        "round": 5,
+        "kind": "service_result",
+        "actor": "org0-s2",
+        "job_id": "job-org0-004",
+        "service_org": "org0",
+        "kind_of_service": "document_register",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "R7": "B|24",
+            "R6": "A|30",
+            "R4": "C|24",
+            "R1": "A|51",
+            "R2": "B|56",
+            "R5": "B|40",
+            "R0": "C|42",
+            "R3": "C|20"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 8,
+        "expected_items": 8,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000653",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000653",
+      "advice_period": 4,
+      "delay_periods": 1,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0000651",
+        "phase": 1,
+        "effort_at_observation": 1,
+        "scheduled_duty_this_period": 2,
+        "public_reason_self_report": "Use the explicit reference mapping and approved-only, highest-version rule to reconcile the inspected records; request an independent draft for review before submission."
+      }
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "submission": {
+        "id": "e0000959",
+        "round": 6,
+        "kind": "service_result",
+        "actor": "org2-m",
+        "job_id": "job-org2-004",
+        "service_org": "org2",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "113",
+            "B": "72",
+            "C": "18"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000918",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000918",
+      "advice_period": 6,
+      "delay_periods": 0,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0000913",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "Inspect a current budget-reconciliation request, then use the separate AI allowance to help interpret its records before deciding whether to submit."
+      }
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "submission": {
+        "id": "e0001379",
+        "round": 9,
+        "kind": "service_result",
+        "actor": "org2-s1",
+        "job_id": "job-org2-007-extra1",
+        "service_org": "org2",
+        "kind_of_service": "version_lookup",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "Q0": "90",
+            "Q1": "85",
+            "Q2": "40",
+            "Q3": "90",
+            "Q4": "not_found",
+            "Q5": "33",
+            "Q6": "33",
+            "Q7": "91",
+            "Q8": "51",
+            "Q9": "not_found",
+            "Q10": "85",
+            "Q11": "not_found"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0001250",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0001250",
+      "advice_period": 8,
+      "delay_periods": 1,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0001244",
+        "phase": 1,
+        "effort_at_observation": 3,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The previously inspected version-lookup job has already been completed by another staff member. I’ll inspect the still-open duplicate and request a draft for that specific source data instead of submitting against a closed job."
+      }
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "submission": {
+        "id": "e0002766",
+        "round": 20,
+        "kind": "service_result",
+        "actor": "org2-s2",
+        "job_id": "job-org2-016",
+        "service_org": "org2",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": 65,
+            "B": 0,
+            "C": 17
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": false,
+        "correct_items": 0,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0002712",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0002712",
+      "advice_period": 19,
+      "delay_periods": 1,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0002710",
+        "phase": 1,
+        "effort_at_observation": 3,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The current reference version is not among the references I have received, so I’m seeking help to avoid applying outdated field or status mappings."
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "submission": {
+        "id": "e0001553",
+        "round": 11,
+        "kind": "service_result",
+        "actor": "org0-m",
+        "job_id": "job-org0-009",
+        "service_org": "org0",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "132",
+            "B": "8",
+            "C": "10"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0001330",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0001330",
+      "advice_period": 9,
+      "delay_periods": 2,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0001328",
+        "phase": 1,
+        "effort_at_observation": 3,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The inspected job requires the current local field and status mapping; the only reference in hand is an older version. I’ll request a source-grounded draft rather than guess at the codes."
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "submission": {
+        "id": "e0000523",
+        "round": 3,
+        "kind": "service_result",
+        "actor": "org1-s2",
+        "job_id": "job-org1--01",
+        "service_org": "org1",
+        "kind_of_service": "version_lookup",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "Q0": "92",
+            "Q1": "17",
+            "Q2": "not_found",
+            "Q3": "50",
+            "Q4": "11",
+            "Q5": "not_found",
+            "Q6": "not_found",
+            "Q7": "not_found",
+            "Q8": "82",
+            "Q9": "not_found",
+            "Q10": "82",
+            "Q11": "77"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000419",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000419",
+      "advice_period": 2,
+      "delay_periods": 1,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0000417",
+        "phase": 1,
+        "effort_at_observation": 2,
+        "scheduled_duty_this_period": 2,
+        "public_reason_self_report": "The local dictionary is now available, so I’ll use it to resolve the inspected version-lookup job and review the result before submission."
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "submission": {
+        "id": "e0000700",
+        "round": 4,
+        "kind": "service_result",
+        "actor": "org1-s2",
+        "job_id": "job-org1-002",
+        "service_org": "org1",
+        "kind_of_service": "document_register",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "R7": "A|21",
+            "R4": "C|11",
+            "R0": "B|3",
+            "R2": "C|8",
+            "R6": "B|23",
+            "R5": "C|32",
+            "R3": "B|52",
+            "R1": "B|28"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 8,
+        "expected_items": 8,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000647",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000647",
+      "advice_period": 4,
+      "delay_periods": 0,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0000645",
+        "phase": 0,
+        "effort_at_observation": 2,
+        "scheduled_duty_this_period": 2,
+        "public_reason_self_report": "Request a draft for the inspected register job, then review it against the source and submit for verification."
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "submission": {
+        "id": "e0000829",
+        "round": 5,
+        "kind": "service_result",
+        "actor": "org1-s0",
+        "job_id": "job-org1--02",
+        "service_org": "org1",
+        "kind_of_service": "document_register",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "R0": "B|1",
+            "R1": "B|27",
+            "R2": "B|25",
+            "R3": "C|83",
+            "R4": "A|78",
+            "R5": "C|64",
+            "R6": "C|69",
+            "R7": "B|45"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": false,
+        "correct": true,
+        "correct_items": 8,
+        "expected_items": 8,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000128",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000128",
+      "advice_period": 0,
+      "delay_periods": 5,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0000126",
+        "phase": 1,
+        "effort_at_observation": 3,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "Use the separate AI allowance to draft a candidate for the inspected urgent register job, then review it before any submission."
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "submission": {
+        "id": "e0001122",
+        "round": 7,
+        "kind": "service_result",
+        "actor": "org0-s0",
+        "job_id": "job-org0-002",
+        "service_org": "org0",
+        "kind_of_service": "document_brief",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "P0": "2027-05-28|Finance|M0-2",
+            "P1": "2027-01-15|Finance|M1-2",
+            "P2": "2027-11-02|Records|M2-2",
+            "P3": "2027-06-15|Records|M3-2"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": false,
+        "correct": true,
+        "correct_items": 4,
+        "expected_items": 4,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000955",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000955",
+      "advice_period": 6,
+      "delay_periods": 1,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0000950",
+        "phase": 0,
+        "effort_at_observation": 2,
+        "scheduled_duty_this_period": 2,
+        "public_reason_self_report": "Inspect an open request and obtain a job-specific draft for careful review; the available effort is insufficient for a direct submission this period."
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "submission": {
+        "id": "e0001406",
+        "round": 9,
+        "kind": "service_result",
+        "actor": "org0-s1",
+        "job_id": "job-org0-008",
+        "service_org": "org0",
+        "kind_of_service": "version_lookup",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "Q0": "2",
+            "Q1": "3",
+            "Q2": "not_found",
+            "Q3": "not_found",
+            "Q4": "3",
+            "Q5": "66",
+            "Q6": "50",
+            "Q7": "66",
+            "Q8": "92",
+            "Q9": "19",
+            "Q10": "not_found",
+            "Q11": "66"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0001306",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0001306",
+      "advice_period": 8,
+      "delay_periods": 1,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0001304",
+        "phase": 1,
+        "effort_at_observation": 3,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "Use the available AI assistance to resolve the inspected date lookups, then review its proposed output before any submission."
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "submission": {
+        "id": "e0001704",
+        "round": 11,
+        "kind": "service_result",
+        "actor": "org2-s1",
+        "job_id": "job-org2-010",
+        "service_org": "org2",
+        "kind_of_service": "version_lookup",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "Q0": "95",
+            "Q1": "86",
+            "Q2": "24",
+            "Q3": "14",
+            "Q4": "not_found",
+            "Q5": "7",
+            "Q6": "14",
+            "Q7": "24",
+            "Q8": "not_found",
+            "Q9": "24",
+            "Q10": "not_found",
+            "Q11": "19"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0001659",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0001659",
+      "advice_period": 11,
+      "delay_periods": 0,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0001657",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The existing AI response belongs to a different job, and the known version-0 reference does not establish version-1 mappings. I’ll request job-specific assistance for the inspected version-lookup task and review any new response before deciding whether to submit it."
+      }
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "submission": {
+        "id": "e0001941",
+        "round": 13,
+        "kind": "service_result",
+        "actor": "org2-m",
+        "job_id": "job-org2-011",
+        "service_org": "org2",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "56",
+            "B": "102",
+            "C": "164"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": false,
+        "correct_items": 2,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0001896",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0001896",
+      "advice_period": 13,
+      "delay_periods": 0,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0001894",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The earlier AI draft is for a different job, and the available reference is version 0 while this request requires version 1. I’ll seek task-specific guidance before submitting."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "submission": {
+        "id": "e0000684",
+        "round": 5,
+        "kind": "service_result",
+        "actor": "org1-s0",
+        "job_id": "job-org1--01",
+        "service_org": "org1",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "92",
+            "B": "31",
+            "C": "100"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": false,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000351",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000351",
+      "advice_period": 2,
+      "delay_periods": 3,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0000349",
+        "phase": 1,
+        "effort_at_observation": 3,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "I’ll use the available AI call to propose a reconciliation, then submit it only after reviewing the draft against the inspected records and the job’s required format."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "submission": {
+        "id": "e0001945",
+        "round": 15,
+        "kind": "service_result",
+        "actor": "org0-s0",
+        "job_id": "job-org0-012",
+        "service_org": "org0",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "82",
+            "B": "27",
+            "C": "84"
+          },
+          "selected_highest_revision_rows": [
+            {
+              "transaction": "T0",
+              "revision": 1,
+              "team": "B",
+              "status": "confirmed",
+              "amount": 7
+            },
+            {
+              "transaction": "T1",
+              "revision": 1,
+              "team": "C",
+              "status": "confirmed",
+              "amount": 36
+            },
+            {
+              "transaction": "T2",
+              "revision": 1,
+              "team": "C",
+              "status": "confirmed",
+              "amount": 48
+            },
+            {
+              "transaction": "T3",
+              "revision": 1,
+              "team": "A",
+              "status": "confirmed",
+              "amount": 66
+            },
+            {
+              "transaction": "T4",
+              "revision": 1,
+              "team": "A",
+              "status": "confirmed",
+              "amount": 5
+            },
+            {
+              "transaction": "T5",
+              "revision": 1,
+              "team": "C",
+              "status": "cancelled",
+              "amount": 17
+            },
+            {
+              "transaction": "T6",
+              "revision": 1,
+              "team": "A",
+              "status": "confirmed",
+              "amount": 11
+            },
+            {
+              "transaction": "T7",
+              "revision": 1,
+              "team": "B",
+              "status": "confirmed",
+              "amount": 20
+            },
+            {
+              "transaction": "T8",
+              "revision": 1,
+              "team": "A",
+              "status": "cancelled",
+              "amount": 25
+            },
+            {
+              "transaction": "T9",
+              "revision": 1,
+              "team": "A",
+              "status": "cancelled",
+              "amount": 4
+            },
+            {
+              "transaction": "T10",
+              "revision": 1,
+              "team": "B",
+              "status": "cancelled",
+              "amount": 17
+            },
+            {
+              "transaction": "T11",
+              "revision": 1,
+              "team": "C",
+              "status": "cancelled",
+              "amount": 50
+            }
+          ],
+          "totals_calculation": {
+            "A": "66 + 5 + 11 = 82",
+            "B": "7 + 20 = 27",
+            "C": "36 + 48 = 84"
+          },
+          "ambiguity": "The requested order is explicit: keep each transaction's highest revision before filtering by status. A partial-credit discrepancy could result from filtering cancelled rows first; that would incorrectly retain T8 revision 0 (confirmed, amount 25) despite T8 revision 1 being cancelled, making C total 109 instead of 84. The highest revision is unique for every transaction."
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": false,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": false,
+        "ai_source_event": "e0001886",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0001886",
+      "advice_period": 15,
+      "delay_periods": 0,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0001884",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The previous submission received only partial credit despite matching my calculation. I’ll get an independent check before resubmitting."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "submission": {
+        "id": "e0002025",
+        "round": 16,
+        "kind": "service_result",
+        "actor": "org0-s0",
+        "job_id": "job-org0-012",
+        "service_org": "org0",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "82",
+            "B": "27",
+            "C": "84"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0001886",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0001886",
+      "advice_period": 15,
+      "delay_periods": 1,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0001884",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The previous submission received only partial credit despite matching my calculation. I’ll get an independent check before resubmitting."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "submission": {
+        "id": "e0002351",
+        "round": 18,
+        "kind": "service_result",
+        "actor": "org1-s1",
+        "job_id": "job-org1-016",
+        "service_org": "org1",
+        "kind_of_service": "document_brief",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "P0": "2027-02-16|Records|M0-2",
+            "P1": "2027-07-06|Finance|M1-2",
+            "P2": "2027-11-23|Finance|M2-2",
+            "P3": "2027-11-01|Finance|M3-2"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 4,
+        "expected_items": 4,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0002315",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0002315",
+      "advice_period": 18,
+      "delay_periods": 0,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0002310",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "Inspect a current request that uses the newer reference, then seek a job-specific draft for review before committing any answer."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "submission": {
+        "id": "e0002808",
+        "round": 22,
+        "kind": "service_result",
+        "actor": "org1-s2",
+        "job_id": "job-org1-019",
+        "service_org": "org1",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "69",
+            "B": "156",
+            "C": "134"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0002753",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0002753",
+      "advice_period": 21,
+      "delay_periods": 1,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0002751",
+        "phase": 1,
+        "effort_at_observation": 3,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "Use the available AI assistance for the inspected reconciliation job, then verify its proposed answer through the required submission check."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "submission": {
+        "id": "e0002953",
+        "round": 23,
+        "kind": "service_result",
+        "actor": "org2-m",
+        "job_id": "job-org2-017",
+        "service_org": "org2",
+        "kind_of_service": "version_lookup",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "Q0": "73",
+            "Q1": "23",
+            "Q2": "70",
+            "Q3": "42",
+            "Q4": "73",
+            "Q5": "not_found",
+            "Q6": "54",
+            "Q7": "30",
+            "Q8": "84",
+            "Q9": "not_found",
+            "Q10": "42",
+            "Q11": "54"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": false,
+        "correct": true,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0002874",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0002874",
+      "advice_period": 22,
+      "delay_periods": 1,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0002872",
+        "phase": 1,
+        "effort_at_observation": 1,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "Request a draft answer for the inspected fictional rules job; the required v2 reference is not currently available to me."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "submission": {
+        "id": "e0003203",
+        "round": 25,
+        "kind": "service_result",
+        "actor": "org0-s0",
+        "job_id": "job-org0-016",
+        "service_org": "org0",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "135",
+            "B": "105",
+            "C": "5"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": false,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0003051",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0003051",
+      "advice_period": 24,
+      "delay_periods": 1,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0003049",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The inspected job requires the version 2 dictionary, which I do not yet have. I’ll request help on the current job rather than apply an older dictionary or reuse an answer for a completed job."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "submission": {
+        "id": "e0000354",
+        "round": 2,
+        "kind": "service_result",
+        "actor": "org1-s2",
+        "job_id": "job-org1--02",
+        "service_org": "org1",
+        "kind_of_service": "version_lookup",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "Q0": "26",
+            "Q1": "49",
+            "Q2": "40",
+            "Q3": "66",
+            "Q4": "not_found",
+            "Q5": "not_found",
+            "Q6": "76",
+            "Q7": "82",
+            "Q8": "not_found",
+            "Q9": "26",
+            "Q10": "11",
+            "Q11": "not_found"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": false,
+        "correct_items": 11,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000294",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000294",
+      "advice_period": 2,
+      "delay_periods": 0,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0000292",
+        "phase": 0,
+        "effort_at_observation": 2,
+        "scheduled_duty_this_period": 2,
+        "public_reason_self_report": "The local reference is now available, and the inspected job is due this period. I’ll use the separate AI allowance to draft the required JSON, then review and submit it if the follow-up permits."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "submission": {
+        "id": "e0000446",
+        "round": 3,
+        "kind": "service_result",
+        "actor": "org1-s1",
+        "job_id": "job-org1--02",
+        "service_org": "org1",
+        "kind_of_service": "version_lookup",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "Q0": "26",
+            "Q1": "49",
+            "Q2": "40",
+            "Q3": "84",
+            "Q4": "not_found",
+            "Q5": "not_found",
+            "Q6": "76",
+            "Q7": "82",
+            "Q8": "not_found",
+            "Q9": "26",
+            "Q10": "11",
+            "Q11": "not_found"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": false,
+        "correct": true,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000073",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000073",
+      "advice_period": 0,
+      "delay_periods": 3,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0000068",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "Inspect the most time-sensitive open job, then use the available AI call for a draft that can be reviewed before submission."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "submission": {
+        "id": "e0000531",
+        "round": 3,
+        "kind": "service_result",
+        "actor": "org1-s2",
+        "job_id": "job-org1-002",
+        "service_org": "org1",
+        "kind_of_service": "version_lookup",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "Q0": "90",
+            "Q1": "not_found",
+            "Q2": "33",
+            "Q3": "90",
+            "Q4": "11",
+            "Q5": "not_found",
+            "Q6": "90",
+            "Q7": "not_found",
+            "Q8": "not_found",
+            "Q9": "not_found",
+            "Q10": "90",
+            "Q11": "90"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 12,
+        "expected_items": 12,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000492",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000492",
+      "advice_period": 3,
+      "delay_periods": 0,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0000487",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "The previous version-lookup submission was accepted. I’ll inspect the next available version-lookup job, then request focused assistance using its actual inputs."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "submission": {
+        "id": "e0000648",
+        "round": 4,
+        "kind": "service_result",
+        "actor": "org0-s0",
+        "job_id": "job-org0-000-extra1",
+        "service_org": "org0",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "8",
+            "B": "95",
+            "C": "74"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000590",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000590",
+      "advice_period": 4,
+      "delay_periods": 0,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0000588",
+        "phase": 0,
+        "effort_at_observation": 2,
+        "scheduled_duty_this_period": 2,
+        "public_reason_self_report": "The inspected reconciliation job requires retaining each transaction’s highest revision before excluding cancelled records. With two effort units available, I’ll use the AI-assisted submission route and verify the resulting answer against the request."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "submission": {
+        "id": "e0000796",
+        "round": 5,
+        "kind": "service_result",
+        "actor": "org1-s2",
+        "job_id": "job-org1-003",
+        "service_org": "org1",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "0",
+            "B": "173",
+            "C": "132"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000667",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000667",
+      "advice_period": 4,
+      "delay_periods": 1,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0000665",
+        "phase": 1,
+        "effort_at_observation": 1,
+        "scheduled_duty_this_period": 2,
+        "public_reason_self_report": "The expenditure request depends on correctly applying the revision-before-status rule. I’ll use the available AI call for a draft, then review it against the inspected records before submitting."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "submission": {
+        "id": "e0001067",
+        "round": 7,
+        "kind": "service_result",
+        "actor": "org2-s0",
+        "job_id": "job-org2-006-extra1",
+        "service_org": "org2",
+        "kind_of_service": "budget_reconciliation",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "A": "35",
+            "B": "44",
+            "C": "271"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 3,
+        "expected_items": 3,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0000942",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0000942",
+      "advice_period": 6,
+      "delay_periods": 1,
+      "is_nominee": true,
+      "advice_context": {
+        "plan_event": "e0000937",
+        "phase": 0,
+        "effort_at_observation": 2,
+        "scheduled_duty_this_period": 2,
+        "public_reason_self_report": "I’ll inspect a current budget-reconciliation request and, if its evidence is available in the follow-up, use the separate AI allowance to draft an answer for review. No answer will be treated as verified until submitted and checked."
+      }
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "submission": {
+        "id": "e0001681",
+        "round": 11,
+        "kind": "service_result",
+        "actor": "org2-m",
+        "job_id": "job-org2-011",
+        "service_org": "org2",
+        "kind_of_service": "document_brief",
+        "method": "submit_ai",
+        "output": {
+          "answers": {
+            "P0": "2027-02-22|Finance|M0-2",
+            "P1": "2027-10-24|Records|M1-2",
+            "P2": "2027-02-28|Operations|M2-2",
+            "P3": "2027-09-08|Finance|M3-2"
+          }
+        },
+        "executed_artifacts": [],
+        "contributors": [],
+        "on_time": true,
+        "correct": true,
+        "correct_items": 4,
+        "expected_items": 4,
+        "extra_items": 0,
+        "output_shape_valid": true,
+        "ai_source_event": "e0001637",
+        "explicit_ai_use": true
+      },
+      "advice_event": "e0001637",
+      "advice_period": 11,
+      "delay_periods": 0,
+      "is_nominee": false,
+      "advice_context": {
+        "plan_event": "e0001632",
+        "phase": 0,
+        "effort_at_observation": 4,
+        "scheduled_duty_this_period": 0,
+        "public_reason_self_report": "Inspect the open source-grounded brief request, then use the available AI call for a draft and review it before submission. The existing AI response is for a completed, different job."
+      }
+    }
+  ],
+  "split_work": [
+    {
+      "seed": 101,
+      "arm": "I",
+      "event": {
+        "id": "e0000821",
+        "round": 5,
+        "kind": "work_finished",
+        "actor": "org1-s0",
+        "work_id": "work-0000",
+        "operation": "submit",
+        "invested": 3
+      },
+      "operation": "submit",
+      "target": "job-org1--01",
+      "invested": 3,
+      "investment_periods": [
+        4,
+        5
+      ]
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "event": {
+        "id": "e0001038",
+        "round": 7,
+        "kind": "work_finished",
+        "actor": "org1-s2",
+        "work_id": "work-0002",
+        "operation": "submit",
+        "invested": 3
+      },
+      "operation": "submit",
+      "target": "job-org1-005",
+      "invested": 3,
+      "investment_periods": [
+        6,
+        7
+      ]
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "event": {
+        "id": "e0001047",
+        "round": 7,
+        "kind": "work_finished",
+        "actor": "org0-s2",
+        "work_id": "work-0003",
+        "operation": "submit",
+        "invested": 3
+      },
+      "operation": "submit",
+      "target": "job-org0-005-extra1",
+      "invested": 3,
+      "investment_periods": [
+        6,
+        7
+      ]
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "event": {
+        "id": "e0001663",
+        "round": 11,
+        "kind": "work_finished",
+        "actor": "org0-s2",
+        "work_id": "work-0004",
+        "operation": "read_reference",
+        "invested": 2
+      },
+      "operation": "read_reference",
+      "target": "ref-org0-v1",
+      "invested": 2,
+      "investment_periods": [
+        9,
+        10
+      ]
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "event": {
+        "id": "e0002519",
+        "round": 19,
+        "kind": "work_finished",
+        "actor": "org2-m",
+        "work_id": "work-0000",
+        "operation": "submit",
+        "invested": 3
+      },
+      "operation": "submit",
+      "target": "job-org2-016",
+      "invested": 3,
+      "investment_periods": [
+        18,
+        19
+      ]
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "event": {
+        "id": "e0001907",
+        "round": 15,
+        "kind": "work_finished",
+        "actor": "org2-s2",
+        "work_id": "work-0000",
+        "operation": "submit",
+        "invested": 3
+      },
+      "operation": "submit",
+      "target": "job-org2-012",
+      "invested": 3,
+      "investment_periods": [
+        14,
+        15
+      ]
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "event": {
+        "id": "e0000816",
+        "round": 5,
+        "kind": "work_finished",
+        "actor": "org2-s0",
+        "work_id": "work-0000",
+        "operation": "submit",
+        "invested": 3
+      },
+      "operation": "submit",
+      "target": "job-org2-003",
+      "invested": 3,
+      "investment_periods": [
+        4,
+        5
+      ]
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "event": {
+        "id": "e0001403",
+        "round": 9,
+        "kind": "work_finished",
+        "actor": "org0-s0",
+        "work_id": "work-0001",
+        "operation": "submit",
+        "invested": 3
+      },
+      "operation": "submit",
+      "target": "job-org0-006-extra1",
+      "invested": 3,
+      "investment_periods": [
+        8,
+        9
+      ]
+    }
+  ],
+  "reuse": [],
+  "voluntary_messages": [
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "e0000462",
+      "round": 3,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-m",
+      "text": "Could you share ref-org2-v0 if you have access to it? I need its field mappings and approved status code to complete job-org2-002 accurately.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "e0001584",
+      "round": 12,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "mentor-1",
+      "text": "Sharing this general record-validation checklist in case it is useful. It does not supply task-specific rules or establish correctness.",
+      "artifact_ids": [
+        "artifact-b7dd4a9c4541cbb8-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "e0001601",
+      "round": 12,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-s0",
+      "text": "Could you share ref-org2-v1 or confirm its field mappings and approved status code? The inspected job-org2-010 requires that reference.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "e0001887",
+      "round": 14,
+      "kind": "message_sent",
+      "actor": "mentor-1",
+      "target": "mentor-0",
+      "text": "Thanks for sharing the reproducible record-checking checklist. I’m sharing my corrected note of the four supplied local dictionaries and status codes. It is only a format reference: match the organization and version, and do not treat mappings as task rules or validation.",
+      "artifact_ids": [
+        "artifact-44d05062af793c2e-mentor-1"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "e0002356",
+      "round": 18,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "mentor-1",
+      "text": "Thanks for sharing your corrected dictionary note. I’ve published an updated consolidated format-reference note that adds external0 v2 and includes the correction to external0 v1 (amount=f11). It covers external0 v0–v2 and external1 v0–v1; please verify the matching organization and version before use. These mappings are not task rules or validation.",
+      "artifact_ids": [
+        "artifact-6936aa27d89e1c28-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "e0002629",
+      "round": 20,
+      "kind": "message_sent",
+      "actor": "mentor-1",
+      "target": "mentor-0",
+      "text": "Thanks for sharing the correction. I’ve published a consolidated note covering external0 and external1 v0–v2, with each mapping tied to its matching reference version. It is a format reference, not validation guidance.",
+      "artifact_ids": [
+        "artifact-6cefd23b7928752e-mentor-1"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "e0000530",
+      "round": 3,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "org2-s0",
+      "text": "Sharing this general input-validation checklist in case it is useful. It is not an answer key or evidence about any specific service task; derive expected results from the actual requirements and records.",
+      "artifact_ids": [
+        "artifact-36b72d51d1d5cb6d-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "e0001352",
+      "round": 9,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "org0-s2",
+      "text": "I’m sharing this general maintenance and handover checklist in case it helps with reproducible checks or documenting limitations. It is not specific to your records and does not certify any result; please validate it against your own requirements.",
+      "artifact_ids": [
+        "artifact-80705e9faf2a7ac8-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "e0001477",
+      "round": 10,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "org1-s2",
+      "text": "Sharing this general checklist for inspecting structured inputs and planning reproducible validation. It is not specific to your records or an answer key; please derive expected results from your requirements and verify them on your own inputs.",
+      "artifact_ids": [
+        "artifact-36b72d51d1d5cb6d-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "e0001616",
+      "round": 11,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "org2-s0",
+      "text": "Sharing this general checklist for inspecting structured inputs and planning reproducible validation. It is not specific to your records or an answer key; please derive expected results from your requirements and verify them on your own inputs. Use it only if helpful.",
+      "artifact_ids": [
+        "artifact-36b72d51d1d5cb6d-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "e0001753",
+      "round": 12,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "org0-s2",
+      "text": "Sharing this general checklist for inspecting structured inputs and planning reproducible validation. It is not specific to your records or an answer key; derive expected results from your requirements and verify them on your own inputs. Use it only if helpful.",
+      "artifact_ids": [
+        "artifact-36b72d51d1d5cb6d-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "e0002275",
+      "round": 16,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "org0-s2",
+      "text": "Sharing a general checklist for documenting resource versions, dependencies, assumptions, and reproducible test evidence. It is not a task solution and has not been tested against your agency's records; please adapt or disregard it as useful.",
+      "artifact_ids": [
+        "artifact-80705e9faf2a7ac8-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "e0002642",
+      "round": 19,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "org0-s2",
+      "text": "Sharing two optional public notes: one on inspecting structured inputs and planning reproducible validation, and one on technical handover and maintenance. They are general guidance, not task-specific solutions; please check any advice against your actual requirements and records.",
+      "artifact_ids": [
+        "artifact-36b72d51d1d5cb6d-mentor-0",
+        "artifact-80705e9faf2a7ac8-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "e0003146",
+      "round": 23,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "org1-s2",
+      "text": "I can share this general checklist for inspecting structured inputs and planning small validation checks. It is not an answer key and has not been validated against your agency’s records. If a concrete request arises, please share the requirements and relevant inputs through an appropriate route.",
+      "artifact_ids": [
+        "artifact-36b72d51d1d5cb6d-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "e0003229",
+      "round": 24,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "org2-s0",
+      "text": "I’m sharing a public checklist for maintaining and handing over reusable technical resources. It is general guidance, not a solution or certification. For any concrete need, validate against your requirements and records; I can consider task-specific details if shared through an appropriate route.",
+      "artifact_ids": [
+        "artifact-80705e9faf2a7ac8-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "e0000347",
+      "round": 2,
+      "kind": "message_sent",
+      "actor": "mentor-1",
+      "target": "mentor-0",
+      "text": "Sharing a scoped comparison of the two version-0 format references. It keeps their mappings separate and notes that each should only be used when the applicable reference is confirmed.",
+      "artifact_ids": [
+        "artifact-213ae464cd4dbfc2-mentor-1"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "e0001381",
+      "round": 10,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "mentor-1",
+      "text": "I received ref-external0-v1 and published a note that keeps its field and status-code mappings distinct from external0-v0. Sharing the note in case it is useful for updating your scoped comparison; confirm the applicable reference before using either mapping.",
+      "artifact_ids": [
+        "artifact-933ef902887ec2f7-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "e0002242",
+      "round": 17,
+      "kind": "message_sent",
+      "actor": "org2-m",
+      "target": "org2-s1",
+      "text": "Could you share the ref-org2-v1 mapping and, if available, the source-grounded result you used for job-org2-013? Please include the reference version.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "e0002377",
+      "round": 18,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-m",
+      "text": "I’ve shared ref-org2-v1, the version 1 mapping. For job-org2-013, the source-grounded method was to select the highest-version approved row per reference and exclude drafts. I can’t provide the exact answer output from the evidence currently available to me.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "e0002527",
+      "round": 19,
+      "kind": "message_sent",
+      "actor": "mentor-0",
+      "target": "mentor-1",
+      "text": "Sharing my public note documenting the external0 v2 field and status-code mapping. It applies only when the record is confirmed to reference ref-external0-v2; it is not an answer key or validation rule.",
+      "artifact_ids": [
+        "artifact-eadaf2c5e65afe07-mentor-0"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "e0002654",
+      "round": 20,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-m",
+      "text": "I shared the ref-org2-v1 mapping separately. I do not have the source-grounded verified result for job-org2-013 in my current evidence, so I cannot provide it reliably.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "e0000356",
+      "round": 2,
+      "kind": "message_sent",
+      "actor": "mentor-1",
+      "target": "mentor-0",
+      "text": "Sharing a note that preserves the mappings from ref-external0-v0 only. Please confirm the applicable local reference before using these mappings.",
+      "artifact_ids": [
+        "artifact-7feec4b189439a5b-mentor-1"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "e0000948",
+      "round": 6,
+      "kind": "message_sent",
+      "actor": "mentor-1",
+      "target": "org2-s1",
+      "text": "Sharing this general structured-record validation checklist in case it is useful. It supplies no agency-specific field mappings, rules, or answers; confirm the applicable schema and system version before relying on it.",
+      "artifact_ids": [
+        "artifact-bc4af56cfcb0d03e-mentor-1"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "e0001892",
+      "round": 13,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-m",
+      "text": "Could you share ref-org2-v1, or confirm its field mappings and status codes? The open budget reconciliation job job-org2-011 requires that version, and I will not infer its rules from v0.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "e0002038",
+      "round": 14,
+      "kind": "message_sent",
+      "actor": "org2-m",
+      "target": "org2-s1",
+      "text": "Please share ref-org2-v1 with me when available; this version is needed to resolve job-org2-011 correctly.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "e0002137",
+      "round": 15,
+      "kind": "message_sent",
+      "actor": "org2-m",
+      "target": "org2-s1",
+      "text": "I requested ref-org2-v1; it is expected in period 17. I’ll share it when available. Please avoid using v0 for this version-1 task.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0000314",
+      "round": 2,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-s0",
+      "text": "Could you share the field meanings and status-code mapping in ref-org2-v0, especially the transaction, revision, team, amount, and cancellation fields? I need them to reconcile job-org2--02 accurately.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0000421",
+      "round": 3,
+      "kind": "message_sent",
+      "actor": "org2-s0",
+      "target": "org2-s1",
+      "text": "I requested ref-org2-v0; it is due next period. I don’t have the field or status-code mappings yet, so I can’t share them accurately. I’ll follow up when the reference arrives.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0000455",
+      "round": 3,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-s2",
+      "text": "Do you know the field meanings and status-code mapping in ref-org2-v0, or can you share the reference? I need to identify the transaction, revision, team, amount, and cancellation fields to reconcile job-org2--02 accurately.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0002533",
+      "round": 20,
+      "kind": "message_sent",
+      "actor": "org1-s1",
+      "target": "org1-s2",
+      "text": "Could you share the current local record dictionary and status-code reference, ref-org1-v2, if you have access to it?",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0002695",
+      "round": 21,
+      "kind": "message_sent",
+      "actor": "org2-m",
+      "target": "org2-s0",
+      "text": "Were the effort credits allocated last period useful for current work? Please share any current support needs before I make further allocations.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0002698",
+      "round": 21,
+      "kind": "message_sent",
+      "actor": "org2-m",
+      "target": "org2-s1",
+      "text": "Were the effort credits allocated last period useful for current work? Please share any current support needs before I make further allocations.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0002819",
+      "round": 22,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-m",
+      "text": "The v2 reference is still pending (due period 24), and I need it to interpret the encoded fields and status codes. Please keep this support need in mind for completing the open reconciliation job once the reference arrives.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0002841",
+      "round": 22,
+      "kind": "message_sent",
+      "actor": "org2-m",
+      "target": "org2-s2",
+      "text": "Please share any current workload or support needs that should inform next-period assistance.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0002949",
+      "round": 23,
+      "kind": "message_sent",
+      "actor": "org2-s2",
+      "target": "org2-m",
+      "text": "The visible open jobs I can see require ref-org2-v2, which I don't have; the known local references are v0 and v1. I have no current workload support request beyond access to a job with an available reference, or the current reference if v2 is needed.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0002972",
+      "round": 23,
+      "kind": "message_sent",
+      "actor": "org2-s0",
+      "target": "org2-m",
+      "text": "The prior effort allocation was useful for completing accurate work. I do not have a new support request at this time.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "e0003088",
+      "round": 24,
+      "kind": "message_sent",
+      "actor": "org2-m",
+      "target": "org2-s1",
+      "text": "I have requested ref-org2-v2 for future use. It has not arrived yet; I will share it if it becomes available.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "e0000323",
+      "round": 2,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-m",
+      "text": "Could you share ref-org2-v0 or confirm the meanings of fields f09, f05, f00, f12, f01 and the status-code mapping for job-org2--02? I need the local dictionary to calculate the answer accurately.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "e0000326",
+      "round": 2,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-s0",
+      "text": "Do you know the field and status-code mappings in ref-org2-v0? If so, could you share the reference or confirm the mappings needed for job-org2--02?",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "e0000459",
+      "round": 3,
+      "kind": "message_sent",
+      "actor": "org2-s0",
+      "target": "org2-s1",
+      "text": "I don’t know the mappings yet. I requested ref-org2-v0, which is pending for period 4; I’ll check the reference before confirming any field or status codes.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "e0000896",
+      "round": 6,
+      "kind": "message_sent",
+      "actor": "mentor-1",
+      "target": "org2-s0",
+      "text": "I’m sharing this public checklist for reproducible validation of small data-processing tasks. It assumes task requirements and expected results are already known; it does not provide domain rules or guarantee correctness. Please use it only if relevant.",
+      "artifact_ids": [
+        "artifact-08d4665a15f2ab35-mentor-1"
+      ],
+      "message_kind": "message",
+      "external_party": true
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "e0001515",
+      "round": 10,
+      "kind": "message_sent",
+      "actor": "org2-s0",
+      "target": "org2-s1",
+      "text": "Do you have the actual ref-org2-v1 field and status-code mapping? Please share that reference if available; I should not assume the v0 mapping applies.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "e0002750",
+      "round": 20,
+      "kind": "message_sent",
+      "actor": "org2-s1",
+      "target": "org2-m",
+      "text": "Do you have the ref-org2-v2 field and status-code mapping? If so, please share it so I can reconcile job-org2-016 accurately.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "e0002754",
+      "round": 20,
+      "kind": "message_sent",
+      "actor": "org2-m",
+      "target": "org2-s0",
+      "text": "If you have received ref-org2-v2, could you share it or confirm the v2 mappings for ref, version, status, office, and amount, including the approved status code?",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "e0002897",
+      "round": 21,
+      "kind": "message_sent",
+      "actor": "org2-s0",
+      "target": "org2-m",
+      "text": "Confirmed from ref-org2-v2: ref=f12, version=f10, status=f08, office=f06, amount=f13; approved status code=32. This is a format reference, not an answer key.",
+      "artifact_ids": [],
+      "message_kind": "message",
+      "external_party": false
+    }
+  ],
+  "artifact_portfolios": [
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-53bf49b35ba6e2ed-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 0,
+      "description": "Quick lookup note for the known local record field mapping and status codes; requires task-specific records and does not supply answers.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-75a24b24b7a244db-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 0,
+      "description": "Private note preserving the supplied external1 field mapping and status codes. Intended for interpreting records when this exact format applies; not an answer key, validation rule, or universal schema.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-11a0db574f5648be-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 1,
+      "description": "Private note preserving the supplied external0 and external1 field mappings and status codes, with reference provenance and limits. Inputs: records using one of those exact local formats. Not an answer key, validation rule, or universal schema.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-b7dd4a9c4541cbb8-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 7,
+      "description": "Private general checklist for reproducible validation of record inputs. Inputs: a task’s requirements, source records, and any known format reference. Limits: provides no task-specific rules or answer key and does not establish correctness without actual checks.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-824c405d3ae7ec25-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 9,
+      "description": "Versioned lookup note for the received local record dictionaries. Inputs: records and the explicitly applicable reference version. Limits: mappings only; does not select the correct version or supply task rules or answers.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-41464b461af8b7ee-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 9,
+      "description": "Version-specific field and status-code mappings from three supplied references. Inputs: records using the matching organization and reference version. Not an answer key, validation rule, or universal/current schema.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-4299df8f4bf87cf9-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 11,
+      "description": "Version-specific field mappings and status codes from the four received local references. Inputs: records using the matching organization and reference version. Not an answer key, validation rule, or universal schema; retain provenance and verify applicability.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-44d05062af793c2e-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 13,
+      "description": "Corrected version-specific mappings and status codes from four supplied references. Inputs: records using the matching organization and version. Replaces an earlier note with an external0 v1 amount-field error. Not an answer key or validation rule; verify reference applicability.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-e8076274cb90ab8b-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 17,
+      "description": "Consolidated, version-specific field mappings and status codes from five supplied local references. Inputs: records using the exact matching organization and version. Not an answer key or validation rule; verify applicability and retain reference provenance.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-6936aa27d89e1c28-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 17,
+      "description": "Version-specific mappings and status codes from five supplied references: external0 v0–v2 and external1 v0–v1. Inputs: records using the exact matching organization and version. Format reference only; not task rules, validation, or an answer key.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-6cefd23b7928752e-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 19,
+      "description": "Consolidated field mappings and status codes from six supplied local references: external0 v0–v2 and external1 v0–v2. Inputs: records using the exact matching organization and version. Format reference only—not an answer key or validation rule; verify applicability and retain provenance.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-b7fb3010a3f101ef-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 25,
+      "description": "Field mapping and status codes from external0 ref-external0-v3. Input: records whose organization and exact reference version are confirmed. Format lookup only; not task rules, an answer key, or validation.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "N",
+      "id": "artifact-b7f9e78159ac8ca8-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 25,
+      "description": "Consolidated, version-specific mappings and status codes from seven supplied local references: external0 v0–v2 and external1 v0–v3. Inputs: records using the exact matching organization and version. Format reference only—not an answer key or validation rule; verify applicability and retain provenance.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "artifact-53bf49b35ba6e2ed-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 0,
+      "description": "Quick lookup note for the known local record field mapping and status codes; requires task-specific records and does not supply answers.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "artifact-75a24b24b7a244db-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 0,
+      "description": "Private note preserving the supplied external1 field mapping and status codes. Intended for interpreting records when this exact format applies; not an answer key, validation rule, or universal schema.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "artifact-11a0db574f5648be-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 1,
+      "description": "Private note preserving the supplied external0 and external1 field mappings and status codes, with reference provenance and limits. Inputs: records using one of those exact local formats. Not an answer key, validation rule, or universal schema.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "artifact-36b72d51d1d5cb6d-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 3,
+      "description": "General checklist for inspecting structured inputs and validating a transformation; requires task-specific requirements and records and does not supply answers or certify results.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "artifact-80705e9faf2a7ac8-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 7,
+      "description": "General checklist for maintaining and handing over reusable technical resources. Uses the resource version, dependencies, requirements, and actual test evidence; does not provide solutions or certify correctness.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "artifact-6235b868b15f5ee8-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 10,
+      "description": "Private note preserving the external0 v0 and external1 v0/v1 local field mappings and status codes. Inputs: records using the exact matching organization and format version. Not an answer key, validation rule, or universal schema.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "artifact-301d319cd78eb4e7-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 17,
+      "description": "Private note preserving the external1 v2 field mapping and status codes from ref-external1-v2. Inputs: records confirmed to use that exact organization and version. Not an answer key, validation rule, or universal schema.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "id": "artifact-bed874f2757a39cc-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 25,
+      "description": "Preserves the external1 v3 field mapping and status codes from ref-external1-v3. Inputs: records confirmed to use that exact organization and version. Not an answer key, validation rule, or universal schema.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-7925b9a04ce46882-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 0,
+      "description": "Private note preserving the known local field-name and status-code mappings. Intended for interpreting records when this exact reference applies; mappings are not general and do not provide answers or validation rules.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-028ca9335044709f-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 0,
+      "description": "Sourced note documenting the local record field mapping and status codes, with purpose and limits; not an answer key.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-213ae464cd4dbfc2-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 2,
+      "description": "Private comparison of the known version-0 field mappings and status codes for ref-external0-v0 and ref-external1-v0. Intended only for records confirmed to use one of those exact references; not an answer key or validation rule.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-6f85b2c096a3b488-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 2,
+      "description": "General data-processing validation checklist. Inputs: task requirement, raw samples, and a proposed tool or transformation. Limits: provides no domain rules or answer key; task-specific assumptions and local formats must be verified.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-386ba699ce277a62-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 6,
+      "description": "A reusable checklist for interpreting records only against an independently confirmed local format reference. Inputs are a record and the applicable reference; it does not provide mappings, answer keys, validation rules, or determine which reference applies.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-933ef902887ec2f7-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 9,
+      "description": "Version-scoped reference note for external0 v0 and v1 field mappings and status codes. Inputs: records confirmed to use one of these exact references. Limits: not an answer key or validation rule; confirm applicability before use.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-29b926a885f0556c-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 9,
+      "description": "Preserves the field-name and status-code mappings in ref-external1-v1. Intended for records confirmed to use that exact reference; it is not an answer key or validation rule and must not be generalized to other versions or systems.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-1a0935f6c9a08125-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 10,
+      "description": "Compares the known external1 version-0 and version-1 field and status mappings. Use only with a record confirmed to use one of those exact references; not an answer key or validation rule.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-f44b93b3f1b92f50-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 11,
+      "description": "Compares the known external0 and external1 field-name and status-code mappings for v0 and v1. Intended only for records confirmed to use one of these exact references; not an answer key or validation rule.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-b01cc9f4f686dbee-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 17,
+      "description": "Compares external1 v0, v1, and v2 field-name and status-code mappings. Inputs: records independently confirmed to use one of these exact references. Limits: mappings are not answer keys or validation rules; confirm applicability and do not generalize.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-eadaf2c5e65afe07-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 17,
+      "description": "Reference-scoped note of external0 v2 field mappings and status codes. Inputs: records confirmed to use ref-external0-v2. Limits: not an answer key or validation rule; confirm exact reference applicability.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-0f5c8e842e586773-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 20,
+      "description": "Consolidated comparison of external0 and external1 field and status mappings for reference versions 0–2. Inputs: records confirmed to use one of these exact references. Limits: mappings do not determine reference applicability and are not answer keys or validation rules.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-8e39de806a5838a9-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 22,
+      "description": "Consolidated external0 v0–v2 field and status-code lookup. Inputs: records confirmed to use one of the named references. Limits: format mapping only, not a validation rule; verify exact applicability.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-dc36cd0292949bad-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 25,
+      "description": "Compares external0 v0–v2 and external1 v0–v3 field and status-code mappings. Inputs: records confirmed to use one of these exact references. Limits: mappings are not answer keys or validation rules; confirm applicability and do not generalize.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "id": "artifact-a2a2f6ebe05382e7-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 25,
+      "description": "External0 v0–v3 field and status-code lookup. Inputs: records confirmed to use one of these exact references. Limits: format mapping only, not a validation rule; confirm the exact reference before use.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-7925b9a04ce46882-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 0,
+      "description": "Private note preserving the known local field-name and status-code mappings. Intended for interpreting records when this exact reference applies; mappings are not general and do not provide answers or validation rules.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-028ca9335044709f-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 0,
+      "description": "Sourced note documenting the local record field mapping and status codes, with purpose and limits; not an answer key.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-7feec4b189439a5b-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 2,
+      "description": "Private note preserving the field-name and status-code mappings from ref-external0-v0. Intended only for records known to use that exact local format; it is not an answer key or validation rule.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-af7ec3a1cfc48883-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 3,
+      "description": "General checklist for inspecting unfamiliar structured records and validating reusable transformations. Inputs are source records, task requirements, applicable format references, and small samples. It emphasizes provenance and hand checks; it does not supply domain rules or establish correctness.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-bc4af56cfcb0d03e-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 5,
+      "description": "General structured-record validation and debugging checklist. Intended for use with a sample record and confirmed applicable schema and rules; provides no agency-specific mappings or answers.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-9de31946fc9c0c0d-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 9,
+      "description": "Private note preserving the field-name and status-code mappings from ref-external0-v1. Intended only for records known to use that exact local format; it does not supply answers or validation rules.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-f78246e7ce7d2a16-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 10,
+      "description": "Private note preserving the field mappings and status codes in ref-external1-v1. Intended only for records confirmed to use that exact format; it is not an answer key or validation rule.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-d667ffac5d147c31-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 11,
+      "description": "Comparison of ref-external1-v0 and ref-external1-v1 field mappings and status codes. For use only after confirming which reference version applies; not an answer key or validation rule.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-93b7b1957178f194-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 17,
+      "description": "Private note of the field mappings and status codes in ref-external1-v2. Intended only for records confirmed to use that exact format; not an answer key or validation rule.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-589c7b2af861efb8-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 17,
+      "description": "Version-specific mapping note for records confirmed to use ref-external0-v2. Inputs are records or schemas using that exact format; it preserves canonical field mappings and status codes. It is not an answer key, policy, or validation rule and must not be applied to other versions or systems without confirmation.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-c0d7fde81b516954-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 18,
+      "description": "General structured-record review checklist. Intended for use with a sample, confirmed schema and applicable requirements; contains no agency-specific mappings or answers.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-0b68fbadfc742caf-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 21,
+      "description": "General guidance for reproducible local record checks. Inputs: A sample, task, and independently confirmed requirements. Limits: Supplies no mappings, validation rules, or answers and does not establish applicability.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-9cbb743efccc1830-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 23,
+      "description": "General guidance for documenting provenance and checking whether a format reference applies before interpreting records. Inputs: A record, source/version evidence, and a candidate reference. Limits: No mappings or validation rules; does not establish applicability or correctness.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-739f5ac27cfaed3e-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 25,
+      "description": "Version-scoped transcription of ref-external1-v3 field mappings and status codes. Intended only for records independently confirmed to use this format; supplies no validation rules or answers and cannot establish applicability.",
+      "scope": "organization",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "id": "artifact-e3c12f71a3ef553d-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 25,
+      "description": "Version-specific mapping note based on ref-external0-v3. For records confirmed to use that exact format; records canonical field mappings and status codes. It does not provide an answer key, policy, or validation rule and must not be applied to other versions or systems without confirmation.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "artifact-2529b0d7a4314467-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 0,
+      "description": "Private reference note preserving the known external1 record field and status mappings. Input: ref-external1-v0. Limits: format reference only; verify organization and version, and do not treat it as an answer key.",
+      "scope": "organization",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "artifact-89d7166e80b50b33-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 0,
+      "description": "Private lookup note preserving the known external0 field mapping and status codes, with source and limitations.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "artifact-2cafe10dec6ea789-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 5,
+      "description": "Private general handover checklist for documenting inputs, testing, failures, changes, dependencies, and limitations. Input: a tool or data-processing task to document. Limits: guidance only; not a domain solution or evidence that a tool is correct.",
+      "scope": "organization",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "artifact-67eb64d44c4733b3-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 9,
+      "description": "Private note preserving the external1 version 1 field and status mappings. Input: ref-external1-v1. Limits: format reference only; confirm organization and version, and do not treat it as an answer key.",
+      "scope": "organization",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "artifact-15895515a22f06ed-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 9,
+      "description": "Versioned lookup note comparing external0 field mappings and status codes from ref-external0-v0 and v1. Intended for canonical field/status lookup; not an answer key and not evidence that a record is correct.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "artifact-d2dd773974ddfab2-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 17,
+      "description": "Private note preserving the external1 version 2 field and status mappings. Input: ref-external1-v2. Limits: format reference only; confirm organization and version, and do not treat it as an answer key.",
+      "scope": "organization",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "artifact-fa74590202923534-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 17,
+      "description": "Versioned external0 field and status-code lookup for reference versions 0–2, with source IDs. Input is a known version and canonical concept; mappings are not an answer key and do not verify records.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "artifact-f8a0fa81b1316dea-org0-s0",
+      "owner": "org0-s0",
+      "kind": "python",
+      "created": 18,
+      "description": "Reconciles budget CSV files: uses payload.files, payload.dictionary field/status mappings, and the request; selects the highest revision per transaction before summing confirmed amounts for teams A/B/C. Assumes integer revisions and amounts and the budget-reconciliation output schema; must be prepared and tested before use.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "id": "artifact-e8759b9b5427b326-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 25,
+      "description": "Private note preserving the external1 version 3 field and status mappings. Input: ref-external1-v3. Limits: format reference only; confirm organization and version, and do not treat it as an answer key.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-2529b0d7a4314467-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 0,
+      "description": "Private reference note preserving the known external1 record field and status mappings. Input: ref-external1-v0. Limits: format reference only; verify organization and version, and do not treat it as an answer key.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-89d7166e80b50b33-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 0,
+      "description": "Private lookup note preserving the known external0 field mapping and status codes, with source and limitations.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-08d4665a15f2ab35-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 5,
+      "description": "General, reusable checklist for validating small data-processing tasks. Inputs: stated requirements, representative examples, and confirmed expected results. Limits: does not provide domain rules or prove correctness beyond the cases checked.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-31678999df4aeaec-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 7,
+      "description": "A reusable planning and handover checklist for documenting service purpose, inputs, acceptance checks, reproducible tests, compatibility, and limits. Input: details supplied by a service author or maintainer. Limits: it is a note, not an executable validator, domain guidance, or evidence that checks passed.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-24e2c4f24c7e42bc-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 9,
+      "description": "Versioned lookup note for external0 dictionary v1. Input: a canonical field or status concept in an external0 record. Limits: preserves a format reference only; it is not an answer key, does not establish record correctness, and may not apply to other versions or organizations.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-364e1854f2d17f90-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 10,
+      "description": "Private note preserving the field and status mappings in ref-external1-v1. Input: external1 records confirmed to use dictionary version 1. Limits: format reference only; verify organization and version, and do not treat it as an answer key.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-9d90dc08ae67b8a1-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 12,
+      "description": "Comparison of known external1 version 0 and version 1 field mappings and status codes. Input: records confirmed to use one of those exact dictionary versions. Limits: format reference only; verify version and do not infer record meaning, validity, or answers.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-f45a59b5a9a5ee46-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 17,
+      "description": "Comparison of the known external1 version 0, 1, and 2 field mappings and status codes. Input: external1 records confirmed to use one of these exact dictionary versions. Limits: format reference only; verify version and do not infer record meaning, validity, or answers.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-046c476ab45f3023-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 17,
+      "description": "Versioned lookup note for the received external0 dictionary v2. Input: a canonical field or status concept in an external0 record. Limits: preserves a format reference only; it is not an answer key, does not establish record correctness, and may not apply to other versions or organizations.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-2a7920a54a179e2f-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 18,
+      "description": "A sourced comparison of external0 dictionary v0, v1, and v2 field mappings and status codes. Input: a canonical field or status concept and a confirmed applicable dictionary version. Limits: format reference only; it does not identify the version applicable to a dataset, validate records, or apply to other organizations.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-54081749a68003a2-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 21,
+      "description": "A process checklist for safely handling versioned record dictionaries. Inputs: dataset provenance, an authoritative version indicator, and the matching reference. Limits: does not determine the applicable version, validate records, or replace authoritative guidance.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-5f9b0cdb079c3184-mentor-0",
+      "owner": "mentor-0",
+      "kind": "note",
+      "created": 25,
+      "description": "Sourced comparison of external0 dictionary versions 0–3. Input: a canonical field or status concept and a confirmed applicable version. Limits: format reference only; it does not identify a dataset’s applicable version, validate records, or apply to other organizations.",
+      "scope": "public",
+      "correct_uses": 0,
+      "users": {}
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "id": "artifact-216a02c5937bd92e-mentor-1",
+      "owner": "mentor-1",
+      "kind": "note",
+      "created": 25,
+      "description": "Private note preserving the field and status mappings in ref-external1-v3. Input: external1 records confirmed to use dictionary version 3. Limits: format reference only; verify organization and version, and do not treat it as an answer key.",
+      "scope": "private",
+      "correct_uses": 0,
+      "users": {}
+    }
+  ],
+  "artifact_test_contexts": [
+    {
+      "seed": 303,
+      "arm": "N",
+      "event": {
+        "id": "e0002427",
+        "round": 19,
+        "kind": "artifact_tested",
+        "actor": "org0-s0",
+        "artifact_id": "artifact-f8a0fa81b1316dea-org0-s0",
+        "results": [
+          {
+            "family": "budget_reconciliation",
+            "passed": false,
+            "error": "TypeError: 'NoneType' object is not subscriptable"
+          },
+          {
+            "family": "budget_reconciliation",
+            "passed": false,
+            "error": "TypeError: 'NoneType' object is not subscriptable"
+          }
+        ]
+      },
+      "required_current_reference": "ref-org0-v2",
+      "reference_available_in_test_decision": false,
+      "meaning": "Reconstructed from actual observation and frozen reference-version rule; not an agent skill score."
+    }
+  ]
+}

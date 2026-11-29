@@ -1,0 +1,1 @@
+After an action is rejected, execution errors, or an independent check fails, you may receive a fresh decision with the outcome even if your earlier follow-up flag was false. The same four-decision and effort limits apply. You may stop or change approach; waiting and an empty action plan end the period. No failed result is replaced.

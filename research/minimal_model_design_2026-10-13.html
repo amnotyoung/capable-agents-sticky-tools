@@ -1,0 +1,336 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>v0.11 규칙 감사와 최소 모형 설계안</title><style>body{margin:0;background:#f5f7f7;color:#20343d;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif}main{max-width:1160px;margin:auto;padding:32px 24px}h1{font-size:30px}h2{font-size:23px;margin-top:34px}h3{font-size:18px}table{border-collapse:collapse;width:100%;background:white;font-size:14px;margin:15px 0}td,th{border-bottom:1px solid #dce5e7;text-align:left;vertical-align:top;padding:10px}th{background:#e3eeef}.note{background:#e5f0ef;border-left:4px solid #167d80;padding:17px}.caution{background:#fff1d7;padding:16px}details{padding:13px 16px;background:white;margin:12px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}code{font-size:13px}.scroll{overflow:auto}a{color:#126a75}li{margin:7px 0}</style><main><h1>v0.11 규칙 감사와 보수적 최소 모형</h1><p class="note"><strong>설계 문서만 작성했습니다.</strong> 런타임·프롬프트·실행 설정·원본 결과를 변경하지 않았습니다. 새 모형·진단 시뮬레이션·유료 API는 실행하지 않았으며, 이 문서는 실행 동결이나 비용 승인도 아닙니다.</p>
+<h2>연구질문과 최소화의 기준</h2>
+<p>추가 교육·교류·공유 자원이 반복 업무를 수행하는 합성 조직에서 어떤 자발적 학습·도구 개발·전달·실행·반복 사용을 만들거나 만들지 않는가?</p>
+<p>협업 발생이나 I의 우위가 아니다. 고정한 모형·비교에서 행동 경로와 조건별 차이 및 불확실성을 기록하는 것이다.</p>
+<p>필수는 연구질문·검증에 필요한 기능을 뜻한다. 같은 기능을 구현하는 특정 수치·절차·표현까지 필수나 실증 사실이 되는 것은 아니다.</p>
+<p>예를 들어 유한한 자원과 독립적인 검증은 필수 기능입니다. 그러나 노력4단위, 준비비1단위, 기관별 대기0/1/2기간은 그 기능을 구현한 가정입니다. 비용 숫자를 제거하거나 협업에 유리하게 바꾸는 것을 최소화로 정의하지 않습니다.</p>
+<h2>최소안에 남기는 것과 제외하는 것</h2>
+<p>개인 문제 해결, 개선 투자, 정보 교류와 산출물 재사용을 관측하는 데 필요한 핵심 경로를 보존하고, 공식 프로젝트·상주 서비스·심사·보고 등 다른 질문을 추가하는 모듈을 제외한다.</p>
+<p>34개 기존 원자 행동을7개 기능군으로 묶은 보수적 최소안이다. 명령 수의 수학적 최소·완전히 개방된 사회·현실 공공조직의 완전한 복제라는 뜻은 아니다.</p>
+<table><tr><th>남기는 핵심 상태</th><th>자율성의 범위</th></tr>
+<tr><td>행위자: 소속·직함·경험 이력·노력·연락처·자료/도구 접근·실행환경</td><td>각자 독립적으로 원자료·사전을 구해 직접 처리할 수 있다.</td></tr>
+<tr><td>업무: 전체 독립 입력·참조 버전·기한·선점·완료 상태</td><td>자기 도구 작성과 타인 도구 사용의 준비·검증 규칙은 같다.</td></tr>
+<tr><td>산출물: 불변 버전·작성자·선언 계보·실제 실행 의존성·공개 범위·준비/시험 이력</td><td>도움·공유·접근 승인·메시지 답변·행사 기여·도구 사용·공개·중단을 선택한다.</td></tr>
+<tr><td>정보와 권한: 원문·사전·요청·승인·전달 지연</td><td>연락처 제공·수업 참석·자료 수신은 자동 협업이나 채택이 아니다.</td></tr>
+<tr><td>개인 기억과 작업: 현재 계획·장기 의제·부분 초안·자기 기록</td><td>자유 메시지와 개인 의제로 공동 개선을 제안하고 도구를 수정·교환할 수 있다. 공식 프로젝트 객체는 없어도 된다.</td></tr>
+<tr><td>제도·사건: 외생 교육/행사 일정·자원·실제 노출·모든 결과 원장</td><td>외부 선배가 내부 업무를 대신 완료하지 않는다. 수신 내부 직원이 실제 사용과 제출을 선택한다.</td></tr>
+</table>
+<p>기관 업무 유형·평가 기준·공식 권한 자체를 바꾸는 자율성은 제공하지 않는다. 공식 수업·클리닉의 시간 배정과 수강 대상 자체를 에이전트가 취소하는 자율성도 제공하지 않는다.</p>
+<p>현재 엔진에서 허가받아 읽은 타 기관 업무를 처리할 수 있는 내부 직원과, 원문을 읽어도 내부 업무 제출이 불가능한 외부 선배를 구분한다. 권한 의미를 국가 행정의 결재권으로 확대 해석하지 않는다. 이 권한 규칙은 S/F/R 사이에서 바꾸지 않는다.</p>
+<ul><li>정식 팀·프로젝트 등록 및 역할 배정</li><li>상주 서비스 배포·관리자 심사·갱신·운영 중단</li><li>공식 인증 획득 및 지위 변화</li><li>성과 보고 부풀리기·조직 예산 재배분·리더십 효과</li><li>전국 공공 AX의 인과효과·정책 권고·설문 검증</li></ul>
+<p class="caution">스키마53항목 중 활성 주변 행동17개와 이미 비활성인 레거시2개를 제외하여34개 기존 원자 행동을 유지하는 안입니다. 한 번에34개 행동을 요구하는 것이 아니며, 상태·권한에 따라 일부만 가능하고 무엇을 할지는 에이전트가 고릅니다. 새로운 자동 협업 절차나 보상은 추가하지 않습니다.</p>
+<table><tr><th>7개 기능군</th><th>유지할 기존 원자 행동</th></tr>
+<tr><td>개인 업무 선택·처리</td><td><code>inspect, submit, ask_ai, submit_ai, run_artifact, run_workflow, claim_job, release_job</code></td></tr>
+<tr><td>자기/타인 도구의 개발·수정·검증</td><td><code>write_artifact, revise_artifact, prepare_artifact, test_artifact, test_workflow</code></td></tr>
+<tr><td>독립 학습·실행환경·참조자료</td><td><code>request_sandbox, read_reference, study_material</code></td></tr>
+<tr><td>자발적 연락·자료 요청·공유</td><td><code>discover_contact, message, share_job, share_reference, request_job_access, respond_access_request, read_case</code></td></tr>
+<tr><td>정보 검색·산출물 획득·공개</td><td><code>search, retrieve, publish, search_memory</code></td></tr>
+<tr><td>여러 기간의 자기 작업</td><td><code>invest_work, finish_work, discard_work, read_work</code></td></tr>
+<tr><td>선택적 행사 기여와 종료</td><td><code>join_hackathon, contribute_demo, wait</code></td></tr>
+</table>
+<p>프로젝트 객체를 통한 일괄 전달·작성 즉시 멤버 공유도 함께 제거된다. 직접 연락과 명시적 자료/도구 전달을 통한 자율적 협력은 남지만 모든 v0.11 협력 전략과 조정비용이 동일한 것은 아니다. S는 단순 메뉴 단축이나 개별 모듈 하나의 효과가 아니다.</p>
+<p>비용·원문 접근·개인 환경·부분 작업·계획 형식을 동시에 재설계하지 않습니다. 그 때문에 이 안은 기능의 절대 최소가 아니라 비교 가능성을 우선한 보수적 최소안입니다.</p>
+<h2>제도 비교는 무엇을 의미하는가</h2><table><tr><th>조건</th><th>정의</th></tr>
+<tr><td>N</td><td>올해의 추가 프로그램 패키지가 없는 동일한 합성 업무조직. 일반 AI·학습자료·공개 공유·외부 연락은 가능하다. 기존 경험 이력과 외부 선배2명은 동일하다.</td></tr>
+<tr><td>I</td><td>같은 사회에 지정3인의 교육·교육생/선배 소개·선배 특강·선택적 시연을 허용하는 클리닉·전용 저장 공간·정해진 실행 자원 지원을 추가한다.</td></tr>
+</table>
+<ul><li>사후1/3/5/7, 지명자3명 각2단위와 구체적 축약 교육자료</li><li>같은 수업에서 연락 기회를 제공; 강연자 내용·첨부·거절과 이후 교류는 자율</li><li>선배2명이 교대4회, 회당2단위; 시간은 의무로 소모하되 실제 기여 여부는 선택</li><li>사후8, 지명자3명 각2단위, 추가 참가 선택/정원6, 시연은선택</li><li>I에만 program 공간, 모든 행위자에게 해당 공간 탐색 가능; N에도 일반 공개·기관 공유 존재</li><li>지원8기간 동안 지명자 개인 환경 제공과 기관 실행 슬롯+4. 실증 보정이 아닌 유지 가정</li></ul>
+<p>지원8기간 이후 수업·강의·클리닉 의무와 추가 실행 슬롯은 끝난다. 이미 얻은 자료·연락처·산출물·개인 실행환경과 프로그램 저장 공간은 유지한다. 이 지속성도 유지한 가정이지 실제 운영을 추정한 결과가 아니다.</p>
+<ul><li>N은 모든 역사적 AI정책이나 전문가가 사라진 세계가 아니다. 현재 추가 패키지의 부재다.</li><li>실제 과정의4인 팀과제는 자율성 질문에 맞춰 강제하지 않는다. 모델 클리닉을 현실 해커톤의 충실한 복제로 부르지 않는다.</li><li>프로그램 저장소 단독 효과나 교육·특강 각각의 효과를 이 N/I 비교에서 분리하지 않는다.</li><li>S=1에서는 pending 인증 신청과 관리자 배포·보고 등17개 주변 행동을 제거한다. 따라서 S의 결과는 프로그램 표현의 주변부 변화까지 포함한 축소 묶음 효과이며 순수한 계산 최적화 효과가 아니다.</li></ul>
+<h2>고정할 후보 값: 사실과 구분</h2><p>이 숫자들은 다음 비교를 위한 후보입니다. 실행 파일을 만들거나 경험적으로 보정한 값으로 승인한 것은 아닙니다.</p><table><tr><th>항목</th><th>후보 값</th><th>해석</th></tr>
+<tr><td>인구</td><td>내부12명·외부2명,3기관</td><td>규모 변경은 하지 않는 합성 작업단위</td></tr>
+<tr><td>초기 이력</td><td>노출8·교육5·겹침3·개발경험1</td><td>주변분포와 모형 가정을 구분; 개인 숙련 보정 아님</td></tr>
+<tr><td>업무</td><td>4유형,기관당 매기간2건,반복길이4,기한+4</td><td>모든 업무에 독립 처리에 필요한 전체 입력</td></tr>
+<tr><td>기간</td><td>사전2+사후48;24/48 읽기;지원8</td><td>동일한 궤적, 종료일은 행위자에게 비공개</td></tr>
+<tr><td>자원</td><td>기간당 노력4·판단최대4·행동각1·AI도구최대1</td><td>인지 비용과 모형 내 노력을 구분</td></tr>
+<tr><td>환경/문서 지연</td><td>0/1/2 및1/2/3기간</td><td>기관 등급에서 추정된 값이 아님</td></tr>
+<tr><td>주요 비용</td><td>읽기1·직접제출3·작성2·준비/시험/실행각1</td><td>실제 인간 노동시간이 아님</td></tr>
+<tr><td>실행 용량</td><td>기관당4;I 지원기간+4</td><td>모형상 제한이며 실제 OS 격리와 별개</td></tr>
+<tr><td>교육 의무</td><td>내부30·선배8 노력단위</td><td>총 의무량은 이전과 같고 이후 추가 교육 없음</td></tr>
+<tr><td>문서/기억</td><td>사전8기간마다 변경;관측90,000자;목록 등 상한 유지</td><td>가정·표현을 함께 바꾸지 않으며 노출/잘림 기록</td></tr>
+</table>
+<h2>F: 실패 결과에 따른 조건부 재판단</h2>
+<ul><li>행동 전에 반환한 request_followup를 v0.11 그대로 적용</li><li>유효한 행동의 거절·실행 오류·독립 검사 실패가 있고, 판단 슬롯과 사용 가능한 노력이 남아 있으면 결과를 포함한 다음 판단을 허용한다. 명시적 wait/빈 계획의 종료는 유지. 다음 판단에서도 대기·종료·직접 처리를 고를 수 있다.</li><li>최대4판단, 행동각1개와 노력4는 그대로. 0노력에서 허용되는 기존 완납 작업 완료 예외만 유지. 자원·판단 횟수 보충 없음.</li><li>직접 제출, 읽기/접근, 코드 실행·시험·AI 검토 등 모든 경로와 N/I·직원/관리자/선배에 같은 규칙.</li><li>다음 관측에 대한 새 행동 결정이다. 유효 행동을 다시 뽑거나 실패한 결과를 삭제하지 않는다. 전송/스키마 재시도와 별도 기록.</li></ul>
+<h2>R: 사실 기반 실행 준비 표시</h2>
+<ul><li>현재 분산된 자원·참조·산출물·행동 계약을 유지</li><li>직접 처리·AI·자기/타인 도구 등 모든 경로에 같은 형식으로 현재 권한, 환경 준비일, 보유 사전, 해당 버전 준비 여부, 비용, 판단 슬롯과 알려진 시험 범위를 요약한다.</li><li>이미 해당 관측에 제공된 사실과 규칙에서만 계산한다. 정답, 다른 사람의 미공유 정보, 미획득 원문, 미래 성공확률이나 검증되지 않은 절감량은 넣지 않는다.</li><li>추천·기본 선택·도구 품질 순위·협업 유도 문구 없음. 같은 정렬과 범주 순서, 같은 한도. 표 추가 때문에 원자료·코드·기억 항목이 다른 조건보다 사라지지 않도록 동일 상태 쌍의 정보 보존을 정적 검사한다.</li><li>표현 길이와 실제 토큰은 달라질 수 있으므로 원장을 보고한다. 최대 호출·문맥 한도를 같게 두는 것이 실현 계산량 동등성을 보장하지 않는다.</li><li>준비 가능 여부는 해당 결정의 동결된 관측 시점 기준이다. 다른 에이전트가 이후 선점·완료하거나 슬롯을 사용하는 일을 미리 알려주지 않는다. 내부 직원의 허가된 타 기관 업무와 외부 선배의 제출 금지 차이도 현재 실제 계약대로 표시한다.</li></ul>
+<h2>H: 공통 관측 창</h2>
+<ul><li>모든 셀은 사후48기간까지 실행하고24와48에서 읽는다. 지원8기간은 유지하며 추가 접촉·교육을 넣지 않는다.</li><li>에이전트에게 종료일이나 남은 전체 API 예산을 알리지 않고 같은 주기별 제약을 쓴다. 24까지의 입력 생성·관측이 종료시점 설정 때문에 달라지지 않음을 구현 전 검사한다.</li><li>24/48은 같은 궤적의 중간/최종 관측이며 독립 반복이나 새로운 인지 처치가 아니다. 누적 완료의 기계적 증가를 성능 개선으로 부르지 않는다.</li><li>재사용이 발생할 때까지 또는 원하는 I 우위가 나올 때까지 연장하지 않는다.</li></ul>
+<h2>변경 효과를 분리하는5개 비교 셀</h2><p>S=주변 제도 모듈 축소, F=실패 후 재판단, R=준비 상태 표시. 각 셀을 N/I로 나눕니다. 모든 셀은 같은48기간을 관측합니다.</p><table><tr><th>셀</th><th>S</th><th>F</th><th>R</th><th>의미</th></tr>
+<tr><td>A</td><td>0</td><td>0</td><td>0</td><td>v0.11 행동 규칙 기준</td></tr>
+<tr><td>B</td><td>1</td><td>0</td><td>0</td><td>주변 제도 모듈만 축소</td></tr>
+<tr><td>C</td><td>1</td><td>1</td><td>0</td><td>최소안+실패 후 재판단</td></tr>
+<tr><td>D</td><td>1</td><td>0</td><td>1</td><td>최소안+준비 정보 카드</td></tr>
+<tr><td>E</td><td>1</td><td>1</td><td>1</td><td>제안 최소안의 결합형</td></tr>
+</table>
+<p>A도 새 시드에서 공통48기간으로 새로 실행할 비교 기준이다. v0.11의 원래24기간 설정·러너·결과를 수정하거나 기존3쌍을 A로 재분류하지 않는다. 긴 기간을 허용하는 후속 비교 구현 안에 v0.11 행동 계약을 보존해야 한다.</p>
+<p>기본5셀은 S와 F/R의 모든 상호작용을 분해하지 않는다. F/R 효과는 S=1 안에서만 식별하며, S의 개별 삭제 모듈 효과와 실제 제도 구성요소 각각의 효과는 추정하지 않는다.</p>
+<table><tr><th>비교식</th><th>알 수 있는 것</th></tr>
+<tr><td><code>Delta_v(H) = Y(v,I,H) - Y(v,N,H)</code></td><td>각 모형 변형에서의 프로그램 묶음 차이. E를 사전 지정한 최소안 주 결과로 두고 다른 셀도 전부 공개한다.</td></tr>
+<tr><td><code>Y(B,a,H) - Y(A,a,H)</code></td><td>각 N/I에서의 축소 묶음 효과; 개별 삭제 모듈 효과 아님.</td></tr>
+<tr><td><code>Y(C,a,H) - Y(B,a,H)</code></td><td>최소안에서 준비 표시를 바꾸지 않은 실패 피드백 효과.</td></tr>
+<tr><td><code>Y(D,a,H) - Y(B,a,H)</code></td><td>최소안에서 피드백 규칙을 바꾸지 않은 정보 표시 효과.</td></tr>
+<tr><td><code>Y(E,a,H) - Y(C,a,H) - Y(D,a,H) + Y(B,a,H)</code></td><td>두 변화가 함께 있을 때의 추가 상호작용. E-B만으로 둘 중 하나의 효과라 하지 않는다.</td></tr>
+<tr><td><code>Delta_C-Delta_B; Delta_D-Delta_B; Delta_E-Delta_C-Delta_D+Delta_B</code></td><td>인지/관측 구조에 따라 프로그램 차이가 얼마나 달라지는지. 현실의 인과 매개 추정이 아니다.</td></tr>
+<tr><td><code>Compare Y(v,a,24) and Y(v,a,48) within each same trajectory</code></td><td>시간에 따른 관측 변화와 늦은 사건 발견. 독립 표본으로 합산하지 않는다.</td></tr>
+</table>
+<p>후보 규모는 미사용 시드4101–4108의8블록, 네 업무 순환 위치를 각2회 배정하여5셀×N/I×8블록=80개 조건별 사회,40쌍입니다. 이는 작은 메커니즘 진단이며 검정력 계산으로 산출한 본실험 표본 수가 아닙니다.</p>
+<ul><li>같은 블록의 모든 변형은 초기 인물·조직·경험/우선순위 문구·연락망·자료 배치·업무/참조 스트림·외생 일정·수업 대상·기본 행동 적용 순서를 맞춘다.</li><li>변형별 사전2기간 후 그 변형의 상태를 N/I에 정확히 복제한다. 변형 간 사전 이력은 달라질 수 있으며 그대로 기록한다.</li><li>외생 데이터는 행위자 행동이나 전체 실행 길이에 영향받지 않는 별도 난수 흐름으로 만든다.</li><li>변형 간 LLM 응답은 재사용하지 않는다. H=24/48만 같은 궤적의 두 시점이다.</li></ul>
+<p>101·202·303 및 v0.5–0.11은 설계에 사용된 탐색 자료다. 새 비교의 독립 검증 표본으로 합치거나 v0.11 기존3쌍을 A의 대체 반복으로 쓰지 않는다.</p>
+<p>실행 전 전체 블록 수 또는 비교 범위를 다시 고정한다. 실행 후 유리한 시드/셀만 남기지 않는다. F와R을 분리했다고 주장하려면 최소안 B/C/D/E의2×2 구조를 유지해야 한다.</p>
+<p class="caution">호출량 점검: 한 쌍은14×(2+2×48)=1,372개 행위자–기간입니다. 각 기간에 인지4+AI1을 모두 쓰면 최대6,860개 정상 응답,40쌍이면274,400개입니다. 실제 선택은 더 적을 수 있으나 이 상한은 작지 않습니다. 재시도·총 시도 상한·달러 예산은 아직 확정하지 않았으며, 이 문서는 실행 권한을 부여하지 않습니다. 구현 후 실행 전에 규모와 예산을 다시 검토하고 동결해야 합니다.</p>
+<h2>지표와 늦은 전달의 처리</h2>
+<ul><li>최근4기간에 정확한 AI 초안 검토 제출 또는 AI 워크플로 사용이 있는 내부 행위자 비율(분모12)의 기간 평균. 기본 인지와 순수 Python은 제외.</li><li>사전에 정한 잠재 교육 대상3명을 제외한 직원6명 중, 최근4기간에 서로 다른2기간·2업무를 타인의 실제 실행 산출물로 정확히 처리한 비율의 기간 평균. N/I 분모는 같게 유지.</li><li>정확한 완료, 정시 완료, 처리율/도착량, 적체·오류·세계 내 노력·외부 선배 노력과 실제 모델 비용을 별도 제시.</li><li>자기 코드 사용, 외부 선배 코드 사용, 내부 기관 간 재사용, 단순 수신, 선언한 영향·계보와 실제 실행 의존성을 분리.</li><li>계획·의제·등록·테스트 문구는 성공으로 세지 않는다. 최소안은 등록 프로젝트·상주 서비스 지표를 NA로 두며 구조적으로0인 값으로 비교하지 않는다.</li></ul>
+<p>관측 경로: 노출 → 연락/전달 → 획득 → 권한·환경·사전 준비 → 버전 준비 → 선택적 시험 → 첫 정확한 실행 → 반복 정확 사용</p>
+<ul><li>수신자–산출물 버전의 첫 실제 전달 시점; 반복 전달로 시간을 다시0으로 만들지 않음.</li><li>수신자가 그 버전을 실제 실행해 업무를 처음 정확히 처리한 시점. 파생 버전은 별도 계보 사건.</li><li>48까지 미사용이면 관측 종료에서 우측 검열. 미사용·거절·무용성으로 같은 뜻을 부여하지 않는다.</li><li>전달 사례가0이면 조건부 채택률/생존곡선은 NA. 인구 수준 실행 비율0과 구분.</li><li>24까지 전달된 같은 사례들을24와48에서 추적해 늦은 사용을 확인한다. 24뒤 새로 전달된 사례는 별도 표시.</li><li>보조적으로 수신 후8기간 전환율을, 그만큼 완전 추적 가능한 사례만 분모로 계산한다. 늦은 사례 수를 별도로 보고하며 두 H의 분모 구성이 다름을 명시한다.</li><li>프로그램이 누가 어떤 도구를 누구에게 전달할지를 바꾸므로 수신자 조건부 전환율·생존곡선의 차이는 선택을 포함한다. 이를 채택 확률의 순수 처치효과나 인과 매개로 해석하지 않는다.</li></ul>
+<p>각 환경 시드의 N/I 차이를 먼저 계산하고8블록의 점과 평균을 보고한다. 탐색적95%구간을 만들면 N/I·변형·두 시점을 한 블록으로 함께 재표집한다. 행위자·메시지·산출물을 독립 표본으로 세지 않는다. 효과 부호로 셀/시드를 선택하지 않으며, 비유의 결과를 동등성으로 읽지 않는다.</p>
+<p>호출 상한·실현 토큰·추론 목적·세계 내 노력·실행 슬롯을 따로 보고한다. 같은 기간 또는 한도를 같은 실현 계산량으로 부르지 않는다. 비용당 결과는 기술 지표이며 동일 계산량 인과 우위를 위한 별도 실험을 대신하지 않는다.</p>
+<h2>추가 민감도는 제한된 후보로 남김</h2>
+<p>후순위 후보. 기본5셀 실험에 포함되지 않으며 자동 실행하지 않는다.</p>
+<p>기본 비교 뒤 비용·지연의 가정 의존성을 볼 필요가 있다면 E의 N/I에서 준비비1→2, 일반 환경 대기0/1/2→0/0/0 또는0/2/4를 각각 한 번에 하나만 비교하는 후보가 있습니다. 이는 기본80개 사회에 포함되지 않으며 자동 실행하지 않습니다.</p>
+<p>기본값을 관측에 맞춰 바꾸기 위한 탐색이 아니다. 비용·지연 가정 의존성을 보고하는 제한된 비교다. 문서 배치·규모·노동수요·개인 이력·모델·교육 시점까지 동시 전개하지 않는다.</p>
+<h2>39개 규칙의 감사 원장</h2><p>각 항목은 기능의 필요성과 구체적 값·절차의 근거를 분리합니다. 구현 위치는 현재 동결 코드 기준이며 클릭 가능한 파일과 행 번호를 함께 표시합니다.</p>
+<details><summary>R01 · 개인 선택·종료 · keep</summary>
+<p><strong>필수 기능: </strong>개인 처리, 독학, 도움·공유·사용 여부와 종료를 스스로 선택한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>현재의 선택은 주어진 네 업무 유형과 권한 안의 선택이다.</p>
+<p><strong>근거 상태: </strong>research_scope</p>
+<p><strong>설계 판단: </strong>협업·채택 횟수를 목표로 만들거나 보상하지 않는다.</p>
+<p><a href="../prompts/runtime_autonomy_v11.txt">prompts/runtime_autonomy_v11.txt:1</a></p></details>
+<details><summary>R02 · 인구·조직·역할 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>복수 기관, 내부 직원과 외부 선배를 구별한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>3기관×(직원3+관리자1), 외부2명; 전국의 축소 표본이 아니다.</p>
+<p><strong>근거 상태: </strong>synthetic_scale</p>
+<p><strong>설계 판단: </strong>12+2 규모를 유지해 설계 변경과 규모 변경을 혼합하지 않는다. 관리자의 자원 이전·서비스 승인 기능은 최소 범위에서 제외한다.</p>
+<p><a href="../configs/autonomy_v11_seed101.json">configs/autonomy_v11_seed101.json:7</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:45</a></p></details>
+<details><summary>R03 · 초기 개인 이력 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>AI 노출·교육 이력·개발 경험을 서로 구분한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>노출8명·교육5명·겹침3명·개발경험1명, 내부 기존 인증자0명. 개인의 working_priority도 신뢰성·업무량 관리·학습/기여 인정 등 연구자 작성 문구 중 시드로 배정한 맥락이다.</p>
+<p><strong>근거 상태: </strong>survey_marginals_plus_unidentified_joint_distribution</p>
+<p><strong>설계 판단: </strong>공개 설문은 두 주변분포의 앵커일 뿐 교차분포·개인 수행능력을 식별하지 않는다. 1명의 개발 이력도 임의 설정이다. 이 우선순위 문구를 실제 직원의 관측된 성격으로 취급하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:59</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:62</a> · <a href="../ai_champ_mas/autonomy_v07.py">ai_champ_mas/autonomy_v07.py:34</a></p></details>
+<details><summary>R04 · 기관 준비도 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>조직 환경과 개인 능력을 구분할 수 있다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>우수·보통·미흡 각1기관; 환경 대기0/1/2, 문서 대기1/2/3, 문서목록 완전/부분/분절을 한 묶음으로 배정.</p>
+<p><strong>근거 상태: </strong>institutional_dimension_grounded_but_numbers_uncalibrated</p>
+<p><strong>설계 판단: </strong>평가등급이 이 지연·목록 값을 의미하지 않는다. 동일 기관번호에 묶인 조건의 개별 효과는 식별되지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:47</a></p></details>
+<details><summary>R05 · 외부 선배의 자원·권한 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>외부인의 정보와 내부 직원의 제출 권한을 구분하고 선배 비용도 계상한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>선배2명 모두 사전 실행환경과 일반 개발·유지보수 이력, 기간별 노력4. 자기 기관의 일상 업무는 없다.</p>
+<p><strong>근거 상태: </strong>scope_boundary_and_uncalibrated_availability</p>
+<p><strong>설계 판단: </strong>양군 모두 같은 외부 지원 잠재량을 둔다. 외부 선배는 자료·도구를 제공할 수 있지만 내부 업무의 완료자로 집계하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:30</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:90</a></p></details>
+<details><summary>R06 · 반복 업무·독립 해결 경로 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>도구가 반복 적용될 수 있고 타인의 도움 없이도 처리 가능해야 한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>등록·날짜조회·예산·문서추출 네 유형; 기관별 기간당2건, 유형 순환; 4요청 연속 자료; 기한+4; 초기 적체6건.</p>
+<p><strong>근거 상태: </strong>domain_informed_engineering_tasks</p>
+<p><strong>설계 판단: </strong>업무를 더 어렵게 만들어 협업을 강요하지 않는다. 문서추출은 자유 글쓰기 품질 전체를 대표하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10_data.py">ai_champ_mas/autonomy_v10_data.py:17</a> · <a href="../ai_champ_mas/autonomy_v10_data.py">ai_champ_mas/autonomy_v10_data.py:104</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:114</a></p></details>
+<details><summary>R07 · 정답·완료 검증 · keep</summary>
+<p><strong>필수 기능: </strong>에이전트 주장과 독립적인 검증을 분리하고 같은 업무는 한 번만 완료한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>구조화 답안 전체 일치·항목 정확도·정시 여부를 기록한다.</p>
+<p><strong>근거 상태: </strong>verification_invariant</p>
+<p><strong>설계 판단: </strong>직접 처리, AI 검토, 자기 코드, 타인 코드에 같은 검사기를 적용한다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:439</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:423</a></p></details>
+<details><summary>R08 · 모형 내 노력 예산 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>현재 업무와 학습·개선이 유한 자원을 놓고 경쟁한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>모든 행위자 기간당4단위. 단위는 실제 노동시간이 아니다.</p>
+<p><strong>근거 상태: </strong>uncalibrated_cost_model</p>
+<p><strong>설계 판단: </strong>기준 값을 보존해 결과에 맞춘 비용 인하를 피한다. 비용 계수는 사실이 아닌 모형 가정으로 공개한다.</p>
+<p><a href="../configs/autonomy_v11_seed101.json">configs/autonomy_v11_seed101.json:12</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:381</a></p></details>
+<details><summary>R09 · 행동별 비용 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>개발·읽기·실행의 비용을 구분하고 자기/타인 도구를 대칭 취급한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>읽기·실행·준비·메시지1, 직접제출3, 작성2, 참조문서2, 작은 수정1/큰 수정2 등.</p>
+<p><strong>근거 상태: </strong>uncalibrated_cost_model</p>
+<p><strong>설계 판단: </strong>첫 사용과 반복 사용의 비용을 모두 보여주되 알려지지 않은 정확도·절감시간을 보장하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:17</a> · <a href="../ai_champ_mas/autonomy_v08.py">ai_champ_mas/autonomy_v08.py:22</a></p></details>
+<details><summary>R10 · 노력 이월·분할 작업 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>여러 기간에 걸친 개선을 시작·보류·포기할 수 있어야 한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>일반 미사용 노력은 소멸하고 특정 작업에 투자한 노력만 보존한다. 자금 충족 뒤 별도 완료 행동, 오래된 초안 재열람 비용1.</p>
+<p><strong>근거 상태: </strong>uncalibrated_work_accounting</p>
+<p><strong>설계 판단: </strong>교류·교육 때문에 남은 시간이 적어도 개인 개발을 분할할 수 있게 한다. 이 회계와 복잡한 문자열 인터페이스가 필수는 아니다. 첫 비교에서는 의미를 그대로 유지한다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:488</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:526</a></p></details>
+<details><summary>R11 · 모형 실행환경 진입 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>도구 획득과 실제 실행 준비를 구분할 수 있다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>개인별 환경 신청1·기관별 지연0/1/2, 수강자는 I의 lab을 통해 즉시 확보.</p>
+<p><strong>근거 상태: </strong>uncalibrated_adoption_friction</p>
+<p><strong>설계 판단: </strong>이를 제거해 채택을 만들지 않는다. 실제 기관 준비도가 곧 이 비용·지연이라는 주장은 하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:555</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:219</a></p></details>
+<details><summary>R12 · 호스트 코드 격리 · keep</summary>
+<p><strong>필수 기능: </strong>에이전트 코드의 파일·네트워크·자원 접근을 격리하고 독립 검증한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>OS 격리와 실행 제한은 모형의 개인 환경 대기와 별개다.</p>
+<p><strong>근거 상태: </strong>execution_integrity</p>
+<p><strong>설계 판단: </strong>모형의 진입비·지연을 바꾸더라도 실제 실행 격리는 항상 유지한다.</p>
+<p><a href="../ai_champ_mas/sandbox.py">ai_champ_mas/sandbox.py:14</a></p></details>
+<details><summary>R13 · 산출물 준비·시험 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>획득, 준비, 시험, 실제 사용을 별개 사건으로 기록한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>버전당 준비1; 같은 문맥 시험2사례; 개인 실행은 시험·관리자 승인 필수가 아님.</p>
+<p><strong>근거 상태: </strong>functional_separation_plus_uncalibrated_fee</p>
+<p><strong>설계 판단: </strong>자기/타인 버전에 동일 준비 조건. 과거 시험 통과는 새 업무 정답 보장이 아니다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:415</a> · <a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:191</a></p></details>
+<details><summary>R14 · 합성 자료와 사전 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>원자료·형식 참조와 정답을 구분하고 독립적으로 필요한 자료를 구할 수 있다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>참조 사전은8기간마다 바뀜; 초기 기관당1명 보유; 독립 요청2단위·1/2/3기간 지연.</p>
+<p><strong>근거 상태: </strong>information_asymmetry_design</p>
+<p><strong>설계 판단: </strong>코드 품질과 입력 준비도를 구분하되 암호화 필드·갱신 주기를 실제 공문 환경의 보정값으로 취급하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:107</a> · <a href="../configs/autonomy_v11_seed101.json">configs/autonomy_v11_seed101.json:41</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:464</a></p></details>
+<details><summary>R15 · 외부 사례 접근 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>권한 없는 원자료와 외부인의 정보 접근 경로를 분리한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>최신 기관×업무별 메타데이터→요청1→직원 승인/거절1→다음기간 전달→원문읽기1.</p>
+<p><strong>근거 상태: </strong>epistemic_boundary_with_uncalibrated_procedure</p>
+<p><strong>설계 판단: </strong>독립 처리·원문 비공유·요청 무응답도 가능하다. 이 단계 수와 비용은 행안부 절차를 실측한 값이 아니다.</p>
+<p><a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:32</a> · <a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:141</a> · <a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:153</a></p></details>
+<details><summary>R16 · 연락·전달·공유 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>기관 밖 교류가 가능하되 연락처, 내용 수신, 사용을 구분한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>초기 기관 내부 전체 연락망에 더해 관리자들끼리, 각 기관의 -s0 직원들끼리 기관 간 연결을 상속한다. 외부 선배끼리 연결; 외부 연락처 탐색1, 메시지·첨부·권한은 다음기간 전달.</p>
+<p><strong>근거 상태: </strong>network_and_delay_assumptions</p>
+<p><strong>설계 판단: </strong>초기 연결은 실제 교류망 측정치가 아니며 행위자 ID/직함에 의존한 가정이다. N도 이미 기관 간 연결과 외부 접촉 경로가 있다. I의 소개는 추가 연락 기회이지 대화·신뢰·채택의 자동 생성이 아니다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:561</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:143</a> · <a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:195</a> · <a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:69</a></p></details>
+<details><summary>R17 · 자발적 선점·동시 충돌 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>여러 직원이 같은 업무를 선택할 수 있고 조정 여부를 선택한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>같은 단계의 관측을 먼저 고정, 시드 순서로 적용; 선점은0단위·2기간.</p>
+<p><strong>근거 상태: </strong>scheduling_and_coordination_assumptions</p>
+<p><strong>설계 판단: </strong>개인 처리 경로와 선택적 충돌 회피를 함께 유지한다. 모형이 자동 분업·최적 배정하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:257</a> · <a href="../ai_champ_mas/autonomy_v06.py">ai_champ_mas/autonomy_v06.py:19</a></p></details>
+<details><summary>R18 · 판단 횟수·AI 호출 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>인지·도구 호출과 세계 내 노력을 따로 기록하고 유한하게 제한한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>기간별 최초 포함 최대4판단, 판단당 행동1, 별도 AI 도구1; gpt-6-luna/medium.</p>
+<p><strong>근거 상태: </strong>computational_budget_assumption</p>
+<p><strong>설계 판단: </strong>같은 최대 한도라도 실현 토큰·비용은 다르다. 기본 LLM 인지는 모형 내 AI 도구 이용으로 계수하지 않는다.</p>
+<p><a href="../configs/autonomy_v11_seed101.json">configs/autonomy_v11_seed101.json:67</a> · <a href="../prompts/runtime_autonomy_v11.txt">prompts/runtime_autonomy_v11.txt:3</a></p></details>
+<details><summary>R19 · 실패 후 재판단 · factor</summary>
+<p><strong>필수 기능: </strong>행동 결과에 반응할 수 있어야 하지만 계속 행동하도록 강제하지 않는다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>결과 전에 고른 request_followup=false가 실행 거절 뒤에도 적용됨.</p>
+<p><strong>근거 상태: </strong>agent_control_choice</p>
+<p><strong>설계 판단: </strong>F0/F1로 분리한다. 구현 오류로 단정하거나 개입군만 추가 판단을 주지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:278</a></p></details>
+<details><summary>R20 · 실행 준비 정보 · factor</summary>
+<p><strong>필수 기능: </strong>자신의 현재 상태·정당한 선택과 비용을 이해할 정보가 있어야 한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>환경·사전·준비·행동 비용이 여러 필드에 분산됨.</p>
+<p><strong>근거 상태: </strong>observation_design</p>
+<p><strong>설계 판단: </strong>R0/R1로 분리한다. 숨겨진 정답·미획득 자료나 추천 순위를 추가하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:86</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:322</a></p></details>
+<details><summary>R21 · 지속 계획·기억 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>이미 얻은 정보와 미완료 의도를 보존하고 다시 참고할 수 있어야 한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>단기 project_state와 선택적 improvement_agenda, 기억 검색1단위·최대5결과.</p>
+<p><strong>근거 상태: </strong>cognitive_scaffold_not_behavioral_fact</p>
+<p><strong>설계 판단: </strong>짧은 계획과 장기 의제의 현재 형식은 호환성을 위해 유지한다. 이를 자동 실행하거나 생성만으로 개선 성과를 인정하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:102</a> · <a href="../configs/autonomy_v11_seed101.json">configs/autonomy_v11_seed101.json:53</a></p></details>
+<details><summary>R22 · 관측·검색 상한 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>유한한 맥락과 비공유 정보를 명시하고 잘림을 기록한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>업무목록8, 접근요청8, 산출물 본문3, 사전5, 의제갱신3; 관측90,000자.</p>
+<p><strong>근거 상태: </strong>implementation_choice_with_possible_behavioral_effect</p>
+<p><strong>설계 판단: </strong>정보가 없어서 못 한 경우와 거절을 구분한다. 첫 비교에서 상한을 같이 바꾸지 않고 노출·잘림을 보고한다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:330</a> · <a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:128</a> · <a href="../configs/autonomy_v11_seed101.json">configs/autonomy_v11_seed101.json:48</a></p></details>
+<details><summary>R23 · 미래 업무 전망 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>반복 업무와 알려진 의무를 인식할 수 있다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>8기간의 정확한 업무 유형별 도착 수와 수업 일정을 제공; 미래 원자료·정답은 비공개.</p>
+<p><strong>근거 상태: </strong>forecast_information_assumption</p>
+<p><strong>설계 판단: </strong>연장 종료일을 알려주는 장치가 아니다. 전망8은 예측 정확도를 실측한 값이 아니며 첫 비교에서는 고정한다.</p>
+<p><a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:104</a> · <a href="../ai_champ_mas/autonomy_v11.py">ai_champ_mas/autonomy_v11.py:119</a></p></details>
+<details><summary>R24 · 프로그램 대상 선정 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>추가 프로그램의 대상과 비대상자를 사전에 구별한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>기관별 직원1명, 총3명 무작위 지명; 실제 선발은 지원·심사 등이다.</p>
+<p><strong>근거 상태: </strong>policy_form_grounded_selection_synthetic</p>
+<p><strong>설계 판단: </strong>N에도 같은 잠재 지명자 집합을 분석용으로 보존해 비참여자 분모를 고정한다. N 행위자에게 가상의 교육 배정을 알려 주는 것은 아니다. 전국 선발률이나 실제 선발효과를 추정하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:100</a></p></details>
+<details><summary>R25 · 교육 내용·시간 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>교육은 구체적 정보와 시간 사용을 제공하며 정답률 보너스가 아니다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>사후1·3·5·7의4회 수업, 1회2단위; 연구자 작성 축약자료.</p>
+<p><strong>근거 상태: </strong>documented_course_form_synthetic_dose</p>
+<p><strong>설계 판단: </strong>실제160시간·20일·5개월 과정과 같다고 하지 않는다. 실습 내용·시간 형식만 참고한다. training_slots_per_round=3 값도 있지만 현재 예정 수강은 지명자 목록을 직접 순회하므로 그 숫자만으로 별도 자발적 수강/정원 선택 효과가 구현됐다고 보지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:208</a> · <a href="../prompts/training_v06.txt">prompts/training_v06.txt:1</a></p></details>
+<details><summary>R26 · 교육생·선배 접촉 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>제도가 접촉 기회를 제공하되 후속 대화·협력은 선택이다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>교육생 연락처 제공, 선배2명 교대4회 강의 의무2단위; 실제 내용·첨부는 LLM이 선택/거절.</p>
+<p><strong>근거 상태: </strong>documented_network_form_and_user_report</p>
+<p><strong>설계 판단: </strong>매주2025 인증자 방문은 사용자 운영 설명이다. 모든 교육에 일반화하거나 경험적으로 측정한 네트워크 효과로 취급하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:216</a> · <a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:334</a></p></details>
+<details><summary>R27 · 해커톤/클리닉 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>일시적 시연·교류 기회를 제공한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>사후8에 지명자3명 각2단위; 추가 참가 선택; 정원6; 시연 제출1.</p>
+<p><strong>근거 상태: </strong>policy_inspired_abstraction</p>
+<p><strong>설계 판단: </strong>실제 과정의4인 팀과제를 재현하지 않는다. 강제 팀·동료 과제 배정을 생략한 자율적 워크숍 모형이다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:227</a> · <a href="../ai_champ_mas/autonomy_v06.py">ai_champ_mas/autonomy_v06.py:21</a></p></details>
+<details><summary>R28 · 프로그램 저장소 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>작성자가 공개 여부를 고르고 타인이 발견·획득·실행을 선택한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>N에도 public/organization 공유 존재. I에는 program 게시 공간과 showcase가 추가됨.</p>
+<p><strong>근거 상태: </strong>documented_platform_form_specific_affordances_assumed</p>
+<p><strong>설계 판단: </strong>저장소 유무 전체의 효과가 아니라 추가된 전용 공유 경로를 포함한 패키지 비교다. 비공개 산출물도 명시적 첨부로 전송 가능하다.</p>
+<p><a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:97</a> · <a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:282</a></p></details>
+<details><summary>R29 · 프로그램 실행 자원 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>교육과 실제 사용에 필요한 자원을 분리해 제공할 수 있다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>I 지원기간 지명자 환경 즉시 제공, 기관 실행 슬롯4 추가; 기본4.</p>
+<p><strong>근거 상태: </strong>uncalibrated_program_resource_mapping</p>
+<p><strong>설계 판단: </strong>수업 실습환경이 기관의 실운영 권한을 자동 부여한다는 실증 근거는 없다. 민감한 모형 가정으로 남기며 본 비교에서 몰래 없애지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:219</a> · <a href="../configs/autonomy_v11_seed101.json">configs/autonomy_v11_seed101.json:25</a></p></details>
+<details><summary>R30 · 현재 인증 신청 · remove</summary>
+<p><strong>필수 기능: </strong>교육 노출과 공식 인증 상태를 혼동하지 않아야 한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>4회 수업 뒤 pending_assessment 신청1; 실제 신규 인증 부여 없음.</p>
+<p><strong>근거 상태: </strong>out_of_scope_administrative_extension</p>
+<p><strong>설계 판단: </strong>과거 선배 인증 이력은 보존하되 신규 신청 행동·상태는 최소안에서 제외한다. 공식 인증효과는 연구하지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:309</a></p></details>
+<details><summary>R31 · 등록 프로젝트·초대·업무항목 · remove</summary>
+<p><strong>필수 기능: </strong>공유 목표와 공동 산출물을 제안할 자유는 필요하다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>별도 프로젝트 가입·초대·탈퇴·업무항목 상태 엔진.</p>
+<p><strong>근거 상태: </strong>optional_organizational_module</p>
+<p><strong>설계 판단: </strong>자유 메시지·의제·도구 버전과 명시적 공유로 공동 개선을 제안할 수 있게 한다. 형식적인 프로젝트 등록·멤버십 효과는 범위 밖이다.</p>
+<p><a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:17</a> · <a href="../ai_champ_mas/autonomy_v08.py">ai_champ_mas/autonomy_v08.py:17</a></p></details>
+<details><summary>R32 · 서비스 배포·관리자 심사·갱신 · remove</summary>
+<p><strong>필수 기능: </strong>실행 산출물과 검증된 결과를 구분해야 한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>공유 상주 서비스 제안·시험·심사·유지·철회·교체, 4기간 lease.</p>
+<p><strong>근거 상태: </strong>optional_deployment_module</p>
+<p><strong>설계 판단: </strong>최소 질문은 개인 도구 사용과 타인 재사용이다. 상주 공공서비스 운영·관리자 결재·배포 수명 효과는 제외한다.</p>
+<p><a href="../ai_champ_mas/autonomy_v07.py">ai_champ_mas/autonomy_v07.py:15</a> · <a href="../ai_champ_mas/autonomy_v08.py">ai_champ_mas/autonomy_v08.py:19</a> · <a href="../configs/autonomy_v11_seed101.json">configs/autonomy_v11_seed101.json:42</a></p></details>
+<details><summary>R33 · 지원 이슈·성과 보고 · remove</summary>
+<p><strong>필수 기능: </strong>도움을 요청하고 실패·오류를 전달할 수 있어야 한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>전용 issue/response 상태와 자기보고 수치 제출·감사.</p>
+<p><strong>근거 상태: </strong>optional_workflow_module</p>
+<p><strong>설계 판단: </strong>일반 메시지로 도움·오류를 알릴 수 있고 객관적 사건 기록은 연구자가 유지한다. 공식 보고행태·성과 부풀리기는 이번 최소 범위에서 제외한다.</p>
+<p><a href="../ai_champ_mas/autonomy_v08.py">ai_champ_mas/autonomy_v08.py:15</a> · <a href="../ai_champ_mas/autonomy_v07.py">ai_champ_mas/autonomy_v07.py:20</a></p></details>
+<details><summary>R34 · 관리자의 노력 이전 · remove</summary>
+<p><strong>필수 기능: </strong>조직 내 권한과 자원을 구분할 수 있다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>allocate로 다른 사람에게 노력 이전; 일반 일정의 내생 재배분.</p>
+<p><strong>근거 상태: </strong>optional_resource_governance_module</p>
+<p><strong>설계 판단: </strong>12명의 직함·제도상 대상 자격은 유지하되 자원 이전과 리더십 효과는 연구하지 않는다. 삭제 효과는 S 묶음으로만 해석한다.</p>
+<p><a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:19</a> · <a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:297</a></p></details>
+<details><summary>R35 · 주 결과 정의 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>노출·획득·준비·실행·반복 사용과 실제 AI 이용을 구분한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>최근4기간 AI 정확사용 비율 평균; 비참여 직원이 서로 다른2기간·2업무에서 타인 도구로 정답.</p>
+<p><strong>근거 상태: </strong>operational_measurement_assumption</p>
+<p><strong>설계 판단: </strong>최근4·2회 기준은 고정된 연구 정의이며 인간 채택의 유일한 정의가 아니다. 전달과 준비도 함께 보고한다.</p>
+<p><a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:747</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:751</a></p></details>
+<details><summary>R36 · 실행·관측 기간 · factor</summary>
+<p><strong>필수 기능: </strong>짧은 추적과 영구적 비사용을 구분한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>공통 사전2, 사후24, 지원8.</p>
+<p><strong>근거 상태: </strong>observation_design</p>
+<p><strong>설계 판단: </strong>공통48기간을 후보로 두고24시점과48시점을 같은 궤적에서 읽는다. 재사용이 생길 때까지 늘리지 않는다.</p>
+<p><a href="../configs/autonomy_v11_seed101.json">configs/autonomy_v11_seed101.json:10</a> · <a href="../configs/autonomy_v11_seed101.json">configs/autonomy_v11_seed101.json:11</a></p></details>
+<details><summary>R37 · 재시도·오류 처리 · keep</summary>
+<p><strong>필수 기능: </strong>전송 오류·형식 실패·모형 내 행동 실패를 분리한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>동일 요청 전송 재시도2, 형식 재시도1, 총4시도; 유효 행동은 재추첨하지 않음.</p>
+<p><strong>근거 상태: </strong>protocol_choice</p>
+<p><strong>설계 판단: </strong>F는 유효 행동 결과를 본 다음의 새 결정이다. 통신/형식 재시도와 합치지 않는다.</p>
+<p><a href="../ai_champ_mas/autonomy_v11_transport.py">ai_champ_mas/autonomy_v11_transport.py:10</a></p></details>
+<details><summary>R38 · 동결·이력·재생·정답 격리 · keep</summary>
+<p><strong>필수 기능: </strong>원본 보존, 코드·프롬프트 해시, 비용 원장과 재생이 필요하다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>v0.11의65개 동결 소스와 기존 결과를 변경하지 않음.</p>
+<p><strong>근거 상태: </strong>reproducibility_invariant</p>
+<p><strong>설계 판단: </strong>모형 개발 이력과 새로운 비교 실험의 증거를 분리한다.</p>
+<p><a href="../ai_champ_mas/autonomy_v11_runner.py">ai_champ_mas/autonomy_v11_runner.py:72</a> · <a href="../research/v11_frozen_protocol_2026-10-13.json">research/v11_frozen_protocol_2026-10-13.json:217</a></p></details>
+<details><summary>R39 · 기관 간 내부 직원의 제출 권한 · keep_as_assumption</summary>
+<p><strong>필수 기능: </strong>관측·자료 읽기·업무 제출 권한을 명확히 구별하고 역할별 실제 계약을 공개한다.</p>
+<p><strong>v0.11의 구체화/가정: </strong>코드의 knows_job는 소속 기관 또는 readers 등록을 허용한다. 내부 직원은 접근·열람·열린 상태·선점 조건을 충족한 타 기관 업무에도 제출 경로가 있으며 외부 선배는 제출 행동이 제외된다.</p>
+<p><strong>근거 상태: </strong>static_code_authority_assumption_not_real_administrative_law</p>
+<p><strong>설계 판단: </strong>최소안에서도 현재 엔진의 권한을 몰래 강화/완화하지 않는다. 접근 허가가 제출 권한을 부여하지 않는다는 일반 문구를 모든 역할의 동일 규칙으로 해석하면 코드와 어긋날 수 있다. R의 역할별 준비 표시와 향후 기술 검사에서 이 차이를 확인해야 한다. 이는 실제 행정 결재권한을 재현한 주장이 아니다.</p>
+<p><a href="../ai_champ_mas/autonomy.py">ai_champ_mas/autonomy.py:92</a> · <a href="../ai_champ_mas/autonomy_v06.py">ai_champ_mas/autonomy_v06.py:169</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:423</a> · <a href="../ai_champ_mas/autonomy_v10.py">ai_champ_mas/autonomy_v10.py:30</a></p></details>
+<h2>현재 수행한 것과 다음 단계의 구분</h2>
+<ul><li>이번 산출물은 설계 문서와 정적 문서 검사뿐이다. 런타임·프롬프트·설정·원본 결과를 수정하지 않는다.</li><li>사용자가 이후 구현을 요청하면 별도 버전으로 구현하고 기술 검사를 한다. 지금 자동으로 다음 단계로 넘어가지 않는다.</li><li>실행 전 코드·프롬프트·모델·작업 생성기·대상·블록·기간·대조·지표·비용·실패/중단 규칙을 별도 동결하고 실제 실행 권한을 확인한다.</li><li>새 결과를 본 뒤 변경이 필요하면 새 버전으로 기록하고 기존 셀을 보존한다. 조건 변경 전후 결과를 같은 모형의 반복으로 합치지 않는다.</li></ul>
+<details><summary>구현 후 필요하지만 아직 수행하지 않은 기술 검사</summary>
+<ul><li>유지 행동의 비용·권한·입력·검사가 v0.11과 같은지 결정적 예제로 확인한다. 이 검사는 아직 수행하지 않았다.</li><li>S에서는 삭제된 주변 모듈이 다른 경로로 자동 수행되지 않고 자율적 메시지/공유/직접 처리가 남는지 확인한다.</li><li>F의 예상 못한 거절 뒤 재판단, 명시적 중단, 판단 상한, 0노력 완납 작업, 실제 실패 비용을 검증한다.</li><li>정적 감사에서 확인한 내부 직원의 타 기관 업무 접근/제출과 외부 선배의 제출 금지를 역할별로 검사한다. 일반 문구와 실제 권한이 다르게 해석되지 않도록 한다. 현재는 코드를 읽어 구분했을 뿐 새 동작 검사는 하지 않았다.</li><li>R의 동일 상태 정보 집합·비밀 정보 비노출·비추천 순서와 맥락 보존을 검사한다.</li><li>개인 비용을 다른 사람에게 공짜로 넘기거나 읽지 않은 AI 초안을 사용할 수 없는지 확인한다.</li><li>48기간 실행의24까지 입력과 스케줄이 짧은 설정과 같은지, 검증/미공개 시험이 행위자 기억에 들어가지 않는지 확인한다.</li><li>모든 셀의 완전한 원장·해시·부분 실패 보존·동일 응답 재생 및 비용 회계를 확인한다.</li><li>소프트웨어 통과 기준은 정확한 권한/회계/재생이다. 협업·도구 사용·I 우위는 통과 기준이 아니다.</li></ul>
+</details>
+<h2>설계 근거 문헌</h2>
+<p><a href="https://arxiv.org/html/2304.03442">Generative Agents</a> · 4.1–4.3 — 기억·계획·반응 루프는 설계 대상이며 무설계가 자율성의 조건은 아니다.</p>
+<p><a href="https://arxiv.org/html/2608.26081v1">SwarmWorld</a> · 4; S2.1; S2.7–S2.10 — 고정 행동·물리 규칙과 선택의 구분, 동일 설정 내 비교, 미채택 산출물의 검열. 채택 정의는 우리 실행 정답 기준과 다르다.</p>
+<p><a href="https://arxiv.org/html/2609.38516v1">From Solo to Social Learning</a> · 3–5; G — 자발적 학습과 수행의 비용, 동일 계산량 비교의 의미, 관측 경로와 별도 개입 비교의 구분.</p>
+<p><a href="https://arxiv.org/html/2610.10468v1">A Society of Researchers</a> · 3; 5 — 제도 설계가 연구변수라는 선례. 동일 계산량 조직 비교와 제도 보정이 미완료인 한계도 보존.</p>
+<p>문서 정본: <a href="v11_rule_audit_2026-10-13.json">규칙 감사 JSON</a> · <a href="minimal_model_design_2026-10-13.json">최소 모형·검증 계획 JSON</a></p></main></html>

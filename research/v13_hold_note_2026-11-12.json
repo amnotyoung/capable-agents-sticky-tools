@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-11-12",
+  "kind": "hold_decision",
+  "by": "user",
+  "freeze": "research/v13_frozen_protocol_2026-11-11.json",
+  "decision": "v0.13 본 실행(24블록) 보류. 동결 파일·코드·설정은 그대로 두며 수정하지 않는다.",
+  "reason": "사용자 판단: 현행 환경(수요/용량 0.5, 손 처리로 충분한 업무, 일이 넘치지 않음)이 공무원 조직의 업무 압박을 담지 못해, 이 환경에서 전달 효과를 재는 결과의 해석 가치가 작다. 환경을 근거 자료에 맞춰 바꾼 v0.14를 먼저 설계한다.",
+  "spent": {"smoke_block": "USD 0.977996 (보수적 원장, 분석 제외)", "matrix": "없음"},
+  "smoke_observation_disclosed": "research/v13_smoke_check_2026-11-11.json. 3기간 동안 T 수신자 3명은 도구를 쓰지 않고 손으로 처리했다. 이 관측은 v0.14 설계 동기의 하나로 공개한다.",
+  "reuse": "v0.13 주입 코드(ai_champ_mas_v13/)와 분석 코드(scripts/analyze_v13.py)는 v0.14 환경 위에서 새로 동결해 재사용할 수 있다. 그 경우 v0.13 단기 점검 결과를 본 뒤의 설계임을 공개한다.",
+  "next": "research/v14_environment_design_draft_2026-11-12.md"
+}

@@ -1,0 +1,44 @@
+{
+  "checked_on": "2026-10-10",
+  "purpose": "Ground v0.5 problem surfaces and artifact mechanisms; not estimate a program effect",
+  "sources": [
+    {
+      "url": "https://github.com/chrisryugj/kordoc",
+      "type": "developer repository and README",
+      "observed": "Document conversion/processing exposed as a library, CLI and MCP server; creator describes public-sector experience.",
+      "model_relevance": [
+        "repeated document friction",
+        "a reusable executable service rather than a one-off answer"
+      ],
+      "verification_boundary": "Descriptions inspected; performance benchmarks and deployment claims not independently reproduced."
+    },
+    {
+      "url": "https://github.com/chrisryugj/korean-law-mcp",
+      "type": "developer repository and README",
+      "observed": "Law-data retrieval and document/annex handling; README identifies kordoc as its parsing engine.",
+      "model_relevance": [
+        "persistent retrieval capability",
+        "composition of tools"
+      ],
+      "dependency_source": "https://github.com/chrisryugj/korean-law-mcp/blob/main/package.json",
+      "dependency_observed": "kordoc 4.18.2 listed as a dependency when inspected",
+      "verification_boundary": "Same-creator project composition is established; independent cross-organization adoption volume is not established by this alone."
+    },
+    {
+      "url": "https://www.etnews.com/20260331000432",
+      "type": "news report",
+      "published_on": "2026-03-31",
+      "observed": "Reports public-official authorship, repeated administrative friction and presentation as an innovation case at a CAIO meeting.",
+      "model_relevance": [
+        "workplace problem identification",
+        "public visibility and discovery channels"
+      ],
+      "verification_boundary": "News attention and reported project use are not a counterfactual effectiveness estimate."
+    }
+  ],
+  "cautions": [
+    "No verified causal link from these two tools to AI Champion training is inferred.",
+    "Stars, forks and press attention are distinct from deployment, sustained use and service-quality gains.",
+    "These are motivating cases; the simulation does not preload them as successful solutions or reproduce their measured performance."
+  ]
+}

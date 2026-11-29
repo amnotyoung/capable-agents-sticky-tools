@@ -1,0 +1,977 @@
+{
+  "date": "2026-10-12",
+  "kind": "post-run cost-benefit and affordance audit; no new behavioral run",
+  "runtime_modified": false,
+  "model_api_calls": 0,
+  "live_evidence_source": "research/live_autonomy_v07_2026-10-11.json",
+  "source_hashes_match_frozen_runtime": true,
+  "mechanism_probes": {
+    "search_description_mismatch": {
+      "description_visible_in_catalogue": true,
+      "description_query_results": [],
+      "code_query_finds_same_artifact": true,
+      "diagnosis": "Search does not index the displayed author_description. No actual run used search, so this is not an identified cause of the recorded null result."
+    },
+    "retrieve_does_not_refresh_code_context": {
+      "known_artifacts": 4,
+      "requested_old_artifact_has_full_code_in_next_observation": false,
+      "can_still_execute_by_known_id": true,
+      "diagnosis": "Repeated retrieval does not move an existing ID to the newest position. Relevant to inspection/adaptation with >3 known artifacts; no actor in the live batch had more than3."
+    },
+    "own_and_borrowed_code_same_execution": {
+      "results": [
+        {
+          "actor": "org0-s0",
+          "correct": true,
+          "run_effort": 1,
+          "output": {
+            "answers": {
+              "R4": "B|30",
+              "R0": "A|24",
+              "R5": "A|69",
+              "R2": "C|84",
+              "R3": "B|69",
+              "R7": "A|76",
+              "R1": "C|63",
+              "R6": "A|33"
+            }
+          }
+        },
+        {
+          "actor": "org0-s1",
+          "correct": true,
+          "run_effort": 1,
+          "output": {
+            "answers": {
+              "R4": "B|30",
+              "R0": "A|24",
+              "R5": "A|69",
+              "R2": "C|84",
+              "R3": "B|69",
+              "R7": "A|76",
+              "R1": "C|63",
+              "R6": "A|33"
+            }
+          }
+        }
+      ],
+      "same_information_and_code": true,
+      "note": "Information acquisition and build/retrieval costs are separate. This proves an available functional path, not a predicted adoption decision."
+    },
+    "project_exchange": {
+      "setup_effort_two_members": 3,
+      "bidirectional_code_delivery_without_per_artifact_message_or_retrieval": true,
+      "automatic_job_completions": 0,
+      "note": "Joined membership shares materials but grants no correctness, completed work, complementary skill or cost discount for building an individual artifact."
+    },
+    "test_scope_metadata": {
+      "displayed_test": {
+        "period": 0,
+        "actor": "org0-s0",
+        "passed": 2,
+        "total": 2
+      },
+      "scope_fields_missing": [
+        "family",
+        "organization",
+        "reference/version"
+      ],
+      "note": "The actor and period may provide indirect clues, but catalogue consumers do not receive an explicit compatibility-specific test record."
+    },
+    "actual_service_reference_repair": {
+      "results": [
+        {
+          "job": "job-org2-016",
+          "old_error": "KeyError: 'f01'",
+          "updated_reference_correct": true
+        },
+        {
+          "job": "job-org2-016-extra1",
+          "old_error": "KeyError: 'f01'",
+          "updated_reference_correct": true
+        }
+      ],
+      "same_original_code": true,
+      "configuration_action_probe": {
+        "effort_available_at_saved_termination": 1,
+        "effort_charged": 1,
+        "actual_maintain_operation_accepted_on_snapshot_copy": true
+      },
+      "owner_knows_required_reference_at_termination": true,
+      "note": "Updating the configured dictionary is sufficient for these two recorded failed inputs. The absence of code-upgrade operation does not explain this particular failure. No human/LLM maintenance choice was simulated."
+    }
+  },
+  "cost_frontier": {
+    "unit": "unvalidated simulator effort credits, not minutes, wages or actual public-sector costs",
+    "conditions": "Same functional quality, known compatible reference, no failure/capacity collision. Shared reading/inspection costs cancel only where explicitly noted. Tests optional; no automatic collaboration bonus.",
+    "individual_routes": [
+      {
+        "repeated_jobs": 1,
+        "direct": 4,
+        "build_then_run": 4,
+        "retrieve_visible_then_run": 3,
+        "search_retrieve_then_run": 4,
+        "build_test_then_run": 5,
+        "retrieve_test_then_run": 4,
+        "search_retrieve_test_then_run": 5
+      },
+      {
+        "repeated_jobs": 2,
+        "direct": 8,
+        "build_then_run": 6,
+        "retrieve_visible_then_run": 5,
+        "search_retrieve_then_run": 6,
+        "build_test_then_run": 7,
+        "retrieve_test_then_run": 6,
+        "search_retrieve_test_then_run": 7
+      },
+      {
+        "repeated_jobs": 4,
+        "direct": 16,
+        "build_then_run": 10,
+        "retrieve_visible_then_run": 9,
+        "search_retrieve_then_run": 10,
+        "build_test_then_run": 11,
+        "retrieve_test_then_run": 10,
+        "search_retrieve_test_then_run": 11
+      },
+      {
+        "repeated_jobs": 8,
+        "direct": 32,
+        "build_then_run": 18,
+        "retrieve_visible_then_run": 17,
+        "search_retrieve_then_run": 18,
+        "build_test_then_run": 19,
+        "retrieve_test_then_run": 18,
+        "search_retrieve_test_then_run": 19
+      }
+    ],
+    "delivery_only": [
+      {
+        "recipients": 1,
+        "artifacts": 1,
+        "project_create_invite_join": 3,
+        "publication_and_each_recipient_retrieval": 2,
+        "direct_messages": 1
+      },
+      {
+        "recipients": 1,
+        "artifacts": 2,
+        "project_create_invite_join": 3,
+        "publication_and_each_recipient_retrieval": 4,
+        "direct_messages": 2
+      },
+      {
+        "recipients": 1,
+        "artifacts": 4,
+        "project_create_invite_join": 3,
+        "publication_and_each_recipient_retrieval": 8,
+        "direct_messages": 4
+      },
+      {
+        "recipients": 3,
+        "artifacts": 1,
+        "project_create_invite_join": 7,
+        "publication_and_each_recipient_retrieval": 4,
+        "direct_messages": 3
+      },
+      {
+        "recipients": 3,
+        "artifacts": 2,
+        "project_create_invite_join": 7,
+        "publication_and_each_recipient_retrieval": 8,
+        "direct_messages": 6
+      },
+      {
+        "recipients": 3,
+        "artifacts": 4,
+        "project_create_invite_join": 7,
+        "publication_and_each_recipient_retrieval": 16,
+        "direct_messages": 12
+      }
+    ],
+    "delivery_conditions": "All recipients already reachable, individually accept membership, and intend to obtain every artifact. Artifact creation costs excluded equally. Search, validation and code execution excluded; no work success assumed. Publication must be visible and every recipient initiates retrieval. Projects distribute subsequent contributions automatically next period; direct messages arrive next period without an acceptance round.",
+    "missing_cost_dimensions": [
+      "artifact complexity and incremental code-edit size",
+      "installation/dependency setup beyond known-ID permissions",
+      "recipient learning time distinct from retrieval/testing",
+      "support load from number of users",
+      "organization-specific monetary/liability/approval waiting costs"
+    ],
+    "costs_present": [
+      "effort for search/retrieval/testing/messages/project enrollment",
+      "delayed information delivery",
+      "actual incorrect outputs and runtime errors",
+      "private/local/public/program visibility",
+      "reference drift and service maintenance requirements"
+    ]
+  },
+  "trace_audit": [
+    {
+      "seed": 101,
+      "arm": "N",
+      "planned_operations": {
+        "inspect": 188,
+        "submit": 152,
+        "write_artifact": 3,
+        "run_artifact": 20,
+        "submit_report": 8,
+        "ask_ai": 1,
+        "wait": 3,
+        "read_reference": 20,
+        "allocate": 2,
+        "claim_job": 4,
+        "share_reference": 1
+      },
+      "accepted_operations": {
+        "inspect": 172,
+        "submit": 100,
+        "write_artifact": 3,
+        "run_artifact": 15,
+        "submit_report": 8,
+        "ask_ai": 1,
+        "wait": 3,
+        "read_reference": 20,
+        "allocate": 2,
+        "claim_job": 3,
+        "share_reference": 1
+      },
+      "publication_scopes": {},
+      "final_python_visibility": {
+        "private": 3
+      },
+      "messages_with_code": 0,
+      "observation_exposure": {
+        "decision_observations": 362,
+        "with_other_author_tool_in_catalogue_or_acquired_list": 0,
+        "with_other_org_tool_in_catalogue_or_acquired_list": 0,
+        "with_program_showcase": 0
+      },
+      "context_omissions": {},
+      "failure_reasons": {
+        "job already completed; choose from the current open queue": 57,
+        "job is not open; completed evidence is historical": 16,
+        "job reserved by another colleague": 1
+      },
+      "new_demand_by_family": {
+        "document_register": 32,
+        "version_lookup": 32,
+        "budget_reconciliation": 32
+      },
+      "new_jobs_record_counts": [
+        24
+      ],
+      "actor_summary": {
+        "org0-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org0-s1": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org0-s2": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org0-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s1": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s2": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s0": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org2-s1": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s2": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-m": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        }
+      },
+      "max_known_artifacts": 1,
+      "verified_other_author_uses": 0
+    },
+    {
+      "seed": 101,
+      "arm": "I",
+      "planned_operations": {
+        "inspect": 168,
+        "write_artifact": 4,
+        "submit": 141,
+        "claim_job": 7,
+        "submit_report": 25,
+        "run_artifact": 20,
+        "wait": 3,
+        "read_reference": 20,
+        "ask_ai": 1,
+        "share_reference": 2,
+        "allocate": 3,
+        "test_artifact": 1
+      },
+      "accepted_operations": {
+        "inspect": 159,
+        "write_artifact": 4,
+        "submit": 100,
+        "claim_job": 6,
+        "submit_report": 25,
+        "run_artifact": 15,
+        "wait": 3,
+        "read_reference": 20,
+        "ask_ai": 1,
+        "share_reference": 2,
+        "allocate": 3,
+        "test_artifact": 1
+      },
+      "publication_scopes": {},
+      "final_python_visibility": {
+        "private": 4
+      },
+      "messages_with_code": 0,
+      "observation_exposure": {
+        "decision_observations": 354,
+        "with_other_author_tool_in_catalogue_or_acquired_list": 0,
+        "with_other_org_tool_in_catalogue_or_acquired_list": 0,
+        "with_program_showcase": 0
+      },
+      "context_omissions": {
+        "recent_outcomes": 5
+      },
+      "failure_reasons": {
+        "job reserved by another colleague": 5,
+        "job already completed; choose from the current open queue": 41,
+        "job is not open; completed evidence is historical": 9,
+        "inspect the job before attempting its output": 1
+      },
+      "new_demand_by_family": {
+        "document_register": 32,
+        "version_lookup": 32,
+        "budget_reconciliation": 32
+      },
+      "new_jobs_record_counts": [
+        24
+      ],
+      "actor_summary": {
+        "org0-s0": {
+          "created_python": 2,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 2
+        },
+        "org0-s1": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org0-s2": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org0-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s1": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s2": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s1": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s2": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org2-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        }
+      },
+      "max_known_artifacts": 2,
+      "verified_other_author_uses": 0
+    },
+    {
+      "seed": 202,
+      "arm": "N",
+      "planned_operations": {
+        "inspect": 204,
+        "submit": 138,
+        "wait": 3,
+        "write_artifact": 4,
+        "test_artifact": 2,
+        "publish": 1,
+        "propose_service": 1,
+        "submit_report": 7,
+        "run_artifact": 39,
+        "read_reference": 18,
+        "retrieve": 3,
+        "share_reference": 2,
+        "message": 4,
+        "allocate": 2
+      },
+      "accepted_operations": {
+        "inspect": 179,
+        "submit": 87,
+        "wait": 3,
+        "write_artifact": 4,
+        "test_artifact": 2,
+        "publish": 1,
+        "propose_service": 1,
+        "submit_report": 7,
+        "run_artifact": 20,
+        "read_reference": 18,
+        "retrieve": 3,
+        "share_reference": 2,
+        "message": 4,
+        "allocate": 2
+      },
+      "publication_scopes": {
+        "organization": 1
+      },
+      "final_python_visibility": {
+        "organization": 1,
+        "private": 3
+      },
+      "messages_with_code": 0,
+      "observation_exposure": {
+        "decision_observations": 362,
+        "with_other_author_tool_in_catalogue_or_acquired_list": 74,
+        "with_other_org_tool_in_catalogue_or_acquired_list": 0,
+        "with_program_showcase": 0
+      },
+      "context_omissions": {},
+      "failure_reasons": {
+        "job already completed; choose from the current open queue": 69,
+        "job is not open; completed evidence is historical": 25,
+        "artifact not acquired": 1
+      },
+      "new_demand_by_family": {
+        "document_register": 32,
+        "version_lookup": 32,
+        "budget_reconciliation": 32
+      },
+      "new_jobs_record_counts": [
+        24
+      ],
+      "actor_summary": {
+        "org0-s0": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org0-s1": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org0-s2": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org0-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s0": {
+          "created_python": 0,
+          "reuse_successes": 4,
+          "known_artifacts_at_end": 1
+        },
+        "org1-s1": {
+          "created_python": 2,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 2
+        },
+        "org1-s2": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org1-m": {
+          "created_python": 0,
+          "reuse_successes": 1,
+          "known_artifacts_at_end": 1
+        },
+        "org2-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s1": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s2": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        }
+      },
+      "max_known_artifacts": 2,
+      "verified_other_author_uses": 5
+    },
+    {
+      "seed": 202,
+      "arm": "I",
+      "planned_operations": {
+        "inspect": 187,
+        "submit": 113,
+        "ask_ai": 2,
+        "message": 5,
+        "write_artifact": 11,
+        "test_artifact": 9,
+        "submit_report": 22,
+        "run_artifact": 49,
+        "wait": 5,
+        "claim_job": 3,
+        "allocate": 1,
+        "propose_service": 1,
+        "read_reference": 20,
+        "request_certification": 1
+      },
+      "accepted_operations": {
+        "inspect": 171,
+        "submit": 74,
+        "ask_ai": 2,
+        "message": 5,
+        "write_artifact": 11,
+        "test_artifact": 9,
+        "submit_report": 22,
+        "run_artifact": 40,
+        "wait": 5,
+        "claim_job": 3,
+        "propose_service": 1,
+        "read_reference": 20,
+        "request_certification": 1
+      },
+      "publication_scopes": {},
+      "final_python_visibility": {
+        "private": 11
+      },
+      "messages_with_code": 0,
+      "observation_exposure": {
+        "decision_observations": 347,
+        "with_other_author_tool_in_catalogue_or_acquired_list": 0,
+        "with_other_org_tool_in_catalogue_or_acquired_list": 0,
+        "with_program_showcase": 0
+      },
+      "context_omissions": {
+        "recent_outcomes": 14
+      },
+      "failure_reasons": {
+        "job is not open; completed evidence is historical": 16,
+        "job already completed; choose from the current open queue": 41,
+        "job reserved by another colleague": 2,
+        "allocation must be 1 or 2": 1,
+        "inspect the job before attempting its output": 4,
+        "submission must be concrete JSON": 1
+      },
+      "new_demand_by_family": {
+        "document_register": 32,
+        "version_lookup": 32,
+        "budget_reconciliation": 32
+      },
+      "new_jobs_record_counts": [
+        24
+      ],
+      "actor_summary": {
+        "org0-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org0-s1": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org0-s2": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org0-m": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org1-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s1": {
+          "created_python": 2,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 2
+        },
+        "org1-s2": {
+          "created_python": 2,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 2
+        },
+        "org1-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s1": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org2-s2": {
+          "created_python": 3,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 3
+        },
+        "org2-m": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        }
+      },
+      "max_known_artifacts": 3,
+      "verified_other_author_uses": 0
+    },
+    {
+      "seed": 303,
+      "arm": "N",
+      "planned_operations": {
+        "submit": 128,
+        "run_artifact": 57,
+        "inspect": 189,
+        "submit_report": 30,
+        "publish": 5,
+        "retrieve": 2,
+        "write_artifact": 6,
+        "test_artifact": 7,
+        "propose_service": 3,
+        "claim_job": 5,
+        "read_reference": 19,
+        "test_service": 1
+      },
+      "accepted_operations": {
+        "submit": 80,
+        "run_artifact": 32,
+        "inspect": 173,
+        "submit_report": 30,
+        "publish": 4,
+        "retrieve": 2,
+        "write_artifact": 6,
+        "test_artifact": 6,
+        "propose_service": 1,
+        "claim_job": 4,
+        "read_reference": 19,
+        "test_service": 1
+      },
+      "publication_scopes": {
+        "organization": 4
+      },
+      "final_python_visibility": {
+        "organization": 4,
+        "private": 4
+      },
+      "messages_with_code": 0,
+      "observation_exposure": {
+        "decision_observations": 360,
+        "with_other_author_tool_in_catalogue_or_acquired_list": 156,
+        "with_other_org_tool_in_catalogue_or_acquired_list": 0,
+        "with_program_showcase": 0
+      },
+      "context_omissions": {},
+      "failure_reasons": {
+        "job already completed; choose from the current open queue": 62,
+        "job is not open; completed evidence is historical": 16,
+        "artifact not acquired": 8,
+        "job reserved by another colleague": 4,
+        "effort unavailable (course time is reserved)": 1,
+        "choose a service family": 2,
+        "unknown service family": 1
+      },
+      "new_demand_by_family": {
+        "document_register": 32,
+        "version_lookup": 32,
+        "budget_reconciliation": 32
+      },
+      "new_jobs_record_counts": [
+        24
+      ],
+      "actor_summary": {
+        "org0-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org0-s1": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org0-s2": {
+          "created_python": 2,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 2
+        },
+        "org0-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s1": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s2": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org1-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s1": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org2-s2": {
+          "created_python": 1,
+          "reuse_successes": 1,
+          "known_artifacts_at_end": 2
+        },
+        "org2-m": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 2
+        }
+      },
+      "max_known_artifacts": 2,
+      "verified_other_author_uses": 1
+    },
+    {
+      "seed": 303,
+      "arm": "I",
+      "planned_operations": {
+        "inspect": 207,
+        "run_artifact": 68,
+        "submit": 87,
+        "write_artifact": 10,
+        "publish": 5,
+        "wait": 7,
+        "test_artifact": 16,
+        "submit_report": 48,
+        "allocate": 5,
+        "claim_job": 12,
+        "read_reference": 22,
+        "request_certification": 1,
+        "propose_service": 2,
+        "test_service": 2,
+        "retrieve": 2,
+        "review_service": 2
+      },
+      "accepted_operations": {
+        "inspect": 166,
+        "run_artifact": 53,
+        "submit": 57,
+        "write_artifact": 10,
+        "publish": 4,
+        "wait": 7,
+        "test_artifact": 15,
+        "submit_report": 48,
+        "allocate": 5,
+        "claim_job": 8,
+        "read_reference": 22,
+        "request_certification": 1,
+        "propose_service": 2,
+        "test_service": 2,
+        "retrieve": 2,
+        "review_service": 1
+      },
+      "publication_scopes": {
+        "organization": 4
+      },
+      "final_python_visibility": {
+        "private": 7,
+        "organization": 4
+      },
+      "messages_with_code": 0,
+      "observation_exposure": {
+        "decision_observations": 350,
+        "with_other_author_tool_in_catalogue_or_acquired_list": 151,
+        "with_other_org_tool_in_catalogue_or_acquired_list": 0,
+        "with_program_showcase": 0
+      },
+      "context_omissions": {
+        "recent_outcomes": 18
+      },
+      "failure_reasons": {
+        "job already completed; choose from the current open queue": 43,
+        "job is not open; completed evidence is historical": 41,
+        "job reserved by another colleague": 5,
+        "artifact not acquired": 1,
+        "choose approve or reject": 1,
+        "effort unavailable (course time is reserved)": 1,
+        "execution capacity exhausted": 1
+      },
+      "new_demand_by_family": {
+        "document_register": 32,
+        "version_lookup": 32,
+        "budget_reconciliation": 32
+      },
+      "new_jobs_record_counts": [
+        24
+      ],
+      "actor_summary": {
+        "org0-s0": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org0-s1": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 2
+        },
+        "org0-s2": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org0-m": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org1-s0": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org1-s1": {
+          "created_python": 1,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 1
+        },
+        "org1-s2": {
+          "created_python": 2,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 3
+        },
+        "org1-m": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-s0": {
+          "created_python": 0,
+          "reuse_successes": 1,
+          "known_artifacts_at_end": 1
+        },
+        "org2-s1": {
+          "created_python": 0,
+          "reuse_successes": 3,
+          "known_artifacts_at_end": 1
+        },
+        "org2-s2": {
+          "created_python": 0,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 0
+        },
+        "org2-m": {
+          "created_python": 2,
+          "reuse_successes": 0,
+          "known_artifacts_at_end": 3
+        }
+      },
+      "max_known_artifacts": 3,
+      "verified_other_author_uses": 4
+    }
+  ]
+}

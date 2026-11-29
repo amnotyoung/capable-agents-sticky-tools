@@ -1,0 +1,1488 @@
+{
+  "as_of": "2026-10-10",
+  "paired_workload_identical": true,
+  "protocol_version": "0.6.0",
+  "status": "completed_single_engineering_pair",
+  "source_directory": "runs/autonomy-v06-12agents-01",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "config": {
+    "environment": "autonomous_v06",
+    "name": "autonomous-society-mechanics-v06",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "seed": 41,
+    "organizations": 3,
+    "staff_per_organization": 3,
+    "pre_rounds": 2,
+    "post_rounds": 12,
+    "active_rounds": 8,
+    "effort_per_round": 4,
+    "max_microactions": 6,
+    "training_session_rounds": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "hackathon_round": 7,
+    "training_slots_per_round": 3,
+    "guest_slots_per_cohort": 1,
+    "hackathon_capacity": 6,
+    "execution_slots_per_org": 4,
+    "lab_extra_slots_per_org": 4,
+    "components": [
+      "training",
+      "training_network",
+      "alumni_lectures",
+      "hackathon",
+      "repository",
+      "lab",
+      "certification"
+    ],
+    "max_calls": 624,
+    "max_output_tokens": 4096,
+    "max_input_chars": 60000,
+    "timeout_seconds": 180,
+    "jobs_per_org_period": 2,
+    "claim_duration_periods": 2
+  },
+  "decision_slots_completed": 312,
+  "successful_model_responses": 312,
+  "response_purposes": {
+    "decision": 312
+  },
+  "api_attempts_including_transport_failures": 312,
+  "attempt_statuses": {
+    "completed": 312
+  },
+  "returned_usage": {
+    "input_tokens": 1381212,
+    "output_tokens": 192564,
+    "cached_input_tokens": 340545,
+    "cache_write_tokens": 1039731
+  },
+  "cost": {
+    "estimate_usd_for_returned_usage": 0.229747,
+    "pricing": {
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "checked_on": "2026-10-10",
+      "usd_per_million_input": 0.1,
+      "usd_per_million_cached_input": 0.01,
+      "usd_per_million_output": 0.5,
+      "usd_per_million_cache_write": 0.125
+    },
+    "unknown_usage_attempts": 0,
+    "note": "Not an invoice or total-cost guarantee; requests without returned usage may be billable."
+  },
+  "checks": {
+    "complete_decision_grid": true,
+    "no_expected_answer_keys_in_observations": true,
+    "same_prefix_hash": true,
+    "final_checkpoint_hashes_match": true,
+    "attempt_cap_respected": true,
+    "nontransport_contract_source_hashes_identical": true,
+    "world_dispatch_change_reviewed": "No behavioral source changes during the trial"
+  },
+  "lineage_newest_first": [
+    {
+      "directory": "autonomy-v06-12agents-01",
+      "status": "completed",
+      "cumulative_attempts": 312,
+      "commit": "2aa08fa5ef5eaa2fc27fef64ecb6bf3d727a8381",
+      "started_at": "2026-10-10T04:20:02.696011+00:00",
+      "ended_at": "2026-10-10T04:31:37.628637+00:00",
+      "source_hashes": {
+        "ai_champ_mas/__init__.py": "44b422202457035049f5c6d6610f94ae9226680c5a3cecb864d178743b9d9c6d",
+        "ai_champ_mas/__main__.py": "2ff61ae3d45ac6755432f5d2c6f4d176339a41b0819f6fb4bb2b2918b2506b86",
+        "ai_champ_mas/analysis.py": "43e58a927ed3ccefd5b4a24b0b008b1d45a370dee40dfc2f8aa3390dbd2529fe",
+        "ai_champ_mas/autonomy.py": "61b29b4f850f3161a2877a379b57790bbf93c74244d19d2fd145db51d2349667",
+        "ai_champ_mas/autonomy_analysis.py": "cd837103969bbc5299cecda069bc345167a0ef5bdbb7a53323d2738c79e2d016",
+        "ai_champ_mas/autonomy_data.py": "c6af7f7d6a3aced1dc291b251e2a6f2c56c386685100e72eca17e96976cf8818",
+        "ai_champ_mas/autonomy_runner.py": "7183b58ff43b53b89d84e79e1cccdb31b0eeafffa24e924dafd0ebe8a0efd42a",
+        "ai_champ_mas/autonomy_schema.py": "4841e49a445e97d79f226f22e7ac8b37644fadb2420a1bd5e93b3c3031c39928",
+        "ai_champ_mas/autonomy_v06.py": "dd72378db3c133401f7cdc1d9f458a7b3b0786eb0a7e2c2483cde6a2ad7505d7",
+        "ai_champ_mas/autonomy_v06_analysis.py": "1710960dce63e9b10f19129fb8c6d48907730f9fbe5d8d66f584d6e7e5e58d01",
+        "ai_champ_mas/autonomy_v06_runner.py": "548f20403609632afc6ab58e8a1c2090888bba5ef831c36e0d0305a643ba528c",
+        "ai_champ_mas/autonomy_v06_schema.py": "cf12ad0c2fab1ff7f3412ca1a5b5b6b3ba470c1cc3377b5a76b9a19156d36dd5",
+        "ai_champ_mas/code_worker.py": "011028891d6610ac400a5b8bfbbb199b1cf27a3fc1e6d154875d52d6b8522c7b",
+        "ai_champ_mas/provider.py": "8d31433e8c0002e650aeba22e2f9f87c8bb06955890727e643e34462ce5aa265",
+        "ai_champ_mas/resume.py": "7a392b9e3246a237ea53c1821f08f3e8fd71956fb296aac95d18a230da2e974c",
+        "ai_champ_mas/runner.py": "557914e335d99e89c9d3e00b232f3540f11c5cb7974aaf795ce559c6dc71c3dd",
+        "ai_champ_mas/sandbox.py": "2402e73fd3024253507d8ebc27b232fcfaead4759d044c2d831c11ac4f2710e4",
+        "ai_champ_mas/schema.py": "0b20e35ed785528c52f6f485c7844ec0ca6eb424d860a9a3dac2e9ea6c33d47e",
+        "ai_champ_mas/tasks.py": "43f346c17d030ed716a854783c2a70b88d5ffa24bca86a044e5b4bdb24b20524",
+        "ai_champ_mas/world.py": "d390293b0de15a45e95094d3a47960fa79bd5c459ac2fdd36f87c0a375d08ae4",
+        "prompts/agent_system.txt": "acdf95ebf879a356d2f4253af80c646f15fcc56adc61fb4027a86dc52ee18fa3",
+        "prompts/ai_tool.txt": "43464cf78790043edb4059c008adff2cbe3a3db3559eed3a9f3ad995d4475625",
+        "prompts/runtime_agent.txt": "4372243315435e544980659fa2f7c99fe4bed488d7dcf465708dcbf3d8be16f3",
+        "prompts/runtime_autonomy_v05.txt": "63b3ccdcbdd2e5c8840be55f259448203ac3991432ae910275e6a0c877a09ff4",
+        "prompts/runtime_autonomy_v06.txt": "58da8eaeb986db6d1e938ce58c42fae4ba5259087808b612bba859ca67648bca",
+        "prompts/training_v06.txt": "144c4afefeaf54a6dd34367a24034a57852143ac4662ed50e2838a762a15721c",
+        "prompts/training_v2_project.txt": "a4f62b91760bcae71a9066c70f4305e440b5351020ab00d901bf8d9c5fbc7a11",
+        "prompts/training_v2_technical.txt": "55aa2ac14e6415ce7c16c292a11a3c61c4128b0446888348c4efbe226b8b9329",
+        "research/education_course_2026-10-10.json": "8e974ec24f7aeb2c34567402b6cf4a83d16a21f9560b2f32f9380cb0af1716b5"
+      }
+    }
+  ],
+  "arms": {
+    "N": {
+      "summary": {
+        "measurement_window": "post_branch",
+        "claim": "One engineering pair; no population inference or real-policy effectiveness claim.",
+        "sustained_verified_reuse_auc": 0.0,
+        "verified_reuse_events": 0,
+        "cross_organization_reuse_events": 0,
+        "first_cross_organization_reuse_period": null,
+        "completed_service_requests": 77,
+        "failed_service_attempts": 3,
+        "automated_successes": 61,
+        "direct_successes": 16,
+        "projects_created": 0,
+        "project_joins": 0,
+        "artifacts_created": 10,
+        "python_artifacts_created": 10,
+        "artifact_versions_at_end": 12,
+        "unique_content_hashes_at_end": 12,
+        "explicit_ai_service_calls": 0,
+        "training_attendances": 0,
+        "missed_course_duties": 0,
+        "guest_lectures": 0,
+        "hackathon_attendances": 0,
+        "messages_sent": 0,
+        "effort_spent": 262,
+        "rejected_actions": 120,
+        "code_execution_failures": 0,
+        "backlog": 5,
+        "overdue": 1,
+        "action_profiles_not_fixed_role_labels": {
+          "org0-s0": {
+            "inspect": 11,
+            "claim_job": 1,
+            "submit": 1,
+            "write_artifact": 2,
+            "run_artifact": 6
+          },
+          "org0-s1": {
+            "inspect": 8,
+            "write_artifact": 2,
+            "run_artifact": 5
+          },
+          "org0-s2": {
+            "inspect": 15,
+            "write_artifact": 2,
+            "run_artifact": 11
+          },
+          "org0-m": {
+            "submit": 4,
+            "inspect": 10,
+            "claim_job": 2
+          },
+          "org1-s0": {
+            "write_artifact": 1,
+            "test_artifact": 1,
+            "inspect": 8,
+            "run_artifact": 6,
+            "claim_job": 1,
+            "search": 1,
+            "submit": 2
+          },
+          "org1-s1": {
+            "inspect": 5,
+            "claim_job": 1,
+            "submit": 4
+          },
+          "org1-s2": {
+            "inspect": 7,
+            "submit": 3,
+            "claim_job": 2
+          },
+          "org1-m": {
+            "inspect": 15,
+            "write_artifact": 1,
+            "run_artifact": 10,
+            "allocate": 1,
+            "submit": 2
+          },
+          "org2-s0": {
+            "inspect": 13,
+            "run_artifact": 11
+          },
+          "org2-s1": {
+            "inspect": 6,
+            "claim_job": 1,
+            "submit": 1,
+            "write_artifact": 1,
+            "test_artifact": 1
+          },
+          "org2-s2": {
+            "inspect": 13,
+            "run_artifact": 9,
+            "submit": 1
+          },
+          "org2-m": {
+            "inspect": 8,
+            "claim_job": 2,
+            "submit": 1,
+            "write_artifact": 1,
+            "run_artifact": 3
+          }
+        },
+        "verified_reuse_event_ids": [],
+        "trajectory": [
+          {
+            "period": 2,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 12,
+            "backlog": 12,
+            "overdue": 0
+          },
+          {
+            "period": 3,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 17,
+            "backlog": 13,
+            "overdue": 0
+          },
+          {
+            "period": 4,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 23,
+            "backlog": 13,
+            "overdue": 0
+          },
+          {
+            "period": 5,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 31,
+            "backlog": 11,
+            "overdue": 0
+          },
+          {
+            "period": 6,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 35,
+            "backlog": 13,
+            "overdue": 0
+          },
+          {
+            "period": 7,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 45,
+            "backlog": 9,
+            "overdue": 0
+          },
+          {
+            "period": 8,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 55,
+            "backlog": 5,
+            "overdue": 1
+          },
+          {
+            "period": 9,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 61,
+            "backlog": 5,
+            "overdue": 0
+          },
+          {
+            "period": 10,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 69,
+            "backlog": 3,
+            "overdue": 0
+          },
+          {
+            "period": 11,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 72,
+            "backlog": 6,
+            "overdue": 0
+          },
+          {
+            "period": 12,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 77,
+            "backlog": 7,
+            "overdue": 2
+          },
+          {
+            "period": 13,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 85,
+            "backlog": 5,
+            "overdue": 1
+          }
+        ],
+        "interpretation": "Code creation, AI assistance, actual executed reuse and social exposure are separate. Parent declarations alone do not establish reuse.",
+        "instruction_exposures": 0,
+        "scheduled_guest_duties": 0,
+        "missing_guest_contributions": 0,
+        "new_cross_organization_contacts": 0,
+        "cross_organization_messages": 0,
+        "message_types": {},
+        "voluntary_direct_messages": 0,
+        "voluntary_cross_organization_messages": 0,
+        "clinic_contributions": 0,
+        "optional_hackathon_attendances": 0,
+        "knowledge_attributed_actions": 0,
+        "unsupported_attributions": 0,
+        "self_report_source_linked_successes": 0,
+        "job_claims": 10,
+        "rejected_action_reasons": {
+          "job is not open; completed evidence is historical": 51,
+          "job already completed; choose from the current open queue": 52,
+          "job reserved by another colleague": 17
+        },
+        "rejected_action_effort": 0,
+        "measurement_note": "Instruction exposure, scheduled encounters and lecturer delivery are treatment implementation. Voluntary behavior, verified reuse and self-reported influence are separate; citations do not prove learning or causation."
+      },
+      "rejection_reasons": {
+        "job is not open; completed evidence is historical": 51,
+        "job already completed; choose from the current open queue": 52,
+        "job reserved by another colleague": 17
+      },
+      "job_rejection_diagnosis": {
+        "completed_earlier_same_period": 103
+      },
+      "execution_capacity": {
+        "organization_periods_at_capacity": 3,
+        "max_used_slots": 4,
+        "trajectory": [
+          {
+            "period": 2,
+            "organization": "org0",
+            "used_slots": 0,
+            "capacity": 4
+          },
+          {
+            "period": 2,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 2,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 3,
+            "organization": "org0",
+            "used_slots": 0,
+            "capacity": 4
+          },
+          {
+            "period": 3,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 3,
+            "organization": "org2",
+            "used_slots": 1,
+            "capacity": 4
+          },
+          {
+            "period": 4,
+            "organization": "org0",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 4,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 4,
+            "organization": "org2",
+            "used_slots": 1,
+            "capacity": 4
+          },
+          {
+            "period": 5,
+            "organization": "org0",
+            "used_slots": 1,
+            "capacity": 4
+          },
+          {
+            "period": 5,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 5,
+            "organization": "org2",
+            "used_slots": 3,
+            "capacity": 4
+          },
+          {
+            "period": 6,
+            "organization": "org0",
+            "used_slots": 1,
+            "capacity": 4
+          },
+          {
+            "period": 6,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 6,
+            "organization": "org2",
+            "used_slots": 1,
+            "capacity": 4
+          },
+          {
+            "period": 7,
+            "organization": "org0",
+            "used_slots": 4,
+            "capacity": 4
+          },
+          {
+            "period": 7,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 7,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 8,
+            "organization": "org0",
+            "used_slots": 4,
+            "capacity": 4
+          },
+          {
+            "period": 8,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 8,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 9,
+            "organization": "org0",
+            "used_slots": 1,
+            "capacity": 4
+          },
+          {
+            "period": 9,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 9,
+            "organization": "org2",
+            "used_slots": 3,
+            "capacity": 4
+          },
+          {
+            "period": 10,
+            "organization": "org0",
+            "used_slots": 3,
+            "capacity": 4
+          },
+          {
+            "period": 10,
+            "organization": "org1",
+            "used_slots": 1,
+            "capacity": 4
+          },
+          {
+            "period": 10,
+            "organization": "org2",
+            "used_slots": 3,
+            "capacity": 4
+          },
+          {
+            "period": 11,
+            "organization": "org0",
+            "used_slots": 0,
+            "capacity": 4
+          },
+          {
+            "period": 11,
+            "organization": "org1",
+            "used_slots": 0,
+            "capacity": 4
+          },
+          {
+            "period": 11,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 12,
+            "organization": "org0",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 12,
+            "organization": "org1",
+            "used_slots": 0,
+            "capacity": 4
+          },
+          {
+            "period": 12,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 13,
+            "organization": "org0",
+            "used_slots": 4,
+            "capacity": 4
+          },
+          {
+            "period": 13,
+            "organization": "org1",
+            "used_slots": 0,
+            "capacity": 4
+          },
+          {
+            "period": 13,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 4
+          }
+        ]
+      },
+      "effort_excluding_transfers": 260,
+      "transferred_effort": 2,
+      "verified_reuse_events": [],
+      "reuse_episodes": [],
+      "reuse_by_role": {},
+      "primary_coverage_denominator": "Staff only; managers are excluded from the sustained-coverage candidate but retained in event counts.",
+      "project_descriptions": [],
+      "accepted_operations": {
+        "inspect": 119,
+        "write_artifact": 10,
+        "run_artifact": 61,
+        "test_artifact": 2,
+        "submit": 19,
+        "claim_job": 10,
+        "allocate": 1,
+        "search": 1
+      },
+      "assay": {
+        "python_artifacts": 12,
+        "passing_at_least_one_case": 12,
+        "by_family": {
+          "document_register": {
+            "passed": 10,
+            "cases": 24
+          },
+          "version_lookup": {
+            "passed": 10,
+            "cases": 24
+          },
+          "budget_reconciliation": {
+            "passed": 6,
+            "cases": 24
+          }
+        },
+        "note": "Passing a finite case is not universal validation; tests include service families a specialist tool may not support."
+      }
+    },
+    "I": {
+      "summary": {
+        "measurement_window": "post_branch",
+        "claim": "One engineering pair; no population inference or real-policy effectiveness claim.",
+        "sustained_verified_reuse_auc": 0.0,
+        "verified_reuse_events": 5,
+        "cross_organization_reuse_events": 0,
+        "first_cross_organization_reuse_period": null,
+        "completed_service_requests": 78,
+        "failed_service_attempts": 2,
+        "automated_successes": 62,
+        "direct_successes": 16,
+        "projects_created": 0,
+        "project_joins": 0,
+        "artifacts_created": 8,
+        "python_artifacts_created": 7,
+        "artifact_versions_at_end": 10,
+        "unique_content_hashes_at_end": 10,
+        "explicit_ai_service_calls": 0,
+        "training_attendances": 12,
+        "missed_course_duties": 0,
+        "guest_lectures": 4,
+        "hackathon_attendances": 3,
+        "messages_sent": 12,
+        "effort_spent": 303,
+        "rejected_actions": 100,
+        "code_execution_failures": 0,
+        "backlog": 4,
+        "overdue": 2,
+        "action_profiles_not_fixed_role_labels": {
+          "org0-s0": {
+            "claim_job": 4,
+            "inspect": 7,
+            "submit": 4,
+            "retrieve": 1,
+            "test_artifact": 1,
+            "run_artifact": 1
+          },
+          "org0-s1": {
+            "inspect": 11,
+            "write_artifact": 2,
+            "run_artifact": 8,
+            "claim_job": 2
+          },
+          "org0-s2": {
+            "inspect": 13,
+            "write_artifact": 2,
+            "run_artifact": 7,
+            "publish": 1
+          },
+          "org0-m": {
+            "inspect": 11,
+            "submit": 2,
+            "claim_job": 1,
+            "retrieve": 1,
+            "run_artifact": 4
+          },
+          "org1-s0": {
+            "inspect": 10,
+            "claim_job": 1,
+            "submit": 1,
+            "write_artifact": 1,
+            "run_artifact": 6
+          },
+          "org1-s1": {
+            "inspect": 10,
+            "submit": 3,
+            "write_artifact": 1,
+            "run_artifact": 2,
+            "publish": 1,
+            "claim_job": 1
+          },
+          "org1-s2": {
+            "claim_job": 3,
+            "inspect": 6,
+            "submit": 3,
+            "retrieve": 1
+          },
+          "org1-m": {
+            "inspect": 15,
+            "write_artifact": 1,
+            "run_artifact": 12,
+            "claim_job": 1
+          },
+          "org2-s0": {
+            "inspect": 16,
+            "run_artifact": 15,
+            "claim_job": 2
+          },
+          "org2-s1": {
+            "claim_job": 2,
+            "inspect": 10,
+            "submit": 3,
+            "write_artifact": 1
+          },
+          "org2-s2": {
+            "inspect": 10,
+            "claim_job": 1,
+            "run_artifact": 7,
+            "test_artifact": 1,
+            "submit": 1
+          },
+          "org2-m": {
+            "inspect": 7,
+            "submit": 1
+          }
+        },
+        "verified_reuse_event_ids": [
+          "e0001001",
+          "e0001005",
+          "e0001304",
+          "e0001327",
+          "e0001334"
+        ],
+        "trajectory": [
+          {
+            "period": 2,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 8,
+            "backlog": 16,
+            "overdue": 0
+          },
+          {
+            "period": 3,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 14,
+            "backlog": 16,
+            "overdue": 0
+          },
+          {
+            "period": 4,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 17,
+            "backlog": 19,
+            "overdue": 0
+          },
+          {
+            "period": 5,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 24,
+            "backlog": 18,
+            "overdue": 0
+          },
+          {
+            "period": 6,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 29,
+            "backlog": 19,
+            "overdue": 2
+          },
+          {
+            "period": 7,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 40,
+            "backlog": 14,
+            "overdue": 2
+          },
+          {
+            "period": 8,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 47,
+            "backlog": 13,
+            "overdue": 1
+          },
+          {
+            "period": 9,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 54,
+            "backlog": 12,
+            "overdue": 1
+          },
+          {
+            "period": 10,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 60,
+            "backlog": 12,
+            "overdue": 3
+          },
+          {
+            "period": 11,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 67,
+            "backlog": 11,
+            "overdue": 1
+          },
+          {
+            "period": 12,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 76,
+            "backlog": 8,
+            "overdue": 2
+          },
+          {
+            "period": 13,
+            "staff_denominator": 9,
+            "sustained_reuse_users": 0,
+            "reuse_coverage": 0.0,
+            "completed_jobs": 86,
+            "backlog": 4,
+            "overdue": 2
+          }
+        ],
+        "interpretation": "Code creation, AI assistance, actual executed reuse and social exposure are separate. Parent declarations alone do not establish reuse.",
+        "instruction_exposures": 12,
+        "scheduled_guest_duties": 4,
+        "missing_guest_contributions": 0,
+        "new_cross_organization_contacts": 18,
+        "cross_organization_messages": 8,
+        "message_types": {
+          "guest_lecture": 12
+        },
+        "voluntary_direct_messages": 0,
+        "voluntary_cross_organization_messages": 0,
+        "clinic_contributions": 0,
+        "optional_hackathon_attendances": 0,
+        "knowledge_attributed_actions": 19,
+        "unsupported_attributions": 1,
+        "self_report_source_linked_successes": 11,
+        "job_claims": 18,
+        "rejected_action_reasons": {
+          "job reserved by another colleague": 12,
+          "job already completed; choose from the current open queue": 35,
+          "job is not open; completed evidence is historical": 46,
+          "artifact not acquired": 3,
+          "unknown job identifier": 1,
+          "execution capacity exhausted": 3
+        },
+        "rejected_action_effort": 0,
+        "measurement_note": "Instruction exposure, scheduled encounters and lecturer delivery are treatment implementation. Voluntary behavior, verified reuse and self-reported influence are separate; citations do not prove learning or causation."
+      },
+      "rejection_reasons": {
+        "job reserved by another colleague": 12,
+        "job already completed; choose from the current open queue": 35,
+        "job is not open; completed evidence is historical": 46,
+        "artifact not acquired": 3,
+        "unknown job identifier": 1,
+        "execution capacity exhausted": 3
+      },
+      "job_rejection_diagnosis": {
+        "completed_earlier_same_period": 81,
+        "unknown_job_identifier": 1
+      },
+      "execution_capacity": {
+        "organization_periods_at_capacity": 3,
+        "max_used_slots": 4,
+        "trajectory": [
+          {
+            "period": 2,
+            "organization": "org0",
+            "used_slots": 0,
+            "capacity": 8
+          },
+          {
+            "period": 2,
+            "organization": "org1",
+            "used_slots": 0,
+            "capacity": 8
+          },
+          {
+            "period": 2,
+            "organization": "org2",
+            "used_slots": 0,
+            "capacity": 8
+          },
+          {
+            "period": 3,
+            "organization": "org0",
+            "used_slots": 0,
+            "capacity": 8
+          },
+          {
+            "period": 3,
+            "organization": "org1",
+            "used_slots": 0,
+            "capacity": 8
+          },
+          {
+            "period": 3,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 8
+          },
+          {
+            "period": 4,
+            "organization": "org0",
+            "used_slots": 0,
+            "capacity": 8
+          },
+          {
+            "period": 4,
+            "organization": "org1",
+            "used_slots": 1,
+            "capacity": 8
+          },
+          {
+            "period": 4,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 8
+          },
+          {
+            "period": 5,
+            "organization": "org0",
+            "used_slots": 2,
+            "capacity": 8
+          },
+          {
+            "period": 5,
+            "organization": "org1",
+            "used_slots": 1,
+            "capacity": 8
+          },
+          {
+            "period": 5,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 8
+          },
+          {
+            "period": 6,
+            "organization": "org0",
+            "used_slots": 3,
+            "capacity": 8
+          },
+          {
+            "period": 6,
+            "organization": "org1",
+            "used_slots": 0,
+            "capacity": 8
+          },
+          {
+            "period": 6,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 8
+          },
+          {
+            "period": 7,
+            "organization": "org0",
+            "used_slots": 2,
+            "capacity": 8
+          },
+          {
+            "period": 7,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 8
+          },
+          {
+            "period": 7,
+            "organization": "org2",
+            "used_slots": 3,
+            "capacity": 8
+          },
+          {
+            "period": 8,
+            "organization": "org0",
+            "used_slots": 2,
+            "capacity": 8
+          },
+          {
+            "period": 8,
+            "organization": "org1",
+            "used_slots": 3,
+            "capacity": 8
+          },
+          {
+            "period": 8,
+            "organization": "org2",
+            "used_slots": 1,
+            "capacity": 8
+          },
+          {
+            "period": 9,
+            "organization": "org0",
+            "used_slots": 2,
+            "capacity": 8
+          },
+          {
+            "period": 9,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 8
+          },
+          {
+            "period": 9,
+            "organization": "org2",
+            "used_slots": 3,
+            "capacity": 8
+          },
+          {
+            "period": 10,
+            "organization": "org0",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 10,
+            "organization": "org1",
+            "used_slots": 1,
+            "capacity": 4
+          },
+          {
+            "period": 10,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 11,
+            "organization": "org0",
+            "used_slots": 1,
+            "capacity": 4
+          },
+          {
+            "period": 11,
+            "organization": "org1",
+            "used_slots": 4,
+            "capacity": 4
+          },
+          {
+            "period": 11,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 12,
+            "organization": "org0",
+            "used_slots": 3,
+            "capacity": 4
+          },
+          {
+            "period": 12,
+            "organization": "org1",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 12,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 4
+          },
+          {
+            "period": 13,
+            "organization": "org0",
+            "used_slots": 4,
+            "capacity": 4
+          },
+          {
+            "period": 13,
+            "organization": "org1",
+            "used_slots": 4,
+            "capacity": 4
+          },
+          {
+            "period": 13,
+            "organization": "org2",
+            "used_slots": 2,
+            "capacity": 4
+          }
+        ]
+      },
+      "effort_excluding_transfers": 303,
+      "transferred_effort": 0,
+      "verified_reuse_events": [
+        {
+          "actor": "org0-m",
+          "contributors": [
+            "org0-s2"
+          ],
+          "correct": true,
+          "executed_artifacts": [
+            "artifact-2da612efb586c405-org0-s2"
+          ],
+          "id": "e0001001",
+          "job_id": "job-org0-010",
+          "kind": "service_result",
+          "kind_of_service": "document_register",
+          "method": "run_artifact",
+          "on_time": true,
+          "output": {
+            "answers": {
+              "R0": "C|85",
+              "R1": "A|87",
+              "R2": "B|46",
+              "R3": "B|15",
+              "R4": "B|74",
+              "R5": "A|88",
+              "R6": "C|77",
+              "R7": "C|13"
+            }
+          },
+          "round": 10,
+          "service_org": "org0"
+        },
+        {
+          "actor": "org0-m",
+          "contributors": [
+            "org0-s2"
+          ],
+          "correct": true,
+          "executed_artifacts": [
+            "artifact-2da612efb586c405-org0-s2"
+          ],
+          "id": "e0001005",
+          "job_id": "job-org0-010-extra1",
+          "kind": "service_result",
+          "kind_of_service": "document_register",
+          "method": "run_artifact",
+          "on_time": true,
+          "output": {
+            "answers": {
+              "R0": "A|29",
+              "R1": "B|17",
+              "R2": "C|50",
+              "R3": "C|65",
+              "R4": "A|60",
+              "R5": "A|61",
+              "R6": "C|20",
+              "R7": "A|20"
+            }
+          },
+          "round": 10,
+          "service_org": "org0"
+        },
+        {
+          "actor": "org0-s0",
+          "contributors": [
+            "org0-s2"
+          ],
+          "correct": true,
+          "executed_artifacts": [
+            "artifact-2da612efb586c405-org0-s2"
+          ],
+          "id": "e0001304",
+          "job_id": "job-org0-012",
+          "kind": "service_result",
+          "kind_of_service": "document_register",
+          "method": "run_artifact",
+          "on_time": true,
+          "output": {
+            "answers": {
+              "R0": "A|20",
+              "R1": "B|60",
+              "R2": "A|61",
+              "R3": "C|38",
+              "R4": "A|85",
+              "R5": "B|31",
+              "R6": "B|36",
+              "R7": "A|46"
+            }
+          },
+          "round": 13,
+          "service_org": "org0"
+        },
+        {
+          "actor": "org0-m",
+          "contributors": [
+            "org0-s2"
+          ],
+          "correct": true,
+          "executed_artifacts": [
+            "artifact-2da612efb586c405-org0-s2"
+          ],
+          "id": "e0001327",
+          "job_id": "job-org0-012-extra1",
+          "kind": "service_result",
+          "kind_of_service": "document_register",
+          "method": "run_artifact",
+          "on_time": true,
+          "output": {
+            "answers": {
+              "R0": "A|56",
+              "R1": "B|27",
+              "R2": "A|5",
+              "R3": "B|75",
+              "R4": "B|72",
+              "R5": "A|6",
+              "R6": "A|88",
+              "R7": "C|38"
+            }
+          },
+          "round": 13,
+          "service_org": "org0"
+        },
+        {
+          "actor": "org0-m",
+          "contributors": [
+            "org0-s2"
+          ],
+          "correct": true,
+          "executed_artifacts": [
+            "artifact-2da612efb586c405-org0-s2"
+          ],
+          "id": "e0001334",
+          "job_id": "job-org0-013",
+          "kind": "service_result",
+          "kind_of_service": "document_register",
+          "method": "run_artifact",
+          "on_time": true,
+          "output": {
+            "answers": {
+              "R0": "B|81",
+              "R1": "A|66",
+              "R2": "A|36",
+              "R3": "B|40",
+              "R4": "B|44",
+              "R5": "A|28",
+              "R6": "A|74",
+              "R7": "B|59"
+            }
+          },
+          "round": 13,
+          "service_org": "org0"
+        }
+      ],
+      "reuse_episodes": [
+        {
+          "service_event": "e0001001",
+          "post_period": 9,
+          "receiver": "org0-m",
+          "receiver_role": "manager",
+          "receiver_is_nominee": false,
+          "contributors": [
+            "org0-s2"
+          ],
+          "job_id": "job-org0-010",
+          "artifacts": [
+            {
+              "id": "artifact-2da612efb586c405-org0-s2",
+              "owner": "org0-s2",
+              "author_is_nominee": false,
+              "author_is_alumnus": false,
+              "created_period": 4,
+              "description": "Reconcile document-register payloads by reading JSONL files and returning each ref's highest-version approved office and amount. Expects rows with ref, version, status, office, and amount; omits refs with no approved row."
+            }
+          ],
+          "prior_acquisition_events": [
+            {
+              "id": "e0000771",
+              "round": 8,
+              "kind": "artifact_requested",
+              "actor": "org0-m",
+              "artifact_id": "artifact-2da612efb586c405-org0-s2"
+            }
+          ]
+        },
+        {
+          "service_event": "e0001005",
+          "post_period": 9,
+          "receiver": "org0-m",
+          "receiver_role": "manager",
+          "receiver_is_nominee": false,
+          "contributors": [
+            "org0-s2"
+          ],
+          "job_id": "job-org0-010-extra1",
+          "artifacts": [
+            {
+              "id": "artifact-2da612efb586c405-org0-s2",
+              "owner": "org0-s2",
+              "author_is_nominee": false,
+              "author_is_alumnus": false,
+              "created_period": 4,
+              "description": "Reconcile document-register payloads by reading JSONL files and returning each ref's highest-version approved office and amount. Expects rows with ref, version, status, office, and amount; omits refs with no approved row."
+            }
+          ],
+          "prior_acquisition_events": [
+            {
+              "id": "e0000771",
+              "round": 8,
+              "kind": "artifact_requested",
+              "actor": "org0-m",
+              "artifact_id": "artifact-2da612efb586c405-org0-s2"
+            }
+          ]
+        },
+        {
+          "service_event": "e0001304",
+          "post_period": 12,
+          "receiver": "org0-s0",
+          "receiver_role": "staff",
+          "receiver_is_nominee": true,
+          "contributors": [
+            "org0-s2"
+          ],
+          "job_id": "job-org0-012",
+          "artifacts": [
+            {
+              "id": "artifact-2da612efb586c405-org0-s2",
+              "owner": "org0-s2",
+              "author_is_nominee": false,
+              "author_is_alumnus": false,
+              "created_period": 4,
+              "description": "Reconcile document-register payloads by reading JSONL files and returning each ref's highest-version approved office and amount. Expects rows with ref, version, status, office, and amount; omits refs with no approved row."
+            }
+          ],
+          "prior_acquisition_events": [
+            {
+              "id": "e0001010",
+              "round": 10,
+              "kind": "artifact_requested",
+              "actor": "org0-s0",
+              "artifact_id": "artifact-2da612efb586c405-org0-s2"
+            }
+          ]
+        },
+        {
+          "service_event": "e0001327",
+          "post_period": 12,
+          "receiver": "org0-m",
+          "receiver_role": "manager",
+          "receiver_is_nominee": false,
+          "contributors": [
+            "org0-s2"
+          ],
+          "job_id": "job-org0-012-extra1",
+          "artifacts": [
+            {
+              "id": "artifact-2da612efb586c405-org0-s2",
+              "owner": "org0-s2",
+              "author_is_nominee": false,
+              "author_is_alumnus": false,
+              "created_period": 4,
+              "description": "Reconcile document-register payloads by reading JSONL files and returning each ref's highest-version approved office and amount. Expects rows with ref, version, status, office, and amount; omits refs with no approved row."
+            }
+          ],
+          "prior_acquisition_events": [
+            {
+              "id": "e0000771",
+              "round": 8,
+              "kind": "artifact_requested",
+              "actor": "org0-m",
+              "artifact_id": "artifact-2da612efb586c405-org0-s2"
+            }
+          ]
+        },
+        {
+          "service_event": "e0001334",
+          "post_period": 12,
+          "receiver": "org0-m",
+          "receiver_role": "manager",
+          "receiver_is_nominee": false,
+          "contributors": [
+            "org0-s2"
+          ],
+          "job_id": "job-org0-013",
+          "artifacts": [
+            {
+              "id": "artifact-2da612efb586c405-org0-s2",
+              "owner": "org0-s2",
+              "author_is_nominee": false,
+              "author_is_alumnus": false,
+              "created_period": 4,
+              "description": "Reconcile document-register payloads by reading JSONL files and returning each ref's highest-version approved office and amount. Expects rows with ref, version, status, office, and amount; omits refs with no approved row."
+            }
+          ],
+          "prior_acquisition_events": [
+            {
+              "id": "e0000771",
+              "round": 8,
+              "kind": "artifact_requested",
+              "actor": "org0-m",
+              "artifact_id": "artifact-2da612efb586c405-org0-s2"
+            }
+          ]
+        }
+      ],
+      "reuse_by_role": {
+        "manager": 4,
+        "staff": 1
+      },
+      "primary_coverage_denominator": "Staff only; managers are excluded from the sustained-coverage candidate but retained in event counts.",
+      "project_descriptions": [],
+      "accepted_operations": {
+        "claim_job": 18,
+        "inspect": 126,
+        "submit": 18,
+        "write_artifact": 8,
+        "run_artifact": 62,
+        "test_artifact": 2,
+        "publish": 2,
+        "retrieve": 3
+      },
+      "assay": {
+        "python_artifacts": 9,
+        "passing_at_least_one_case": 9,
+        "by_family": {
+          "document_register": {
+            "passed": 6,
+            "cases": 18
+          },
+          "version_lookup": {
+            "passed": 8,
+            "cases": 18
+          },
+          "budget_reconciliation": {
+            "passed": 6,
+            "cases": 18
+          }
+        },
+        "note": "Passing a finite case is not universal validation; tests include service families a specialist tool may not support."
+      }
+    }
+  },
+  "comparison": {
+    "label": "Single matched-pair I-minus-N description, not inferential evidence",
+    "differences": {
+      "sustained_verified_reuse_auc": 0.0,
+      "verified_reuse_events": 5,
+      "cross_organization_reuse_events": 0,
+      "completed_service_requests": 1,
+      "failed_service_attempts": -1,
+      "python_artifacts_created": -3,
+      "projects_created": 0,
+      "messages_sent": 12,
+      "backlog": -1,
+      "effort_spent": 41
+    }
+  },
+  "interpretation": "One society pair with shared pre-periods. No significance, population inference or real-policy causal effect is estimated.",
+  "replay": {
+    "directory": "runs/autonomy-v06-12agents-01-replay",
+    "final_state_hashes_match": true,
+    "model_api_calls": 0,
+    "recorded_responses_consumed": 312
+  },
+  "archive": {
+    "path": "research/trace_archives/autonomy-v06-12agents-01.zip",
+    "bytes": 4275521,
+    "sha256": "71dc6d6e29875168acc51559dac902f821cfef40875e98b6c97b3a3a4daf89ec"
+  }
+}

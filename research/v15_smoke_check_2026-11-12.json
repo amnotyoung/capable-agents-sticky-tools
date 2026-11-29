@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-11-12",
+  "kind": "v15_smoke_check",
+  "excluded_from_analysis": true,
+  "authorization": "User asked to run the v0.15 smoke block on battery (2026-11-12).",
+  "freeze": "research/v15_frozen_protocol_2026-11-12.json",
+  "seed": 4400,
+  "post_rounds": 8,
+  "directory": "runs/autonomy-v15-smoke-seed4400",
+  "registry": "runs/v15_smoke_registry.json",
+  "status": "completed_and_replayed",
+  "api_attempts": 675,
+  "conservative_usd": 0.978651,
+  "wall_clock_minutes": 24.1,
+  "power": "battery 78% at start, caffeinate -i",
+  "mechanics": {
+    "plan_requests": {
+      "L2N": 278,
+      "L2A": 295
+    },
+    "schema_with_notify_delay": {
+      "L2N": 0,
+      "L2A": 295
+    },
+    "observations_with_accountability_rules": {
+      "L2N": 0,
+      "L2A": 256,
+      "note": "internal agents only; mentors excluded by design"
+    },
+    "notify_delay": {
+      "chosen": 4,
+      "accepted": 4,
+      "missed_notices": 0
+    },
+    "evaluations": "not reached (first at post 24); verified by fixture tests"
+  },
+  "behaviour_descriptive_only": {
+    "reasoning_mentions_deadline_overdue_evaluation_notice_grade": {
+      "L2N": 11,
+      "L2A": 162
+    },
+    "correct_results": {
+      "L2N": 53,
+      "L2A": 50
+    },
+    "correct_on_time": {
+      "L2N": 48,
+      "L2A": 41
+    },
+    "unused_effort_share": {
+      "L2N": 0.26,
+      "L2A": 0.2
+    },
+    "tool_activity": "none in either condition",
+    "note": "8기간 점검의 기술 통계다. 분석에 쓰지 않으며 동결 규칙에 따라 설계 변경 근거가 될 수 없다."
+  },
+  "mechanical_defects_found": "없음",
+  "changes_after_smoke": "없음",
+  "projection": {
+    "usd_per_society_period": 0.0544,
+    "matrix_society_periods": 3136,
+    "linear_usd": 171,
+    "caveat": "초기 8기간 단가. 후반은 맥락이 길어 더 비쌀 수 있다(동결 추정 160~240, 상한 300).",
+    "duration": "단일 블록 18 사회-기간에 24분. 본 실행 블록당 98 사회-기간, 8블록 병렬 4회차로 대략 9~13시간"
+  }
+}

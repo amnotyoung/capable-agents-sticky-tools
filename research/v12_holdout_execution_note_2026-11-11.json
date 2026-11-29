@@ -1,0 +1,65 @@
+{
+  "title": "v0.12 확증 집합 19쌍: 정의 정정과 실행 경로",
+  "as_of": "2026-11-11",
+  "kind": "disclosure_and_execution_path",
+  "new_model_api_calls": 0,
+  "relation_to_frozen_plan": {
+    "plan": "research/v12_supplementary_analysis_plan_2026-11-11.json",
+    "plan_sha256": "f6983445135d6bc39330c3239932035856c36102ea11eebde6291e3d02e0b986",
+    "plan_modified": false,
+    "unchanged": "확증 집합의 쌍 목록(A 4106-4108, B~E 4105-4108), 가설 S1~S4, 검정 방법, Holm 보정, 분석 코드(scripts/analyze_v12_reuse_funnel.py, sha256 a059e19f...)",
+    "corrected_statement": "고정본의 확증 집합 정의 '요청이 한 번도 나가지 않은 쌍'은 사실과 다르다. 정확히는 '처치 이후 행동 기록(events.jsonl)이 없고, 첫 공통 단계 요청에서 크레딧 소진으로 멈춘 쌍'이다."
+  },
+  "facts": {
+    "source": "runs/v12_progress_context.json 및 각 쌍의 manifest.json, calls.jsonl, network_attempts/",
+    "what_happened": "2026-10-14 07:02~07:04 UTC, 크레딧 소진 이후에도 동결 실행기가 대기 중인 쌍을 차례로 시작했다. 19쌍 각각이 공통 단계(round 0) 요청 14건을 보냈고 HTTP 429(credit_balance_exhausted, insufficient_quota)로 멈췄다.",
+    "pairs": 19,
+    "requests_sent": 266,
+    "valid_saved_responses": 46,
+    "per_pair_saved_responses": {"A-4106": 4, "A-4107": 1, "A-4108": 3, "B-4105": 8, "B-4106": 1, "B-4107": 2, "B-4108": 2, "C-4105": 1, "C-4106": 6, "C-4107": 2, "C-4108": 2, "D-4105": 2, "D-4106": 3, "D-4107": 3, "D-4108": 3, "E-4105": 0, "E-4106": 2, "E-4107": 1, "E-4108": 0},
+    "unanswered_requests": 220,
+    "prior_attempts_per_unanswered_request": 1,
+    "events_files": 0,
+    "seen_by_any_analysis": "아니다. 재사용 경로 집계는 events.jsonl만 읽으며 이 쌍들에는 없다. 저장 응답 46건은 N/I 분기 이전의 공통 단계 결정이다."
+  },
+  "holdout_status": "처치 이후 행동이 관측·분석된 적이 없으므로 확증 집합으로 유지한다. 위 정정은 정의 문장의 사실 오류를 공개하는 것이며 가설·검정을 바꾸지 않는다.",
+  "decision": {
+    "date": "2026-11-11",
+    "by": "user",
+    "choice": "저장 응답 이어서 재개 (exact-prefix continuation)",
+    "rejected_alternative": "새 폴더에서 처음부터 시작: 저장 응답 46건을 버리고 다시 뽑으므로 동결 프로토콜의 행동 재표집 금지에 어긋난다.",
+    "paid_execution_authorized": false,
+    "note": "경로 선택만 승인됐다. 유료 실행은 크레딧 충전 확인과 별도의 명시적 승인 뒤에만 시작한다."
+  },
+  "execution_path": {
+    "script": "scripts/run_v12_holdout.py",
+    "script_sha256": "563034869cdff10d71958d6cfdfb85c7f4d82dd6affc369246fc7659765d3c7c",
+    "frozen_runtime_unchanged": "ai_champ_mas/ 동결 소스, 프롬프트, 설정, 원본 폴더를 바꾸지 않는다. 실행 전 frozen_check로 74개 소스와 2개 스크립트 해시를 확인한다.",
+    "reuse": "PrefixThenLive(v0.12 동결 전송)로 저장 응답을 재사용하고 미응답 요청만 다시 보낸다. 요청당 최대 4회 시도 한도에 기존 429 시도 1회가 포함된다.",
+    "concurrency": "동결 값 그대로: 병렬 8쌍, 쌍당 전송 작업자는 설정의 transport_concurrency",
+    "budget": "공유 원장 runs/v12-budget.sqlite, 상한 USD 400. 2026-11-11 현재 보수적 누계 USD 103.605085(시도 57,639건, 미확인 393건 포함)",
+    "outputs": "runs/autonomy-v12-<V>-seed<S>-resume1. 동결 집계 코드가 이미 이 이름을 우선 읽는다.",
+    "after_each_pair": "동결 재생 → 불일치 시 압축 전에 별도 표지의 기록 도구 재생(scripts/replay_v12_recorded_tools.py) → 무손실 압축. 재생 결과는 기록만 하고 표지를 바꾸지 않는다.",
+    "safeguards": [
+      "전원 어댑터 연결이 아니면 시작하지 않는다(caffeinate -s는 AC에서만 동작).",
+      "caffeinate -i -s -w <pid>로 실행 동안만 잠자기를 막는다.",
+      "디스크 여유 12GiB 미만이면 시작하지 않는다. 실행 중에는 동결 실행기의 3GiB 정지선을 따른다.",
+      "429, 예산 소진, 디스크 정지가 한 번이라도 나면 대기 중인 쌍을 새로 시작하지 않는다(2026-10-14 재발 방지).",
+      "registry(runs/v12_holdout_registry.json)가 있거나 출력 폴더가 있으면 시작하지 않는다."
+    ]
+  },
+  "offline_prefix_verification": {
+    "file": "research/v12_holdout_prefix_verification_2026-11-11.json",
+    "result": "19쌍 모두 통과. 저장 응답 46건이 같은 입력·스키마로 정확히 재사용되고, 멈춘 시점의 세계 상태 해시가 원본과 같다. 원본 파일 해시 불변.",
+    "network": "소켓 연결을 막은 상태로 실행. 새 API 호출 0, 예산 원장 시도 수 57,639 그대로."
+  },
+  "budget_estimate": "약 USD 122 (고정본의 선형 외삽, 청구서 확인값 아님)",
+  "hold_decision": {
+    "date": "2026-11-11",
+    "by": "user",
+    "decision": "확증 집합 실행 보류. 다음 단계는 직접 전달의 여부·시점을 무작위 배정하는 새 설계로 개입 효과를 묻는다.",
+    "reason": "탐색 비율이 유지된다고 가정한 대략 계산에서 S1은 거의 확실히 재현되지만 전달 없이는 타인 도구를 쓰기 어려운 구조라 정보가 적고, 개입 효과에 해당하는 S3(정확 부호검정, 비영 쌍 약 11개)와 S4(정확 McNemar, 불일치 쌍 약 8개)의 검정력은 각각 약 10% 미만, 약 15%로 판단 불가로 끝날 가능성이 높다. 비용은 선형 추정 USD 122, 후반 단가 상승 시 더 클 수 있다.",
+    "state_left": "19쌍 원본 폴더·저장 응답·확증 집합 지위 그대로. 실행기와 오프라인 검증은 준비된 상태로 남긴다. 실행하지 않았으므로 S1~S4는 미판정이며, 탐색 집합 수치는 확증 근거가 아니다.",
+    "paid_execution": "없음"
+  }
+}
