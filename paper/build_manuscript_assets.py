@@ -1134,7 +1134,7 @@ def plot_fig6(metrics: dict) -> None:
 
     fig.text(
         0.06, 0.955,
-        "Cross-author tool reuse emerges long after training ends",
+        "Most cross-author tool reuse accumulates after period 24",
         fontsize=12.5, fontweight="bold", color="#111111", ha="left", va="top",
     )
     fig.text(
