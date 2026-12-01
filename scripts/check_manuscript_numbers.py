@@ -196,6 +196,36 @@ need("v20 posthoc offer channels I",
      f"${ch_i['message_attachment']}$ attached to a message; ${ch_i['never_attached_to_message']}$ of the "
      f"${pf_i['tools_by_author_class']['champion']['offered']}$ never attached to any message")
 
+# Study 3 post-hoc trace audit and cross-study diffusion trajectory checks
+ta = v20["posthoc_trace_audit"]
+ta_i = ta["champion_tools_summary"]["I"]
+ta_n = ta["champion_tools_summary"]["N"]
+nb_i = ta["nonbuilder_champions_summary"]["I"]
+nb_n = ta["nonbuilder_champions_summary"]["N"]
+dd = ta["direct_delivery_pairs_summary"]
+need("v20 trace passive-only I share", frac(ta_i["by_category"]["passive_offer_only"], ta_i["working_tools_total"]))
+need("v20 trace nonbuilder reuse I", frac(nb_i["reused_other_tool"], nb_i["total_nonbuilders"]))
+need("v20 trace nonbuilder reuse N", frac(nb_n["reused_other_tool"], nb_n["total_nonbuilders"]))
+need("v20 trace direct total pairs", f"${dd['total_direct_pairs']}$")
+need("v20 trace direct late nonreused", frac(dd["nonreused_late_p39_48"], dd["nonreused_pairs"]))
+need("v20 trace direct late reused", frac(dd["reused_late_p39_48"], dd["reused_pairs"]))
+need("v20 trace direct prepared nonreused", frac(dd["nonreused_prepared"], dd["nonreused_pairs"]))
+need("v20 trace direct zero refusal", frac(dd["nonreused_explicit_rejection_count"], dd["nonreused_pairs"]))
+need("v20 trace median arrival nonreused", f"${dd['nonreused_median_arrival_period']}$")
+need("v20 trace median arrival reused", f"${dd['reused_median_arrival_period']}$")
+
+dt = M["diffusion_trajectories"]
+dt16_n, dt16_i = dt["v16_study2"]["N"], dt["v16_study2"]["I"]
+dt20_n, dt20_i = dt["v20_study3"]["N"], dt["v20_study3"]["I"]
+need("diff v12 NA I@24->48", f"${dt['v12_study1']['I']['nelson_aalen_cum_events_per_soc'][23]:.2f} \\to {dt['v12_study1']['I']['nelson_aalen_cum_events_per_soc'][47]:.2f}$")
+need("diff v12 NA N@24->48", f"${dt['v12_study1']['N']['nelson_aalen_cum_events_per_soc'][23]:.2f} \\to {dt['v12_study1']['N']['nelson_aalen_cum_events_per_soc'][47]:.2f}$")
+v16_after24 = (dt16_n["cum_events_total"][47] - dt16_n["cum_events_total"][23]) + (dt16_i["cum_events_total"][47] - dt16_i["cum_events_total"][23])
+v16_tot = dt16_n["cum_events_total"][47] + dt16_i["cum_events_total"][47]
+need("diff v16 after p24", frac(v16_after24, v16_tot))
+v20_nonalum_after24 = dt20_i["cum_events_non_alumnus"][47] - dt20_i["cum_events_non_alumnus"][23]
+need("diff v20 I non-alumnus after p24", frac(v20_nonalum_after24, dt20_i["cum_events_non_alumnus"][47]))
+need("diff v20 N after p24", frac(dt20_n["cum_events_total"][47] - dt20_n["cum_events_total"][23], dt20_n["cum_events_total"][47]))
+
 failed = [c for c in checks if not c[2]]
 for label, fragment, ok in checks:
     print(("ok   " if ok else "FAIL ") + f"{label}: {fragment}")

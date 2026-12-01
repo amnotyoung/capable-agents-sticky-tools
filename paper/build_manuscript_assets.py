@@ -9,6 +9,7 @@ Usage:
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 os.environ.setdefault("MPLCONFIGDIR", "/tmp/mplcache")
@@ -89,6 +90,8 @@ def compute_metrics() -> dict:
     v20_rec = load_json("research/v20_analysis_record_2026-11-28.json")
     v20 = load_json("research/v20_results.json")
     v20_funnel = load_json("research/v20_posthoc_funnel_2026-11-28.json")
+    v20_trace = load_json("research/v20_posthoc_trace_audit_2026-12-01.json")
+    diff_traj = load_json("research/diffusion_trajectories_2026-12-01.json")
 
     # 1. Cross-version summaries (v0.5 - v0.12 at 24p)
     by_ver: dict[str, dict] = {}
@@ -192,68 +195,130 @@ def compute_metrics() -> dict:
             nom_offer_diffs.append(sum(a in noms for a in sI["offered"]) - sum(a in noms for a in sN["offered"]))
             nom_reuse_diffs.append(sum(a in noms for a in sI["reusers"]) - sum(a in noms for a in sN["reusers"]))
 
-    # 4. Event-level contextual audit on hash-faithful locally archived v0.12 logs
-    mismatch_pairs = {("A", 4102), ("B", 4103), ("C", 4102), ("E", 4102)}
-    avail_logs = {}
-    for s in funnel["societies"]:
-        v, seed, arm = s["variant"], s["seed"], s["arm"]
-        opts = [
-            ROOT / f"runs/autonomy-v12-{v}-seed{seed}-resume1/{arm}/events.jsonl",
-            ROOT / f"runs/autonomy-v12-{v}-seed{seed}/{arm}/events.jsonl",
-            ROOT / f"runs/autonomy-v12-{v}-seed{seed}-replay-recorded-tools/{arm}/events.jsonl",
-        ]
-        if (v, seed) not in mismatch_pairs:
-            opts.append(ROOT / f"runs/autonomy-v12-{v}-seed{seed}-replay/{arm}/events.jsonl")
-        for p in opts:
-            if p.exists() and not is_evicted(p):
-                avail_logs[(v, seed, arm)] = p
-                break
+    # 4. Event-level contextual audit on hash-faithful v0.12 logs (frozen in research/ for standalone reproducibility)
+    v12_audit_path = ROOT / "research/v12_context_audit_2026-11-30.json"
+    if v12_audit_path.exists() and not is_evicted(v12_audit_path):
+        v12_audit_doc = load_json("research/v12_context_audit_2026-11-30.json")
+        v12_audit_summary = v12_audit_doc["summary"]
+    else:
+        mismatch_pairs = {("A", 4102), ("B", 4103), ("C", 4102), ("E", 4102)}
+        avail_logs = {}
+        included_societies, excluded_societies = [], []
+        for s in funnel["societies"]:
+            v, seed, arm = s["variant"], s["seed"], s["arm"]
+            opts = [
+                ROOT / f"runs/autonomy-v12-{v}-seed{seed}-resume1/{arm}/events.jsonl",
+                ROOT / f"runs/autonomy-v12-{v}-seed{seed}/{arm}/events.jsonl",
+                ROOT / f"runs/autonomy-v12-{v}-seed{seed}-replay-recorded-tools/{arm}/events.jsonl",
+            ]
+            if (v, seed) not in mismatch_pairs:
+                opts.append(ROOT / f"runs/autonomy-v12-{v}-seed{seed}-replay/{arm}/events.jsonl")
+            chosen = None
+            for p in opts:
+                if p.exists() and not is_evicted(p):
+                    avail_logs[(v, seed, arm)] = p
+                    chosen = p
+                    break
+            if chosen is not None:
+                raw_bytes = chosen.read_bytes()
+                included_societies.append({
+                    "variant": v,
+                    "seed": seed,
+                    "arm": arm,
+                    "path": str(chosen.relative_to(ROOT)),
+                    "events_sha256": hashlib.sha256(raw_bytes).hexdigest(),
+                    "funnel_offered_recipients": len(s["offered"]),
+                    "funnel_reusers": len(s["reusers"]),
+                })
+            else:
+                reason = (
+                    "raw events.jsonl offloaded by cloud storage (iCloud Drive) and unloaded replay diverged on wall-clock timeout"
+                    if (v, seed) in mismatch_pairs
+                    else "interrupted (<48-period) run without replay directory and raw events.jsonl offloaded by cloud storage (iCloud Drive)"
+                )
+                excluded_societies.append({
+                    "variant": v,
+                    "seed": seed,
+                    "arm": arm,
+                    "in_replay_timeout_pair": (v, seed) in mismatch_pairs,
+                    "reason": reason,
+                    "funnel_offered_recipients": len(s["offered"]),
+                    "funnel_reusers": len(s["reusers"]),
+                })
 
-    recipient_context = {}
-    total_delivery_msgs = 0
-    for (v, seed, arm), path in sorted(avail_logs.items()):
-        evs = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
-        arts, reused = {}, set()
-        for e in evs:
-            if e["kind"] == "artifact_created":
-                arts[e["artifact_id"]] = (e["actor"], e["kind_of_artifact"])
-            elif (
-                e["kind"] == "service_result"
-                and e.get("method") == "run_artifact"
-                and e.get("correct")
-                and any(c != e["actor"] for c in e.get("contributors", []))
-            ):
-                reused.add(e["actor"])
-        cur_tests, cur_grants = {}, set()
-        for e in evs:
-            k = e["kind"]
-            if k == "test_scope_recorded":
-                cur_tests.setdefault(e["artifact_id"], []).append(e["scope"].get("organization"))
-            elif k == "case_access_responded" and e.get("decision") == "grant":
-                cur_grants.add((e["actor"], e["requester"]))
-            elif k == "message_received" and str(e.get("actor", "")).startswith("org"):
-                py_ids = [
-                    x for x in e.get("artifact_ids", [])
-                    if arts.get(x, (None, None))[1] == "python" and arts.get(x, (None, None))[0] != e["actor"]
-                ]
-                if py_ids:
-                    total_delivery_msgs += 1
-                    key = (v, seed, arm, e["actor"])
-                    if key not in recipient_context:
-                        aid, sender = e["actor"], e["sender"]
-                        org = aid.split("-")[0]
-                        t_orgs = [t for x in py_ids for t in cur_tests.get(x, [])]
-                        recipient_context[key] = {
-                            "arm": arm,
-                            "is_manager": aid.endswith("-m"),
-                            "prior_grant": (aid, sender) in cur_grants,
-                            "tested_on_own_org": org in t_orgs,
-                            "tested_only_external": bool(t_orgs) and all(str(t).startswith("external") for t in t_orgs),
-                            "reused": aid in reused,
-                        }
+        recipient_context = {}
+        total_delivery_msgs = 0
+        for (v, seed, arm), path in sorted(avail_logs.items()):
+            evs = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+            arts, reused = {}, set()
+            for e in evs:
+                if e["kind"] == "artifact_created":
+                    arts[e["artifact_id"]] = (e["actor"], e["kind_of_artifact"])
+                elif (
+                    e["kind"] == "service_result"
+                    and e.get("method") == "run_artifact"
+                    and e.get("correct")
+                    and any(c != e["actor"] for c in e.get("contributors", []))
+                ):
+                    reused.add(e["actor"])
+            cur_tests, cur_grants = {}, set()
+            for e in evs:
+                k = e["kind"]
+                if k == "test_scope_recorded":
+                    cur_tests.setdefault(e["artifact_id"], []).append(e["scope"].get("organization"))
+                elif k == "case_access_responded" and e.get("decision") == "grant":
+                    cur_grants.add((e["actor"], e["requester"]))
+                elif k == "message_received" and str(e.get("actor", "")).startswith("org"):
+                    py_ids = [
+                        x for x in e.get("artifact_ids", [])
+                        if arts.get(x, (None, None))[1] == "python" and arts.get(x, (None, None))[0] != e["actor"]
+                    ]
+                    if py_ids:
+                        total_delivery_msgs += 1
+                        key = (v, seed, arm, e["actor"])
+                        if key not in recipient_context:
+                            aid, sender = e["actor"], e["sender"]
+                            org = aid.split("-")[0]
+                            t_orgs = [t for x in py_ids for t in cur_tests.get(x, [])]
+                            recipient_context[key] = {
+                                "variant": v,
+                                "seed": seed,
+                                "arm": arm,
+                                "recipient": aid,
+                                "sender": sender,
+                                "is_manager": aid.endswith("-m"),
+                                "prior_grant": (aid, sender) in cur_grants,
+                                "tested_on_own_org": org in t_orgs,
+                                "tested_only_external": bool(t_orgs) and all(str(t).startswith("external") for t in t_orgs),
+                                "reused": aid in reused,
+                            }
 
-    rc_vals = list(recipient_context.values())
-    n_staff_rc = [x for x in rc_vals if x["arm"] == "N" and not x["is_manager"]]
+        rc_vals = list(recipient_context.values())
+        n_staff_rc = [x for x in rc_vals if x["arm"] == "N" and not x["is_manager"]]
+        v12_audit_summary = {
+            "hash_faithful_societies_inspected": len(avail_logs),
+            "total_societies": 42,
+            "delivery_messages": total_delivery_msgs,
+            "unique_recipients": len(rc_vals),
+            "tested_on_recipient_org": sum(x["tested_on_own_org"] for x in rc_vals),
+            "tested_only_external": sum(x["tested_only_external"] for x in rc_vals),
+            "arm_N_staff_recipients": len(n_staff_rc),
+            "arm_N_staff_with_prior_grant": sum(x["prior_grant"] for x in n_staff_rc),
+        }
+        v12_audit_doc = {
+            "as_of": "2026-11-30",
+            "description": (
+                "Frozen output of the post-hoc event-level contextual delivery audit across the 30 of 42 v0.12 "
+                "societies whose hash-faithful events.jsonl logs were locally resident on disk at audit time "
+                "(12 societies had raw events.jsonl offloaded by macOS iCloud Drive: 2 in replay-timeout pairs "
+                "and 10 interrupted runs without a separate replay directory)."
+            ),
+            "summary": v12_audit_summary,
+            "included_societies": included_societies,
+            "excluded_societies": excluded_societies,
+            "recipients": rc_vals,
+        }
+        v12_audit_path.write_text(json.dumps(v12_audit_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     # 5. Study 2 (v0.16) pathway audit and 8-block common-prefix (p <= 41) sensitivity
     v16_supp_path = ROOT / "research/v16_pathway_and_sensitivity_2026-11-26.json"
@@ -462,6 +527,11 @@ def compute_metrics() -> dict:
             "totals_by_arm": v20_funnel["totals_by_arm"],
             "champion_effort_budget_per_arm": v20_funnel["champions_per_arm"] * 48 * 4,
         },
+        "posthoc_trace_audit": {
+            "champion_tools_summary": v20_trace["champion_tools_summary"],
+            "nonbuilder_champions_summary": v20_trace["nonbuilder_champions_summary"],
+            "direct_delivery_pairs_summary": v20_trace["direct_delivery_pairs_summary"],
+        },
     }
 
     return {
@@ -487,16 +557,7 @@ def compute_metrics() -> dict:
             "reuse_N_greater": sum(d < 0 for d in nom_reuse_diffs),
             "reuse_ties": sum(d == 0 for d in nom_reuse_diffs),
         },
-        "v12_contextual_delivery_audit": {
-            "hash_faithful_societies_inspected": len(avail_logs),
-            "total_societies": 42,
-            "delivery_messages": total_delivery_msgs,
-            "unique_recipients": len(rc_vals),
-            "tested_on_recipient_org": sum(x["tested_on_own_org"] for x in rc_vals),
-            "tested_only_external": sum(x["tested_only_external"] for x in rc_vals),
-            "arm_N_staff_recipients": len(n_staff_rc),
-            "arm_N_staff_with_prior_grant": sum(x["prior_grant"] for x in n_staff_rc),
-        },
+        "v12_contextual_delivery_audit": v12_audit_summary,
         "v12_48p_totals": cross["v12_reuse_totals"],
         "v12_replay_validation": {
             "mismatch_pairs": len(replay_val["pairs"]),
@@ -533,6 +594,11 @@ def compute_metrics() -> dict:
             },
         },
         "v20_study3": v20_study3,
+        "diffusion_trajectories": {
+            "v12_study1": diff_traj["v12_study1"]["arms"],
+            "v16_study2": diff_traj["v16_study2"]["arms"],
+            "v20_study3": diff_traj["v20_study3"]["arms"],
+        },
         "raw_series_for_plots": {
             "first_delivery_post_periods": funnel["aggregate"]["first_delivery_post_periods"],
             "delivery_to_first_reuse_lags": funnel["aggregate"]["delivery_to_first_reuse_lags"],
@@ -634,52 +700,85 @@ def plot_fig2(metrics: dict) -> None:
     first_deliv = metrics["raw_series_for_plots"]["first_delivery_post_periods"]
     lags = metrics["raw_series_for_plots"]["delivery_to_first_reuse_lags"]
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.6, 4.0), constrained_layout=True)
+    fig = plt.figure(figsize=(10.8, 4.45), constrained_layout=True)
+    gs = fig.add_gridspec(2, 2, width_ratios=[1.12, 1.0], height_ratios=[1.0, 1.95])
+    ax1a = fig.add_subplot(gs[0, 0])
+    ax1b = fig.add_subplot(gs[1, 0])
+    ax2 = fig.add_subplot(gs[:, 1])
 
-    # Panel A: Direct-delivery bottleneck & nominee channel specificity
-    categories = [
-        "Societies w/o\ndirect delivery\n(n=18)",
-        "Societies with\ndirect delivery\n(n=24)",
-        "Designated\nnominees (N)\n(63 slots)",
-        "Designated\nnominees (I)\n(63 slots)",
-        "Non-nominee\nstaff (N)\n(126 slots)",
-        "Non-nominee\nstaff (I)\n(126 slots)",
+    # Panel A1: Society-level direct-delivery gate (n=42 societies)
+    soc_cats = [
+        "No direct delivery\n(n=18 societies)",
+        "Direct delivery\n(n=24 societies)",
+    ]
+    soc_reuse_pct = [0.0, 16 / 24 * 100]
+    soc_labels = ["0/18", "16/24"]
+    y_soc = np.arange(len(soc_cats))
+    bars_soc = ax1a.barh(y_soc, soc_reuse_pct, height=0.52, color="#1f5a8a", edgecolor="#08306b")
+    for bar, txt in zip(bars_soc, soc_labels):
+        w = bar.get_width()
+        ax1a.text(w + 1.8, bar.get_y() + bar.get_height() / 2, f"{w:.1f}% ({txt})",
+                  va="center", fontsize=8.2, fontweight="bold", color="#08306b")
+    ax1a.invert_yaxis()
+    ax1a.set_yticks(y_soc)
+    ax1a.set_yticklabels(soc_cats)
+    ax1a.set_xlim(0, 96)
+    ax1a.set_xlabel("Societies with verified reuse (%)")
+    ax1a.set_title("A1. Direct-Delivery Gate (Society Level, v0.12)")
+
+    # Panel A2: Actor-slot delivery and reuse by role
+    slot_cats = [
+        "Designated\nnominees (N, 63)",
+        "Designated\nnominees (I, 63)",
+        "Non-nominee\nstaff (N, 126)",
+        "Non-nominee\nstaff (I, 126)",
     ]
     offered_pct = [
-        0.0,
-        100.0,
         rf["N"]["nominee_offered"] / 63 * 100,
         rf["I"]["nominee_offered"] / 63 * 100,
         rf["N"]["other_staff_offered"] / 126 * 100,
         rf["I"]["other_staff_offered"] / 126 * 100,
     ]
     reuse_pct = [
-        0.0,
-        16 / 24 * 100,
         rf["N"]["nominee_reused"] / 63 * 100,
         rf["I"]["nominee_reused"] / 63 * 100,
         rf["N"]["other_staff_reused"] / 126 * 100,
         rf["I"]["other_staff_reused"] / 126 * 100,
     ]
-    raw_reuse_labels = ["0/18", "16/24", "4/63", "14/63", "4/126", "5/126"]
-
-    y = np.arange(len(categories))
+    raw_offer_labels = [
+        f"{rf['N']['nominee_offered']}/63",
+        f"{rf['I']['nominee_offered']}/63",
+        f"{rf['N']['other_staff_offered']}/126",
+        f"{rf['I']['other_staff_offered']}/126",
+    ]
+    raw_reuse_labels = [
+        f"{rf['N']['nominee_reused']}/63",
+        f"{rf['I']['nominee_reused']}/63",
+        f"{rf['N']['other_staff_reused']}/126",
+        f"{rf['I']['other_staff_reused']}/126",
+    ]
+    y_slot = np.arange(len(slot_cats))
     h = 0.36
-    ax1.barh(y - h / 2, offered_pct, height=h, color="#9ecae1", edgecolor="#3182bd", label="Received mentor Python tool (%)")
-    bars = ax1.barh(y + h / 2, reuse_pct, height=h, color="#1f5a8a", edgecolor="#08306b", label="Verified tool reuse (%)")
-    for bar, txt in zip(bars, raw_reuse_labels):
+    b_off = ax1b.barh(y_slot - h / 2, offered_pct, height=h, color="#9ecae1", edgecolor="#3182bd",
+                      label="Received mentor Python tool (%)")
+    b_reu = ax1b.barh(y_slot + h / 2, reuse_pct, height=h, color="#1f5a8a", edgecolor="#08306b",
+                      label="Verified tool reuse (%)")
+    for bar, txt in zip(b_off, raw_offer_labels):
         w = bar.get_width()
-        ax1.text(w + 1.5, bar.get_y() + bar.get_height() / 2, f"{w:.1f}% ({txt})",
-                 va="center", fontsize=8.0, fontweight="bold", color="#08306b")
-
-    ax1.axhline(1.5, color="#888888", linestyle="--", linewidth=0.9)
-    ax1.invert_yaxis()
-    ax1.set_yticks(y)
-    ax1.set_yticklabels(categories)
-    ax1.set_xlabel("Percentage of societies or actor-slots (%)")
-    ax1.set_xlim(0, 116)
-    ax1.set_title("A. Direct-Delivery Gate and Nominee Specificity (v0.12)")
-    ax1.legend(loc="lower right", frameon=True, framealpha=0.95)
+        ax1b.text(w + 0.9, bar.get_y() + bar.get_height() / 2, f"{w:.1f}% ({txt})",
+                  va="center", fontsize=7.6, color="#2171b5")
+    for bar, txt in zip(b_reu, raw_reuse_labels):
+        w = bar.get_width()
+        ax1b.text(w + 0.9, bar.get_y() + bar.get_height() / 2, f"{w:.1f}% ({txt})",
+                  va="center", fontsize=7.8, fontweight="bold", color="#08306b")
+    ax1b.axhline(1.5, color="#cccccc", linestyle=":", linewidth=0.9)
+    ax1b.invert_yaxis()
+    ax1b.set_yticks(y_slot)
+    ax1b.set_yticklabels(slot_cats)
+    ax1b.set_xlim(0, 48)
+    ax1b.set_xlabel("Share of actor-slots (%)")
+    ax1b.set_title("A2. Delivery & Reuse by Role (Actor-Slot Level)")
+    ax1b.legend(loc="lower right", frameon=True, framealpha=0.95, fontsize=7.6)
 
     # Panel B: Timing of first delivery and lag to first reuse
     bins = np.arange(0, 50, 4)
@@ -958,9 +1057,9 @@ def plot_fig5(metrics: dict) -> None:
     bot1 = np.array(alum_to_champ)
     ax.bar(arms_x, alum_to_other, width=w, bottom=bot1, color="#6baed6", label="Alumnus \u2192 Other staff/mgr")
     bot2 = bot1 + np.array(alum_to_other)
-    ax.bar(arms_x, champ_to_int, width=w, bottom=bot2, color="#2b7a4b", label="Champion \u2192 Internal peer")
+    ax.bar(arms_x, champ_to_int, width=w, bottom=bot2, color="#2b7a4b", label="Champion \u2192 Focal peer")
     bot3 = bot2 + np.array(champ_to_int)
-    ax.bar(arms_x, other_to_int, width=w, bottom=bot3, color="#e68a2e", label="Other internal \u2192 Internal")
+    ax.bar(arms_x, other_to_int, width=w, bottom=bot3, color="#e68a2e", label="Other focal \u2192 Focal")
     totals = bot3 + np.array(other_to_int)
     for xi, tot in zip(arms_x, totals):
         ax.text(xi, tot + 4, f"Total: {int(tot)}", ha="center", fontsize=8.3, fontweight="bold")
@@ -1022,6 +1121,78 @@ def plot_fig5(metrics: dict) -> None:
     plt.close(fig)
 
 
+def plot_fig6(metrics: dict) -> None:
+    dt = metrics["diffusion_trajectories"]
+    periods = np.arange(1, 49)
+
+    fig, axes = plt.subplots(1, 3, figsize=(11.1, 3.65), constrained_layout=True)
+
+    # Shared styling helper
+    def decorate(ax):
+        ax.axvspan(1, 8, color="#fde0dd", alpha=0.42, zorder=0)
+        ax.axvline(8, color="#cb181d", linestyle=":", linewidth=1.0)
+        ax.axvline(24, color="#555555", linestyle="--", linewidth=1.0)
+        ax.set_xlim(1, 48)
+        ax.set_xticks([1, 8, 16, 24, 32, 40, 48])
+        ax.set_xlabel("Post-intervention period")
+
+    # Panel A: Study 1 (v0.12, slack L0=0.5, 21 right-censored pairs; Nelson-Aalen cumulative rate per active society)
+    ax = axes[0]
+    decorate(ax)
+    s1 = dt["v12_study1"]
+    ax.plot(periods, s1["N"]["nelson_aalen_cum_events_per_soc"], "--", color="#6baed6", linewidth=2.0,
+            label="Arm N (21 pairs, raw 33)")
+    ax.plot(periods, s1["I"]["nelson_aalen_cum_events_per_soc"], "-", color="#1f5a8a", linewidth=2.2,
+            label="Arm I (21 pairs, raw 60)")
+    ax.text(4.5, 4.60, "Support\n(p1–8)", color="#a50f15", fontsize=7.2, ha="center", va="top")
+    ax.text(24.9, 4.60, "p24 cutoff\n(58% raw >p24)", color="#333333", fontsize=7.2, ha="left", va="top")
+    ax.set_ylim(-0.15, 4.82)
+    ax.set_ylabel("Cum. reuse events / active society")
+    ax.set_title("A. Study 1 (v0.12, L0 = 0.5)\nCensoring-Adjusted (Exploratory)")
+    ax.legend(loc="upper left", bbox_to_anchor=(0.01, 0.80), frameon=True, framealpha=0.95, fontsize=7.2)
+
+    # Panel B: Study 2 (v0.16, overload L2=1.5, 7 completed pairs)
+    ax = axes[1]
+    decorate(ax)
+    s2 = dt["v16_study2"]
+    ax.plot(periods, s2["N"]["mean_cum_events_total"], "--", color="#6baed6", linewidth=2.0,
+            label="Arm N (total 95; 72% >p24)")
+    ax.plot(periods, s2["I"]["mean_cum_events_total"], "-", color="#1f5a8a", linewidth=2.2,
+            label="Arm I (total 101; 65% >p24)")
+    ax.text(4.5, 16.5, "Support\n(p1–8)", color="#a50f15", fontsize=7.2, ha="center", va="top")
+    ax.text(24.9, 16.5, "p24", color="#333333", fontsize=7.2, ha="left", va="top")
+    ax.annotate("Near zero at p8\n(0 vs 0.14/soc)", xy=(8, 0.14), xytext=(11.5, 5.2),
+                arrowprops=dict(arrowstyle="->", color="#444444", lw=1.0),
+                fontsize=7.3, bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="#aaaaaa", alpha=0.92))
+    ax.set_ylim(-0.5, 17.3)
+    ax.set_ylabel("Mean cum. reuse events / society")
+    ax.set_title("B. Study 2 (v0.16, L2 = 1.5)\n7 Completed Pairs (Post Hoc)")
+    ax.legend(loc="upper left", bbox_to_anchor=(0.01, 0.80), frameon=True, framealpha=0.95, fontsize=7.2)
+
+    # Panel C: Study 3 (v2.0, calibrated L1=1.125, 19 completed pairs)
+    ax = axes[2]
+    decorate(ax)
+    s3 = dt["v20_study3"]
+    ax.plot(periods, s3["I"]["mean_cum_events_total"], "-", color="#08306b", linewidth=2.3,
+            label="Arm I: Total (180)")
+    ax.plot(periods, s3["I"]["mean_cum_events_alumnus"], ":", color="#3182bd", linewidth=2.0,
+            label="Arm I: Alumnus tools (137)")
+    ax.plot(periods, s3["I"]["mean_cum_events_non_alumnus"], "-", color="#2b7a4b", linewidth=2.0,
+            label="Arm I: Internal tools (43; 79% >p24)")
+    ax.plot(periods, s3["N"]["mean_cum_events_total"], "--", color="#d95f02", linewidth=2.0,
+            label="Arm N: Total/internal (14; 100% >p24)")
+    ax.text(4.5, 11.2, "Lectures\n(p1–8)", color="#a50f15", fontsize=7.2, ha="center", va="top")
+    ax.text(24.9, 11.2, "p24", color="#333333", fontsize=7.2, ha="left", va="top")
+    ax.set_ylim(-0.35, 11.8)
+    ax.set_ylabel("Mean cum. reuse events / society")
+    ax.set_title("C. Study 3 (v2.0, L1 = 1.125)\n19 Completed Pairs (Post Hoc)")
+    ax.legend(loc="upper left", bbox_to_anchor=(0.01, 0.80), frameon=True, framealpha=0.95, fontsize=6.9)
+
+    for ext in ("pdf", "png"):
+        fig.savefig(FIG_DIR / f"fig6_cumulative_diffusion.{ext}", dpi=300)
+    plt.close(fig)
+
+
 def main() -> None:
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     style_matplotlib()
@@ -1033,6 +1204,7 @@ def main() -> None:
     plot_fig3(metrics)
     plot_fig4(metrics)
     plot_fig5(metrics)
+    plot_fig6(metrics)
     tex_path = PAPER_DIR / "manuscript.tex"
     if tex_path.exists():
         bundle = PAPER_DIR / "arxiv_submission.zip"

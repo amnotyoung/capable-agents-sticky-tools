@@ -2,7 +2,7 @@
 
 Companion code, frozen protocols, experimental outputs, and manuscript assets for:
 
-> **Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by South Korea's AI Champion Program**  
+> **Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program**  
 > Wooyoung Kim and Jui Park (November 2026)  
 > Manuscript PDF: [`paper/manuscript.pdf`](paper/manuscript.pdf) · LaTeX source: [`paper/manuscript.tex`](paper/manuscript.tex)
 
@@ -43,15 +43,16 @@ Multi-gigabyte raw API call directories (`runs/`, ~15 GB) are omitted from Git s
 
 ---
 
-## Offline Verification & Asset Reproduction (Zero API Calls)
+## Platform Requirements & Offline Verification (Zero API Calls)
 
-Requires Python 3.11+ with `numpy` and `matplotlib` (for figure generation). All verification commands run completely offline without an API key and never modify frozen files:
+- **Simulation & replay (`run`, `resume`, `replay`):** Executing live simulations or bit-exact saved-response replay requires **macOS** because isolated Python tool execution runs inside `/usr/bin/sandbox-exec` (Seatbelt); there is no non-macOS execution fallback.
+- **Offline verification & figure reproduction:** Requires Python 3.11+ with `numpy` and `matplotlib` (cross-platform; no macOS or API key required). All verification commands below run completely offline from preserved JSON records in `research/` and never modify frozen files:
 
 ```bash
-# 1. Verify all 126 numbers quoted in paper/manuscript.tex against result JSONs
+# 1. Verify all 141 numbers quoted in paper/manuscript.tex against result JSONs
 python3 scripts/check_manuscript_numbers.py
 
-# 2. Rebuild paper/manuscript_metrics.json and all 5 manuscript figures from preserved records
+# 2. Rebuild paper/manuscript_metrics.json and all 6 manuscript figures from preserved records
 python3 paper/build_manuscript_assets.py
 
 # 3. Run the offline unit and protocol-invariance test suite
@@ -73,7 +74,7 @@ pdflatex -interaction=nonstopmode manuscript.tex
 
 ```bibtex
 @article{kim2026capable,
-  title   = {Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by South Korea's AI Champion Program},
+  title   = {Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program},
   author  = {Kim, Wooyoung and Park, Jui},
   year    = {2026},
   month   = nov,

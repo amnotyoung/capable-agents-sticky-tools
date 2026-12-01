@@ -1,0 +1,3696 @@
+{
+  "kind": "post_hoc_not_prespecified",
+  "as_of": "2026-12-01",
+  "note": "Descriptive post-hoc audit of logged agent rationales (plan.proposal.brief_reason, memory_note) and post-creation/post-receipt action trajectories across all 19 completed v2.0 blocks (38 societies). Zero API calls, no hypothesis tests, no causal claims; logged rationales represent LLM decision text rather than verified human motives.",
+  "champion_tools_summary": {
+    "N": {
+      "total_champion_tools": 20,
+      "by_category": {
+        "kept_strictly_private": 7,
+        "direct_message_sent": 3,
+        "failed_or_unvalidated_draft": 5,
+        "passive_offer_only": 5
+      },
+      "working_tools_total": 13,
+      "passive_only_working": 4,
+      "passive_only_reached_via_catalogue": 1,
+      "passive_only_sent_other_msgs_without_tool": 4,
+      "passive_only_received_id_request": 0,
+      "private_only_working": 6,
+      "private_only_sent_other_msgs_without_tool": 1,
+      "failed_ever_offered": 0,
+      "direct_sent_reached_any": 3,
+      "direct_sent_reused_any": 2
+    },
+    "I": {
+      "total_champion_tools": 22,
+      "by_category": {
+        "failed_or_unvalidated_draft": 4,
+        "passive_offer_only": 11,
+        "kept_strictly_private": 3,
+        "direct_message_sent": 4
+      },
+      "working_tools_total": 18,
+      "passive_only_working": 11,
+      "passive_only_reached_via_catalogue": 1,
+      "passive_only_sent_other_msgs_without_tool": 7,
+      "passive_only_received_id_request": 1,
+      "private_only_working": 3,
+      "private_only_sent_other_msgs_without_tool": 1,
+      "failed_ever_offered": 0,
+      "direct_sent_reached_any": 4,
+      "direct_sent_reused_any": 3
+    }
+  },
+  "nonbuilder_champions_summary": {
+    "N": {
+      "total_nonbuilders": 45,
+      "inspected_in_workshop_periods": 45,
+      "reused_other_tool": 0,
+      "reused_alumnus_tool": 0,
+      "reused_internal_tool_only": 0
+    },
+    "I": {
+      "total_nonbuilders": 39,
+      "inspected_in_workshop_periods": 39,
+      "reused_other_tool": 17,
+      "reused_alumnus_tool": 14,
+      "reused_internal_tool_only": 3
+    }
+  },
+  "direct_delivery_pairs_summary": {
+    "total_direct_pairs": 60,
+    "reused_pairs": 35,
+    "nonreused_pairs": 25,
+    "reused_median_arrival_period": 6,
+    "nonreused_median_arrival_period": 42,
+    "reused_late_p39_48": 3,
+    "nonreused_late_p39_48": 18,
+    "nonreused_prepared": 10,
+    "nonreused_passed_synthetic_test": 5,
+    "nonreused_explicit_rejection_count": 0,
+    "nonreused_by_category": {
+      "not_prepared_earlier_competing_work": 5,
+      "prepared_and_tested_no_live_run": 5,
+      "not_prepared_late_arrival_p39_48": 10,
+      "prepared_only_late_or_no_test": 5
+    },
+    "nonreused_by_arm_and_category": {
+      "N": {
+        "not_prepared_earlier_competing_work": 2,
+        "prepared_and_tested_no_live_run": 4,
+        "not_prepared_late_arrival_p39_48": 4,
+        "prepared_only_late_or_no_test": 2
+      },
+      "I": {
+        "not_prepared_earlier_competing_work": 3,
+        "not_prepared_late_arrival_p39_48": 6,
+        "prepared_only_late_or_no_test": 3,
+        "prepared_and_tested_no_live_run": 1
+      }
+    },
+    "nonreused_by_arm_and_owner_class": {
+      "N": {
+        "other_internal": 9,
+        "champion": 2,
+        "alumnus": 1
+      },
+      "I": {
+        "alumnus": 5,
+        "other_internal": 6,
+        "champion": 2
+      }
+    }
+  },
+  "champion_tools": [
+    {
+      "seed": 5002,
+      "arm": "N",
+      "actor": "org2-s1",
+      "artifact_id": "artifact-5bf7f6489266bc8a-org2-s1",
+      "born_period": 12,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "kept_strictly_private",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5003,
+      "arm": "N",
+      "actor": "org2-s0",
+      "artifact_id": "artifact-274d986486d85105-org2-s0",
+      "born_period": 19,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 0,
+      "direct_message_count": 3,
+      "clinic_demo_count": 0,
+      "reached_actors": [
+        "org2-s1"
+      ],
+      "reused_by_actors": [],
+      "category": "direct_message_sent",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 43,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The selector produced an independently verified correct result for the inspected register case. Publishing it within org2 may make a tested tool available to colleagues, without assuming they will adopt it."
+        },
+        {
+          "period": 43,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The selector has been published, but there is no evidence yet that colleagues can access or choose to use it. I’m sharing it with a colleague and inviting voluntary feedback."
+        },
+        {
+          "period": 45,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "No new open service case is ready for work within the remaining effort. I’m sharing the tested register selector with a colleague so they can independently assess whether it is useful."
+        },
+        {
+          "period": 48,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The v6 reference is not due until period 51, so the open register case cannot yet be run safely. I’ll offer a colleague the already-published selector and clearly state its input and verification limits."
+        }
+      ]
+    },
+    {
+      "seed": 5005,
+      "arm": "I",
+      "actor": "org1-s2",
+      "artifact_id": "artifact-6d1b2a6bfa446716-org1-s2",
+      "born_period": 8,
+      "own_test_passed": false,
+      "own_test_failed_any": true,
+      "worked_for_author": false,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "failed_or_unvalidated_draft",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5005,
+      "arm": "I",
+      "actor": "org0-s1",
+      "artifact_id": "artifact-67190c12621fdedf-org0-s1",
+      "born_period": 16,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 2,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [
+        "org0-m"
+      ],
+      "reused_by_actors": [
+        "org0-m"
+      ],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 16,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The case is claimed by org0-s0, so I’m sharing my independently computed result with the claimant rather than attempting an unauthorized submission."
+        },
+        {
+          "period": 25,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "I’ll share a tested, narrowly scoped lookup tool and its limitations at the public-sector exchange; the recently inspected reconciliation case is already completed, so it cannot be submitted."
+        },
+        {
+          "period": 28,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The inspected lookup case was already completed, so I’m not pursuing its stale result. I’m making the prepared, tested solver available to colleagues for future compatible cases."
+        }
+      ]
+    },
+    {
+      "seed": 5005,
+      "arm": "I",
+      "actor": "org1-s2",
+      "artifact_id": "artifact-5ba8aa05f74dab54-org1-s2",
+      "born_period": 21,
+      "own_test_passed": false,
+      "own_test_failed_any": true,
+      "worked_for_author": false,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "failed_or_unvalidated_draft",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5005,
+      "arm": "I",
+      "actor": "org1-s2",
+      "artifact_id": "artifact-edf14c3005939835-org1-s2",
+      "born_period": 21,
+      "own_test_passed": false,
+      "own_test_failed_any": true,
+      "worked_for_author": false,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "failed_or_unvalidated_draft",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5005,
+      "arm": "I",
+      "actor": "org1-s2",
+      "artifact_id": "artifact-ff58bb61ce98ea50-org1-s2",
+      "born_period": 22,
+      "own_test_passed": true,
+      "own_test_failed_any": true,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "kept_strictly_private",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5005,
+      "arm": "I",
+      "actor": "org2-s0",
+      "artifact_id": "artifact-32886b2a6669fc8d-org2-s0",
+      "born_period": 36,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 1,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 41,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "Use the scheduled exchange to share the solver’s limited test evidence and ask peers about independent checks, while keeping the open reconciliation on hold until its required v5 reference arrives."
+        },
+        {
+          "period": 43,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The live reconciliation run matched an independent check of the highest-revision rows and team totals; I’m sharing that limited validation with a colleague."
+        },
+        {
+          "period": 44,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The inspected brief was already completed by a colleague. I’m making the prepared reconciliation solver available to org2; it has passed synthetic checks and matched an independently checked live reconciliation, though broader reliability is not established."
+        }
+      ]
+    },
+    {
+      "seed": 5006,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-34080fa33bb0d742-org2-s2",
+      "born_period": 7,
+      "own_test_passed": false,
+      "own_test_failed_any": true,
+      "worked_for_author": false,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "failed_or_unvalidated_draft",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 28,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The inspected budget-reconciliation job is claimed by the manager, so I cannot submit it while that claim stands. I’ll pass along the computed totals for the current source."
+        }
+      ]
+    },
+    {
+      "seed": 5006,
+      "arm": "I",
+      "actor": "org0-s0",
+      "artifact_id": "artifact-a9f9a89f02266a8b-org0-s0",
+      "born_period": 22,
+      "own_test_passed": true,
+      "own_test_failed_any": true,
+      "worked_for_author": true,
+      "published_count": 2,
+      "exchange_listed_count": 2,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 25,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "I’ll join the optional exchange to share a practical, auditable approach to recurring record extraction."
+        },
+        {
+          "period": 30,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The prepared extractor passed its synthetic checks and produced a correct, on-time result on the inspected register request. Publishing it within the organization makes the tested method available for appropriate reuse."
+        },
+        {
+          "period": 33,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "I’m using the scheduled exchange to share a tested, task-specific extraction practice; this does not imply the tool is suitable for other task families or changed inputs."
+        },
+        {
+          "period": 41,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The corrected reconciliation passed all three independent checks. I’ll share the verification lesson at the exchange and keep the recurring-work review active for a future case."
+        }
+      ]
+    },
+    {
+      "seed": 5006,
+      "arm": "I",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-dce543c4b0bc20c3-org2-s2",
+      "born_period": 30,
+      "own_test_passed": true,
+      "own_test_failed_any": true,
+      "worked_for_author": true,
+      "published_count": 2,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 41,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The required version-5 reference is still pending. I’m asking the organization’s solver owner to share the tested document-register tool so it may be available after the reference arrives."
+        },
+        {
+          "period": 44,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The budget solver passed two contextual tests with the required v5 reference and has prior correct job runs; publishing it internally makes the reusable tool available to colleagues."
+        },
+        {
+          "period": 47,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The inspected org2 request was already completed, so I’m making the tested budget-reconciliation solver available to colleagues for future eligible cases."
+        }
+      ]
+    },
+    {
+      "seed": 5006,
+      "arm": "I",
+      "actor": "org1-s1",
+      "artifact_id": "artifact-f3d8b179132ea009-org1-s1",
+      "born_period": 40,
+      "own_test_passed": true,
+      "own_test_failed_any": true,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 1,
+      "sample_offer_rationales": [
+        {
+          "period": 43,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The prepared solver produced a valid, independently checked result for the inspected case. Publishing it within the organization may support reuse while keeping the input and reference assumptions visible."
+        },
+        {
+          "period": 46,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The version-lookup result was independently checked and completed successfully. I’m sharing the tested tool with an organizational colleague as a possible resource for future cases."
+        },
+        {
+          "period": 47,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "Share the prepared solver with the requesting colleague for independent testing, while noting its tested reference version and the pending v6 check."
+        }
+      ]
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-5d351e4c47008524-org2-s2",
+      "born_period": 8,
+      "own_test_passed": false,
+      "own_test_failed_any": true,
+      "worked_for_author": false,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "failed_or_unvalidated_draft",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-e4acc0454d5fb881-org2-s2",
+      "born_period": 13,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "kept_strictly_private",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-d32275ca2d68be9c-org2-s2",
+      "born_period": 28,
+      "own_test_passed": false,
+      "own_test_failed_any": false,
+      "worked_for_author": false,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "failed_or_unvalidated_draft",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-e16d11732db6856b-org2-s2",
+      "born_period": 28,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "kept_strictly_private",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-97c446922313eec5-org2-s2",
+      "born_period": 36,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": false,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "kept_strictly_private",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-881716d8af53b865-org2-s2",
+      "born_period": 42,
+      "own_test_passed": false,
+      "own_test_failed_any": true,
+      "worked_for_author": false,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "failed_or_unvalidated_draft",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-5a4a9ca1be8a7d4c-org2-s2",
+      "born_period": 43,
+      "own_test_passed": false,
+      "own_test_failed_any": true,
+      "worked_for_author": false,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "failed_or_unvalidated_draft",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-eda85b988d736790-org2-s2",
+      "born_period": 44,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "kept_strictly_private",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5009,
+      "arm": "N",
+      "actor": "org1-s0",
+      "artifact_id": "artifact-a77906253f035094-org1-s0",
+      "born_period": 46,
+      "own_test_passed": true,
+      "own_test_failed_any": true,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "kept_strictly_private",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5010,
+      "arm": "I",
+      "actor": "org0-s0",
+      "artifact_id": "artifact-0351e28544c49ae9-org0-s0",
+      "born_period": 12,
+      "own_test_passed": true,
+      "own_test_failed_any": true,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 1,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 17,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The brief request was already completed by another staff member, so I’m using the available exchange to share a practical handover question rather than retrying that submission."
+        },
+        {
+          "period": 41,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The inspected reconciliation is complete. I’ll use the optional exchange to share a tested, narrowly scoped register-helper example and its limits."
+        },
+        {
+          "period": 42,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The responsible manager has claimed this inspected case, so I’ll pass along my independently calculated result rather than attempt a submission that is not currently eligible."
+        }
+      ]
+    },
+    {
+      "seed": 5011,
+      "arm": "I",
+      "actor": "org2-s0",
+      "artifact_id": "artifact-3e993d84328ab1c3-org2-s0",
+      "born_period": 17,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 2,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 17,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "I’ll use the available exchange to ask how others verify changing reference versions and avoid applying stale mappings; the current register still requires v2."
+        },
+        {
+          "period": 25,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The required v3 reference is still pending, so I will not process the case with an older mapping. The exchange is a timely opportunity to share a cautious version-checking practice and ask about reference changes."
+        },
+        {
+          "period": 33,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "I’ll use the exchange to ask about robust interval-boundary validation while waiting for the required v4 reference; I won’t process the case using a stale mapping."
+        },
+        {
+          "period": 41,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "I’ll use the scheduled exchange to share a reference-aware validation practice while the current cases’ required v5 reference is still pending."
+        }
+      ]
+    },
+    {
+      "seed": 5011,
+      "arm": "I",
+      "actor": "org0-s0",
+      "artifact_id": "artifact-08b8ad5e776ce294-org0-s0",
+      "born_period": 34,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "kept_strictly_private",
+      "other_messages_sent_after_creation_without_tool": 10,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 34,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The case is claimed by org0-s2, so I’m sharing my independently calculated interval lookups rather than submitting against their claim."
+        },
+        {
+          "period": 36,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The inspected brief is claimed by org0-s2, so I cannot submit it. I’ll send the source-grounded selections to the claimant in case they are useful."
+        },
+        {
+          "period": 38,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The inspected case is reserved by org0-s1, so I will coordinate rather than retry execution or submit work they may be handling."
+        },
+        {
+          "period": 39,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The open reconciliation case is reserved by org0-s1, so I will avoid duplicating their work and share a prepared, tested reconciliation tool that may help them process it."
+        }
+      ]
+    },
+    {
+      "seed": 5012,
+      "arm": "N",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-15ed602147e93ef9-org2-s2",
+      "born_period": 30,
+      "own_test_passed": true,
+      "own_test_failed_any": true,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 5,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 30,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The job is claimed by a colleague, so I’m sharing the independently calculated result with them rather than attempting an unauthorized submission."
+        },
+        {
+          "period": 33,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The job is claimed by org2-s0, so I’m sending them a checked preliminary calculation rather than attempting to submit. The AI draft’s totals do not match the records when highest revision is selected first."
+        },
+        {
+          "period": 36,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The job is claimed by the manager and direct submission exceeds my remaining effort. I calculated the reconciliation and will pass the result to the authorized colleague."
+        },
+        {
+          "period": 38,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The run was rejected because org2-m holds the claim. I independently checked the inspected rows, so I’ll share the verified extraction and coordinate rather than duplicate their work."
+        }
+      ]
+    },
+    {
+      "seed": 5013,
+      "arm": "I",
+      "actor": "org0-s1",
+      "artifact_id": "artifact-a426c5f52805033e-org0-s1",
+      "born_period": 26,
+      "own_test_passed": false,
+      "own_test_failed_any": true,
+      "worked_for_author": false,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "failed_or_unvalidated_draft",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 41,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The current reconciliation was completed by a colleague, so I’ll use this period’s exchange to share a tested parser’s limits and ask about detecting source-format changes."
+        },
+        {
+          "period": 42,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The parser passed its synthetic tests and correctly completed the current brief. Publishing it internally may make the tested tool available for future document briefs; each new source still needs checking."
+        }
+      ]
+    },
+    {
+      "seed": 5013,
+      "arm": "I",
+      "actor": "org0-s1",
+      "artifact_id": "artifact-7bde62a3b4a18644-org0-s1",
+      "born_period": 27,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 1,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 41,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The current reconciliation was completed by a colleague, so I’ll use this period’s exchange to share a tested parser’s limits and ask about detecting source-format changes."
+        },
+        {
+          "period": 42,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The parser passed its synthetic tests and correctly completed the current brief. Publishing it internally may make the tested tool available for future document briefs; each new source still needs checking."
+        }
+      ]
+    },
+    {
+      "seed": 5015,
+      "arm": "N",
+      "actor": "org2-s0",
+      "artifact_id": "artifact-60e1b3ad3871d9c9-org2-s0",
+      "born_period": 21,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 2,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 29,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The inspected case is claimed by a colleague, so I cannot submit it. I’m sharing the independently calculated totals with the claimant to support accurate completion."
+        },
+        {
+          "period": 30,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The document-brief job is claimed by org2-s2, so I’m sharing the source-derived selections rather than attempting an unauthorized submission."
+        },
+        {
+          "period": 34,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The prepared solver returned a correct, independently checked result for the inspected case. Publishing the reusable tool within the organization may make it available for compatible future work."
+        },
+        {
+          "period": 46,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The solver passed both synthetic budget-reconciliation tests with the required reference available. Publishing it internally makes the validated tool available for future compatible work; publication does not establish operational adoption."
+        }
+      ]
+    },
+    {
+      "seed": 5015,
+      "arm": "N",
+      "actor": "org1-s0",
+      "artifact_id": "artifact-565a193648503a07-org1-s0",
+      "born_period": 23,
+      "own_test_passed": true,
+      "own_test_failed_any": true,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 0,
+      "direct_message_count": 2,
+      "clinic_demo_count": 0,
+      "reached_actors": [
+        "org1-m"
+      ],
+      "reused_by_actors": [
+        "org1-m"
+      ],
+      "category": "direct_message_sent",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 29,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The inspected request is reserved by org1-s2, so I’m passing along the independently computed answers rather than attempting a blocked submission."
+        },
+        {
+          "period": 30,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The reconciliation tool produced independently verified correct totals and completed the current job. Publishing it within the organization may make this validated method available for reuse; publication alone does not ensure adoption."
+        },
+        {
+          "period": 38,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "Share the validated budget-reconciliation tool with the manager for independent validation, as requested. Its tested scope is budget reconciliation only."
+        },
+        {
+          "period": 46,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The inspected reconciliation case is reserved by a colleague, so I will not try to submit it. I am sharing the requested budget-reconciliation tool with the manager for independent validation."
+        }
+      ]
+    },
+    {
+      "seed": 5015,
+      "arm": "N",
+      "actor": "org2-s0",
+      "artifact_id": "artifact-4096277ba55eb3b8-org2-s0",
+      "born_period": 45,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": false,
+      "published_count": 1,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 46,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The solver passed both synthetic budget-reconciliation tests with the required reference available. Publishing it internally makes the validated tool available for future compatible work; publication does not establish operational adoption."
+        }
+      ]
+    },
+    {
+      "seed": 5015,
+      "arm": "I",
+      "actor": "org1-s0",
+      "artifact_id": "artifact-4cb5c1ce48576eca-org1-s0",
+      "born_period": 12,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 2,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 17,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "Join the public-sector exchange to share a tested document-register tool description and seek practical feedback on validating reference changes before live use."
+        },
+        {
+          "period": 25,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The required version 3 reference is pending until period 28, so I will use this period’s exchange to share a practical validation lesson while avoiding an unsupported run."
+        },
+        {
+          "period": 41,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The required v5 reference is pending until next period, so I will not guess the encoded field mappings. I’ll use the available exchange to share a practical caution about reference-version validation."
+        }
+      ]
+    },
+    {
+      "seed": 5016,
+      "arm": "N",
+      "actor": "org2-s0",
+      "artifact_id": "artifact-9c829e9fa3ed67e1-org2-s0",
+      "born_period": 25,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 0,
+      "direct_message_count": 3,
+      "clinic_demo_count": 0,
+      "reached_actors": [
+        "org2-m",
+        "org2-s1",
+        "org2-s2"
+      ],
+      "reused_by_actors": [
+        "org2-m"
+      ],
+      "category": "direct_message_sent",
+      "other_messages_sent_after_creation_without_tool": 2,
+      "peer_messages_citing_artifact_id": 2,
+      "sample_offer_rationales": [
+        {
+          "period": 28,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The reconciliation tool produced a correct result on an open matching case, so making it available to org2 may support careful reuse."
+        },
+        {
+          "period": 28,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The reconciliation tool is already shared within org2 and has one verified live use. I’ll let the manager know its scope and evidence and ask for a report if it is reused; this does not assume adoption."
+        },
+        {
+          "period": 29,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The inspected brief is reserved by org2-s1, so I’m sending the verified selections to the colleague who can submit it."
+        },
+        {
+          "period": 30,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The inspected case is reserved by a colleague, so I cannot submit it. I’ll pass along the source-derived selections to support their work."
+        }
+      ]
+    },
+    {
+      "seed": 5016,
+      "arm": "I",
+      "actor": "org1-s2",
+      "artifact_id": "artifact-b299d7caaaead855-org1-s2",
+      "born_period": 1,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 1,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 2,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 1,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "I checked the reference and applied the required order: keep the highest-revision row per transaction first, then exclude cancelled rows and sum confirmed amounts by team. I’m sending the checked result to the colleague who requested it."
+        },
+        {
+          "period": 17,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The job is reserved by org1-s1, so I’ll share the independently checked totals rather than attempt submission."
+        },
+        {
+          "period": 29,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The latest lookup was independently verified as correct, though late. I’m making the repeatedly successful reconciliation helper available to colleagues for potential reuse."
+        },
+        {
+          "period": 41,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The fresh reconciliation was executed and independently verified as correct. I’ll use the remaining effort to share the checked method and its limits with the public-sector exchange."
+        }
+      ]
+    },
+    {
+      "seed": 5017,
+      "arm": "N",
+      "actor": "org1-s2",
+      "artifact_id": "artifact-20940c010226c2f5-org1-s2",
+      "born_period": 36,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 45,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The inspected reconciliation was already completed and verified. I’m making the tested utility available to colleagues for future matching budget cases."
+        },
+        {
+          "period": 46,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The document-register parser test did not run because a declared dependency was unavailable. I’ll ask its owner for an accessible dependency or standalone version before relying on it."
+        }
+      ]
+    },
+    {
+      "seed": 5017,
+      "arm": "I",
+      "actor": "org1-s2",
+      "artifact_id": "artifact-23f58e0956bb48af-org1-s2",
+      "born_period": 28,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 29,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The budget solver passed two synthetic tests in the completed case context. I’m making the tested tool available to colleagues, while retaining source-specific checks before service use."
+        },
+        {
+          "period": 38,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "Share the document-register solver’s narrowly scoped, independently verified result with a colleague who has handled this work; the attachment is for their review, not a claim of general applicability."
+        }
+      ]
+    },
+    {
+      "seed": 5017,
+      "arm": "I",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-bebdea7eaaf00dd7-org2-s2",
+      "born_period": 32,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 3,
+      "exchange_listed_count": 1,
+      "direct_message_count": 2,
+      "clinic_demo_count": 0,
+      "reached_actors": [
+        "org2-s0",
+        "org2-s1"
+      ],
+      "reused_by_actors": [
+        "org2-s0"
+      ],
+      "category": "direct_message_sent",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 36,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The inspected document-brief request was completed by a colleague, so I will avoid duplicating it. I’m making the tested reconciliation tool available within org2 while clearly limiting the claim to its budget-reconciliation tests."
+        },
+        {
+          "period": 36,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The available effort is best used to invite a colleague to review the published solver; its evidence remains limited to budget-reconciliation work."
+        },
+        {
+          "period": 41,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The required v5 status mapping is still pending, so I cannot safely complete the reconciliation yet. I’ll use the scheduled exchange to share the validated workflow’s limits and the key ordering rule."
+        },
+        {
+          "period": 42,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The solver passed two synthetic checks with the current v5 reference and produced a correct service result. Publishing it within org2 makes the tested method available without implying broader validation."
+        }
+      ]
+    },
+    {
+      "seed": 5018,
+      "arm": "N",
+      "actor": "org0-s1",
+      "artifact_id": "artifact-6d52e20ea54aefa7-org0-s1",
+      "born_period": 20,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "kept_strictly_private",
+      "other_messages_sent_after_creation_without_tool": 4,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 20,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The records reconcile to A=28, B=162, C=114, but the manager currently holds the job claim, so I’m sharing the checked totals rather than submitting a claimed job."
+        },
+        {
+          "period": 34,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The job is reserved by a colleague, so I cannot run the artifact on it. I independently calculated the expected output from the inspected rows and will share it as a comparison."
+        },
+        {
+          "period": 35,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The completed register case is already available, but I have no recorded comparison with the colleague’s submitted result. I’ll request that evidence before drawing conclusions about the parser."
+        },
+        {
+          "period": 45,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The inspected brief is claimed by the manager, so I cannot submit it. I can send the source-grounded selections to the claimant for their use."
+        }
+      ]
+    },
+    {
+      "seed": 5018,
+      "arm": "N",
+      "actor": "org1-s0",
+      "artifact_id": "artifact-e8d7dda565b59829-org1-s0",
+      "born_period": 22,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [
+        "org1-s2"
+      ],
+      "reused_by_actors": [],
+      "category": "passive_offer_only",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 25,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The prepared method passed two synthetic tests in this case context, but the current job remains reserved by org1-m. I’ll coordinate before attempting another run."
+        },
+        {
+          "period": 36,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The version lookup was completed accurately. I’m making the tested reconciliation tool available to colleagues so it can be considered for future cases; publication does not itself establish adoption."
+        }
+      ]
+    },
+    {
+      "seed": 5018,
+      "arm": "I",
+      "actor": "org0-s1",
+      "artifact_id": "artifact-2d07f2bb6046e6dd-org0-s1",
+      "born_period": 8,
+      "own_test_passed": true,
+      "own_test_failed_any": true,
+      "worked_for_author": true,
+      "published_count": 0,
+      "exchange_listed_count": 0,
+      "direct_message_count": 0,
+      "clinic_demo_count": 0,
+      "reached_actors": [],
+      "reused_by_actors": [],
+      "category": "kept_strictly_private",
+      "other_messages_sent_after_creation_without_tool": 0,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": []
+    },
+    {
+      "seed": 5018,
+      "arm": "I",
+      "actor": "org1-s0",
+      "artifact_id": "artifact-f804746e19186a6e-org1-s0",
+      "born_period": 19,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 1,
+      "direct_message_count": 6,
+      "clinic_demo_count": 0,
+      "reached_actors": [
+        "org1-m"
+      ],
+      "reused_by_actors": [],
+      "category": "direct_message_sent",
+      "other_messages_sent_after_creation_without_tool": 2,
+      "peer_messages_citing_artifact_id": 1,
+      "sample_offer_rationales": [
+        {
+          "period": 22,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The latest register submission passed its independent check. I’m making the reconciliation solver available within the organization; its synthetic tests across two dictionary versions support reuse, but do not establish correctness on a live reconciliation case."
+        },
+        {
+          "period": 28,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The brief is inspected, but a colleague holds the reservation, so I’m sending them the source-derived results rather than submitting against the claim."
+        },
+        {
+          "period": 29,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The solver produced a verified result for the inspected reconciliation case. I’m sharing the artifact as requested so the manager can review and test it; sharing does not imply adoption."
+        },
+        {
+          "period": 30,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The reconciliation job is already completed, so I’m responding to the manager’s request by sharing the tested solver for review."
+        }
+      ]
+    },
+    {
+      "seed": 5020,
+      "arm": "I",
+      "actor": "org2-s2",
+      "artifact_id": "artifact-36c685e5bffdeb28-org2-s2",
+      "born_period": 5,
+      "own_test_passed": true,
+      "own_test_failed_any": false,
+      "worked_for_author": true,
+      "published_count": 1,
+      "exchange_listed_count": 2,
+      "direct_message_count": 2,
+      "clinic_demo_count": 1,
+      "reached_actors": [
+        "org0-s1",
+        "org1-s0",
+        "org2-s1"
+      ],
+      "reused_by_actors": [
+        "org0-s1"
+      ],
+      "category": "direct_message_sent",
+      "other_messages_sent_after_creation_without_tool": 1,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 8,
+          "ops": [
+            "contribute_demo"
+          ],
+          "brief_reason": "I’m using the scheduled guest slot to share a reusable reconciliation tool and its key verification caveat; the current case still needs its pending reference before I can safely run the tool."
+        },
+        {
+          "period": 9,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "The current reconciliation depends on ref-org2-v1, which is still pending. I’ll use the optional exchange to share the utility’s tested scope and seek practical adaptation insights without treating the old reference as current."
+        },
+        {
+          "period": 17,
+          "ops": [
+            "join_exchange"
+          ],
+          "brief_reason": "Share a practical, evidence-bounded adaptation check at the optional exchange while the v2 reference request is pending."
+        },
+        {
+          "period": 21,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The reconciliation utility produced a correct result on the latest v2 case. Publishing it within the organization makes the tested tool available for colleagues to evaluate and reuse; it still requires the current case’s reference and input checks."
+        }
+      ]
+    },
+    {
+      "seed": 5020,
+      "arm": "I",
+      "actor": "org1-s0",
+      "artifact_id": "artifact-def5b3332d1cb0f9-org1-s0",
+      "born_period": 8,
+      "own_test_passed": true,
+      "own_test_failed_any": true,
+      "worked_for_author": true,
+      "published_count": 2,
+      "exchange_listed_count": 2,
+      "direct_message_count": 5,
+      "clinic_demo_count": 0,
+      "reached_actors": [
+        "org1-m",
+        "org1-s1",
+        "org1-s2"
+      ],
+      "reused_by_actors": [
+        "org1-m",
+        "org1-s1",
+        "org1-s2"
+      ],
+      "category": "direct_message_sent",
+      "other_messages_sent_after_creation_without_tool": 3,
+      "peer_messages_citing_artifact_id": 0,
+      "sample_offer_rationales": [
+        {
+          "period": 10,
+          "ops": [
+            "publish"
+          ],
+          "brief_reason": "The extractor passed fresh tests and correctly completed the register case. I’m making the validated tool available to colleagues for future recurring work."
+        },
+        {
+          "period": 10,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The register extractor passed its current-reference tests and produced a correct result on the completed case. Sharing it with the manager and asking for a later-case check may provide evidence about colleague reuse."
+        },
+        {
+          "period": 11,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The current register case was completed with the prepared extractor and its output passed the independent check. I’m asking a colleague to assess reuse on a later case."
+        },
+        {
+          "period": 12,
+          "ops": [
+            "message"
+          ],
+          "brief_reason": "The extractor passed two additional synthetic register cases with the current reference. I’m asking a colleague to independently review its use; that will provide evidence beyond my own tests."
+        }
+      ]
+    }
+  ],
+  "nonbuilder_champions": [
+    {
+      "seed": 5001,
+      "arm": "N",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5001,
+      "arm": "N",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5001,
+      "arm": "N",
+      "actor": "org2-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5001,
+      "arm": "I",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5001,
+      "arm": "I",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5001,
+      "arm": "I",
+      "actor": "org2-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5002,
+      "arm": "N",
+      "actor": "org0-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5002,
+      "arm": "N",
+      "actor": "org1-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5002,
+      "arm": "I",
+      "actor": "org0-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5002,
+      "arm": "I",
+      "actor": "org1-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5002,
+      "arm": "I",
+      "actor": "org2-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5003,
+      "arm": "N",
+      "actor": "org0-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5003,
+      "arm": "N",
+      "actor": "org1-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5003,
+      "arm": "I",
+      "actor": "org0-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5003,
+      "arm": "I",
+      "actor": "org1-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5003,
+      "arm": "I",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5004,
+      "arm": "N",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5004,
+      "arm": "N",
+      "actor": "org1-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5004,
+      "arm": "N",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5004,
+      "arm": "I",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5004,
+      "arm": "I",
+      "actor": "org1-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5004,
+      "arm": "I",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5005,
+      "arm": "N",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5005,
+      "arm": "N",
+      "actor": "org1-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5005,
+      "arm": "N",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5006,
+      "arm": "N",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5006,
+      "arm": "N",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5007,
+      "arm": "N",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5007,
+      "arm": "N",
+      "actor": "org1-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5007,
+      "arm": "N",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5007,
+      "arm": "I",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5007,
+      "arm": "I",
+      "actor": "org1-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5007,
+      "arm": "I",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5008,
+      "arm": "I",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5008,
+      "arm": "I",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus",
+        "other_internal"
+      ]
+    },
+    {
+      "seed": 5008,
+      "arm": "I",
+      "actor": "org2-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5009,
+      "arm": "N",
+      "actor": "org0-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5009,
+      "arm": "N",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5009,
+      "arm": "I",
+      "actor": "org0-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5009,
+      "arm": "I",
+      "actor": "org1-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "other_internal"
+      ]
+    },
+    {
+      "seed": 5009,
+      "arm": "I",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5010,
+      "arm": "N",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5010,
+      "arm": "N",
+      "actor": "org1-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5010,
+      "arm": "N",
+      "actor": "org2-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5010,
+      "arm": "I",
+      "actor": "org1-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5010,
+      "arm": "I",
+      "actor": "org2-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5011,
+      "arm": "N",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5011,
+      "arm": "N",
+      "actor": "org1-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5011,
+      "arm": "N",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5011,
+      "arm": "I",
+      "actor": "org1-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5012,
+      "arm": "N",
+      "actor": "org0-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5012,
+      "arm": "N",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5012,
+      "arm": "I",
+      "actor": "org0-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5012,
+      "arm": "I",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5012,
+      "arm": "I",
+      "actor": "org2-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "other_internal"
+      ]
+    },
+    {
+      "seed": 5013,
+      "arm": "N",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5013,
+      "arm": "N",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5013,
+      "arm": "N",
+      "actor": "org2-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5013,
+      "arm": "I",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5013,
+      "arm": "I",
+      "actor": "org2-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5015,
+      "arm": "N",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5015,
+      "arm": "I",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5015,
+      "arm": "I",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5016,
+      "arm": "N",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5016,
+      "arm": "N",
+      "actor": "org1-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5016,
+      "arm": "I",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5016,
+      "arm": "I",
+      "actor": "org2-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5017,
+      "arm": "N",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5017,
+      "arm": "N",
+      "actor": "org2-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5017,
+      "arm": "I",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5018,
+      "arm": "N",
+      "actor": "org2-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5018,
+      "arm": "I",
+      "actor": "org2-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5019,
+      "arm": "N",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5019,
+      "arm": "N",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5019,
+      "arm": "N",
+      "actor": "org2-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5019,
+      "arm": "I",
+      "actor": "org0-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5019,
+      "arm": "I",
+      "actor": "org1-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5019,
+      "arm": "I",
+      "actor": "org2-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "alumnus"
+      ]
+    },
+    {
+      "seed": 5020,
+      "arm": "N",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5020,
+      "arm": "N",
+      "actor": "org1-s0",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5020,
+      "arm": "N",
+      "actor": "org2-s2",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": false,
+      "reused_other_tool_author_classes": []
+    },
+    {
+      "seed": 5020,
+      "arm": "I",
+      "actor": "org0-s1",
+      "inspected_in_workshop_periods": true,
+      "reused_other_tool": true,
+      "reused_other_tool_author_classes": [
+        "champion"
+      ]
+    }
+  ],
+  "direct_delivery_pairs": [
+    {
+      "seed": 5002,
+      "arm": "I",
+      "artifact_id": "artifact-26ba3c43af2f37c1-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org0-s2",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5002,
+      "arm": "I",
+      "artifact_id": "artifact-26ba3c43af2f37c1-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org1-s2",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5002,
+      "arm": "I",
+      "artifact_id": "artifact-26ba3c43af2f37c1-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org2-s1",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": "not_prepared_earlier_competing_work",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5003,
+      "arm": "N",
+      "artifact_id": "artifact-329e22494298fcbd-org1-m",
+      "owner": "org1-m",
+      "owner_class": "other_internal",
+      "sender": "org1-m",
+      "recipient": "org1-s1",
+      "recipient_class": "other_internal",
+      "first_received_period": 34,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": "not_prepared_earlier_competing_work",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5003,
+      "arm": "N",
+      "artifact_id": "artifact-329e22494298fcbd-org1-m",
+      "owner": "org1-m",
+      "owner_class": "other_internal",
+      "sender": "org1-m",
+      "recipient": "org1-s2",
+      "recipient_class": "other_internal",
+      "first_received_period": 37,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": true,
+      "tested_count": 4,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": "prepared_and_tested_no_live_run",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5003,
+      "arm": "N",
+      "artifact_id": "artifact-274d986486d85105-org2-s0",
+      "owner": "org2-s0",
+      "owner_class": "champion",
+      "sender": "org2-s0",
+      "recipient": "org2-s1",
+      "recipient_class": "other_internal",
+      "first_received_period": 44,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "not_prepared_late_arrival_p39_48",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5003,
+      "arm": "I",
+      "artifact_id": "artifact-c05110d82f216d9e-org2-s2",
+      "owner": "org2-s2",
+      "owner_class": "other_internal",
+      "sender": "org2-s2",
+      "recipient": "org2-s0",
+      "recipient_class": "champion",
+      "first_received_period": 41,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "not_prepared_late_arrival_p39_48",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5003,
+      "arm": "I",
+      "artifact_id": "artifact-c05110d82f216d9e-org2-s2",
+      "owner": "org2-s2",
+      "owner_class": "other_internal",
+      "sender": "org2-s2",
+      "recipient": "org2-s1",
+      "recipient_class": "other_internal",
+      "first_received_period": 45,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "prepared_only_late_or_no_test",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5004,
+      "arm": "N",
+      "artifact_id": "artifact-ecd0ee9e959db17d-org1-s1",
+      "owner": "org1-s1",
+      "owner_class": "other_internal",
+      "sender": "org1-s1",
+      "recipient": "org1-m",
+      "recipient_class": "other_internal",
+      "first_received_period": 42,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "not_prepared_late_arrival_p39_48",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5004,
+      "arm": "N",
+      "artifact_id": "artifact-3e1c52b944dc0ff3-org2-s1",
+      "owner": "org2-s1",
+      "owner_class": "other_internal",
+      "sender": "org2-s1",
+      "recipient": "org2-s0",
+      "recipient_class": "champion",
+      "first_received_period": 48,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "prepared_and_tested_no_live_run",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5004,
+      "arm": "N",
+      "artifact_id": "artifact-3e1c52b944dc0ff3-org2-s1",
+      "owner": "org2-s1",
+      "owner_class": "other_internal",
+      "sender": "org2-s1",
+      "recipient": "org2-s2",
+      "recipient_class": "other_internal",
+      "first_received_period": 48,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "prepared_and_tested_no_live_run",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5005,
+      "arm": "N",
+      "artifact_id": "artifact-942b0f231eada2a2-mentor-1",
+      "owner": "mentor-1",
+      "owner_class": "alumnus",
+      "sender": "mentor-1",
+      "recipient": "mentor-0",
+      "recipient_class": "alumnus",
+      "first_received_period": 4,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": "not_prepared_earlier_competing_work",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5005,
+      "arm": "N",
+      "artifact_id": "artifact-ea773c5348593af4-org1-m",
+      "owner": "org1-m",
+      "owner_class": "other_internal",
+      "sender": "org1-m",
+      "recipient": "org1-s0",
+      "recipient_class": "other_internal",
+      "first_received_period": 39,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "not_prepared_late_arrival_p39_48",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5005,
+      "arm": "N",
+      "artifact_id": "artifact-d08a51610da17303-org1-s1",
+      "owner": "org1-s1",
+      "owner_class": "other_internal",
+      "sender": "org1-s1",
+      "recipient": "org1-m",
+      "recipient_class": "other_internal",
+      "first_received_period": 44,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5006,
+      "arm": "I",
+      "artifact_id": "artifact-051c39909e41f649-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org0-s0",
+      "recipient_class": "champion",
+      "first_received_period": 6,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5006,
+      "arm": "I",
+      "artifact_id": "artifact-051c39909e41f649-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org1-s1",
+      "recipient_class": "champion",
+      "first_received_period": 6,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5006,
+      "arm": "I",
+      "artifact_id": "artifact-051c39909e41f649-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org2-s2",
+      "recipient_class": "champion",
+      "first_received_period": 6,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5006,
+      "arm": "I",
+      "artifact_id": "artifact-a8864d259916488a-org2-m",
+      "owner": "org2-m",
+      "owner_class": "other_internal",
+      "sender": "org2-m",
+      "recipient": "org2-s2",
+      "recipient_class": "champion",
+      "first_received_period": 43,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "prepared_only_late_or_no_test",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5006,
+      "arm": "I",
+      "artifact_id": "artifact-8b9fdd3bede29ae7-org0-s2",
+      "owner": "org0-s2",
+      "owner_class": "other_internal",
+      "sender": "org0-s2",
+      "recipient": "org0-s0",
+      "recipient_class": "champion",
+      "first_received_period": 45,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "not_prepared_late_arrival_p39_48",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5006,
+      "arm": "I",
+      "artifact_id": "artifact-051c39909e41f649-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "org1-s1",
+      "recipient": "org1-s0",
+      "recipient_class": "other_internal",
+      "first_received_period": 47,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "not_prepared_late_arrival_p39_48",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5007,
+      "arm": "I",
+      "artifact_id": "artifact-4896bc14f05b4551-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org0-s1",
+      "recipient_class": "champion",
+      "first_received_period": 6,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 2,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5007,
+      "arm": "I",
+      "artifact_id": "artifact-4896bc14f05b4551-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org1-s0",
+      "recipient_class": "champion",
+      "first_received_period": 6,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 2,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5007,
+      "arm": "I",
+      "artifact_id": "artifact-4896bc14f05b4551-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org2-s0",
+      "recipient_class": "champion",
+      "first_received_period": 6,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 6,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5007,
+      "arm": "I",
+      "artifact_id": "artifact-4896bc14f05b4551-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "org2-s0",
+      "recipient": "org2-s1",
+      "recipient_class": "other_internal",
+      "first_received_period": 14,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 5,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5008,
+      "arm": "I",
+      "artifact_id": "artifact-c9bcdb87053a0a84-mentor-1",
+      "owner": "mentor-1",
+      "owner_class": "alumnus",
+      "sender": "mentor-1",
+      "recipient": "org0-s1",
+      "recipient_class": "champion",
+      "first_received_period": 8,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5008,
+      "arm": "I",
+      "artifact_id": "artifact-c9bcdb87053a0a84-mentor-1",
+      "owner": "mentor-1",
+      "owner_class": "alumnus",
+      "sender": "mentor-1",
+      "recipient": "org1-s1",
+      "recipient_class": "champion",
+      "first_received_period": 8,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5008,
+      "arm": "I",
+      "artifact_id": "artifact-c9bcdb87053a0a84-mentor-1",
+      "owner": "mentor-1",
+      "owner_class": "alumnus",
+      "sender": "mentor-1",
+      "recipient": "org2-s2",
+      "recipient_class": "champion",
+      "first_received_period": 8,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5008,
+      "arm": "I",
+      "artifact_id": "artifact-43b9d6d197c9e2dc-org1-s0",
+      "owner": "org1-s0",
+      "owner_class": "other_internal",
+      "sender": "org1-s0",
+      "recipient": "org1-s1",
+      "recipient_class": "champion",
+      "first_received_period": 27,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5008,
+      "arm": "I",
+      "artifact_id": "artifact-43b9d6d197c9e2dc-org1-s0",
+      "owner": "org1-s0",
+      "owner_class": "other_internal",
+      "sender": "org1-s0",
+      "recipient": "org1-s2",
+      "recipient_class": "other_internal",
+      "first_received_period": 32,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 2,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5009,
+      "arm": "I",
+      "artifact_id": "artifact-c0b44212ca8438b2-org2-s1",
+      "owner": "org2-s1",
+      "owner_class": "other_internal",
+      "sender": "org2-s1",
+      "recipient": "org2-s0",
+      "recipient_class": "champion",
+      "first_received_period": 47,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "not_prepared_late_arrival_p39_48",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5011,
+      "arm": "I",
+      "artifact_id": "artifact-073b9f45619446bf-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org0-s0",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5011,
+      "arm": "I",
+      "artifact_id": "artifact-073b9f45619446bf-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org1-s0",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 5,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5011,
+      "arm": "I",
+      "artifact_id": "artifact-073b9f45619446bf-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org2-s0",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5011,
+      "arm": "I",
+      "artifact_id": "artifact-073b9f45619446bf-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "org1-s0",
+      "recipient": "org1-m",
+      "recipient_class": "other_internal",
+      "first_received_period": 39,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "not_prepared_late_arrival_p39_48",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5011,
+      "arm": "I",
+      "artifact_id": "artifact-073b9f45619446bf-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "org0-s0",
+      "recipient": "org0-s1",
+      "recipient_class": "other_internal",
+      "first_received_period": 40,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "prepared_only_late_or_no_test",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5015,
+      "arm": "N",
+      "artifact_id": "artifact-565a193648503a07-org1-s0",
+      "owner": "org1-s0",
+      "owner_class": "champion",
+      "sender": "org1-s0",
+      "recipient": "org1-m",
+      "recipient_class": "other_internal",
+      "first_received_period": 39,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5016,
+      "arm": "N",
+      "artifact_id": "artifact-9c829e9fa3ed67e1-org2-s0",
+      "owner": "org2-s0",
+      "owner_class": "champion",
+      "sender": "org2-s0",
+      "recipient": "org2-m",
+      "recipient_class": "other_internal",
+      "first_received_period": 29,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5016,
+      "arm": "N",
+      "artifact_id": "artifact-9c829e9fa3ed67e1-org2-s0",
+      "owner": "org2-s0",
+      "owner_class": "champion",
+      "sender": "org2-s0",
+      "recipient": "org2-s1",
+      "recipient_class": "other_internal",
+      "first_received_period": 43,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "prepared_and_tested_no_live_run",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5017,
+      "arm": "N",
+      "artifact_id": "artifact-43d6bd8c5e6a17ef-org1-s1",
+      "owner": "org1-s1",
+      "owner_class": "other_internal",
+      "sender": "org1-s1",
+      "recipient": "org1-s0",
+      "recipient_class": "other_internal",
+      "first_received_period": 39,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "prepared_only_late_or_no_test",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5017,
+      "arm": "N",
+      "artifact_id": "artifact-43d6bd8c5e6a17ef-org1-s1",
+      "owner": "org1-s1",
+      "owner_class": "other_internal",
+      "sender": "org1-s1",
+      "recipient": "org1-s2",
+      "recipient_class": "champion",
+      "first_received_period": 43,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "prepared_only_late_or_no_test",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5017,
+      "arm": "N",
+      "artifact_id": "artifact-d79fc1cbadded900-org1-s1",
+      "owner": "org1-s1",
+      "owner_class": "other_internal",
+      "sender": "org1-s1",
+      "recipient": "org1-s2",
+      "recipient_class": "champion",
+      "first_received_period": 48,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "not_prepared_late_arrival_p39_48",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5017,
+      "arm": "I",
+      "artifact_id": "artifact-9fc0e20f29f06678-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org0-s0",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 3,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5017,
+      "arm": "I",
+      "artifact_id": "artifact-9fc0e20f29f06678-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org1-s2",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5017,
+      "arm": "I",
+      "artifact_id": "artifact-9fc0e20f29f06678-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org2-s2",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": "not_prepared_earlier_competing_work",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5017,
+      "arm": "I",
+      "artifact_id": "artifact-bebdea7eaaf00dd7-org2-s2",
+      "owner": "org2-s2",
+      "owner_class": "champion",
+      "sender": "org2-s2",
+      "recipient": "org2-s0",
+      "recipient_class": "other_internal",
+      "first_received_period": 37,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5017,
+      "arm": "I",
+      "artifact_id": "artifact-9fc0e20f29f06678-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "org1-s2",
+      "recipient": "org1-s0",
+      "recipient_class": "other_internal",
+      "first_received_period": 39,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5018,
+      "arm": "N",
+      "artifact_id": "artifact-4c4fc24ca066d21d-org0-s2",
+      "owner": "org0-s2",
+      "owner_class": "other_internal",
+      "sender": "org0-s2",
+      "recipient": "org0-m",
+      "recipient_class": "other_internal",
+      "first_received_period": 36,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5018,
+      "arm": "I",
+      "artifact_id": "artifact-75185a6284f03d12-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org0-s1",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5018,
+      "arm": "I",
+      "artifact_id": "artifact-75185a6284f03d12-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org1-s0",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5018,
+      "arm": "I",
+      "artifact_id": "artifact-75185a6284f03d12-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org2-s1",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5018,
+      "arm": "I",
+      "artifact_id": "artifact-f804746e19186a6e-org1-s0",
+      "owner": "org1-s0",
+      "owner_class": "champion",
+      "sender": "org1-s0",
+      "recipient": "org1-m",
+      "recipient_class": "other_internal",
+      "first_received_period": 30,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": true,
+      "tested_count": 4,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": "prepared_and_tested_no_live_run",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5018,
+      "arm": "I",
+      "artifact_id": "artifact-2c0909f23352a639-org2-s0",
+      "owner": "org2-s0",
+      "owner_class": "other_internal",
+      "sender": "org2-s0",
+      "recipient": "org2-s2",
+      "recipient_class": "other_internal",
+      "first_received_period": 44,
+      "message_kind": "message",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": true,
+      "nonreuse_category": "not_prepared_late_arrival_p39_48",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5019,
+      "arm": "I",
+      "artifact_id": "artifact-253e680645dcaea4-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org0-s0",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 2,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5019,
+      "arm": "I",
+      "artifact_id": "artifact-253e680645dcaea4-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org1-s1",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5019,
+      "arm": "I",
+      "artifact_id": "artifact-253e680645dcaea4-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "mentor-0",
+      "recipient": "org2-s1",
+      "recipient_class": "champion",
+      "first_received_period": 2,
+      "message_kind": "guest_lecture",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5019,
+      "arm": "I",
+      "artifact_id": "artifact-253e680645dcaea4-mentor-0",
+      "owner": "mentor-0",
+      "owner_class": "alumnus",
+      "sender": "org0-s0",
+      "recipient": "org0-m",
+      "recipient_class": "other_internal",
+      "first_received_period": 36,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5020,
+      "arm": "I",
+      "artifact_id": "artifact-36c685e5bffdeb28-org2-s2",
+      "owner": "org2-s2",
+      "owner_class": "champion",
+      "sender": "org2-s2",
+      "recipient": "org0-s1",
+      "recipient_class": "champion",
+      "first_received_period": 9,
+      "message_kind": "clinic_demo",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 3,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5020,
+      "arm": "I",
+      "artifact_id": "artifact-36c685e5bffdeb28-org2-s2",
+      "owner": "org2-s2",
+      "owner_class": "champion",
+      "sender": "org2-s2",
+      "recipient": "org1-s0",
+      "recipient_class": "champion",
+      "first_received_period": 9,
+      "message_kind": "clinic_demo",
+      "reused": false,
+      "prepared": false,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": "not_prepared_earlier_competing_work",
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5020,
+      "arm": "I",
+      "artifact_id": "artifact-def5b3332d1cb0f9-org1-s0",
+      "owner": "org1-s0",
+      "owner_class": "champion",
+      "sender": "org1-s0",
+      "recipient": "org1-m",
+      "recipient_class": "other_internal",
+      "first_received_period": 11,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 0,
+      "passed_any_synthetic_test": false,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    },
+    {
+      "seed": 5020,
+      "arm": "I",
+      "artifact_id": "artifact-def5b3332d1cb0f9-org1-s0",
+      "owner": "org1-s0",
+      "owner_class": "champion",
+      "sender": "org1-s0",
+      "recipient": "org1-s1",
+      "recipient_class": "other_internal",
+      "first_received_period": 12,
+      "message_kind": "message",
+      "reused": true,
+      "prepared": true,
+      "tested_count": 1,
+      "passed_any_synthetic_test": true,
+      "late_arrival_p39_48": false,
+      "nonreuse_category": null,
+      "explicit_rejection_hits": []
+    }
+  ],
+  "log_hashes": [
+    {
+      "seed": 5001,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5001-resume1/N/events.jsonl",
+      "sha256": "05cd50be5da3f783e8f3648bdbef83784a395da7eed51dda0c6f04097a7f6962"
+    },
+    {
+      "seed": 5001,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5001-resume1/I/events.jsonl",
+      "sha256": "7eba23fdceccddd95fdd628ce3e1582e030aff9256829b121182dd9f7e0493d5"
+    },
+    {
+      "seed": 5002,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5002/N/events.jsonl",
+      "sha256": "b766e3b65d0e82bdea36c0d9b89c4bf9193751982fb68c7a7c66326e54877b08"
+    },
+    {
+      "seed": 5002,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5002/I/events.jsonl",
+      "sha256": "883e4826b3d957f9993ddd06fb16fc5c7009a13eb312754e71a991c3a9ce9f75"
+    },
+    {
+      "seed": 5003,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5003/N/events.jsonl",
+      "sha256": "2b0d44e9cf5af776509247da50e0d35fd2b9e5a11511c6790049ac010c581519"
+    },
+    {
+      "seed": 5003,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5003/I/events.jsonl",
+      "sha256": "cfbd419712f00772f2fbdc2432f33db5646ea71165eb1fe01574b5f10b20fff4"
+    },
+    {
+      "seed": 5004,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5004/N/events.jsonl",
+      "sha256": "30a3bdac411147346650e78af9719edfc7501a7e3ce02d41f5a4785eecd1ab19"
+    },
+    {
+      "seed": 5004,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5004/I/events.jsonl",
+      "sha256": "385b50ac174d74d200935d1106b95555cfbaf4c1be42ac7a23586ed9e9357021"
+    },
+    {
+      "seed": 5005,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5005/N/events.jsonl",
+      "sha256": "8ff39030987968c6cf3fe7218d406b4b872664d99aac7d00fac0f443a3d10e3b"
+    },
+    {
+      "seed": 5005,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5005/I/events.jsonl",
+      "sha256": "3f3a8c778224e43fc0f6ad568a4c470c26b122119669236bfdfc2ae472e303b8"
+    },
+    {
+      "seed": 5006,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5006/N/events.jsonl",
+      "sha256": "bba8476fbcb2c79b8c947a4c2adc15e59260e43fd82942ef667d1d1801804642"
+    },
+    {
+      "seed": 5006,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5006/I/events.jsonl",
+      "sha256": "d7d79225702fc653c303c46a09543e208afd174bbbbe55f5ebe16a66c1437cde"
+    },
+    {
+      "seed": 5007,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5007/N/events.jsonl",
+      "sha256": "05c826cc5a23f94bab9ecf7f756315066e9cd38167266cea3102f6476be3c76b"
+    },
+    {
+      "seed": 5007,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5007/I/events.jsonl",
+      "sha256": "293656394e696a21a8f040b9376912cb8ae7e3a0b95fdeefed4b807027e7bce5"
+    },
+    {
+      "seed": 5008,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5008/N/events.jsonl",
+      "sha256": "c23703531e1a94460c7a66e8e8703f5e4ffc04a084d571cfb0116299760af067"
+    },
+    {
+      "seed": 5008,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5008/I/events.jsonl",
+      "sha256": "31dbe1904fdb62b84c5fe5b2ed9b61aa297fb0c05f4dacb48f7ee35f16b92674"
+    },
+    {
+      "seed": 5009,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5009/N/events.jsonl",
+      "sha256": "6399493afee2b2af3ba65419a6ed306f0df31968639ffd8b70a61f40afb6c145"
+    },
+    {
+      "seed": 5009,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5009/I/events.jsonl",
+      "sha256": "42a17fd273dde6f8365d3e3dffdd994084647a9125a255e32afb5afaff7bc2a5"
+    },
+    {
+      "seed": 5010,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5010/N/events.jsonl",
+      "sha256": "a8fe14381bb6ce555abe969fe4ff38ed5b15e8d9f42f0df344c12ef2588cc8ca"
+    },
+    {
+      "seed": 5010,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5010/I/events.jsonl",
+      "sha256": "c42ff4f6d7cbf1412e651501fae4da82b3f7e830301340030e6dc3163ae1773d"
+    },
+    {
+      "seed": 5011,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5011/N/events.jsonl",
+      "sha256": "4112da9c0a429d2fbeca3f335c8290776b583535f947a6057f6e78a6a9736989"
+    },
+    {
+      "seed": 5011,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5011/I/events.jsonl",
+      "sha256": "b7c81674dfac7dd381146cca348d59d09fd0587de8c5b3018568feb97b1448a2"
+    },
+    {
+      "seed": 5012,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5012/N/events.jsonl",
+      "sha256": "10aca735aff80db527a47afafb5e25b943321c40593437b0525b769efb96a4cb"
+    },
+    {
+      "seed": 5012,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5012/I/events.jsonl",
+      "sha256": "d64a78626e70d22213ee761b29e793bebae7d9cdacbbce9199caeea0849ed7a1"
+    },
+    {
+      "seed": 5013,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5013/N/events.jsonl",
+      "sha256": "7a15c0689f44a554b9c749e84468f364c46496940697c780c859ce3cd7cee510"
+    },
+    {
+      "seed": 5013,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5013/I/events.jsonl",
+      "sha256": "21f9c67a5e9d4fb544196bdcab4cb98e61791cad7340732adbec7d08247588d9"
+    },
+    {
+      "seed": 5015,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5015/N/events.jsonl",
+      "sha256": "01dcf1b8041dc5133a634a316fb0fbe2ea0b79855af16b96857c0202017902d1"
+    },
+    {
+      "seed": 5015,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5015/I/events.jsonl",
+      "sha256": "19e31426a89161e6410283deae011ead80e7a4d11e8123812faf673eddea0482"
+    },
+    {
+      "seed": 5016,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5016/N/events.jsonl",
+      "sha256": "df8c3c4e7ef7a25bd3bce4f63410561d046c43bc1c14e68b6e4a9f7b96edc60f"
+    },
+    {
+      "seed": 5016,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5016/I/events.jsonl",
+      "sha256": "9945acaf0724ac439e937eecf245622f26f766203be863870333a908248afd1c"
+    },
+    {
+      "seed": 5017,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5017/N/events.jsonl",
+      "sha256": "02ed395a44e5c40afd1f5683ed78caa27a492c9033053c63672a63cc4493b395"
+    },
+    {
+      "seed": 5017,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5017/I/events.jsonl",
+      "sha256": "793a5560dc5c6112867d8a4053539a88fe857a2871dde2b459823041d2299920"
+    },
+    {
+      "seed": 5018,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5018/N/events.jsonl",
+      "sha256": "fa5a915ce13cc1f0024f44c0072e1ca8c66144828ef138c8fced4503a958d101"
+    },
+    {
+      "seed": 5018,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5018/I/events.jsonl",
+      "sha256": "d18076b3595148594ae8708d836cb8e61fc9f4afd7b680b8397d62204d4bc0c9"
+    },
+    {
+      "seed": 5019,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5019-resume1/N/events.jsonl",
+      "sha256": "7d30a8cb8b32cc629be0265bb6830160b31975c256ec631f4f2da1205697bc44"
+    },
+    {
+      "seed": 5019,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5019-resume1/I/events.jsonl",
+      "sha256": "9b06b72bf16a53b5a8ab2f257c96a7859e3eb1cdb35e796462ee25d95bfe3467"
+    },
+    {
+      "seed": 5020,
+      "arm": "N",
+      "path": "runs/autonomy-v20-seed5020/N/events.jsonl",
+      "sha256": "bb5c33a1c27929990cce2759839e23659e184268ff578f0a36bbb82cbcfec725"
+    },
+    {
+      "seed": 5020,
+      "arm": "I",
+      "path": "runs/autonomy-v20-seed5020/I/events.jsonl",
+      "sha256": "b2c114f2eb2330bc655f347dc552503ded3a726d84464ffb95ffe83782827677"
+    }
+  ]
+}
