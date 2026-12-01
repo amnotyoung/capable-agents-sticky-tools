@@ -3,7 +3,7 @@
 Companion code, frozen protocols, experimental outputs, and manuscript assets for:
 
 > **Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program**  
-> Wooyoung Kim and Jui Park (November 2026)  
+> Wooyoung Kim, Jui Park, and Hosang Shin (December 2026)\
 > Manuscript PDF: [`paper/manuscript.pdf`](paper/manuscript.pdf) · LaTeX source: [`paper/manuscript.tex`](paper/manuscript.tex)
 
 ---
@@ -75,9 +75,9 @@ pdflatex -interaction=nonstopmode manuscript.tex
 ```bibtex
 @article{kim2026capable,
   title   = {Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program},
-  author  = {Kim, Wooyoung and Park, Jui},
+  author  = {Kim, Wooyoung and Park, Jui and Shin, Hosang},
   year    = {2026},
-  month   = nov,
+  month   = dec,
   note    = {arXiv preprint}
 }
 ```
