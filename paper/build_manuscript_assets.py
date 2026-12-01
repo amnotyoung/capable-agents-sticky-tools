@@ -1125,68 +1125,127 @@ def plot_fig6(metrics: dict) -> None:
     dt = metrics["diffusion_trajectories"]
     periods = np.arange(1, 49)
 
-    fig, axes = plt.subplots(1, 3, figsize=(11.1, 3.65), constrained_layout=True)
+    fig, axes = plt.subplots(1, 3, figsize=(11.4, 4.55), sharey=True)
+    fig.subplots_adjust(left=0.06, right=0.985, top=0.75, bottom=0.21, wspace=0.10)
 
-    # Shared styling helper
-    def decorate(ax):
-        ax.axvspan(1, 8, color="#fde0dd", alpha=0.42, zorder=0)
-        ax.axvline(8, color="#cb181d", linestyle=":", linewidth=1.0)
-        ax.axvline(24, color="#555555", linestyle="--", linewidth=1.0)
+    c_no = "#f06a1a"   # No program (orange)
+    c_yes = "#1a73e8"  # With program (blue)
+    c_ref = "#8c8c8c"  # Alumnus lecture reference (grey)
+
+    fig.text(
+        0.06, 0.955,
+        "Cross-author tool reuse emerges long after training ends",
+        fontsize=12.5, fontweight="bold", color="#111111", ha="left", va="top",
+    )
+    fig.text(
+        0.06, 0.895,
+        "Each curve shows the cumulative share (%) of 48-period reuse occurring by each period (post hoc, descriptive)",
+        fontsize=8.6, color="#555555", ha="left", va="top",
+    )
+
+    def norm_pct(series):
+        arr = np.asarray(series, dtype=float)
+        end = arr[-1]
+        return (arr / end * 100.0) if end > 0 else np.zeros_like(arr)
+
+    def decorate(ax, title_text: str):
+        ax.axvspan(1, 8, color="#f0f1f3", zorder=0)
+        ax.axvline(24, color="#9a9a9a", linestyle="--", linewidth=0.95, zorder=1)
         ax.set_xlim(1, 48)
+        ax.set_ylim(0, 100)
         ax.set_xticks([1, 8, 16, 24, 32, 40, 48])
-        ax.set_xlabel("Post-intervention period")
+        ax.set_yticks([0, 25, 50, 75, 100])
+        ax.grid(axis="y", color="#e5e7eb", linewidth=0.65, zorder=0)
+        ax.spines["top"].set_visible(False)
+        ax.spines["right"].set_visible(False)
+        ax.spines["left"].set_color("#c8ccd0")
+        ax.spines["bottom"].set_color("#c8ccd0")
+        ax.tick_params(axis="both", colors="#444444", length=0, pad=5, labelsize=8.3)
+        ax.set_xlabel("Periods after program start", fontsize=8.8, color="#444444", labelpad=6)
+        ax.text(0.0, 1.095, title_text, transform=ax.transAxes,
+                fontsize=9.6, fontweight="bold", color="#111111", ha="left", va="bottom")
+        ax.text(4.5, 102.2, "Training", fontsize=7.6, color="#666666", ha="center", va="bottom", clip_on=False)
+        ax.text(24.8, 102.2, "Period 24", fontsize=7.6, color="#666666", ha="left", va="bottom", clip_on=False)
 
-    # Panel A: Study 1 (v0.12, slack L0=0.5, 21 right-censored pairs; Nelson-Aalen cumulative rate per active society)
+    # Panel A: Study 1 (v0.12, slack L0=0.5, 21 right-censored pairs; Nelson-Aalen MCF)
     ax = axes[0]
-    decorate(ax)
+    decorate(ax, "A. Study 1 · Slack workload")
     s1 = dt["v12_study1"]
-    ax.plot(periods, s1["N"]["nelson_aalen_cum_events_per_soc"], "--", color="#6baed6", linewidth=2.0,
-            label="Arm N (21 pairs, raw 33)")
-    ax.plot(periods, s1["I"]["nelson_aalen_cum_events_per_soc"], "-", color="#1f5a8a", linewidth=2.2,
-            label="Arm I (21 pairs, raw 60)")
-    ax.text(4.5, 4.60, "Support\n(p1–8)", color="#a50f15", fontsize=7.2, ha="center", va="top")
-    ax.text(24.9, 4.60, "p24 cutoff\n(58% raw >p24)", color="#333333", fontsize=7.2, ha="left", va="top")
-    ax.set_ylim(-0.15, 4.82)
-    ax.set_ylabel("Cum. reuse events / active society")
-    ax.set_title("A. Study 1 (v0.12, L0 = 0.5)\nCensoring-Adjusted (Exploratory)")
-    ax.legend(loc="upper left", bbox_to_anchor=(0.01, 0.80), frameon=True, framealpha=0.95, fontsize=7.2)
+    s1_n_raw = s1["N"]["nelson_aalen_cum_events_per_soc"]
+    s1_i_raw = s1["I"]["nelson_aalen_cum_events_per_soc"]
+    s1_n = norm_pct(s1_n_raw)
+    s1_i = norm_pct(s1_i_raw)
+    ax.plot(periods, s1_n, "-", color=c_no, linewidth=2.0, zorder=3,
+            label=f"No program ({s1_n_raw[-1]:.1f} per society)")
+    ax.plot(periods, s1_i, "-", color=c_yes, linewidth=2.1, zorder=4,
+            label=f"With program ({s1_i_raw[-1]:.1f} per society)")
+    ax.plot(24, s1_n[23], "o", color=c_no, markersize=5.5, markeredgecolor="white", markeredgewidth=1.1, zorder=5)
+    ax.plot(24, s1_i[23], "o", color=c_yes, markersize=5.5, markeredgecolor="white", markeredgewidth=1.1, zorder=5)
+    ax.text(22.6, s1_i[23] + 4.5, f"{s1_i[23]:.0f}% by period 24", fontsize=7.8, color="#222222", ha="right", va="bottom")
+    ax.text(25.3, s1_n[23] - 4.0, f"{s1_n[23]:.0f}% by period 24", fontsize=7.8, color="#222222", ha="left", va="top")
+    ax.set_ylabel("Cumulative reuse (% of 48-period total)", fontsize=8.8, color="#444444", labelpad=6)
+    ax.legend(loc="upper left", bbox_to_anchor=(0.01, 0.99), frameon=False, fontsize=7.6, handlelength=1.8, labelspacing=0.4)
 
     # Panel B: Study 2 (v0.16, overload L2=1.5, 7 completed pairs)
     ax = axes[1]
-    decorate(ax)
+    decorate(ax, "B. Study 2 · Overload")
     s2 = dt["v16_study2"]
-    ax.plot(periods, s2["N"]["mean_cum_events_total"], "--", color="#6baed6", linewidth=2.0,
-            label="Arm N (total 95; 72% >p24)")
-    ax.plot(periods, s2["I"]["mean_cum_events_total"], "-", color="#1f5a8a", linewidth=2.2,
-            label="Arm I (total 101; 65% >p24)")
-    ax.text(4.5, 16.5, "Support\n(p1–8)", color="#a50f15", fontsize=7.2, ha="center", va="top")
-    ax.text(24.9, 16.5, "p24", color="#333333", fontsize=7.2, ha="left", va="top")
-    ax.annotate("Near zero at p8\n(0 vs 0.14/soc)", xy=(8, 0.14), xytext=(11.5, 5.2),
-                arrowprops=dict(arrowstyle="->", color="#444444", lw=1.0),
-                fontsize=7.3, bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="#aaaaaa", alpha=0.92))
-    ax.set_ylim(-0.5, 17.3)
-    ax.set_ylabel("Mean cum. reuse events / society")
-    ax.set_title("B. Study 2 (v0.16, L2 = 1.5)\n7 Completed Pairs (Post Hoc)")
-    ax.legend(loc="upper left", bbox_to_anchor=(0.01, 0.80), frameon=True, framealpha=0.95, fontsize=7.2)
+    s2_n_raw = s2["N"]["cum_events_total"]
+    s2_i_raw = s2["I"]["cum_events_total"]
+    s2_n = norm_pct(s2_n_raw)
+    s2_i = norm_pct(s2_i_raw)
+    ax.plot(periods, s2_n, "-", color=c_no, linewidth=2.0, zorder=3,
+            label=f"No program ({int(s2_n_raw[-1])} events)")
+    ax.plot(periods, s2_i, "-", color=c_yes, linewidth=2.1, zorder=4,
+            label=f"With program ({int(s2_i_raw[-1])} events)")
+    ax.plot(24, s2_n[23], "o", color=c_no, markersize=5.5, markeredgecolor="white", markeredgewidth=1.1, zorder=5)
+    ax.plot(24, s2_i[23], "o", color=c_yes, markersize=5.5, markeredgecolor="white", markeredgewidth=1.1, zorder=5)
+    ax.text(22.6, s2_i[23] + 4.2, f"{s2_i[23]:.0f}% by period 24", fontsize=7.8, color="#222222", ha="right", va="bottom")
+    ax.text(25.3, s2_n[23] - 4.2, f"{s2_n[23]:.0f}% by period 24", fontsize=7.8, color="#222222", ha="left", va="top")
+    ax.legend(loc="upper left", bbox_to_anchor=(0.01, 0.99), frameon=False, fontsize=7.6, handlelength=1.8, labelspacing=0.4)
 
-    # Panel C: Study 3 (v2.0, calibrated L1=1.125, 19 completed pairs)
+    # Panel C: Study 3 (v2.0, calibrated L1=1.125, 19 completed pairs; staff-built tools vs alumnus ref)
     ax = axes[2]
-    decorate(ax)
+    decorate(ax, "C. Study 3 · Alumni also carry workload")
     s3 = dt["v20_study3"]
-    ax.plot(periods, s3["I"]["mean_cum_events_total"], "-", color="#08306b", linewidth=2.3,
-            label="Arm I: Total (180)")
-    ax.plot(periods, s3["I"]["mean_cum_events_alumnus"], ":", color="#3182bd", linewidth=2.0,
-            label="Arm I: Alumnus tools (137)")
-    ax.plot(periods, s3["I"]["mean_cum_events_non_alumnus"], "-", color="#2b7a4b", linewidth=2.0,
-            label="Arm I: Internal tools (43; 79% >p24)")
-    ax.plot(periods, s3["N"]["mean_cum_events_total"], "--", color="#d95f02", linewidth=2.0,
-            label="Arm N: Total/internal (14; 100% >p24)")
-    ax.text(4.5, 11.2, "Lectures\n(p1–8)", color="#a50f15", fontsize=7.2, ha="center", va="top")
-    ax.text(24.9, 11.2, "p24", color="#333333", fontsize=7.2, ha="left", va="top")
-    ax.set_ylim(-0.35, 11.8)
-    ax.set_ylabel("Mean cum. reuse events / society")
-    ax.set_title("C. Study 3 (v2.0, L1 = 1.125)\n19 Completed Pairs (Post Hoc)")
-    ax.legend(loc="upper left", bbox_to_anchor=(0.01, 0.80), frameon=True, framealpha=0.95, fontsize=6.9)
+    s3_n_raw = s3["N"]["cum_events_non_alumnus"]
+    s3_i_raw = s3["I"]["cum_events_non_alumnus"]
+    s3_a_raw = s3["I"]["cum_events_alumnus"]
+    s3_n = norm_pct(s3_n_raw)
+    s3_i = norm_pct(s3_i_raw)
+    s3_a = norm_pct(s3_a_raw)
+    ax.plot(periods, s3_n, "-", color=c_no, linewidth=2.0, zorder=3,
+            label=f"No program · staff-built tools ({int(s3_n_raw[-1])} events)")
+    ax.plot(periods, s3_i, "-", color=c_yes, linewidth=2.1, zorder=4,
+            label=f"With program · staff-built tools ({int(s3_i_raw[-1])} events)")
+    ax.plot(periods, s3_a, "--", color=c_ref, linewidth=1.45, zorder=2,
+            label=f"Ref.: alumnus lecture tools ({int(s3_a_raw[-1])} events)")
+    ax.plot(24, s3_n[23], "o", color=c_no, markersize=5.5, markeredgecolor="white", markeredgewidth=1.1, zorder=5, clip_on=False)
+    ax.plot(24, s3_i[23], "o", color=c_yes, markersize=5.5, markeredgecolor="white", markeredgewidth=1.1, zorder=5)
+    ax.plot(24, s3_a[23], "o", color=c_ref, markersize=4.6, markeredgecolor="white", markeredgewidth=1.0, zorder=5)
+    ax.text(22.6, s3_a[23] + 4.5, f"{s3_a[23]:.0f}% (alumnus)", fontsize=7.4, color="#666666", ha="right", va="bottom")
+    ax.text(
+        22.4, s3_i[23] + 1.5, f"{s3_i[23]:.0f}% by period 24",
+        fontsize=7.6, color="#222222", ha="right", va="bottom",
+        bbox=dict(facecolor="white", edgecolor="none", alpha=0.82, pad=0.6), zorder=6,
+    )
+    ax.text(
+        25.2, 5.2, f"{s3_n[23]:.0f}% by period 24",
+        fontsize=7.5, color="#222222", ha="left", va="bottom",
+        bbox=dict(facecolor="white", edgecolor="none", alpha=0.82, pad=0.6), zorder=6,
+    )
+    ax.legend(
+        loc="upper left", bbox_to_anchor=(0.01, 0.99),
+        frameon=True, facecolor="white", edgecolor="none", framealpha=0.84,
+        fontsize=7.25, handlelength=1.8, labelspacing=0.35, borderpad=0.25,
+    )
+
+    fig.text(
+        0.06, 0.025,
+        "Study 1: censoring-adjusted Nelson–Aalen MCF (risk set Y1 = 21, Y24 = 18, Y48 = 7 pairs/arm); Studies 2–3: totals over completed pairs (7 and 19).\n"
+        "Studies 1–2 show all cross-author reuse; Study 3 compares staff-built tools only, with alumnus guest-lecture tools shown as a dashed reference.",
+        fontsize=7.4, color="#666666", ha="left", va="bottom", linespacing=1.35,
+    )
 
     for ext in ("pdf", "png"):
         fig.savefig(FIG_DIR / f"fig6_cumulative_diffusion.{ext}", dpi=300)
